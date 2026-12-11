@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "editions": [
+    {
+      "name": "赛事主卷",
+      "root": ".",
+      "manifest_sha256": "575a2ae756b59eabd5d854fdab58fb777c477288b957fce91b865569d7b9bfec",
+      "cases": 67,
+      "scored_targets": 76
+    },
+    {
+      "name": "liuyao-24",
+      "root": "editions/liuyao-24",
+      "manifest_sha256": "010e40d91bf5fd94e2e9f89429b6729d59edad67ffb8e21d8e697ee50465c5b1",
+      "cases": 24,
+      "scored_targets": 24
+    },
+    {
+      "name": "liuyao-additional",
+      "root": "editions/liuyao-additional",
+      "manifest_sha256": "dcc3ce20b70d1f9e138f9f2a8e3b12672e6248e578c1c1713bba5574054b6d24",
+      "cases": 12,
+      "scored_targets": 12
+    }
+  ],
+  "totals": {
+    "cases": 103,
+    "questions": 112,
+    "printed": 113
+  },
+  "by_method": {
+    "liuyao": {
+      "cases": 101,
+      "questions": 101,
+      "printed": 101
+    },
+    "qimen": {
+      "cases": 2,
+      "questions": 11,
+      "printed": 12
+    }
+  }
+}

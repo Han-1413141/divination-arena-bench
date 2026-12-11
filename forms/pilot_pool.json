@@ -1,0 +1,23 @@
+{
+  "eligible_editions_before_reserve_collection": [
+    ".",
+    "editions/liuyao-24"
+  ],
+  "rules": {
+    "version": "1",
+    "tier": "retrospective_low_recognizability",
+    "source_series": [
+      "Tianji",
+      "Longyin"
+    ],
+    "qimen": "all eligible complete event bundles from the core",
+    "liuyao": "fill remaining scored slots with single-event liuyao cases ordered by SHA256 of UTF8(seed + slash + case_id); order all groups by the same rule",
+    "seed": "DivinationArenaBench-v1-inaugural-100",
+    "scored_slots": 100,
+    "selection_uses_answers": false,
+    "two_paths_in_one_case": "one conditional slot",
+    "sports": false,
+    "frozen_on": "2026-12-11"
+  },
+  "source_note": "扩展12案在百题名单完成后登记，不参加本次抽取。"
+}

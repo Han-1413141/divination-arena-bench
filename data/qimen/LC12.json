@@ -1,0 +1,179 @@
+{
+  "case_id": "LC12",
+  "method": "qimen",
+  "form": {
+    "case": "LC12",
+    "context": "小区有一处建筑正在装修。施工引发争议，几方随后协调。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "short",
+        "stem": "施工所在场所由哪一类单位使用？"
+      },
+      {
+        "id": "Q2",
+        "kind": "short",
+        "stem": "施工给现场带来了什么具体问题？"
+      },
+      {
+        "id": "Q3",
+        "kind": "short",
+        "stem": "纠纷主要发生在哪两方之间？"
+      },
+      {
+        "id": "Q4",
+        "kind": "short",
+        "stem": "双方是否在交涉时谈成了口头协议？"
+      },
+      {
+        "id": "Q5",
+        "kind": "short",
+        "stem": "若第4问答没有，争议最后采取了什么处理行动？"
+      },
+      {
+        "id": "Q6",
+        "kind": "short",
+        "stem": "若第4问答谈成了，协议约定承担什么义务？"
+      }
+    ],
+    "instructions": "先填写前四项。根据自己对第4项的判断，从第5项和第6项中填写一个，另一项留空。",
+    "public_variant": "free_response"
+  },
+  "chart": {
+    "clock": "2010-04-20T10:00:00+08:00",
+    "source_true_solar_local": "2010-04-20 10:00",
+    "longitude_east": 116.38,
+    "calendar_ganzhi": [
+      "庚寅",
+      "庚辰",
+      "庚子",
+      "辛巳"
+    ],
+    "solar_term": "清明",
+    "yuan": "中元",
+    "dun": "阳",
+    "ju": 1,
+    "xun_head": "甲戌",
+    "hidden_jia": "己",
+    "zhi_fu": {
+      "star": "天芮",
+      "palace": 4
+    },
+    "zhi_shi": {
+      "door": "死",
+      "palace": 9
+    },
+    "void_by_pillar": [
+      "午未",
+      "申酉",
+      "辰巳",
+      "申酉"
+    ],
+    "void_palaces": [
+      2,
+      7
+    ],
+    "horse_palace": 6,
+    "method": "原题参考盘采用时家奇门拆补排宫法",
+    "palaces": [
+      {
+        "palace": 1,
+        "sky_god": "玄武",
+        "star": "天冲",
+        "sky_stem": "庚",
+        "door": "生",
+        "earth_stem": "戊",
+        "earth_god": "六合",
+        "hidden_stem": "壬"
+      },
+      {
+        "palace": 2,
+        "sky_god": "太阴",
+        "star": "天心",
+        "sky_stem": "癸",
+        "door": "惊",
+        "earth_stem": "己",
+        "earth_god": "值符",
+        "hidden_stem": "癸"
+      },
+      {
+        "palace": 3,
+        "sky_god": "九天",
+        "star": "天英",
+        "sky_stem": "乙",
+        "door": "杜",
+        "earth_stem": "庚",
+        "earth_god": "玄武",
+        "hidden_stem": "丁"
+      },
+      {
+        "palace": 4,
+        "sky_god": "值符",
+        "star": "天芮",
+        "sky_stem": "己",
+        "door": "景",
+        "earth_stem": "辛",
+        "earth_god": "九地",
+        "hidden_stem": "丙"
+      },
+      {
+        "palace": 5,
+        "sky_god": null,
+        "star": null,
+        "sky_stem": null,
+        "door": null,
+        "earth_stem": "壬",
+        "earth_god": null,
+        "hidden_stem": "乙"
+      },
+      {
+        "palace": 6,
+        "sky_god": "白虎",
+        "star": "天任",
+        "sky_stem": "丙",
+        "door": "休",
+        "earth_stem": "癸",
+        "earth_god": "太阴",
+        "hidden_stem": "戊"
+      },
+      {
+        "palace": 7,
+        "sky_god": "六合",
+        "star": "天蓬",
+        "sky_stem": "戊",
+        "door": "开",
+        "earth_stem": "丁",
+        "earth_god": "螣蛇",
+        "hidden_stem": "己"
+      },
+      {
+        "palace": 8,
+        "sky_god": "九地",
+        "star": "天辅",
+        "sky_stem": "辛",
+        "door": "伤",
+        "earth_stem": "丙",
+        "earth_god": "白虎",
+        "hidden_stem": "庚"
+      },
+      {
+        "palace": 9,
+        "sky_god": "螣蛇",
+        "star": "天柱",
+        "sky_stem": "丁",
+        "door": "死",
+        "earth_stem": "乙",
+        "earth_god": "九天",
+        "hidden_stem": "辛"
+      }
+    ],
+    "center_hosting": {
+      "earth_center_stem": "壬",
+      "earth_host_palace": 2,
+      "sky_center_star": "天禽",
+      "sky_center_stem": "壬",
+      "sky_host_palace": 4
+    },
+    "location_note": "经度为排盘软件的参考值，实际事件地址未披露。"
+  }
+}

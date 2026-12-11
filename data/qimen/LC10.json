@@ -1,0 +1,179 @@
+{
+  "case_id": "LC10",
+  "method": "qimen",
+  "form": {
+    "case": "LC10",
+    "context": "在某系统举行的年度工作总结及表彰会议中，一名参加者希望复核当天的会场、参会人员和本单位获奖情况。",
+    "questions": [
+      {
+        "id": "Q2",
+        "kind": "short",
+        "stem": "出席会议的正职领导有多少人？只填人数，不把副职算在其中。"
+      },
+      {
+        "id": "Q6",
+        "kind": "short",
+        "stem": "参加者所在辖区共有几个成员单位获奖？"
+      },
+      {
+        "id": "Q1",
+        "kind": "short",
+        "stem": "会议在哪里开？说明使用本系统自己的场地还是需向系统外借用。"
+      },
+      {
+        "id": "Q4",
+        "kind": "short",
+        "stem": "参加者所在单位在年度安全工作评比中取得什么结果？"
+      },
+      {
+        "id": "Q5",
+        "kind": "short",
+        "stem": "该单位在年度党建工作评比中取得什么结果？"
+      },
+      {
+        "id": "Q3",
+        "kind": "short",
+        "stem": "该单位在年度计划生育工作评比中取得什么结果？"
+      }
+    ],
+    "instructions": "人数用数字。涉及三个评比项目时，分别填写奖级或未获奖。按题号分别作答。",
+    "public_variant": "free_response"
+  },
+  "chart": {
+    "clock": "2010-03-31T08:30:00+08:00",
+    "longitude_east": 116.38,
+    "source_true_solar_local": "2010-03-31 08:30",
+    "calendar_ganzhi": [
+      "庚寅",
+      "己卯",
+      "庚辰",
+      "庚辰"
+    ],
+    "dun": "阳",
+    "ju": 3,
+    "solar_term": "春分",
+    "yuan": "上元",
+    "xun_head": "甲戌",
+    "hidden_jia": "己",
+    "void_by_pillar": [
+      "午未",
+      "申酉",
+      "申酉",
+      "申酉"
+    ],
+    "zhi_fu": {
+      "star": "天辅",
+      "palace": 2
+    },
+    "zhi_shi": {
+      "door": "杜",
+      "palace": 1
+    },
+    "method": "时家奇门，拆补排宫法",
+    "palaces": [
+      {
+        "palace": 1,
+        "sky_god": "六合",
+        "star": "天柱",
+        "sky_stem": "壬",
+        "door": "杜",
+        "earth_stem": "丙",
+        "earth_god": "玄武",
+        "hidden_stem": "庚"
+      },
+      {
+        "palace": 2,
+        "sky_god": "值符",
+        "star": "天辅",
+        "sky_stem": "己",
+        "door": "休",
+        "earth_stem": "乙",
+        "earth_god": "太阴",
+        "hidden_stem": "辛"
+      },
+      {
+        "palace": 3,
+        "sky_god": "玄武",
+        "star": "天蓬",
+        "sky_stem": "丙",
+        "door": "死",
+        "earth_stem": "戊",
+        "earth_god": "九天",
+        "hidden_stem": "壬"
+      },
+      {
+        "palace": 4,
+        "sky_god": "九地",
+        "star": "天任",
+        "sky_stem": "癸",
+        "door": "惊",
+        "earth_stem": "己",
+        "earth_god": "值符",
+        "hidden_stem": "癸"
+      },
+      {
+        "palace": 5,
+        "sky_god": null,
+        "star": null,
+        "sky_stem": null,
+        "door": null,
+        "earth_stem": "庚",
+        "earth_god": null,
+        "hidden_stem": "丁"
+      },
+      {
+        "palace": 6,
+        "sky_god": "太阴",
+        "star": "天芮",
+        "sky_stem": "乙",
+        "door": "伤",
+        "earth_stem": "辛",
+        "earth_god": "白虎",
+        "hidden_stem": "丙"
+      },
+      {
+        "palace": 7,
+        "sky_god": "螣蛇",
+        "star": "天英",
+        "sky_stem": "丁",
+        "door": "生",
+        "earth_stem": "壬",
+        "earth_god": "六合",
+        "hidden_stem": "乙"
+      },
+      {
+        "palace": 8,
+        "sky_god": "白虎",
+        "star": "天心",
+        "sky_stem": "辛",
+        "door": "景",
+        "earth_stem": "癸",
+        "earth_god": "九地",
+        "hidden_stem": "戊"
+      },
+      {
+        "palace": 9,
+        "sky_god": "九天",
+        "star": "天冲",
+        "sky_stem": "戊",
+        "door": "开",
+        "earth_stem": "丁",
+        "earth_god": "螣蛇",
+        "hidden_stem": "己"
+      }
+    ],
+    "center_hosting": {
+      "earth_center_stem": "庚",
+      "earth_host_palace": 2,
+      "sky_center_star": "天禽",
+      "sky_center_stem": "庚",
+      "sky_host_palace": 6
+    },
+    "horse_palace": 8,
+    "void_palaces": [
+      2,
+      7
+    ],
+    "location_note": "经度为排盘软件的参考值，实际事件地址未披露。"
+  }
+}

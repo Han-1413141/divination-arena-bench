@@ -1,0 +1,72 @@
+{
+  "metric": "matches to facts reported by the organizer; winners answered the original competitions, not this edition",
+  "pilot100": {
+    "liuyao": {
+      "cases": 89,
+      "questions": 89,
+      "champion_correct": 68,
+      "champion_covered": 89,
+      "champion_accuracy": 0.7640449438202247
+    },
+    "qimen": {
+      "cases": 2,
+      "questions": 11,
+      "champion_correct": 6,
+      "champion_covered": 11,
+      "champion_accuracy": 0.5454545454545454
+    }
+  },
+  "collection": {
+    "liuyao": {
+      "cases": 101,
+      "questions": 101,
+      "champion_correct": 80,
+      "champion_covered": 101,
+      "champion_accuracy": 0.7920792079207921
+    },
+    "qimen": {
+      "cases": 2,
+      "questions": 11,
+      "champion_correct": 6,
+      "champion_covered": 11,
+      "champion_accuracy": 0.5454545454545454
+    }
+  },
+  "by_edition": {
+    ".": {
+      "liuyao": {
+        "cases": 65,
+        "questions": 65,
+        "champion_correct": 48,
+        "champion_covered": 65,
+        "champion_accuracy": 0.7384615384615385
+      },
+      "qimen": {
+        "cases": 2,
+        "questions": 11,
+        "champion_correct": 6,
+        "champion_covered": 11,
+        "champion_accuracy": 0.5454545454545454
+      }
+    },
+    "editions/liuyao-24": {
+      "liuyao": {
+        "cases": 24,
+        "questions": 24,
+        "champion_correct": 20,
+        "champion_covered": 24,
+        "champion_accuracy": 0.8333333333333334
+      }
+    },
+    "editions/liuyao-additional": {
+      "liuyao": {
+        "cases": 12,
+        "questions": 12,
+        "champion_correct": 12,
+        "champion_covered": 12,
+        "champion_accuracy": 1.0
+      }
+    }
+  },
+  "pilot_manifest_sha256": "9ead1c688b00d1fdbc05c30f56485568c3ad285f555866b8875d7b99d9f6b136"
+}

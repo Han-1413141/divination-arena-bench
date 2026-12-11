@@ -1,0 +1,851 @@
+{
+  "paper": "pilot100-v1",
+  "selection": {
+    "version": "1",
+    "tier": "retrospective_low_recognizability",
+    "source_series": [
+      "Tianji",
+      "Longyin"
+    ],
+    "qimen": "all eligible complete event bundles from the core",
+    "liuyao": "fill remaining scored slots with single-event liuyao cases ordered by SHA256 of UTF8(seed + slash + case_id); order all groups by the same rule",
+    "seed": "DivinationArenaBench-v1-inaugural-100",
+    "scored_slots": 100,
+    "selection_uses_answers": false,
+    "two_paths_in_one_case": "one conditional slot",
+    "sports": false,
+    "frozen_on": "2026-12-11"
+  },
+  "event_count": 91,
+  "question_count": 100,
+  "cases": [
+    {
+      "case": "EX1FF6D2A7A312",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX1FF6D2A7A312Q"
+      ],
+      "sha256": "3d680f2114b05fc3a779869e9c4cb49e7dad4ba052996e6ad4df8ac6f29076ee"
+    },
+    {
+      "case": "EX2CA5B54F7AD6",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX2CA5B54F7AD6Q"
+      ],
+      "sha256": "dc7f0cdef3715b11435fade492534369d04bda3d92395e66fb135b1d04a5eec4"
+    },
+    {
+      "case": "EXF47E314326BB",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXF47E314326BBQ"
+      ],
+      "sha256": "4644da46688f45d36fb642c0c53f4771757288fd333cfd4142db6dd1957b35be"
+    },
+    {
+      "case": "X4B0B3405EB",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X4B0B3405EBQ"
+      ],
+      "sha256": "67dbd3e593d6882cab5afce70f0e8d0e64cf1222edb624906a3dfbdbd3f2957e"
+    },
+    {
+      "case": "EXD7F7ACA87526",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXD7F7ACA87526Q"
+      ],
+      "sha256": "a06549089826b39e56ca107d6291eb24c9dc1e25d30a04ea002f161e354d6059"
+    },
+    {
+      "case": "EX92D46C93F49C",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX92D46C93F49CQ"
+      ],
+      "sha256": "046d400b0d3e8a63e15d1c6e4f44645fa4bad6867312dd3f0f64f35125744bc0"
+    },
+    {
+      "case": "XC44DDE166B",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XC44DDE166BQ"
+      ],
+      "sha256": "02cb923897f3422210dd699c46edb14ad007fd8d894231dd9d4ee5c987fd86ff"
+    },
+    {
+      "case": "EX69A3909ADAA6",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX69A3909ADAA6Q"
+      ],
+      "sha256": "36d6cf1c07ec64d0cab638e721d29d3591c10d171e394787e8c66708276e86dd"
+    },
+    {
+      "case": "Y96478CF243",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y96478CF243Q"
+      ],
+      "sha256": "215c39019a663d178d2a962dde707d8a666a2f07fedd743fa2b191a8b18b4b9b"
+    },
+    {
+      "case": "X9FB364BDB2",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X9FB364BDB2Q"
+      ],
+      "sha256": "4f14cb9b5f7069a45f104d17cc7e3c030709d6880fb73238b4872dfbc1a2ada4"
+    },
+    {
+      "case": "EXE1F375C31AE5",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXE1F375C31AE5Q"
+      ],
+      "sha256": "6a819ea444ec9ff23341736a24e06a960a0e0a5ec253cdc8968a1b9d4bff8772"
+    },
+    {
+      "case": "X7C5D226D88",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X7C5D226D88Q"
+      ],
+      "sha256": "e31ebbc5b018aa25f5cd28255cb34a722c85edbed91f1c35750bc905b3e4fa77"
+    },
+    {
+      "case": "XD340809581EB",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XD340809581EBQ"
+      ],
+      "sha256": "73f8f8e02eaa7ef882ba96c7b0471e2b67a7eb6581579d817933f3cf0574183e"
+    },
+    {
+      "case": "XE0B39B7C659D",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XE0B39B7C659DQ"
+      ],
+      "sha256": "b1f2d1c6ee1811a2f4782211aa87df6fa97a41eb7c9cf395ae51b44ee947c61f"
+    },
+    {
+      "case": "Y4A4FC75254",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y4A4FC75254Q"
+      ],
+      "sha256": "a97010353560584af782bafc7888fbe2a61ca78982726fc11db32c95b835d352"
+    },
+    {
+      "case": "X018532E77F",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X018532E77FQ"
+      ],
+      "sha256": "e8e294e51f36cb5061beeb0850d87088f51c51653dce7d20f56992813ce05e48"
+    },
+    {
+      "case": "X78E56BCE4AED",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X78E56BCE4AEDQ"
+      ],
+      "sha256": "258c60bcb2ce602dbd3b839cea847701db5d956db01d5acb2e1cae12a70405fa"
+    },
+    {
+      "case": "EXDDCF669C794A",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXDDCF669C794AQ"
+      ],
+      "sha256": "32c6e85f376f9feb82b77922905b1be0d39219c18cd34095f465bbf81ca18292"
+    },
+    {
+      "case": "Y6D6523C845",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y6D6523C845Q"
+      ],
+      "sha256": "6d6d68b812979f382ebe1eae50d5e289d5e2f72c1227ffc2d58310e9d81e870d"
+    },
+    {
+      "case": "EX133F55AE7D16",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX133F55AE7D16Q"
+      ],
+      "sha256": "f511f52c15ae67ed608b309c65c8e215548a0a0ec07fa48bf05609fbae4c0eae"
+    },
+    {
+      "case": "Y7B119C9810",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y7B119C9810Q"
+      ],
+      "sha256": "c4679b0e3632d2d229494b3179bb047973553d17b2129f089603e0402705a364"
+    },
+    {
+      "case": "Y4082B73C21",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y4082B73C21Q"
+      ],
+      "sha256": "0f91a7c07a53c504dafc1d16fcfe15d7a316111b9157bc0454a203b0be7c0a75"
+    },
+    {
+      "case": "Y186227E934",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y186227E934Q"
+      ],
+      "sha256": "b1cd99094344be21bbab87a43941f9311be5142b317f1f5587ace0935aee1191"
+    },
+    {
+      "case": "X6EB2D7A51F16",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X6EB2D7A51F16Q"
+      ],
+      "sha256": "9b643a10545decd424d85ea835bd9651c98ca86a1af8db6a6b968c3d0833ab23"
+    },
+    {
+      "case": "X622B2BCF540C",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X622B2BCF540CQ"
+      ],
+      "sha256": "c725322a5174748db2c5c02ae5909175310caaa0b7b61ea60cbb4a36022b5587"
+    },
+    {
+      "case": "YB816883B4E",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "YB816883B4EQ"
+      ],
+      "sha256": "150b9358ce8b4c7dd24bc552dceac9eb82fa7238fb08d598a13ef7728e1a5e11"
+    },
+    {
+      "case": "X19FB6C24B6",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X19FB6C24B6Q"
+      ],
+      "sha256": "ce087c47b156d64d94911480d9bfaf784d3ecabc43057daa89a322567ce2f52c"
+    },
+    {
+      "case": "YE0F9E6DBB4",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "YE0F9E6DBB4Q"
+      ],
+      "sha256": "805e2bff29c5585be4a205ae6da3a90f6c57bd41cbef227b3e1c7c1999400af9"
+    },
+    {
+      "case": "X10B13CEC7F7F",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X10B13CEC7F7FQ"
+      ],
+      "sha256": "3934c2e9cb469a7dc2d4b66e2e433bb84dc0e4497fac505a1f45b3678fdad614"
+    },
+    {
+      "case": "XD4D1863242",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XD4D1863242Q"
+      ],
+      "sha256": "2fa325fc404a213fa92bc578758646c1b38b58d71b80f6b5ecb695c4800ab0e8"
+    },
+    {
+      "case": "X4604FA786C77",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X4604FA786C77Q"
+      ],
+      "sha256": "760ef7984fed8c099df821890a16c2c0f9b8c1c8acd45cd60394692c08b93c1a"
+    },
+    {
+      "case": "XBE7CB8C163",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XBE7CB8C163Q"
+      ],
+      "sha256": "0a200f1f7a4e9debe5194e6d0270674a839d4521d540a4f871c95632006354ed"
+    },
+    {
+      "case": "X586FF0E59D",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X586FF0E59DQ"
+      ],
+      "sha256": "e85e2b497b44edbe611a55ef92662ccff2205e2315a0d283e5a9b2a62fc0810d"
+    },
+    {
+      "case": "X869FCB839D",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X869FCB839DQ"
+      ],
+      "sha256": "0222aa4b64d38567d4c3e8bc0bc8114e12ad0bbaa3590744e2027d44cc0bcee3"
+    },
+    {
+      "case": "X0FAA560A0777",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X0FAA560A0777Q"
+      ],
+      "sha256": "40737550d3dd6d2d3afccd17d4b4453e7a295d0c1752a026169424bc37830fa6"
+    },
+    {
+      "case": "X900FC2B914A2",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X900FC2B914A2Q"
+      ],
+      "sha256": "997fbb3fc0396245731e0710d8bf1220e40e5c3218f4204ed65c90de98acfe1d"
+    },
+    {
+      "case": "XB71FECB17AA9",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XB71FECB17AA9Q"
+      ],
+      "sha256": "b7b42265efd884b96c018ee8cd10328f5db9a5733e587674a4a01c77f95a2af2"
+    },
+    {
+      "case": "EXFA2C6F5BB190",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXFA2C6F5BB190Q"
+      ],
+      "sha256": "6512411436e255611adb8919655b9395f63d4c231005f9203b16523f6e7429f9"
+    },
+    {
+      "case": "Y4A48FB1312",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y4A48FB1312Q"
+      ],
+      "sha256": "4f436f86696c467868bbde2c2dd36306aafa0393e40645ead732168cba145745"
+    },
+    {
+      "case": "X243904B69F",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X243904B69FQ"
+      ],
+      "sha256": "72c36c002bd015e8ba37c685868036c4f6b21b7c0af89fb1e901a448739df5ef"
+    },
+    {
+      "case": "Y7CC9DFD53C",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y7CC9DFD53CQ"
+      ],
+      "sha256": "ee61d2e82f09eeb56656c975a37697f5ec20c2e22c20da32dec7197982665a53"
+    },
+    {
+      "case": "X892B0F388566",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X892B0F388566Q"
+      ],
+      "sha256": "9de05b0a242436dfea27e39125b12857487e8ccefd4064fc20eb99272873d398"
+    },
+    {
+      "case": "XC8AC229ADE7E",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XC8AC229ADE7EQ"
+      ],
+      "sha256": "19974bbbfca12b34dca9cf8c35971397b8c361dec297e3e1b5b1a650eabe1379"
+    },
+    {
+      "case": "X5881E1F8D7",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X5881E1F8D7Q"
+      ],
+      "sha256": "663dfe1d6ae3e5450d2ea882156bb65af88a6672a5b0ad5ea826ed6d5de7dde5"
+    },
+    {
+      "case": "XDB27EAF5A4",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XDB27EAF5A4Q"
+      ],
+      "sha256": "f46c495b5449e57fea772ba5309dfc76145ba1323e354a92c4b18b16ec0d44d3"
+    },
+    {
+      "case": "X3783020A1F72",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X3783020A1F72Q"
+      ],
+      "sha256": "2f8088cdb5ea370781d04915498b157702e77fd1801d6f9f7a743ad61a69cbdd"
+    },
+    {
+      "case": "X50C06A1805",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X50C06A1805Q"
+      ],
+      "sha256": "db24ef2a8bab5bdf218b53912d2ef569e4871e527429e050202ce684b004a37a"
+    },
+    {
+      "case": "EX7CFAA6A05502",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX7CFAA6A05502Q"
+      ],
+      "sha256": "642286ac54d7137531efff5ac373813573a9f77f4d5677f5af22d2b386079f55"
+    },
+    {
+      "case": "XC2D48D42F8",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XC2D48D42F8Q"
+      ],
+      "sha256": "3b1a4f1f77cda492d6094088909de3f13243a5aa5f0573fb446c0197ef481fdb"
+    },
+    {
+      "case": "EX3910608B7591",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX3910608B7591Q"
+      ],
+      "sha256": "2996394559824bae71d2a6a1ecdb3f14f8ea9bda3a5eb5366616caa677966b61"
+    },
+    {
+      "case": "LC10",
+      "root": ".",
+      "method": "qimen",
+      "qids": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6"
+      ],
+      "sha256": "58758f614d2de2e1ef4e00eeded389a369b25bb0b49d7d5413626d71f023fe82"
+    },
+    {
+      "case": "X977E0F38BBFF",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X977E0F38BBFFQ"
+      ],
+      "sha256": "b19e6ef8cba3612617885f7860b52b63a93da4cf146906a88a63148647086b55"
+    },
+    {
+      "case": "X0F2AEC9D83",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X0F2AEC9D83Q"
+      ],
+      "sha256": "beabf3d7a95e15dc3c9e35fcf2a3985c86181767bb8b566f211de5ad7e8b1409"
+    },
+    {
+      "case": "Y99EFEEE489",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y99EFEEE489Q"
+      ],
+      "sha256": "09fd84fd34451c90a88073ec58951471a179cdf94a38ed9961a655e180869c52"
+    },
+    {
+      "case": "EXE8BF2AC46304",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXE8BF2AC46304Q"
+      ],
+      "sha256": "dbe949a3885fa93c28ee4ba3edfeb9f243dc504056f822ed752af1a9d26fbe8e"
+    },
+    {
+      "case": "X5B8F83F5E439",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X5B8F83F5E439Q"
+      ],
+      "sha256": "5f2a416bd2f4f7b1aa66805670a4a6ad1c141543aa9a7e0dc0378ce4b029ddd9"
+    },
+    {
+      "case": "EXC6F943EE811C",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXC6F943EE811CQ"
+      ],
+      "sha256": "7d3f39538cc3541a95dbeff9f3d844d3fd845ea9b249fec7b6688a30814f1796"
+    },
+    {
+      "case": "XA7A1EADF36",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XA7A1EADF36Q"
+      ],
+      "sha256": "1b39b0ee42b2b976ba5fd641766f122016dbff38c16d76fc104610a738bfcba5"
+    },
+    {
+      "case": "EX705440AB332C",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX705440AB332CQ"
+      ],
+      "sha256": "647785e325c7075ecf65c31309fb489a95063430da3cb49cecfb21b85d5fccf1"
+    },
+    {
+      "case": "XF3D6B71F537C",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XF3D6B71F537CQ"
+      ],
+      "sha256": "d2c39caeeaa0a6e4ed267b951a9a54a7b7a5b84fa9bcf7218d4053e8ba63e42d"
+    },
+    {
+      "case": "X030E68E789",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X030E68E789Q"
+      ],
+      "sha256": "7f0d781cc5eca0abd0ae28cc2900cea2e1b8f523d115087a766d7cd63c36b78f"
+    },
+    {
+      "case": "X16E55377F795",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X16E55377F795Q"
+      ],
+      "sha256": "97aeb697070593116ff5af04c6ac979d5b7e22a348258092c7dec758ca990775"
+    },
+    {
+      "case": "YAF17791B61",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "YAF17791B61Q"
+      ],
+      "sha256": "c58649eb3100f2fef90396db4ac1a94f63275d647a5aad52254c5b9f380c20df"
+    },
+    {
+      "case": "XF195AAC6A6",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XF195AAC6A6Q"
+      ],
+      "sha256": "f7f0e81e53c3dcc43130c7ea3ee1ac40692c5d7873d5e53c4cf069df9f779c2b"
+    },
+    {
+      "case": "X01F2F7181D",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X01F2F7181DQ"
+      ],
+      "sha256": "3927d96c5558b0a59cf7623013f226f71f258a6c25968228dbca43857a2b990d"
+    },
+    {
+      "case": "X1B589AC87E",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X1B589AC87EQ"
+      ],
+      "sha256": "66be44fa6007b168ade7e5d78ef724d8ddd30377679804769046b20005a1d44b"
+    },
+    {
+      "case": "EXE63343BCA922",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXE63343BCA922Q"
+      ],
+      "sha256": "7199658641df5b97f13b8cb71b2447d91b2c2c5a0f23594290d3bf1ecb4053ca"
+    },
+    {
+      "case": "XECA91EA05C",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XECA91EA05CQ"
+      ],
+      "sha256": "15a04ba102995464fc08f5d3fa2b8e63f4adc5edb6202e75cbea90881259ddd9"
+    },
+    {
+      "case": "Y067A181B2E",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y067A181B2EQ"
+      ],
+      "sha256": "4a4a003512338fe0a0d0125a6d4d55cb7c830c457438066d2172a1f35a041f63"
+    },
+    {
+      "case": "X2E99AC569F",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X2E99AC569FQ"
+      ],
+      "sha256": "3bd3213782a896701ceffde191bb3debc0ec560982608af07d8fcfff93111f44"
+    },
+    {
+      "case": "X4443FD0B8297",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X4443FD0B8297Q"
+      ],
+      "sha256": "d76144b9524b5d8d1d7e7d62fe510dbfe84e6951a9d827e8033381075da1505a"
+    },
+    {
+      "case": "EXE4DB3AEEDCE5",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXE4DB3AEEDCE5Q"
+      ],
+      "sha256": "7f1f4f0eb5f8ed31e753f8639764df59ea21af57d8815992e80d1ada22dae9fe"
+    },
+    {
+      "case": "X17C76D0E81",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X17C76D0E81Q"
+      ],
+      "sha256": "12a1b7e5948bca11ec5ab2d9dd64b948eae5f33467ce0a8d916fdd722e9d47b7"
+    },
+    {
+      "case": "X984E932728",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X984E932728Q"
+      ],
+      "sha256": "5333cb1ff3364830f7b3acd03c374ec5f1e147401e8fb548d9677537fd50b177"
+    },
+    {
+      "case": "XB3F536A6C8",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XB3F536A6C8Q"
+      ],
+      "sha256": "7bbb2e22446933561b5cc34a3596c5601a4a3b774212738e3fc8ed627010daa9"
+    },
+    {
+      "case": "EX7194FC249E03",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX7194FC249E03Q"
+      ],
+      "sha256": "9bd93d57ed8e0f57e8ca9aa3e6fc8cfc42937b92ef0f49f5cbb3c172f7131bf9"
+    },
+    {
+      "case": "X045C2B654D",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X045C2B654DQ"
+      ],
+      "sha256": "4a19c21afce1faab6bcd90b67f2a91c4b58ee9c9f55ae53a56c87dcebb5f71ba"
+    },
+    {
+      "case": "EX85B3F7841E9F",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX85B3F7841E9FQ"
+      ],
+      "sha256": "7a1ba84e60eac479c77e709d5bfb7a64cf133f77eee446ed0520be2392a5baef"
+    },
+    {
+      "case": "EX5CBAA7EA8366",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX5CBAA7EA8366Q"
+      ],
+      "sha256": "d1566cb4e71a85ecf075fa9dae219765c9c3cbb3cf78d8b94048dde01f1cea69"
+    },
+    {
+      "case": "Y3F7F992407",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y3F7F992407Q"
+      ],
+      "sha256": "89940b5b9b34599c54abe392f0011f2bdc99611fd90dec43a9280ca0d4392744"
+    },
+    {
+      "case": "Y13A8156307",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y13A8156307Q"
+      ],
+      "sha256": "8e9143ea3f4fdaaa5d7af8cb428f2184107434685a098924263450966ae2ed14"
+    },
+    {
+      "case": "Y789828BCCB",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y789828BCCBQ"
+      ],
+      "sha256": "5e4f564834c5874edc12fc43a7196f0d9dcf84a309def1c1bbfb1ad8bd41adc1"
+    },
+    {
+      "case": "EX9C4099F164DB",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX9C4099F164DBQ"
+      ],
+      "sha256": "8eb33eff8d38ee8aa46aa6e692b8ac410f90cc8d198db28e15a8ace37e52816b"
+    },
+    {
+      "case": "XD96CC319E6EB",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "XD96CC319E6EBQ"
+      ],
+      "sha256": "b13a6f31c6c98b446f6c9b0ce28222aac111bb27fdef8d39baca2371045a54b9"
+    },
+    {
+      "case": "EX45682FBDAE08",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX45682FBDAE08Q"
+      ],
+      "sha256": "435cde4faf0a5c6d66e578d28fdf0209f30a04aa6f1aa582f8b43e349496880b"
+    },
+    {
+      "case": "X83EF3EF260BA",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X83EF3EF260BAQ"
+      ],
+      "sha256": "8dcf1e4847e368a1044ed7168058d5c37269e6196a2daa43e54f5fb91f78ea7c"
+    },
+    {
+      "case": "X925AD16BAB",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "X925AD16BABQ"
+      ],
+      "sha256": "47e12b435ab5aad86e36e3765940ee8872f01bbf3d0b222775a4b658bac36873"
+    },
+    {
+      "case": "EXB6AA79103B0D",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EXB6AA79103B0DQ"
+      ],
+      "sha256": "772ea64e04122c03fa9508e8c2f3f9e672742ae3c5879894fa70393ac9c6419b"
+    },
+    {
+      "case": "EX1060EFE87AF5",
+      "root": "editions/liuyao-24",
+      "method": "liuyao",
+      "qids": [
+        "EX1060EFE87AF5Q"
+      ],
+      "sha256": "ac36403e7dee05a7bed39241a21dd555d3822a844a9d44a11a6662a8bdc4f340"
+    },
+    {
+      "case": "Y8EB6E5C052",
+      "root": ".",
+      "method": "liuyao",
+      "qids": [
+        "Y8EB6E5C052Q"
+      ],
+      "sha256": "299c834909962c650d3e69b09586eb209e4a1a8f58ec6a8bc1fc61dd6852ab0a"
+    },
+    {
+      "case": "LC12",
+      "root": ".",
+      "method": "qimen",
+      "qids": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q_BRANCH"
+      ],
+      "sha256": "0a4cb87193150afcf5ef9ef7ba6be46770eeeaf7d1b06a18172d31bcff461610"
+    }
+  ]
+}
