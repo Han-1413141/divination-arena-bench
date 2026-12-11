@@ -1,0 +1,33 @@
+{
+  "case_id": "X3B65F093A3",
+  "method": "xiaoliuren",
+  "form": {
+    "context": "问事人刚完成学业，面试了一家规模较大的公司，正在等候人事部门的回复。",
+    "questions": [
+      {
+        "id": "X3B65F093A3Q",
+        "stem": "这家公司最终录取问事人了吗？",
+        "unit": "是否录取",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "hour_branch": "申",
+    "palaces": [
+      "大安",
+      "留连",
+      "速喜",
+      "赤口",
+      "小吉",
+      "空亡"
+    ],
+    "month_palace": "空亡",
+    "day_palace": "赤口",
+    "hour_palace": "空亡"
+  }
+}

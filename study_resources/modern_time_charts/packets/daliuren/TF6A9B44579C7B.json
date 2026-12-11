@@ -1,0 +1,203 @@
+{
+  "case_id": "TF6A9B44579C7B",
+  "method": "daliuren",
+  "form": {
+    "context": "一名员工打算调到单位的另一个部门。\n\n自明日起十二日按序：壬午、癸未、甲申、乙酉、丙戌、丁亥、戊子、己丑、庚寅、辛卯、壬辰、癸巳。距下旬起日3天。\n自次月起十二个月建按序：辛未、壬申、癸酉、甲戌、乙亥、丙子、丁丑、戊寅、己卯、庚辰、辛巳、壬午。\n自次年起十二流年按序：庚子、辛丑、壬寅、癸卯、甲辰、乙巳、丙午、丁未、戊申、己酉、庚戌、辛亥。",
+    "questions": [
+      {
+        "id": "TF6A9B44579C7BQ",
+        "kind": "open",
+        "stem": "说明当时的工作状况，以及这次内部调动最终是否成功。",
+        "asked_unit": "在每个字段给一个结论。",
+        "answer_fields": [
+          "原岗位状况",
+          "调动结果"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "general_rule": "liuren_daquan",
+    "noble_origin": "午",
+    "day_markers": {
+      "day_horse": "亥",
+      "ding_horse": "丑",
+      "day_virtue": "巳",
+      "day_prosperity": "酉",
+      "day_blade": "戌",
+      "day_ghosts": [
+        "巳",
+        "午"
+      ],
+      "heaven_horse": "寅"
+    },
+    "day_gz": "辛巳",
+    "hour_branch": "午",
+    "month_general": "申",
+    "day_night": "day",
+    "xunkong": [
+      "申",
+      "酉"
+    ],
+    "heaven_earth": [
+      {
+        "earth": "子",
+        "heaven": "寅",
+        "general": "太常",
+        "hidden_stem": "戊",
+        "five_rat_stem": "庚",
+        "kin": "妻财",
+        "xunkong": false
+      },
+      {
+        "earth": "丑",
+        "heaven": "卯",
+        "general": "玄武",
+        "hidden_stem": "己",
+        "five_rat_stem": "辛",
+        "kin": "妻财",
+        "xunkong": false
+      },
+      {
+        "earth": "寅",
+        "heaven": "辰",
+        "general": "太阴",
+        "hidden_stem": "庚",
+        "five_rat_stem": "壬",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "卯",
+        "heaven": "巳",
+        "general": "天后",
+        "hidden_stem": "辛",
+        "five_rat_stem": "癸",
+        "kin": "官鬼",
+        "xunkong": false
+      },
+      {
+        "earth": "辰",
+        "heaven": "午",
+        "general": "贵人",
+        "hidden_stem": "壬",
+        "five_rat_stem": "甲",
+        "kin": "官鬼",
+        "xunkong": false
+      },
+      {
+        "earth": "巳",
+        "heaven": "未",
+        "general": "螣蛇",
+        "hidden_stem": "癸",
+        "five_rat_stem": "乙",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "午",
+        "heaven": "申",
+        "general": "朱雀",
+        "hidden_stem": null,
+        "five_rat_stem": "丙",
+        "kin": "兄弟",
+        "xunkong": true
+      },
+      {
+        "earth": "未",
+        "heaven": "酉",
+        "general": "六合",
+        "hidden_stem": null,
+        "five_rat_stem": "丁",
+        "kin": "兄弟",
+        "xunkong": true
+      },
+      {
+        "earth": "申",
+        "heaven": "戌",
+        "general": "勾陈",
+        "hidden_stem": "甲",
+        "five_rat_stem": "戊",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "酉",
+        "heaven": "亥",
+        "general": "青龙",
+        "hidden_stem": "乙",
+        "five_rat_stem": "己",
+        "kin": "子孙",
+        "xunkong": false
+      },
+      {
+        "earth": "戌",
+        "heaven": "子",
+        "general": "天空",
+        "hidden_stem": "丙",
+        "five_rat_stem": "戊",
+        "kin": "子孙",
+        "xunkong": false
+      },
+      {
+        "earth": "亥",
+        "heaven": "丑",
+        "general": "白虎",
+        "hidden_stem": "丁",
+        "five_rat_stem": "己",
+        "kin": "父母",
+        "xunkong": false
+      }
+    ],
+    "lessons": [
+      {
+        "n": 1,
+        "lower": "辛",
+        "upper": "子",
+        "general": "天空"
+      },
+      {
+        "n": 2,
+        "lower": "子",
+        "upper": "寅",
+        "general": "太常"
+      },
+      {
+        "n": 3,
+        "lower": "巳",
+        "upper": "未",
+        "general": "螣蛇"
+      },
+      {
+        "n": 4,
+        "lower": "未",
+        "upper": "酉",
+        "general": "六合"
+      }
+    ],
+    "course": "弹射",
+    "transmissions": [
+      {
+        "branch": "寅",
+        "hidden_stem": "戊",
+        "xunkong": false,
+        "general": "太常",
+        "kin": "妻财"
+      },
+      {
+        "branch": "辰",
+        "hidden_stem": "庚",
+        "xunkong": false,
+        "general": "太阴",
+        "kin": "父母"
+      },
+      {
+        "branch": "午",
+        "hidden_stem": "壬",
+        "xunkong": false,
+        "general": "贵人",
+        "kin": "官鬼"
+      }
+    ]
+  }
+}

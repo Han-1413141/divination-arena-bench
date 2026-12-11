@@ -1,0 +1,184 @@
+{
+  "case_id": "HR481E294ECE1",
+  "method": "meihua_time",
+  "form": {
+    "context": "依据题主给出的原课，就下列生活事实作一项选择。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "题主看见街边店铺内两名工人正在装修。店铺营业后经营哪类业务？",
+        "options": [
+          "洗脚服务",
+          "服装销售",
+          "洗浴",
+          "美发",
+          "数码和手机"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "剥",
+        "full_name": "山地剥",
+        "upper": "艮",
+        "lower": "坤",
+        "bits_bottom_up": "000001",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "坤",
+        "full_name": "坤为地",
+        "upper": "坤",
+        "lower": "坤",
+        "bits_bottom_up": "000000",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "晋",
+        "full_name": "火地晋",
+        "upper": "离",
+        "lower": "坤",
+        "bits_bottom_up": "000101",
+        "upper_element": "火",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "剝牀以足，蔑貞凶。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "剝牀以辨，蔑貞凶。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "剝之，无咎。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "剝牀以膚，凶。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "貫魚，以宮人寵，无不利。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "碩果不食，君子德車，小人剝廬。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "下",
+      "body_element": "土",
+      "use": "艮",
+      "use_half": "上",
+      "use_element": "土",
+      "changed_use": "离",
+      "changed_use_element": "火",
+      "base_relation": "体与用比和",
+      "changed_relation": "变用生体",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "癸亥",
+      "hour_branch": "申",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丙寅"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "庚午"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "辛未"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "壬申"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "癸酉"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "甲戌"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "乙亥"
+        }
+      ]
+    }
+  }
+}

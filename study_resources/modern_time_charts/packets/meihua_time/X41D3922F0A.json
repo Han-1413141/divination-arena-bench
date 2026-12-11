@@ -1,0 +1,179 @@
+{
+  "case_id": "X41D3922F0A",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人取下金戒指放在包的内袋，后来发现戒指不见，想弄清戒指的下落。",
+    "questions": [
+      {
+        "id": "X41D3922F0AQ-original",
+        "stem": "戒指最后在什么地方被发现？请说出具体地点。",
+        "unit": "地点"
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "否",
+        "full_name": "天地否",
+        "upper": "乾",
+        "lower": "坤",
+        "bits_bottom_up": "000111",
+        "upper_element": "金",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "渐",
+        "full_name": "风山渐",
+        "upper": "巽",
+        "lower": "艮",
+        "bits_bottom_up": "001011",
+        "upper_element": "木",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "观",
+        "full_name": "风地观",
+        "upper": "巽",
+        "lower": "坤",
+        "bits_bottom_up": "000011",
+        "upper_element": "木",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "拔茅茹以其彙，貞吉。亨。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "包承，小人吉，大人否。亨。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "包羞。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "有命，无咎，疇離祉。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "休否，大人吉。其亡其亡，繫于包桑。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "傾否，先否後喜。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "下",
+      "body_element": "土",
+      "use": "乾",
+      "use_half": "上",
+      "use_element": "金",
+      "changed_use": "巽",
+      "changed_use_element": "木",
+      "base_relation": "体生用",
+      "changed_relation": "变用克体",
+      "mutual_upper_relation": "上互克体",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "甲辰",
+      "hour_branch": "午",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "乙巳"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "丙午"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丁未"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "戊申"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "己酉"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "庚戌"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "辛亥"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "壬子"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "癸丑"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "甲寅"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "乙卯"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "丙辰"
+        }
+      ]
+    }
+  }
+}

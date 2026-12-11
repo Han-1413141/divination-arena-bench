@@ -2,6 +2,8 @@
 
 [各门现代赛事及其他原始渠道](CHANNELS.md) · [第四批新增 12 题](../../field_round4/) · [六爻、易占、小成图、焦氏易林四法同案百题](../../study_resources/modern100_paired/) · [第五批 5 道现代社区题](../../field_round5/) · [现代冠军原答的已核准确率](HUMAN_REFERENCE.md)
 
+[第六批 16 个现代实案](../../field_round6/) · [单动爻梅花百题](../../study_resources/modern_meihua_100/) · [五种真实时刻换盘](../../study_resources/modern_time_charts/)
+
 六爻已达百案。四版原案中有 160 场可定为现代的独立六爻事件，每场均对应 1 个可判事实项。其中 102 项达到本表的严格冠军条件。其余术数目前均不足 100 场现代独立原案。
 
 | 方法 | 现代独立原案 | 可判事实项 | 严格冠军项 | 距百案 |

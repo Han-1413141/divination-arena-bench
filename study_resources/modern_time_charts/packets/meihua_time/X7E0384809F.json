@@ -1,0 +1,181 @@
+{
+  "case_id": "X7E0384809F",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人有两次求职机会，第一家还安排了第二轮面谈。本题给出针对第一家的卦。",
+    "questions": [
+      {
+        "id": "X7E0384809FQ",
+        "stem": "第一家单位最后录取了这位求职者吗？",
+        "unit": "是否录取",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "鼎",
+        "full_name": "火风鼎",
+        "upper": "离",
+        "lower": "巽",
+        "bits_bottom_up": "011101",
+        "upper_element": "火",
+        "lower_element": "木"
+      },
+      "mutual": {
+        "name": "夬",
+        "full_name": "泽天夬",
+        "upper": "兑",
+        "lower": "乾",
+        "bits_bottom_up": "111110",
+        "upper_element": "金",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "未济",
+        "full_name": "火水未济",
+        "upper": "离",
+        "lower": "坎",
+        "bits_bottom_up": "010101",
+        "upper_element": "火",
+        "lower_element": "水"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 3,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "鼎顛趾，利出否，得妾以其子，无咎。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "鼎有實，我仇有疾，不我能即，吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "鼎耳革，其行塞，雉膏不食，方雨虧悔，終吉。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "鼎折足，覆公餗，其刑渥，凶。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "鼎黃耳金鉉，利貞。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "鼎玉鉉，大吉，无不利。"
+      }
+    ],
+    "relations": {
+      "body": "离",
+      "body_half": "上",
+      "body_element": "火",
+      "use": "巽",
+      "use_half": "下",
+      "use_element": "木",
+      "changed_use": "坎",
+      "changed_use_element": "水",
+      "base_relation": "用生体",
+      "changed_relation": "变用克体",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "己巳",
+      "hour_branch": "酉",
+      "season_for_lookup": "冬",
+      "seasonal_prosperous": [
+        "坎"
+      ],
+      "seasonal_weak": [
+        "离"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "庚午"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "辛未"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "壬申"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "癸酉"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "甲戌"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "乙亥"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "丙子"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "丁丑"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "戊寅"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "己卯"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "庚辰"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "辛巳"
+        }
+      ]
+    }
+  }
+}

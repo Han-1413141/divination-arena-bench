@@ -1,0 +1,33 @@
+{
+  "case_id": "X59B865BF53",
+  "method": "xiaoliuren",
+  "form": {
+    "context": "求职者完成学校岗位面试后等待答复。该单位即使已有内部人选，也须按规定对外发布岗位。",
+    "questions": [
+      {
+        "id": "X59B865BF53Q",
+        "stem": "这所学校最终录取问事人到这次面试的岗位了吗？",
+        "unit": "是否录取",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "hour_branch": "酉",
+    "palaces": [
+      "大安",
+      "留连",
+      "速喜",
+      "赤口",
+      "小吉",
+      "空亡"
+    ],
+    "month_palace": "空亡",
+    "day_palace": "小吉",
+    "hour_palace": "留连"
+  }
+}

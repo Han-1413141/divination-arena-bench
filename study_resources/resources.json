@@ -49,6 +49,34 @@
       "whole_wikitext_revisions": 64,
       "yilin_volumes": 4,
       "formal_questions": 0
+    },
+    {
+      "path": "modern_meihua_100",
+      "source_era": "modern",
+      "kind": "本卦单动爻断事评测",
+      "source_events": 100,
+      "model_questions": 100,
+      "alternate_questions": 55,
+      "event_count_increment": 0,
+      "model_accuracy": null
+    },
+    {
+      "path": "modern_time_charts",
+      "source_era": "modern",
+      "kind": "按真实原盘时刻生成预排盘",
+      "source_events": 31,
+      "method_views": 126,
+      "by_method": {
+        "daliuren": 23,
+        "qimen_time": 31,
+        "xiaoliuren": 30,
+        "meihua_time": 30,
+        "taiyi": 12
+      },
+      "common_five_paired": 39,
+      "common_five_with_native_daliuren": 43,
+      "event_count_increment": 0,
+      "model_accuracy": null
     }
   ]
 }

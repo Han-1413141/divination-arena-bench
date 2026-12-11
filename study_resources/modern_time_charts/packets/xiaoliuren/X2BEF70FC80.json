@@ -1,0 +1,33 @@
+{
+  "case_id": "X2BEF70FC80",
+  "method": "xiaoliuren",
+  "form": {
+    "context": "问事人的团队正在谈一项合作，对方答应周一回复。到周三主动询问，团队仍未获答复，项目需要继续进行。",
+    "questions": [
+      {
+        "id": "X2BEF70FC80Q",
+        "stem": "在原帖指定的这个星期内，对方公司答应合作了吗？",
+        "unit": "是否在当周答应",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "hour_branch": "丑",
+    "palaces": [
+      "大安",
+      "留连",
+      "速喜",
+      "赤口",
+      "小吉",
+      "空亡"
+    ],
+    "month_palace": "留连",
+    "day_palace": "留连",
+    "hour_palace": "速喜"
+  }
+}

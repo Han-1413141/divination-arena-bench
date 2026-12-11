@@ -1,0 +1,183 @@
+{
+  "case_id": "X2BEF70FC80",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人的团队正在谈一项合作，对方答应周一回复。到周三主动询问，团队仍未获答复，项目需要继续进行。",
+    "questions": [
+      {
+        "id": "X2BEF70FC80Q",
+        "stem": "在原帖指定的这个星期内，对方公司答应合作了吗？",
+        "unit": "是否在当周答应",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "大畜",
+        "full_name": "山天大畜",
+        "upper": "艮",
+        "lower": "乾",
+        "bits_bottom_up": "111001",
+        "upper_element": "土",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "归妹",
+        "full_name": "雷泽归妹",
+        "upper": "震",
+        "lower": "兑",
+        "bits_bottom_up": "110100",
+        "upper_element": "木",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "小畜",
+        "full_name": "风天小畜",
+        "upper": "巽",
+        "lower": "乾",
+        "bits_bottom_up": "111011",
+        "upper_element": "木",
+        "lower_element": "金"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 5,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "有厲利已。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "輿說輹。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "良馬逐，利艱貞，吉。日閑輿衛，利有攸往。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "童牛之告，元吉。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "豶豕之牙，吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "何天之衢，亨。"
+      }
+    ],
+    "relations": {
+      "body": "乾",
+      "body_half": "下",
+      "body_element": "金",
+      "use": "艮",
+      "use_half": "上",
+      "use_element": "土",
+      "changed_use": "巽",
+      "changed_use_element": "木",
+      "base_relation": "用生体",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "甲戌",
+      "hour_branch": "丑",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "乙亥"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "丙子"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丁丑"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "戊寅"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "己卯"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "庚辰"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "辛巳"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "壬午"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "癸未"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "甲申"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "乙酉"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "丙戌"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "case_id": "HR2105EFE9968",
+  "method": "meihua_time",
+  "form": {
+    "context": "依据题主给出的原课，就下列生活事实作一项选择。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "有业主联系物业维修。这次需要处理哪件事情？",
+        "options": [
+          "家中地漏返水",
+          "住户不会安装新插座",
+          "断掉的水龙头卡在墙内",
+          "楼层电梯门无法关闭",
+          "楼上漏水影响该户",
+          "邻居饲养恶犬"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "屯",
+        "full_name": "水雷屯",
+        "upper": "坎",
+        "lower": "震",
+        "bits_bottom_up": "100010",
+        "upper_element": "水",
+        "lower_element": "木"
+      },
+      "mutual": {
+        "name": "剥",
+        "full_name": "山地剥",
+        "upper": "艮",
+        "lower": "坤",
+        "bits_bottom_up": "000001",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "随",
+        "full_name": "泽雷随",
+        "upper": "兑",
+        "lower": "震",
+        "bits_bottom_up": "100110",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "磐桓，利居貞，利建侯。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "屯如邅如，乘馬班如，匪寇婚媾，女子貞不字，十年乃字。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "即鹿无虞，惟入于林中，君子幾不如舍，往吝。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "乘馬班如，求婚媾，往，吉无不利。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "屯其膏；小貞吉，大貞凶。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "乘馬班如，泣血漣如。"
+      }
+    ],
+    "relations": {
+      "body": "震",
+      "body_half": "下",
+      "body_element": "木",
+      "use": "坎",
+      "use_half": "上",
+      "use_element": "水",
+      "changed_use": "兑",
+      "changed_use_element": "金",
+      "base_relation": "用生体",
+      "changed_relation": "变用克体",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "甲寅",
+      "hour_branch": "巳",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "乙卯"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "丙辰"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丁巳"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "戊午"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "丙寅"
+        }
+      ]
+    }
+  }
+}

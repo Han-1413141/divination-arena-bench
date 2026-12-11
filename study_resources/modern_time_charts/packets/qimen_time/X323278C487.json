@@ -1,0 +1,289 @@
+{
+  "case_id": "X323278C487",
+  "method": "qimen_time",
+  "form": {
+    "context": "问事人此前经历单位缩编，接连面试了多家公司，希望在十一月底之前找到新工作。",
+    "questions": [
+      {
+        "id": "X323278C487Q",
+        "stem": "在问事人给出的十一月底截止日期以前，实际找到并开始了一份新工作吗？",
+        "unit": "是否在期限内找到并开始工作",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "school": "时家转盘，中五寄坤二，天禽随芮，值使加时干飞布暗干",
+    "ju_source": "按北京时间拆补定局",
+    "ganzhi": [
+      "癸卯",
+      "壬戌",
+      "庚子",
+      "癸未"
+    ],
+    "dun": "阴",
+    "ju": 9,
+    "xun_head": "甲戌",
+    "concealed_jia_stem": "己",
+    "hour_void": [
+      "申",
+      "酉"
+    ],
+    "void_by_pillar": [
+      "辰巳",
+      "子丑",
+      "辰巳",
+      "申酉"
+    ],
+    "horse": "巳",
+    "horse_palace": 4,
+    "zhi_fu": {
+      "star": "天任",
+      "palace": 4,
+      "before_hosting": 4
+    },
+    "zhi_shi": {
+      "door": "生",
+      "palace": 8,
+      "before_hosting": 8
+    },
+    "center_hosting": {
+      "earth_center_stem": "壬",
+      "earth_host_palace": 2,
+      "sky_center_star": "天禽",
+      "sky_center_stem": "壬",
+      "sky_host_palace": 6
+    },
+    "palaces": [
+      {
+        "palace": 1,
+        "earth_stem": "乙",
+        "sky_stem": "庚",
+        "hidden_stem": "辛",
+        "sky_god": "六合",
+        "earth_god": "螣蛇",
+        "star": "天柱",
+        "door": "休",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "坎",
+        "direction": "北",
+        "element": "水",
+        "branches": [
+          "子"
+        ],
+        "original_star": "天蓬",
+        "original_door": "休"
+      },
+      {
+        "palace": 2,
+        "earth_stem": "丙",
+        "sky_stem": "癸",
+        "hidden_stem": "庚",
+        "sky_god": "九地",
+        "earth_god": "白虎",
+        "star": "天辅",
+        "door": "死",
+        "hosted_earth_stem": "壬",
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [
+          "申"
+        ],
+        "horse": false,
+        "name": "坤",
+        "direction": "西南",
+        "element": "土",
+        "branches": [
+          "未",
+          "申"
+        ],
+        "original_star": "天芮",
+        "original_door": "死"
+      },
+      {
+        "palace": 3,
+        "earth_stem": "丁",
+        "sky_stem": "乙",
+        "hidden_stem": "己",
+        "sky_god": "螣蛇",
+        "earth_god": "九天",
+        "star": "天蓬",
+        "door": "伤",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "震",
+        "direction": "东",
+        "element": "木",
+        "branches": [
+          "卯"
+        ],
+        "original_star": "天冲",
+        "original_door": "伤"
+      },
+      {
+        "palace": 4,
+        "earth_stem": "癸",
+        "sky_stem": "己",
+        "hidden_stem": "戊",
+        "sky_god": "值符",
+        "earth_god": "九地",
+        "star": "天任",
+        "door": "杜",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": true,
+        "name": "巽",
+        "direction": "东南",
+        "element": "木",
+        "branches": [
+          "辰",
+          "巳"
+        ],
+        "original_star": "天辅",
+        "original_door": "杜"
+      },
+      {
+        "palace": 5,
+        "earth_stem": "壬",
+        "sky_stem": null,
+        "hidden_stem": "乙",
+        "sky_god": null,
+        "earth_god": null,
+        "star": null,
+        "door": null,
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "中",
+        "direction": "中央",
+        "element": "土",
+        "branches": [],
+        "original_star": "天禽",
+        "original_door": null
+      },
+      {
+        "palace": 6,
+        "earth_stem": "辛",
+        "sky_stem": "丙",
+        "hidden_stem": "丙",
+        "sky_god": "白虎",
+        "earth_god": "太阴",
+        "star": "天芮",
+        "door": "开",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": "壬",
+        "hosted_star": "天禽",
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "乾",
+        "direction": "西北",
+        "element": "金",
+        "branches": [
+          "戌",
+          "亥"
+        ],
+        "original_star": "天心",
+        "original_door": "开"
+      },
+      {
+        "palace": 7,
+        "earth_stem": "庚",
+        "sky_stem": "戊",
+        "hidden_stem": "丁",
+        "sky_god": "玄武",
+        "earth_god": "六合",
+        "star": "天英",
+        "door": "惊",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [
+          "酉"
+        ],
+        "horse": false,
+        "name": "兑",
+        "direction": "西",
+        "element": "金",
+        "branches": [
+          "酉"
+        ],
+        "original_star": "天柱",
+        "original_door": "惊"
+      },
+      {
+        "palace": 8,
+        "earth_stem": "己",
+        "sky_stem": "辛",
+        "hidden_stem": "癸",
+        "sky_god": "太阴",
+        "earth_god": "值符",
+        "star": "天心",
+        "door": "生",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "艮",
+        "direction": "东北",
+        "element": "土",
+        "branches": [
+          "丑",
+          "寅"
+        ],
+        "original_star": "天任",
+        "original_door": "生"
+      },
+      {
+        "palace": 9,
+        "earth_stem": "戊",
+        "sky_stem": "丁",
+        "hidden_stem": "壬",
+        "sky_god": "九天",
+        "earth_god": "玄武",
+        "star": "天冲",
+        "door": "景",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "离",
+        "direction": "南",
+        "element": "火",
+        "branches": [
+          "午"
+        ],
+        "original_star": "天英",
+        "original_door": "景"
+      }
+    ],
+    "calendar": {
+      "time_basis": "UTC+08:00标准时，干支日23时换日，节气按交节时刻",
+      "ganzhi": [
+        "癸卯",
+        "壬戌",
+        "庚子",
+        "癸未"
+      ],
+      "term": "寒露",
+      "yuan": "中元",
+      "fu_tou": "己亥"
+    }
+  }
+}

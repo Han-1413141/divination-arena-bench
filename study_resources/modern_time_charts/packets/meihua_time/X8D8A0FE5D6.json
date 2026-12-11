@@ -1,0 +1,182 @@
+{
+  "case_id": "X8D8A0FE5D6",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人已经面试了一份兼职。人事部门说还要面谈其他候选人，再作决定。",
+    "questions": [
+      {
+        "id": "X8D8A0FE5D6Q",
+        "stem": "这次应聘最后获得录用了吗？",
+        "unit": "是否录用",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "需",
+        "full_name": "水天需",
+        "upper": "坎",
+        "lower": "乾",
+        "bits_bottom_up": "111010",
+        "upper_element": "水",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "睽",
+        "full_name": "火泽睽",
+        "upper": "离",
+        "lower": "兑",
+        "bits_bottom_up": "110101",
+        "upper_element": "火",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "节",
+        "full_name": "水泽节",
+        "upper": "坎",
+        "lower": "兑",
+        "bits_bottom_up": "110010",
+        "upper_element": "水",
+        "lower_element": "金"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 3,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "需于郊，利用恆，无咎。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "需于沙，小有言，終吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "需于泥，致寇至。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "需于血，出自穴。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "需于酒食，貞吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "入于穴，有不速之客三人來，敬之終吉。"
+      }
+    ],
+    "relations": {
+      "body": "坎",
+      "body_half": "上",
+      "body_element": "水",
+      "use": "乾",
+      "use_half": "下",
+      "use_element": "金",
+      "changed_use": "兑",
+      "changed_use_element": "金",
+      "base_relation": "用生体",
+      "changed_relation": "变用生体",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "下互生体"
+    },
+    "calendar": {
+      "day_ganzhi": "甲申",
+      "hour_branch": "戌",
+      "season_for_lookup": "夏",
+      "seasonal_prosperous": [
+        "离"
+      ],
+      "seasonal_weak": [
+        "乾",
+        "兑"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "乙酉"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "丙戌"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丁亥"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "戊子"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "己丑"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "庚寅"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "辛卯"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "壬辰"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "癸巳"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "甲午"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "乙未"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "丙申"
+        }
+      ]
+    }
+  }
+}

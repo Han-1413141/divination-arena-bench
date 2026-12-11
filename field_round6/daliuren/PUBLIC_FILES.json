@@ -1,0 +1,26 @@
+{
+  "destination": "field_round6/daliuren",
+  "manifest_included": true,
+  "files": [
+    {
+      "source": "bench.py",
+      "destination": "bench.py",
+      "sha256": "b0814527df2ff0c47c0d8eb628cae3daf0c8ef2cd00f5cdf880a176bc55e51c0"
+    },
+    {
+      "source": "exam.json",
+      "destination": "exam.json",
+      "sha256": "261ffe479a018fdfe267906fd5793a32a730d453a0cdefec640cb3abc9b33ce0"
+    },
+    {
+      "source": "commitment.json",
+      "destination": "commitment.json",
+      "sha256": "ae2f891f967de649ba2439739fbffe16231d6a7627c375f4c55876367b45b1e6"
+    },
+    {
+      "source": "RELEASE_README.md",
+      "destination": "README.md",
+      "sha256": "02c9e18e271a63ac312acc1b2fec0a198e2418927669d4635faca79d2ddc0c60"
+    }
+  ]
+}

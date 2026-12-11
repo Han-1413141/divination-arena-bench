@@ -1,0 +1,126 @@
+{
+  "case_id": "HR481E294ECE1",
+  "method": "taiyi",
+  "form": {
+    "context": "依据题主给出的原课，就下列生活事实作一项选择。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "题主看见街边店铺内两名工人正在装修。店铺营业后经营哪类业务？",
+        "options": [
+          "洗脚服务",
+          "服装销售",
+          "洗浴",
+          "美发",
+          "数码和手机"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "count_mode": "hourly",
+    "lunar_year": null,
+    "accumulated_units": 717,
+    "bureau": 69,
+    "dun": "阴",
+    "cycle_index": 357,
+    "epoch": null,
+    "origin": "日序与时序入局，冬夏至换遁",
+    "palaces": {
+      "乾": 1,
+      "午": 2,
+      "艮": 3,
+      "卯": 4,
+      "酉": 6,
+      "坤": 7,
+      "子": 8,
+      "巽": 9
+    },
+    "stations": [
+      {
+        "station": "子",
+        "spirit": "地主"
+      },
+      {
+        "station": "丑",
+        "spirit": "阳德"
+      },
+      {
+        "station": "艮",
+        "spirit": "和德"
+      },
+      {
+        "station": "寅",
+        "spirit": "吕申"
+      },
+      {
+        "station": "卯",
+        "spirit": "高丛"
+      },
+      {
+        "station": "辰",
+        "spirit": "太阳"
+      },
+      {
+        "station": "巽",
+        "spirit": "大炅"
+      },
+      {
+        "station": "巳",
+        "spirit": "大神"
+      },
+      {
+        "station": "午",
+        "spirit": "大威"
+      },
+      {
+        "station": "未",
+        "spirit": "天道"
+      },
+      {
+        "station": "坤",
+        "spirit": "大武"
+      },
+      {
+        "station": "申",
+        "spirit": "武德"
+      },
+      {
+        "station": "酉",
+        "spirit": "太簇"
+      },
+      {
+        "station": "戌",
+        "spirit": "阴主"
+      },
+      {
+        "station": "乾",
+        "spirit": "阴德"
+      },
+      {
+        "station": "亥",
+        "spirit": "大义"
+      }
+    ],
+    "taiyi_palace": 2,
+    "sky_eye": "子",
+    "sky_eye_name": "地主",
+    "plan_spirit": "子",
+    "strike_spirit": "艮",
+    "strike_spirit_name": "和德",
+    "host_count": 24,
+    "guest_count": 16,
+    "host_general": 4,
+    "host_assistant": 2,
+    "guest_general": 6,
+    "guest_assistant": 8,
+    "source_check": {
+      "edition": "太乙秘书公开录文",
+      "compared_fields": 10,
+      "different_fields": [],
+      "unattested_fields": [],
+      "core_fields_agree_in_this_edition": true,
+      "formal_core_chart_blocked": false
+    }
+  }
+}

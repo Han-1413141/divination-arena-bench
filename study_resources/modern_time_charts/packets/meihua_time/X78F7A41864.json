@@ -1,0 +1,182 @@
+{
+  "case_id": "X78F7A41864",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人已寄出履历，应征一个只需面试的公部门岗位。",
+    "questions": [
+      {
+        "id": "X78F7A41864Q",
+        "stem": "这次应征最后获录取了吗？",
+        "unit": "是否录取",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "谦",
+        "full_name": "地山谦",
+        "upper": "坤",
+        "lower": "艮",
+        "bits_bottom_up": "001000",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "解",
+        "full_name": "雷水解",
+        "upper": "震",
+        "lower": "坎",
+        "bits_bottom_up": "010100",
+        "upper_element": "木",
+        "lower_element": "水"
+      },
+      "changed": {
+        "name": "坤",
+        "full_name": "坤为地",
+        "upper": "坤",
+        "lower": "坤",
+        "bits_bottom_up": "000000",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 3,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "謙謙君子，用涉大川，吉。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "鳴謙，貞吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "勞謙君子，有終吉。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "无不利，撝謙。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "不富，以其鄰，利用侵伐，无不利。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "鳴謙，利用行師，征邑國。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "上",
+      "body_element": "土",
+      "use": "艮",
+      "use_half": "下",
+      "use_element": "土",
+      "changed_use": "坤",
+      "changed_use_element": "土",
+      "base_relation": "体与用比和",
+      "changed_relation": "体与变用比和",
+      "mutual_upper_relation": "上互克体",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "辛酉",
+      "hour_branch": "午",
+      "season_for_lookup": "夏",
+      "seasonal_prosperous": [
+        "离"
+      ],
+      "seasonal_weak": [
+        "乾",
+        "兑"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "丙寅"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "庚午"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "辛未"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "壬申"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "癸酉"
+        }
+      ]
+    }
+  }
+}

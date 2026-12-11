@@ -1,0 +1,183 @@
+{
+  "case_id": "X44454DEDD7",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人参加了一场国营事业职员招考，在笔试次日就自己的成绩起卦。",
+    "questions": [
+      {
+        "id": "X44454DEDD7Q",
+        "stem": "这次笔试最后通过了吗？",
+        "unit": "是否通过笔试",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "乾",
+        "full_name": "乾为天",
+        "upper": "乾",
+        "lower": "乾",
+        "bits_bottom_up": "111111",
+        "upper_element": "金",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "乾",
+        "full_name": "乾为天",
+        "upper": "乾",
+        "lower": "乾",
+        "bits_bottom_up": "111111",
+        "upper_element": "金",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "姤",
+        "full_name": "天风姤",
+        "upper": "乾",
+        "lower": "巽",
+        "bits_bottom_up": "011111",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "mutual_basis": "变卦"
+    },
+    "moving_line": 1,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "潛龍勿用。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "見龍在田，利見大人。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "君子終日乾乾，夕惕若；厲，无咎。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "或躍在淵，无咎。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "飛龍在天，利見大人。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "亢龍，有悔。"
+      }
+    ],
+    "relations": {
+      "body": "乾",
+      "body_half": "上",
+      "body_element": "金",
+      "use": "乾",
+      "use_half": "下",
+      "use_element": "金",
+      "changed_use": "巽",
+      "changed_use_element": "木",
+      "base_relation": "体与用比和",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "庚戌",
+      "hour_branch": "未",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "辛亥"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "壬子"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "癸丑"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "甲寅"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "乙卯"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "丙辰"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "丁巳"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "戊午"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "壬戌"
+        }
+      ]
+    }
+  }
+}

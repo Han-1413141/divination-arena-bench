@@ -1,0 +1,125 @@
+{
+  "case_id": "TF959523033466",
+  "method": "taiyi",
+  "form": {
+    "context": "一名男子询问今晚打麻将的结果。\n\n自明日起十二日按序：辛巳、壬午、癸未、甲申、乙酉、丙戌、丁亥、戊子、己丑、庚寅、辛卯、壬辰。距下旬起日4天。\n自次月起十二个月建按序：丁巳、戊午、己未、庚申、辛酉、壬戌、癸亥、甲子、乙丑、丙寅、丁卯、戊辰。\n自次年起十二流年按序：己亥、庚子、辛丑、壬寅、癸卯、甲辰、乙巳、丙午、丁未、戊申、己酉、庚戌。",
+    "questions": [
+      {
+        "id": "TF959523033466Q",
+        "kind": "open",
+        "stem": "全场总体是净赢、净输还是持平？净额约多少？金额以千元为单位，四舍五入给一个非负整数。",
+        "asked_unit": "在每个字段给一个结论。",
+        "answer_fields": [
+          "总体输赢",
+          "净额（千元）"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "count_mode": "hourly",
+    "lunar_year": null,
+    "accumulated_units": 201,
+    "bureau": 57,
+    "dun": "阳",
+    "cycle_index": 201,
+    "epoch": null,
+    "origin": "日序与时序入局，冬夏至换遁",
+    "palaces": {
+      "乾": 1,
+      "午": 2,
+      "艮": 3,
+      "卯": 4,
+      "酉": 6,
+      "坤": 7,
+      "子": 8,
+      "巽": 9
+    },
+    "stations": [
+      {
+        "station": "子",
+        "spirit": "地主"
+      },
+      {
+        "station": "丑",
+        "spirit": "阳德"
+      },
+      {
+        "station": "艮",
+        "spirit": "和德"
+      },
+      {
+        "station": "寅",
+        "spirit": "吕申"
+      },
+      {
+        "station": "卯",
+        "spirit": "高丛"
+      },
+      {
+        "station": "辰",
+        "spirit": "太阳"
+      },
+      {
+        "station": "巽",
+        "spirit": "大炅"
+      },
+      {
+        "station": "巳",
+        "spirit": "大神"
+      },
+      {
+        "station": "午",
+        "spirit": "大威"
+      },
+      {
+        "station": "未",
+        "spirit": "天道"
+      },
+      {
+        "station": "坤",
+        "spirit": "大武"
+      },
+      {
+        "station": "申",
+        "spirit": "武德"
+      },
+      {
+        "station": "酉",
+        "spirit": "太簇"
+      },
+      {
+        "station": "戌",
+        "spirit": "阴主"
+      },
+      {
+        "station": "乾",
+        "spirit": "阴德"
+      },
+      {
+        "station": "亥",
+        "spirit": "大义"
+      }
+    ],
+    "taiyi_palace": 3,
+    "sky_eye": "戌",
+    "sky_eye_name": "阴主",
+    "plan_spirit": "午",
+    "strike_spirit": "巳",
+    "strike_spirit_name": "大神",
+    "host_count": 10,
+    "guest_count": 25,
+    "host_general": 1,
+    "host_assistant": 3,
+    "guest_general": 5,
+    "guest_assistant": 5,
+    "source_check": {
+      "edition": "太乙秘书公开录文",
+      "compared_fields": 10,
+      "different_fields": [],
+      "unattested_fields": [],
+      "core_fields_agree_in_this_edition": true,
+      "formal_core_chart_blocked": false
+    }
+  }
+}

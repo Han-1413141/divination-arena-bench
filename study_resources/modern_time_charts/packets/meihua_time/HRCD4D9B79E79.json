@@ -1,0 +1,184 @@
+{
+  "case_id": "HRCD4D9B79E79",
+  "method": "meihua_time",
+  "form": {
+    "context": "依据题主给出的原课，就下列生活事实作一项选择。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "地下车库里，题主所见车辆属于哪一个候选品牌或车型？",
+        "options": [
+          "高合",
+          "本田",
+          "小鹏",
+          "保时捷",
+          "比亚迪宋"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "蒙",
+        "full_name": "山水蒙",
+        "upper": "艮",
+        "lower": "坎",
+        "bits_bottom_up": "010001",
+        "upper_element": "土",
+        "lower_element": "水"
+      },
+      "mutual": {
+        "name": "复",
+        "full_name": "地雷复",
+        "upper": "坤",
+        "lower": "震",
+        "bits_bottom_up": "100000",
+        "upper_element": "土",
+        "lower_element": "木"
+      },
+      "changed": {
+        "name": "未济",
+        "full_name": "火水未济",
+        "upper": "离",
+        "lower": "坎",
+        "bits_bottom_up": "010101",
+        "upper_element": "火",
+        "lower_element": "水"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "發蒙，利用刑人，用說桎梏，以往吝。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "包蒙吉，納婦吉，子克家。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "勿用取女，見金夫，不有躬，无攸利。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "困蒙，吝。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "童蒙，吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "擊蒙，不利為寇，利禦寇。"
+      }
+    ],
+    "relations": {
+      "body": "坎",
+      "body_half": "下",
+      "body_element": "水",
+      "use": "艮",
+      "use_half": "上",
+      "use_element": "土",
+      "changed_use": "离",
+      "changed_use_element": "火",
+      "base_relation": "用克体",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "上互克体",
+      "mutual_lower_relation": "体生下互"
+    },
+    "calendar": {
+      "day_ganzhi": "癸酉",
+      "hour_branch": "午",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "甲戌"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "乙亥"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丙子"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丁丑"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "戊寅"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "己卯"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "庚辰"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "辛巳"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "壬午"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "癸未"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "甲申"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "乙酉"
+        }
+      ]
+    }
+  }
+}

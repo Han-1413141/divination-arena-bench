@@ -1,0 +1,33 @@
+{
+  "case_id": "XAF29E3A0FC",
+  "method": "xiaoliuren",
+  "form": {
+    "context": "一名求职者离开工作多年的单位后，参加了新单位的面谈。谈话气氛不错，对方请其回去等消息。",
+    "questions": [
+      {
+        "id": "XAF29E3A0FCQ",
+        "stem": "这家单位后来发来录取通知了吗？",
+        "unit": "是否收到录取通知",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "hour_branch": "巳",
+    "palaces": [
+      "大安",
+      "留连",
+      "速喜",
+      "赤口",
+      "小吉",
+      "空亡"
+    ],
+    "month_palace": "留连",
+    "day_palace": "速喜",
+    "hour_palace": "留连"
+  }
+}

@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[现代实占第六批](field_round6/)新增 16 个真实事件。八道西洋卜问盘、五道塔罗、一道 Kipper、两道大六壬。[单动爻梅花现代百题](study_resources/modern_meihua_100/)另可用真实原卦测试 100 个已登记事件。[五种时刻换盘](study_resources/modern_time_charts/)新增 126 份盘。
+
 [第五批现代社区牌占](field_round5/)新增 5 个实际问事，其中塔罗 3 道、小雷诺曼 2 道，并保留事前公开牌序和事后反馈的原站出处。[既往赛事冠军准确率复核](docs/modern100/HUMAN_REFERENCE.md)
 
 [现代实占第四批](field_round4/)增加 12 个独立现代断事事件。塔罗 7 道、小雷诺曼 1 道、日本易占 1 道、六爻 3 道。原序、换序、实录盘面和来源可以离线核查。[各术数百题进度及比赛来源](docs/modern100/) · [四法同案百题](study_resources/modern100_paired/)

@@ -1,0 +1,183 @@
+{
+  "case_id": "X323278C487",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人此前经历单位缩编，接连面试了多家公司，希望在十一月底之前找到新工作。",
+    "questions": [
+      {
+        "id": "X323278C487Q",
+        "stem": "在问事人给出的十一月底截止日期以前，实际找到并开始了一份新工作吗？",
+        "unit": "是否在期限内找到并开始工作",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "巽",
+        "full_name": "巽为风",
+        "upper": "巽",
+        "lower": "巽",
+        "bits_bottom_up": "011011",
+        "upper_element": "木",
+        "lower_element": "木"
+      },
+      "mutual": {
+        "name": "睽",
+        "full_name": "火泽睽",
+        "upper": "离",
+        "lower": "兑",
+        "bits_bottom_up": "110101",
+        "upper_element": "火",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "涣",
+        "full_name": "风水涣",
+        "upper": "巽",
+        "lower": "坎",
+        "bits_bottom_up": "010011",
+        "upper_element": "木",
+        "lower_element": "水"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 3,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "進退，利武人之貞。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "巽在牀下，用史巫紛若，吉无咎。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "頻巽，吝。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "悔亡，田獲三品。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "貞吉悔亡，无不利。无初有終，先庚三日，後庚三日，吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "巽在牀下，喪其資斧，貞凶。"
+      }
+    ],
+    "relations": {
+      "body": "巽",
+      "body_half": "上",
+      "body_element": "木",
+      "use": "巽",
+      "use_half": "下",
+      "use_element": "木",
+      "changed_use": "坎",
+      "changed_use_element": "水",
+      "base_relation": "体与用比和",
+      "changed_relation": "变用生体",
+      "mutual_upper_relation": "体生上互",
+      "mutual_lower_relation": "下互克体"
+    },
+    "calendar": {
+      "day_ganzhi": "庚子",
+      "hour_branch": "未",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "辛丑"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "壬寅"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "癸卯"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "甲辰"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "乙巳"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "丙午"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "丁未"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "戊申"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "己酉"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "庚戌"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "辛亥"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "壬子"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "case_id": "HRB2A145C4456",
+  "method": "meihua_time",
+  "form": {
+    "context": "依据题主给出的原课，就下列生活事实作一项选择。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "题主此时正在吃哪种冰淇淋？",
+        "options": [
+          "伊利小布丁",
+          "蒙牛随变",
+          "五羊金筒",
+          "和路雪可爱多",
+          "东北大板"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "随",
+        "full_name": "泽雷随",
+        "upper": "兑",
+        "lower": "震",
+        "bits_bottom_up": "100110",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "mutual": {
+        "name": "渐",
+        "full_name": "风山渐",
+        "upper": "巽",
+        "lower": "艮",
+        "bits_bottom_up": "001011",
+        "upper_element": "木",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "无妄",
+        "full_name": "天雷无妄",
+        "upper": "乾",
+        "lower": "震",
+        "bits_bottom_up": "100111",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 6,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "官有渝，貞吉。出門交有功。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "係小子，失丈夫。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "係丈夫，失小子。隨，有求得利，居貞。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "隨有獲，貞凶。有孚在道，以明，何咎。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "孚于嘉，吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "拘係之，乃從維之。王用亨于西山。"
+      }
+    ],
+    "relations": {
+      "body": "震",
+      "body_half": "下",
+      "body_element": "木",
+      "use": "兑",
+      "use_half": "上",
+      "use_element": "金",
+      "changed_use": "乾",
+      "changed_use_element": "金",
+      "base_relation": "用克体",
+      "changed_relation": "变用克体",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "戊午",
+      "hour_branch": "酉",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "丙寅"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "庚午"
+        }
+      ]
+    }
+  }
+}

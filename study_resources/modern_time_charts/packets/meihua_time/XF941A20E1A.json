@@ -1,0 +1,183 @@
+{
+  "case_id": "XF941A20E1A",
+  "method": "meihua_time",
+  "form": {
+    "context": "问事人担任无薪社区职务，面对批评和工作压力，正在考虑是否辞去这项工作。",
+    "questions": [
+      {
+        "id": "XF941A20E1AQ",
+        "stem": "与伙伴讨论之后，问事人决定继续承担这项社区职务吗？",
+        "unit": "是否决定继续",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ],
+    "instructions": "按选项内容或题目要求的单位作简短回答。"
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "丰",
+        "full_name": "雷火丰",
+        "upper": "震",
+        "lower": "离",
+        "bits_bottom_up": "101100",
+        "upper_element": "木",
+        "lower_element": "火"
+      },
+      "mutual": {
+        "name": "大过",
+        "full_name": "泽风大过",
+        "upper": "兑",
+        "lower": "巽",
+        "bits_bottom_up": "011110",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "changed": {
+        "name": "小过",
+        "full_name": "雷山小过",
+        "upper": "震",
+        "lower": "艮",
+        "bits_bottom_up": "001100",
+        "upper_element": "木",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 1,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "遇其配主，雖旬无咎，往有尚。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "豐其蔀，日中見斗，往得疑疾，有孚發若，吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "豐其沛，日中見沬，折其右肱，无咎。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "豐其蔀，日中見斗，遇其夷主，吉。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "來章，有慶譽，吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "豐其屋，蔀其家，窺其戶，闃其无人，三歲不觌，凶。"
+      }
+    ],
+    "relations": {
+      "body": "震",
+      "body_half": "上",
+      "body_element": "木",
+      "use": "离",
+      "use_half": "下",
+      "use_element": "火",
+      "changed_use": "艮",
+      "changed_use_element": "土",
+      "base_relation": "体生用",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "上互克体",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "壬子",
+      "hour_branch": "午",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "癸丑"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "甲寅"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "乙卯"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丙辰"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "丁巳"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "戊午"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "甲子"
+        }
+      ]
+    }
+  }
+}

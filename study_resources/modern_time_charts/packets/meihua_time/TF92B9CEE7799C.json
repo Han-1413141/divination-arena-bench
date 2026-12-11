@@ -1,0 +1,185 @@
+{
+  "case_id": "TF92B9CEE7799C",
+  "method": "meihua_time",
+  "form": {
+    "context": "当事人问当天牌局的输赢。\n\n自明日起十二日按序：壬寅、癸卯、甲辰、乙巳、丙午、丁未、戊申、己酉、庚戌、辛亥、壬子、癸丑。距下旬起日3天。\n自次月起十二个月建按序：丙辰、丁巳、戊午、己未、庚申、辛酉、壬戌、癸亥、甲子、乙丑、丙寅、丁卯。\n自次年起十二流年按序：己亥、庚子、辛丑、壬寅、癸卯、甲辰、乙巳、丙午、丁未、戊申、己酉、庚戌。",
+    "questions": [
+      {
+        "id": "TF92B9CEE7799CQ",
+        "kind": "open",
+        "stem": "这一场结束后，当事人、上家、对家、下家各是净赢、净输还是持平？原赛把估计金额列为自选内容。",
+        "asked_unit": "在每个字段给一个结论。",
+        "answer_fields": [
+          "当事人",
+          "上家",
+          "对家",
+          "下家"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "晋",
+        "full_name": "火地晋",
+        "upper": "离",
+        "lower": "坤",
+        "bits_bottom_up": "000101",
+        "upper_element": "火",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "蹇",
+        "full_name": "水山蹇",
+        "upper": "坎",
+        "lower": "艮",
+        "bits_bottom_up": "001010",
+        "upper_element": "水",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "剥",
+        "full_name": "山地剥",
+        "upper": "艮",
+        "lower": "坤",
+        "bits_bottom_up": "000001",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "晉如，摧如，貞吉。罔孚，裕无咎。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "晉如，愁如，貞吉。受茲介福，于其王母。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "眾允，悔亡。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "晉如鼫鼠，貞厲。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "悔亡，矢得勿恤，往吉无不利。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "晉其角，維用伐邑，厲吉无咎，貞吝。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "下",
+      "body_element": "土",
+      "use": "离",
+      "use_half": "上",
+      "use_element": "火",
+      "changed_use": "艮",
+      "changed_use_element": "土",
+      "base_relation": "用生体",
+      "changed_relation": "体与变用比和",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "辛丑",
+      "hour_branch": "辰",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "壬寅"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "癸卯"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "甲辰"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "乙巳"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "丙午"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "丁未"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "戊申"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "己酉"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "庚戌"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "辛亥"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "壬子"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "癸丑"
+        }
+      ]
+    }
+  }
+}
