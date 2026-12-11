@@ -2,6 +2,53 @@
   "version": "1.0",
   "original_manifest_sha256": "a9fe94d1aabf316bbb3e3ee21d43286b91384281b0bbfafe9446a55081c4d220",
   "distinct_source_events": 6,
+  "source_associations": {
+    "EV-C87D6A52B4": {
+      "event_group": "EV-C87D6A52B4",
+      "source_blocks": [
+        "FR-GEOM-FIRST01",
+        "FR-GEOM-Q01",
+        "FR-GEOM-R01"
+      ]
+    },
+    "EV-D065984EFF": {
+      "event_group": "EV-D065984EFF",
+      "source_blocks": [
+        "FR-GEOM-FIRST02",
+        "FR-GEOM-Q02",
+        "FR-GEOM-R01"
+      ]
+    },
+    "EV-D855F90C22": {
+      "event_group": "EV-D855F90C22",
+      "source_blocks": [
+        "FR-GEOM-FIRST03",
+        "FR-GEOM-Q03"
+      ]
+    },
+    "EV-8E75C322BC": {
+      "event_group": "EV-8E75C322BC",
+      "source_blocks": [
+        "FR-GEOM-FIRST04",
+        "FR-GEOM-Q04"
+      ]
+    },
+    "EV-1257E60F3D": {
+      "event_group": "EV-1257E60F3D",
+      "source_blocks": [
+        "FR-GEOM-FIRST05",
+        "FR-GEOM-Q05"
+      ]
+    },
+    "EV-9E32D07358": {
+      "event_group": "EV-9E32D07358",
+      "source_blocks": [
+        "FR-GEOM-FIRST01",
+        "FR-GEOM-Q03",
+        "FR-GEOM-R01"
+      ]
+    }
+  },
   "profiles": {
     "western_15": {
       "title": "西方地占十五图盾盘",

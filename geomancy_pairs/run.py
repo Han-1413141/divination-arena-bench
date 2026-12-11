@@ -59,6 +59,13 @@ def paper(source, case_id, profile, order="primary"):
 
 def register(source):
     profiles = {}
+    event_groups = bench.read(ROOT / "forms/supplement_clusters.json")
+    source_blocks = bench.read(ROOT / "forms/v15_source_blocks.json")["blocks"]
+    associations = {
+        case_id: {"event_group": event_groups[case_id], "source_blocks": sorted(
+            group for group, members in source_blocks.items() if case_id in members)}
+        for case_id in source.index
+    }
     for profile, label in TITLES.items():
         cases = {}
         for case_id, record in source.index.items():
@@ -67,8 +74,9 @@ def register(source):
             cases[case_id] = {"original_case_sha256": record["sha256"], "qids": record["qids"],
                               "paper_sha256": bench.digest(view), "rotated_sha256": bench.digest(rotated)}
         profiles[profile] = {"title": label, "cases": cases, "score_items": sum(len(v["qids"]) for v in cases.values())}
-    return {"version": "1.0", "original_manifest_sha256": source.sha256, "distinct_source_events": len(source.index),
-            "profiles": profiles, "historical_readers_observed_using_these_profiles": 0}
+    return {"version": "1.0", "original_manifest_sha256": source.sha256,
+            "distinct_source_events": len({row["event_group"] for row in associations.values()}),
+            "source_associations": associations, "profiles": profiles, "historical_readers_observed_using_these_profiles": 0}
 
 
 def checksum_field(order):
