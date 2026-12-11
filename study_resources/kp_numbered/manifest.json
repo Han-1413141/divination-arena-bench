@@ -47,6 +47,60 @@
       },
       "same_event": "P08BD64",
       "source_layer": "publisher_case_report"
+    },
+    "P09ACB1": {
+      "factual_question_id": "P09ACB1Q",
+      "geometry_check": {
+        "ascendant_difference_deg": 1e-10,
+        "max_cusps_difference_deg": 0.000830196,
+        "max_planets_difference_deg": 0.0008691396
+      },
+      "native_release": "field-v0.9.0",
+      "native_sha256": "726dc8c26491232be1130a740d92f824cc40d86313eae927d8c318915f313441",
+      "papers": {
+        "alternate": "7e66f92757a5e827b934d9655b10b0c4a8f1dcd8d85d38565cf69f6f208fe9c3",
+        "original": "7cf5abe9feb521bee514fb987e5bdcd592ca92dee34ef72fd0e40a7044223ee1"
+      },
+      "same_event": "P09ACB1",
+      "source_layer": "publisher_case_report"
+    },
+    "P09DB7F": {
+      "factual_question_id": "P09DB7FQ",
+      "geometry_check": {
+        "ascendant_difference_deg": 2e-10,
+        "max_cusps_difference_deg": 0.0009117971,
+        "max_planets_difference_deg": 0.0013072883
+      },
+      "native_release": "field-v0.9.0",
+      "native_sha256": "b7718b624cd29c1def5e129b64af90938986fd162ea091a7b2eedb8beb6a5904",
+      "papers": {
+        "alternate": "fd9afc37f9354c01b683cf65cfe8ac01fce96a901c54eef322fd7ef86188d553",
+        "original": "7a2d1aa19cf5eea73d817c69e2ba956de11d1168ac1bbdd69a77eee827a29c37"
+      },
+      "same_event": "P09DB7F",
+      "source_layer": "publisher_case_report"
+    },
+    "P09E9C2": {
+      "factual_question_id": "P09E9C2Q",
+      "geometry_check": {
+        "ascendant_difference_deg": 4e-10,
+        "independent_venus_check": {
+          "planet": "Venus",
+          "printed_vs_astronomy_engine_deg": 0.0024789019,
+          "printed_vs_swiss_deg": 3.2206e-05,
+          "same_house_and_lords": true
+        },
+        "max_cusps_difference_deg": 0.0010442101,
+        "max_planets_difference_deg": 0.0024789019
+      },
+      "native_release": "field-v0.9.0",
+      "native_sha256": "4dbe1e70d2d979ed5468e6953707e4095126298cd298a52c097fce188d1b81cd",
+      "papers": {
+        "alternate": "edc429b92f5f298177f38a259e78ebb66d4e1a919c4d52e953b61095fce0d5b2",
+        "original": "509dbb5af9db2b55b0bf49f26e99bea4ef6ab727c91a341c7019fc58e2b4dc2e"
+      },
+      "same_event": "P09E9C2",
+      "source_layer": "publisher_case_report"
     }
   },
   "new_distinct_events": 0,

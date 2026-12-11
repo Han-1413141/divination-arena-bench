@@ -1,0 +1,131 @@
+{
+  "case_id": "J9-7E9924D0",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为糕点。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "薄脆夹心饼",
+          "杯子蛋糕",
+          "马卡龙",
+          "曲奇",
+          "香烟卷饼干",
+          "西伯利亚蛋糕"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "比",
+      "full_name": "水地比",
+      "king_wen": 8,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000010"
+    },
+    "changed": {
+      "name": "坤",
+      "full_name": "坤为地",
+      "king_wen": 2,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000000"
+    },
+    "nuclear": {
+      "name": "剥",
+      "full_name": "山地剥",
+      "king_wen": 23,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000001"
+    },
+    "complement": {
+      "name": "大有",
+      "full_name": "火天大有",
+      "king_wen": 14,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111101"
+    },
+    "reversed": {
+      "name": "师",
+      "full_name": "地水师",
+      "king_wen": 7,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010000"
+    },
+    "moving_positions": [
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "水地比",
+      "moving_line": 5,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "08-02",
+      "reference_passage": "麟子鳯雛生長嘉國和氣所居康樂無憂邦多哲人",
+      "external_glyphs": {}
+    }
+  }
+}

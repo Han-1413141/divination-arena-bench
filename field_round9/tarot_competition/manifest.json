@@ -1,0 +1,36 @@
+{
+  "case_count": 2,
+  "case_rows": [
+    {
+      "case_id": "D09-F8D1",
+      "forms": {
+        "A": {
+          "path": "forms/A/D09-F8D1.json",
+          "sha256": "102c6ec182a1a36620410de487a91addb04e6c49a66df5458e2c225a41da027c"
+        },
+        "B": {
+          "path": "forms/B/D09-F8D1.json",
+          "sha256": "72fec1dc173c26f83bbcbae04f6eccf2d7f8c777cbc5bc2ac5b658f96cc7b6f8"
+        }
+      },
+      "mask": "masks/D09-F8D1.png",
+      "method": "tarot"
+    },
+    {
+      "case_id": "D09-934B",
+      "forms": {
+        "A": {
+          "path": "forms/A/D09-934B.json",
+          "sha256": "b312c5502e369985c3796888e03277f6d636a55fc0091b9093848b3f6626f7b9"
+        },
+        "B": {
+          "path": "forms/B/D09-934B.json",
+          "sha256": "d1d412a3a3c0f4a0bd36eeb9227a9bb5c882bbd1d667b9751e9a07c2ae680690"
+        }
+      },
+      "mask": "masks/D09-934B.png",
+      "method": "tarot"
+    }
+  ],
+  "edition": "field09-r1-strict-1"
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "D09-F8D1",
+  "chart": [
+    {
+      "label_zh": "圣杯王子",
+      "orientation": "not_reported",
+      "position": 1,
+      "source_name": "Prince of Cups",
+      "study_aid": "情感、想象、含蓄表达"
+    },
+    {
+      "label_zh": "权杖九",
+      "orientation": "not_reported",
+      "position": 2,
+      "source_name": "Nine of Wands",
+      "study_aid": "坚持、防备、应对压力"
+    },
+    {
+      "label_zh": "宝剑王子",
+      "orientation": "not_reported",
+      "position": 3,
+      "source_name": "Prince of Swords",
+      "study_aid": "迅速思考、辩论、行动"
+    }
+  ],
+  "context": "原照片被整块颜色遮盖。请从三个选项里选择一个。",
+  "deck": "Thoth Tarot",
+  "era": "modern",
+  "mask": {
+    "description": "纯色矩形，均匀不透明，无可见背景或纹理。",
+    "height": 700,
+    "path": "masks/D09-F8D1.png",
+    "rgb": [
+      181,
+      229,
+      29
+    ],
+    "width": 525
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "在沙漠中",
+      "在森林里",
+      "在城市里"
+    ],
+    "prompt": "照片是在哪里拍摄的？",
+    "response": "逐字选择一个选项，或填写弃答。"
+  }
+}

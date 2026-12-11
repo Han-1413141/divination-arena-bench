@@ -6,7 +6,7 @@ from functools import lru_cache
 from pathlib import Path
 import re
 import unicodedata
-from . import marseille
+from . import marseille, thoth
 
 HERE=Path(__file__).resolve().parent
 TAROT=("tarot","tarot_rws")
@@ -117,6 +117,12 @@ def card_entry(method,name,mark=None,deck=None):
     records,alias=inventory()
     stripped=re.sub(r"\s*[（(].*?[）)]","",raw).strip(" ，,")
     stripped=re.sub(r"(?:[，, ]*逆位|[，, ]*正位| reversed| upright)$","",stripped,flags=re.I)
+    if system == "tarot" and marseille.deck_family(deck) == "thoth":
+        found = thoth.lookup(stripped)
+        base.update(deck_family="thoth", deck_as_recorded=deck, orientation_scope=thoth.DECK_NOTE)
+        if found is None:
+            return dict(base, resolution="unresolved", scope="未能从托特牌名独立定位该牌。")
+        return dict(base, resolution="identified", **found)
     extra_note=None
     if system=="tarot" and "宫廷牌" in stripped:
         return dict(**base,name_zh=stripped,source_ids=["WAITE"],suit_theme=SUIT_NOTES["s"] if "宝剑" in stripped else None,
@@ -170,6 +176,7 @@ def deck_notes(method,deck):
     if method=="moon_oracle":return "按原答牌名说明。此为独立神谕卡体系，出版版次须按原证据确定。"
     if method=="petit_lenormand":return "小雷诺曼36张图符法，鸟类、人物、朝向及扑克牌角标在各版本有差异。只按原记可辨细节使用。"
     if marseille.deck_family(deck)=="marseille":return "依马赛图式和通行牌序。VIII 为正义，XI 为力量；Le Mat 通常无编号。这里未指定某一副历史印本。"
+    if marseille.deck_family(deck)=="thoth":return thoth.DECK_NOTE
     if not deck:return "原盘未登记牌组。采用韦特–史密斯通行牌名作参考，图像描述指该参考版。"
     text=str(deck)
     if "Pagan Cats" in text or "黑猫" in text:return "原牌组采用猫的图像；此处象征按对应韦特–史密斯牌作比较，原图的人物、动作、服饰和方向须另核。"
@@ -231,7 +238,7 @@ def published_spread(system,chart):
                 group_position=i,position_as_recorded=original_pos,sequence_in_record=offset+i,role_as_recorded=role)
             if entry["orientation"] in ("图标正向","图标倒置"):
                 entry.update(orientation_source="论坛公开图标",physical_orientation="未另记")
-                if family!="marseille":
+                if family not in ("marseille", "thoth"):
                     ref=inventory()[0]["tarot"][key]
                     entry.pop("orientation_alternatives",None)
                     entry["reading_for_shown_icon"]=ref["theme"] if entry["orientation"]=="图标正向" else ref["reversed_reading"]

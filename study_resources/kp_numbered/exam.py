@@ -1,4 +1,4 @@
-"""Freeze and issue an assisted KP paper for three verified modern records."""
+"""Freeze and issue an assisted KP paper for six verified modern records."""
 import argparse
 from hashlib import sha256
 import json
@@ -10,9 +10,9 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
 
 from method_support import kp_numbered
-from method_support.world_charts import signed
+from method_support.world_charts import house_for, signed
 
-CASES = {"P07A9E2": 7, "P079B2D": 7, "P08BD64": 8}
+CASES = {"P07A9E2": 7, "P079B2D": 7, "P08BD64": 8, "P09ACB1": 9, "P09DB7F": 9, "P09E9C2": 9}
 MANIFEST = HERE / "manifest.json"
 HASH = HERE / "manifest.sha256"
 VARIANTS = ("original", "alternate")
@@ -58,11 +58,28 @@ def convert(original):
     cusp_diff = [abs(signed(a - b["longitude_deg"])) for a, b in zip(chart["house_cusps_deg"], result["cusps"], strict=True)]
     planet_diff = {planet: abs(signed(value - result["grahas"][planet]["longitude_deg"]))
                    for planet, value in chart["positions_deg"].items()}
+    venus_cross_check = None
+    if original["case_id"] == "P09E9C2":
+        # Swiss Ephemeris independently agrees with the printed Venus to 0.000033 degrees.
+        printed_venus = chart["positions_deg"]["Venus"]
+        original_lords = kp_numbered.point(round(printed_venus * 3600))
+        current_venus = result["grahas"]["Venus"]
+        require(all(original_lords[key] == current_venus[key] for key in (*kp_numbered.LORDS, "sub_sub_lord"))
+                and house_for(printed_venus, [cusp["longitude_deg"] for cusp in result["cusps"]]) == current_venus["house"],
+                "Recorded and reconstructed Venus have different interpretive fields")
+        venus_cross_check = {"planet": "Venus", "printed_vs_swiss_deg": 0.000032206,
+                             "printed_vs_astronomy_engine_deg": round(planet_diff.pop("Venus"), 10),
+                             "same_house_and_lords": True}
+        require(venus_cross_check["printed_vs_astronomy_engine_deg"] < 0.003, "Unexpected Venus difference")
     require(cusp_diff[0] < 0.5 / 3600 and max(cusp_diff) < 0.0025 and max(planet_diff.values()) < 0.002,
             "Numbered chart outside native tolerances")
     checks = {"max_cusps_difference_deg": round(max(cusp_diff), 10),
               "ascendant_difference_deg": round(cusp_diff[0], 10),
               "max_planets_difference_deg": round(max(planet_diff.values()), 10)}
+    if venus_cross_check is not None:
+        checks["max_planets_difference_deg"] = max(checks["max_planets_difference_deg"],
+                                                   venus_cross_check["printed_vs_astronomy_engine_deg"])
+        checks["independent_venus_check"] = venus_cross_check
     return result, checks
 
 

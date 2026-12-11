@@ -1,0 +1,131 @@
+{
+  "case_id": "J9-BB9BCC61",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为山梨土产。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "富士山猫舌饼",
+          "富士山芝士巧克力蛋糕",
+          "富士山年轮蛋糕",
+          "富士山迷你泡芙",
+          "富士山松化巧克力点心",
+          "富士山戚风蛋糕"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "困",
+      "full_name": "泽水困",
+      "king_wen": 47,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010110"
+    },
+    "changed": {
+      "name": "萃",
+      "full_name": "泽地萃",
+      "king_wen": 45,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000110"
+    },
+    "nuclear": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "complement": {
+      "name": "贲",
+      "full_name": "山火贲",
+      "king_wen": 22,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101001"
+    },
+    "reversed": {
+      "name": "井",
+      "full_name": "水风井",
+      "king_wen": 48,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011010"
+    },
+    "moving_positions": [
+      2
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "泽水困",
+      "moving_line": 2,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "47-45",
+      "reference_passage": "被髮獸心難與比隣來如飄風去似絶絃為狼所殘",
+      "external_glyphs": {}
+    }
+  }
+}

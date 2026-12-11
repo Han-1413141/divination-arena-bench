@@ -1,0 +1,131 @@
+{
+  "case_id": "J9-EAD82BEA",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为山梨土产。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "信玄黄豆粉棒",
+          "信玄饼铜锣烧",
+          "信玄饼",
+          "信玄桃包",
+          "信玄饼馒头",
+          "信玄军配夹心饼干"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "姤",
+      "full_name": "天风姤",
+      "king_wen": 44,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011111"
+    },
+    "changed": {
+      "name": "遁",
+      "full_name": "天山遁",
+      "king_wen": 33,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001111"
+    },
+    "nuclear": {
+      "name": "乾",
+      "full_name": "乾为天",
+      "king_wen": 1,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111111"
+    },
+    "complement": {
+      "name": "复",
+      "full_name": "地雷复",
+      "king_wen": 24,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100000"
+    },
+    "reversed": {
+      "name": "夬",
+      "full_name": "泽天夬",
+      "king_wen": 43,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111110"
+    },
+    "moving_positions": [
+      2
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "天风姤",
+      "moving_line": 2,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "44-33",
+      "reference_passage": "伯去我東髪如飛蓬寤寐長歎展轉空牀内懐悵恨心摧肝腸",
+      "external_glyphs": {}
+    }
+  }
+}

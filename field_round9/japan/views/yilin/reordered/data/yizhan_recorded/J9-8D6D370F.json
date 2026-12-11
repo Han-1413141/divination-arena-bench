@@ -1,0 +1,131 @@
+{
+  "case_id": "J9-8D6D370F",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为礼券。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "啤酒券",
+          "百货店通用商品券",
+          "花卉绿植礼券",
+          "餐饮礼券",
+          "QUO礼品卡",
+          "冰淇淋礼券"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "益",
+      "full_name": "风雷益",
+      "king_wen": 42,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100011"
+    },
+    "changed": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "nuclear": {
+      "name": "剥",
+      "full_name": "山地剥",
+      "king_wen": 23,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000001"
+    },
+    "complement": {
+      "name": "恒",
+      "full_name": "雷风恒",
+      "king_wen": 32,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011100"
+    },
+    "reversed": {
+      "name": "损",
+      "full_name": "山泽损",
+      "king_wen": 41,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110001"
+    },
+    "moving_positions": [
+      3
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "风雷益",
+      "moving_line": 3,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "42-37",
+      "reference_passage": "麒麟鳯凰善政得祥陰陽和調國無災殃",
+      "external_glyphs": {}
+    }
+  }
+}

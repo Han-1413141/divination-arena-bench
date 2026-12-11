@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[现代实占第九批](field_round9/)新增 40 宗现代实案，累计登记 507 宗。新增有原赛冠军可比的两道塔罗题、五道测字、二十三道日本射覆、四宗时刻奇门，以及西洋和印度卜问各三宗。[图文出卷](field_round9/tarot_competition/MULTIMODAL.md) · [托特牌参考](reference_cards/README.md) · [印度 KP 编号盘](study_resources/kp_numbered/)
+
 [现代实占第八批](field_round8/)新增 45 宗，含台湾原盘、日本射覆、俄语塔罗与小雷诺曼、签占、西洋卜问和印度 KP。[四法同案时刻百题](study_resources/modern_time_comparison/)冻结 100 道，五法共用 52 道。[印度 KP 编号盘](study_resources/kp_numbered/)独立排出原案上升和十二宫。
 
 [现代实占第七批](field_round7/)新增 23 个现代案例，覆盖六爻、签占、小雷诺曼、西洋卜问和印度 KP 编号卜问。新卷按原案证据分层。[同案时刻比较](study_resources/modern_time_comparison/)可离线出卷，四法共用 83 案，五法共用 40 案。

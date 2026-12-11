@@ -35,3 +35,14 @@ python -X utf8 -B -m reference_cards card tarot 宝剑九 --deck 马赛
 python -X utf8 -B -m unittest discover -s tests -p test_tarot_new_decks.py
 ```
 
+## 托特塔罗
+
+独立支持 78 张托特牌。宫廷阶级为骑士、王后、王子、公主；大牌 VIII 为调整、XI 为欲望。随原牌给出印刷题名、原记朝向、核心义及延伸义。36 张二至十点数牌另附星座十度段与守护行星，16 张宫廷牌给出阶级元素和花色元素。源版没记录朝向时随题保留其缺失。
+
+~~~powershell
+python -X utf8 -B -m reference_cards list tarot --deck 'Thoth Tarot'
+python -X utf8 -B -m reference_cards card tarot 'Knight of Disks' --deck 'Thoth Tarot'
+python -X utf8 -B -m reference_cards card tarot VIII --deck 'Thoth Tarot'
+~~~
+
+中文释义为项目自写。图样与现代手册留在出版社处。 [Crowley 与 Harris 原著](https://www.otohungary.org/documents/publication/english/Book_of_Thoth.html) · [出版社](https://www.usgamesinc.com/crowley-thoth-tarot-deck-large.html)

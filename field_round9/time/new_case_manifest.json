@@ -1,0 +1,129 @@
+{
+  "edition": "field09-china95-qimen-time-1",
+  "cases": [
+    {
+      "case_id": "F09-QM-01",
+      "question_id": "F09-QM-01",
+      "participant_group": "F09-YH-01",
+      "question": "所问考生能通过这一次考试吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-01.json",
+          "sha256": "632e8a592e07b8ffda4c8e69a9877c2876462b4036e6dc3527514b0fc20b68b8"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-01.json",
+          "sha256": "257b798dda81de86a5a16e8d732ee7d144b602bcdf27d289622350727b458e28"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-01.json",
+          "sha256": "e71d6b3177ab10317204e814bf1611f7225977facdb6347abef6dea06fd2cba1"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-01.json",
+          "sha256": "16d20a76893d5216fddc555449dbf6997555f62c1e61a357de1e09da6f352d4c"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F09-QM-01.json",
+          "sha256": "f3a61c6685723b245a3d3acddd4e9e2c7ef487ea89df1cab5554085cf025a1de"
+        }
+      },
+      "source_sha256": "627ad86e934f51356d5f81004d6b95c21f594fb6ebe2475f440df847c6090403"
+    },
+    {
+      "case_id": "F09-QM-02",
+      "question_id": "F09-QM-02",
+      "participant_group": "F09-YH-02",
+      "question": "问事者能通过当年这次职业资格考试的初试吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-02.json",
+          "sha256": "902c2ea85d822477c0529c3771de8d41fd32af4b2c3324f7ddac7ac5c9d49051"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-02.json",
+          "sha256": "d32c9ffeedd9e5a4f47ab8f6c84b923873aa4e5d9ad88659b81cff8c762a06cc"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-02.json",
+          "sha256": "fd79c32f5fa469ef20251b002acafd4ec31b941bdc7b0448e06a98a3594c6ecc"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-02.json",
+          "sha256": "ecf93ea7c0b2030202117df2aefb8da906f0f377dee68739080439d58342140e"
+        }
+      },
+      "source_sha256": "f004e6d788aa2e827ed7cb93bc384e1014b27ba48dfe385654e7b9ce373b8a03"
+    },
+    {
+      "case_id": "F09-QM-03",
+      "question_id": "F09-QM-03",
+      "participant_group": "F09-YH-03",
+      "question": "问事者指导的参赛小组会在这次比赛获得奖项吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-03.json",
+          "sha256": "1f2f89640251ebf6a6d89e36014f4adc25334d61b3272eb132e26fd2b93d5045"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-03.json",
+          "sha256": "bb9ffc4613ad1278300cdded5a0b703c04e235b5d9053544a47a53d8f6d02c11"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-03.json",
+          "sha256": "5ca0a31acda62319ca21f2574a51d3327f4a4591583814634879e89ebbc51722"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-03.json",
+          "sha256": "f28bca4a8808681af4a41204f3fc3a60ab76df0149508af68618be752153bfba"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F09-QM-03.json",
+          "sha256": "bda72da2feb1fb41a3048657f39730ec1f6444100009c5f033de00ca44c0eb82"
+        }
+      },
+      "source_sha256": "5b4ef8a7b249ded682d2c8793665b875db309bcaa7183a1532a8a8e75989d50c"
+    },
+    {
+      "case_id": "F09-QM-04",
+      "question_id": "F09-QM-04",
+      "participant_group": "F09-YH-04",
+      "question": "问事者遗失的存储设备最终找回来了吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-04.json",
+          "sha256": "45b2cffc51fc4d2a9b51ad95a7187eb90e723aa87e2c25d92283db777a4997ca"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-04.json",
+          "sha256": "9c2bef49d53ed0b6b8fe85cf1cee278e353e2e8c5c6bca6db51a760e8ce38f4c"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-04.json",
+          "sha256": "860dfbf5f491a404c482a44d63ff6188b1ad8ddd47586f9883e579bb322c8e1a"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-04.json",
+          "sha256": "2a8287761c33da750cb5377084e884f130a637b368c12ac3d9b9764eac7fc566"
+        }
+      },
+      "source_sha256": "a608010ffe96c945d090feaf380d6a008c1834c62c4baf03e6a3cc0c2cd9995e"
+    }
+  ]
+}

@@ -24,6 +24,7 @@ ROMAN={"I":1,"II":2,"III":3,"IIII":4,"IV":4,"V":5,"VI":6,"VII":7,"VIII":8,"VIIII
 def deck_family(deck):
     label=str(deck or "").casefold()
     if any(w in label for w in ("马赛","馬賽","marseille","marsella","marsyl")):return "marseille"
+    if any(w in label for w in ("thoth","托特","透特","кроули")):return "thoth"
     if "golden dawn" in label:return "golden_dawn_named"
     if "pictorial key" in label:return "pictorial_key_named"
     if any(w in label for w in ("waite","韦特","韋特","史密斯")):return "rws"

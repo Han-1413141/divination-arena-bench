@@ -3,7 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import sys
-from . import card_entry, explain_unit, inventory, resolve_method, MOON_WORDS
+from . import card_entry, explain_unit, inventory, resolve_method, marseille, thoth, MOON_WORDS
 
 
 def main():
@@ -11,6 +11,7 @@ def main():
     cmds=parser.add_subparsers(required=True,dest="cmd")
     listing=cmds.add_parser("list")
     listing.add_argument("method")
+    listing.add_argument("--deck")
     card=cmds.add_parser("card")
     card.add_argument("method")
     card.add_argument("name")
@@ -22,7 +23,10 @@ def main():
     args=parser.parse_args()
     if args.cmd=="list":
         system=resolve_method(args.method)
-        result=list(MOON_WORDS) if system=="moon_oracle" else [r["name_zh"] for r in inventory()[0][system].values()]
+        if system == "tarot" and marseille.deck_family(args.deck) == "thoth":
+            result = thoth.list_cards()
+        else:
+            result=list(MOON_WORDS) if system=="moon_oracle" else [r["name_zh"] for r in inventory()[0][system].values()]
     elif args.cmd=="card":
         result=card_entry(args.method,args.name,args.orientation,args.deck)
     else:

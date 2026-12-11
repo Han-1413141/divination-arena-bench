@@ -1,0 +1,194 @@
+{
+  "case_id": "J9-A0CA1C7C",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为茶饮。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "柠檬姜茶",
+          "大吉岭茶",
+          "路易波士茶",
+          "柿叶茶",
+          "薄荷茶",
+          "茉莉茶"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "豫",
+      "full_name": "雷地豫",
+      "king_wen": 16,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000100"
+    },
+    "changed": {
+      "name": "震",
+      "full_name": "震为雷",
+      "king_wen": 51,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100100"
+    },
+    "nuclear": {
+      "name": "蹇",
+      "full_name": "水山蹇",
+      "king_wen": 39,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001010"
+    },
+    "complement": {
+      "name": "小畜",
+      "full_name": "风天小畜",
+      "king_wen": 9,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111011"
+    },
+    "reversed": {
+      "name": "谦",
+      "full_name": "地山谦",
+      "king_wen": 15,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001000"
+    },
+    "moving_positions": [
+      1
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "雷地豫",
+      "moving_line": 1,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "base": {
+        "name": "豫",
+        "full_name": "雷地豫",
+        "bits_bottom_up": "000100",
+        "upper": "震",
+        "lower": "坤"
+      },
+      "changed": {
+        "name": "震",
+        "full_name": "震为雷",
+        "bits_bottom_up": "100100",
+        "upper": "震",
+        "lower": "震"
+      },
+      "moving_position": 1,
+      "mutual": {
+        "name": "蹇",
+        "full_name": "水山蹇",
+        "bits_bottom_up": "001010",
+        "upper": "坎",
+        "lower": "艮"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "upper",
+          "trigram": "震",
+          "element": "木",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "lower",
+          "trigram": "坤",
+          "element": "土",
+          "relation_to_body": "体克对方"
+        },
+        "body_mutual": {
+          "half": "upper",
+          "trigram": "坎",
+          "element": "水",
+          "relation_to_body": "对方生体"
+        },
+        "use_mutual": {
+          "half": "lower",
+          "trigram": "艮",
+          "element": "土",
+          "relation_to_body": "体克对方"
+        },
+        "changed_use": {
+          "half": "lower",
+          "trigram": "震",
+          "element": "木",
+          "relation_to_body": "比和"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

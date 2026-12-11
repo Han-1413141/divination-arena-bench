@@ -1,0 +1,251 @@
+{
+  "rows": [
+    {
+      "case_id": "F09-QM-01",
+      "source_url": "https://bbs.china95.net/thread-3566639-1-1.html",
+      "opening_post": "32914673",
+      "feedback_post": "32918143",
+      "first_visible_reply": [
+        "2025-09-19T12:02:00",
+        "32914678"
+      ],
+      "source_posted": "2025-09-19T11:58:00",
+      "feedback_posted": "2025-09-23T10:07:00",
+      "printed_cast": "2025-09-19T11:52:00",
+      "printed_pillars": [
+        "乙巳",
+        "乙酉",
+        "辛卯",
+        "甲午"
+      ],
+      "strict_comparison": true,
+      "question": "所问考生能通过这一次考试吗？",
+      "evidence": "由代问者在出分前发盘，随后在原帖明确报告是否通过。",
+      "source_sha256": "627ad86e934f51356d5f81004d6b95c21f594fb6ebe2475f440df847c6090403",
+      "participant_group": "F09-YH-01",
+      "unsupported_rules": {},
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-01.json",
+          "sha256": "632e8a592e07b8ffda4c8e69a9877c2876462b4036e6dc3527514b0fc20b68b8"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-01.json",
+          "sha256": "257b798dda81de86a5a16e8d732ee7d144b602bcdf27d289622350727b458e28"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-01.json",
+          "sha256": "e71d6b3177ab10317204e814bf1611f7225977facdb6347abef6dea06fd2cba1"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-01.json",
+          "sha256": "16d20a76893d5216fddc555449dbf6997555f62c1e61a357de1e09da6f352d4c"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F09-QM-01.json",
+          "sha256": "f3a61c6685723b245a3d3acddd4e9e2c7ef487ea89df1cab5554085cf025a1de"
+        }
+      }
+    },
+    {
+      "case_id": "F09-QM-02",
+      "source_url": "https://bbs.china95.net/thread-3566127-1-1.html",
+      "opening_post": "32908722",
+      "feedback_post": "32915002",
+      "first_visible_reply": [
+        "2025-09-12T16:43:00",
+        "32908728"
+      ],
+      "source_posted": "2025-09-12T16:39:00",
+      "feedback_posted": "2025-09-19T16:31:00",
+      "printed_cast": "2025-09-12T11:11:00",
+      "printed_pillars": [
+        "乙巳",
+        "乙酉",
+        "甲申",
+        "庚午"
+      ],
+      "strict_comparison": true,
+      "question": "问事者能通过当年这次职业资格考试的初试吗？",
+      "evidence": "考前原盘与题主公布结果清楚；反馈同时另排未来考试盘，本卷不使用后盘。",
+      "source_sha256": "f004e6d788aa2e827ed7cb93bc384e1014b27ba48dfe385654e7b9ce373b8a03",
+      "participant_group": "F09-YH-02",
+      "unsupported_rules": {
+        "taiyi": "taiyi_text_disagreement"
+      },
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-02.json",
+          "sha256": "902c2ea85d822477c0529c3771de8d41fd32af4b2c3324f7ddac7ac5c9d49051"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-02.json",
+          "sha256": "d32c9ffeedd9e5a4f47ab8f6c84b923873aa4e5d9ad88659b81cff8c762a06cc"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-02.json",
+          "sha256": "fd79c32f5fa469ef20251b002acafd4ec31b941bdc7b0448e06a98a3594c6ecc"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-02.json",
+          "sha256": "ecf93ea7c0b2030202117df2aefb8da906f0f377dee68739080439d58342140e"
+        }
+      }
+    },
+    {
+      "case_id": "F09-QM-03",
+      "source_url": "https://bbs.china95.net/thread-3551716-1-1.html",
+      "opening_post": "32732237",
+      "feedback_post": "32738666",
+      "first_visible_reply": [
+        "2025-03-12T13:49:00",
+        "32732370"
+      ],
+      "source_posted": "2025-03-12T11:06:00",
+      "feedback_posted": "2025-03-18T21:58:00",
+      "printed_cast": "2025-03-12T10:35:07",
+      "printed_pillars": [
+        "乙巳",
+        "己卯",
+        "庚辰",
+        "辛巳"
+      ],
+      "strict_comparison": true,
+      "question": "问事者指导的参赛小组会在这次比赛获得奖项吗？",
+      "evidence": "赛前原问、原帖标题明确将获奖作为目标；题主赛后回报，四人作为同一小组。",
+      "source_sha256": "5b4ef8a7b249ded682d2c8793665b875db309bcaa7183a1532a8a8e75989d50c",
+      "participant_group": "F09-YH-03",
+      "unsupported_rules": {},
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-03.json",
+          "sha256": "1f2f89640251ebf6a6d89e36014f4adc25334d61b3272eb132e26fd2b93d5045"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-03.json",
+          "sha256": "bb9ffc4613ad1278300cdded5a0b703c04e235b5d9053544a47a53d8f6d02c11"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-03.json",
+          "sha256": "5ca0a31acda62319ca21f2574a51d3327f4a4591583814634879e89ebbc51722"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-03.json",
+          "sha256": "f28bca4a8808681af4a41204f3fc3a60ab76df0149508af68618be752153bfba"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F09-QM-03.json",
+          "sha256": "bda72da2feb1fb41a3048657f39730ec1f6444100009c5f033de00ca44c0eb82"
+        }
+      }
+    },
+    {
+      "case_id": "F09-QM-04",
+      "source_url": "https://bbs.china95.net/thread-3554955-1-1.html",
+      "opening_post": "32776103",
+      "feedback_post": "32803487",
+      "first_visible_reply": [
+        "2025-04-23T18:13:00",
+        "32776113"
+      ],
+      "source_posted": "2025-04-23T18:09:00",
+      "feedback_posted": "2025-05-18T20:26:00",
+      "printed_cast": "2025-04-23T18:08:36",
+      "printed_pillars": [
+        "乙巳",
+        "庚辰",
+        "壬戌",
+        "己酉"
+      ],
+      "strict_comparison": true,
+      "question": "问事者遗失的存储设备最终找回来了吗？",
+      "evidence": "原帖作答后同一作者回报找到与具体地点，只判是否找到。",
+      "source_sha256": "a608010ffe96c945d090feaf380d6a008c1834c62c4baf03e6a3cc0c2cd9995e",
+      "participant_group": "F09-YH-04",
+      "unsupported_rules": {
+        "taiyi": "taiyi_text_disagreement"
+      },
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F09-QM-04.json",
+          "sha256": "45b2cffc51fc4d2a9b51ad95a7187eb90e723aa87e2c25d92283db777a4997ca"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F09-QM-04.json",
+          "sha256": "9c2bef49d53ed0b6b8fe85cf1cee278e353e2e8c5c6bca6db51a760e8ce38f4c"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F09-QM-04.json",
+          "sha256": "860dfbf5f491a404c482a44d63ff6188b1ad8ddd47586f9883e579bb322c8e1a"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F09-QM-04.json",
+          "sha256": "2a8287761c33da750cb5377084e884f130a637b368c12ac3d9b9764eac7fc566"
+        }
+      }
+    },
+    {
+      "case_id": "F09-QM-05",
+      "source_url": "https://bbs.china95.net/thread-3564442-1-1.html",
+      "opening_post": "32889513",
+      "feedback_post": "32895420",
+      "first_visible_reply": [
+        "2025-08-24T10:03:00",
+        "32889516"
+      ],
+      "source_posted": "2025-08-24T09:59:00",
+      "feedback_posted": "2025-08-30T09:35:00",
+      "printed_cast": "2025-08-24T09:38:26",
+      "printed_pillars": [
+        "乙巳",
+        "甲申",
+        "乙丑",
+        "辛巳"
+      ],
+      "strict_comparison": false,
+      "question": "问事者这次工作面试的结果是否达成？",
+      "evidence": "题主仅报已成，未明确官方录取、入职或经过哪些招聘阶段，留作分层候选。",
+      "source_sha256": "9f2ba0a589d840239d81ebd7113c20c72089cb071802dedfb07fd5ca9d857446",
+      "participant_group": "F09-YH-05",
+      "unsupported_rules": {},
+      "packets": {}
+    },
+    {
+      "case_id": "F09-QM-06",
+      "source_url": "https://bbs.china95.net/thread-3528154-1-1.html",
+      "opening_post": "32420776",
+      "feedback_post": "32422529",
+      "first_visible_reply": [
+        "2024-06-25T13:29:00",
+        "32420786"
+      ],
+      "source_posted": "2024-06-25T13:25:00",
+      "feedback_posted": "2024-06-26T14:34:00",
+      "printed_cast": "2024-06-25T12:00:00",
+      "printed_pillars": [
+        "甲辰",
+        "庚午",
+        "庚申",
+        "壬午"
+      ],
+      "strict_comparison": false,
+      "question": "问事者能通过此次求职中最初岗位的面试吗？",
+      "evidence": "首次发帖与电话结果在同日，电话相对发帖和事前答复的准确时间未锁定，另一个岗位也不并入。",
+      "source_sha256": "a4818dc748581699c839f23545c2445fc2f38529c75048f5b830a25a965abb42",
+      "participant_group": "F09-YH-02",
+      "unsupported_rules": {
+        "taiyi": "taiyi_text_disagreement"
+      },
+      "packets": {}
+    }
+  ],
+  "counts": {
+    "daliuren": 4,
+    "qimen_time": 4,
+    "xiaoliuren": 4,
+    "meihua_time": 4,
+    "taiyi": 2
+  },
+  "strict_events": 4,
+  "strict_five_method_events": 2
+}

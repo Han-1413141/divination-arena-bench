@@ -1,0 +1,194 @@
+{
+  "case_id": "J9-780657DC",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为点心。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "饼干",
+          "芒果干",
+          "玛德琳蛋糕",
+          "糖果",
+          "马卡龙",
+          "巧克力"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "king_wen": 27,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100001"
+    },
+    "changed": {
+      "name": "贲",
+      "full_name": "山火贲",
+      "king_wen": 22,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101001"
+    },
+    "nuclear": {
+      "name": "坤",
+      "full_name": "坤为地",
+      "king_wen": 2,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000000"
+    },
+    "complement": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "king_wen": 28,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011110"
+    },
+    "reversed": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "king_wen": 27,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100001"
+    },
+    "moving_positions": [
+      3
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "山雷颐",
+      "moving_line": 3,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "base": {
+        "name": "颐",
+        "full_name": "山雷颐",
+        "bits_bottom_up": "100001",
+        "upper": "艮",
+        "lower": "震"
+      },
+      "changed": {
+        "name": "贲",
+        "full_name": "山火贲",
+        "bits_bottom_up": "101001",
+        "upper": "艮",
+        "lower": "离"
+      },
+      "moving_position": 3,
+      "mutual": {
+        "name": "坤",
+        "full_name": "坤为地",
+        "bits_bottom_up": "000000",
+        "upper": "坤",
+        "lower": "坤"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "upper",
+          "trigram": "艮",
+          "element": "土",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "lower",
+          "trigram": "震",
+          "element": "木",
+          "relation_to_body": "对方克体"
+        },
+        "body_mutual": {
+          "half": "upper",
+          "trigram": "坤",
+          "element": "土",
+          "relation_to_body": "比和"
+        },
+        "use_mutual": {
+          "half": "lower",
+          "trigram": "坤",
+          "element": "土",
+          "relation_to_body": "比和"
+        },
+        "changed_use": {
+          "half": "lower",
+          "trigram": "离",
+          "element": "火",
+          "relation_to_body": "对方生体"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

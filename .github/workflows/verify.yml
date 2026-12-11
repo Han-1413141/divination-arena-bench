@@ -66,6 +66,11 @@ jobs:
           python3 -X utf8 -B field_round8/oracles/bench.py verify
           python3 -X utf8 -B field_round8/verify.py
           python3 -X utf8 -B study_resources/kp_numbered/exam.py verify
+      - name: Verify modern field v0.9, Thoth and single-case multimodal inputs
+        run: |
+          python3 -X utf8 -B field_round9/verify.py
+          python3 -X utf8 -B field_round9/wordtell/bench.py verify
+          python3 -X utf8 -B field_round9/time/verify_commitment.py
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

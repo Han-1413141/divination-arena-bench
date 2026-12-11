@@ -1,0 +1,194 @@
+{
+  "case_id": "J9-086F738C",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为甜点。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "水果果冻",
+          "意式奶冻",
+          "水羊羹",
+          "布丁",
+          "葛饼",
+          "提拉米苏"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "大畜",
+      "full_name": "山天大畜",
+      "king_wen": 26,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111001"
+    },
+    "changed": {
+      "name": "蛊",
+      "full_name": "山风蛊",
+      "king_wen": 18,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011001"
+    },
+    "nuclear": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "king_wen": 54,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110100"
+    },
+    "complement": {
+      "name": "萃",
+      "full_name": "泽地萃",
+      "king_wen": 45,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000110"
+    },
+    "reversed": {
+      "name": "无妄",
+      "full_name": "天雷无妄",
+      "king_wen": 25,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100111"
+    },
+    "moving_positions": [
+      1
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "山天大畜",
+      "moving_line": 1,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "base": {
+        "name": "大畜",
+        "full_name": "山天大畜",
+        "bits_bottom_up": "111001",
+        "upper": "艮",
+        "lower": "乾"
+      },
+      "changed": {
+        "name": "蛊",
+        "full_name": "山风蛊",
+        "bits_bottom_up": "011001",
+        "upper": "艮",
+        "lower": "巽"
+      },
+      "moving_position": 1,
+      "mutual": {
+        "name": "归妹",
+        "full_name": "雷泽归妹",
+        "bits_bottom_up": "110100",
+        "upper": "震",
+        "lower": "兑"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "upper",
+          "trigram": "艮",
+          "element": "土",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "lower",
+          "trigram": "乾",
+          "element": "金",
+          "relation_to_body": "体生对方"
+        },
+        "body_mutual": {
+          "half": "upper",
+          "trigram": "震",
+          "element": "木",
+          "relation_to_body": "对方克体"
+        },
+        "use_mutual": {
+          "half": "lower",
+          "trigram": "兑",
+          "element": "金",
+          "relation_to_body": "体生对方"
+        },
+        "changed_use": {
+          "half": "lower",
+          "trigram": "巽",
+          "element": "木",
+          "relation_to_body": "对方克体"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

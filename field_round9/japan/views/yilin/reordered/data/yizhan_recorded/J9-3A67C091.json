@@ -1,0 +1,131 @@
+{
+  "case_id": "J9-3A67C091",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为礼券。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "啤酒券",
+          "冰淇淋礼券",
+          "图书卡",
+          "JEF餐饮礼券",
+          "QUO礼品卡",
+          "百货店通用商品券"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "小过",
+      "full_name": "雷山小过",
+      "king_wen": 62,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001100"
+    },
+    "changed": {
+      "name": "丰",
+      "full_name": "雷火丰",
+      "king_wen": 55,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101100"
+    },
+    "nuclear": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "king_wen": 28,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011110"
+    },
+    "complement": {
+      "name": "中孚",
+      "full_name": "风泽中孚",
+      "king_wen": 61,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110011"
+    },
+    "reversed": {
+      "name": "小过",
+      "full_name": "雷山小过",
+      "king_wen": 62,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001100"
+    },
+    "moving_positions": [
+      1
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "雷山小过",
+      "moving_line": 1,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "62-55",
+      "reference_passage": "反鼻岐頭二寡獨居",
+      "external_glyphs": {}
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "case_id": "J9-986CBB1E",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "线下射覆，所问类别为礼券。记录保留了现场一位作答者的卦。",
+    "instructions": "从六个选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "六个候选中，现场要辨认的是哪一项？",
+        "options": [
+          "JEF餐饮礼券",
+          "大米券",
+          "百货店通用商品券",
+          "花卉绿植礼券",
+          "QUO礼品卡",
+          "冰淇淋礼券"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "履",
+      "full_name": "天泽履",
+      "king_wen": 10,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110111"
+    },
+    "changed": {
+      "name": "讼",
+      "full_name": "天水讼",
+      "king_wen": 6,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010111"
+    },
+    "nuclear": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "complement": {
+      "name": "谦",
+      "full_name": "地山谦",
+      "king_wen": 15,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001000"
+    },
+    "reversed": {
+      "name": "小畜",
+      "full_name": "风天小畜",
+      "king_wen": 9,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111011"
+    },
+    "moving_positions": [
+      1
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "天泽履",
+      "moving_line": 1,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "10-06",
+      "reference_passage": "遊居石門禄祉安全受福西隣歸飲玉泉",
+      "external_glyphs": {}
+    }
+  }
+}
