@@ -1,0 +1,61 @@
+{
+  "manifest_included": true,
+  "files": [
+    {
+      "source": "bench.py",
+      "destination": "bench.py",
+      "sha256": "6669ddd0b2734138b8abdb53a862e880b0cb84a0c78f91be4b290dee917dcf15"
+    },
+    {
+      "source": "score.py",
+      "destination": "score.py",
+      "sha256": "4da63c2a0c8d0b9afad62b45367ca78f516c93b7d86e7c12d2045cc36f537728"
+    },
+    {
+      "source": "exam.json",
+      "destination": "exam.json",
+      "sha256": "d9a6dc727a0e91adc29a48087aedb79d5ba7e3e6c711e0569f354ac08613db40"
+    },
+    {
+      "source": "exam_swapped.json",
+      "destination": "exam_swapped.json",
+      "sha256": "e54c9d2353ab8a19622e582c5df334c426f76de56301ea384263ca8bce1882e6"
+    },
+    {
+      "source": "commitment.json",
+      "destination": "commitment.json",
+      "sha256": "b6f5aa9f8067b95a67eb4751ecbc2526d6ac900642b5ddfd0bdeea1a440d3f00"
+    },
+    {
+      "source": "README.md",
+      "destination": "README.md",
+      "sha256": "a3c28b9b7980d1567decbda98113fc8e11d12ea96763500a7b01758ec11e979f"
+    },
+    {
+      "source": "taiyi_check.json",
+      "destination": "taiyi_check.json",
+      "sha256": "238042ccba1aead677f78973fb8e67825d13c49d51dde7005f5058a688ee3383"
+    },
+    {
+      "source": "glyph_lookup.json",
+      "destination": "glyph_lookup.json",
+      "sha256": "8362567b61629ed2f3e1f8c9a46e9b3f49dbec0c315bae0bc0bcb48d68acb5d6"
+    },
+    {
+      "source": "source_index.json",
+      "destination": "source_index.json",
+      "sha256": "4f4871b5a1e34fa756f28e23d83c95dd1bfcd1bac0963f1048da7eb13d18bb68"
+    },
+    {
+      "source": "IDS-LICENSE.txt",
+      "destination": "IDS-LICENSE.txt",
+      "sha256": "a972d970d002811fb835083b2588911ae275c0bf0ada195a34e1a84b3dbff6cf"
+    },
+    {
+      "source": "UNICODE-LICENSE.txt",
+      "destination": "UNICODE-LICENSE.txt",
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    }
+  ],
+  "destination": "field_round11/rare"
+}

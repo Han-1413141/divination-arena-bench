@@ -1,0 +1,76 @@
+{
+  "answer_opening_sha256": "19140036d489b5d0f0a00ba5001ba5ae62588d3509f6e993131fde748055f856",
+  "case_rows": [
+    {
+      "case_id": "F11-YI-R01",
+      "event_id": "F11-YI-R01",
+      "evidence_layer": "public_opening_and_participant_feedback",
+      "native_methods": [
+        "yizhan"
+      ],
+      "views": {
+        "yizhan": {
+          "A": {
+            "path": "papers/F11-YI-R01/yizhan-A.json",
+            "sha256": "7748bd3549774ec52d32b3674b23037b30fe61ddcfe3f2f940dbdafce87beaeb"
+          },
+          "B": {
+            "path": "papers/F11-YI-R01/yizhan-B.json",
+            "sha256": "d2f41f34a4516fc67f1439bad732d7aebe67f0015b5a26e0ffdc348f17302d80"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F11-YI-C02",
+      "event_id": "F11-YI-C02",
+      "evidence_layer": "public_retrospective_of_own_outcome",
+      "native_methods": [
+        "yizhan"
+      ],
+      "views": {
+        "yizhan": {
+          "A": {
+            "path": "papers/F11-YI-C02/yizhan-A.json",
+            "sha256": "6c1eba9c7a50f2b094a196375625782672d7d9e8a5bdb38c0e829beff4df7a94"
+          },
+          "B": {
+            "path": "papers/F11-YI-C02/yizhan-B.json",
+            "sha256": "a723486a96c5dc7505df4175f209631369306e9f06e8bf506de081e79704ed81"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F11-YI-D03",
+      "event_id": "F11-YI-D03",
+      "evidence_layer": "public_retrospective_of_own_outcome",
+      "native_methods": [
+        "astrology_dice",
+        "yizhan"
+      ],
+      "views": {
+        "astrology_dice": {
+          "A": {
+            "path": "papers/F11-YI-D03/astrology_dice-A.json",
+            "sha256": "a97e1a6cf53d839f3f529f5c70f9fa4b51d2c9152ff89e141cb5bd460dd62a31"
+          },
+          "B": {
+            "path": "papers/F11-YI-D03/astrology_dice-B.json",
+            "sha256": "6206f837af6021a25f13d63a690c6a56a4d39b0dbcf7101fffa9ff344b352cda"
+          }
+        },
+        "yizhan": {
+          "A": {
+            "path": "papers/F11-YI-D03/yizhan-A.json",
+            "sha256": "df1c896fdd04c8329324672c5b9be0eba747feb88151820672189ea00913ed11"
+          },
+          "B": {
+            "path": "papers/F11-YI-D03/yizhan-B.json",
+            "sha256": "1ec3e85f2e4bac15d74f7bca80d7d93168a3022ef58a04f6910035b74a652f0e"
+          }
+        }
+      }
+    }
+  ]
+}

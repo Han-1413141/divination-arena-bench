@@ -1,0 +1,122 @@
+{
+  "sources": [
+    {
+      "version": "Unihan 17.0.0",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+      "license_file": "UNICODE-LICENSE.txt"
+    },
+    {
+      "version": "0a25893fe8ddc56beae72eeebd988a2f20aaf7e0",
+      "url": "https://github.com/hfhchan/ids/tree/0a25893fe8ddc56beae72eeebd988a2f20aaf7e0",
+      "sha256": "7466c8bd9151f1db5ef247fcbf84d7de4b36a6ec741e793c54972aa3dcbc0af4",
+      "license_file": "IDS-LICENSE.txt"
+    }
+  ],
+  "characters": {
+    "來": {
+      "字": "來",
+      "Unicode": "U+4F86",
+      "IDS": null,
+      "IDS记法": "本来源以字本身记录，无进一步分解",
+      "kRSUnicode": "9.6",
+      "kTotalStrokes": "8",
+      "kCantonese": "loi4",
+      "kMandarin": "lái"
+    },
+    "洼": {
+      "字": "洼",
+      "Unicode": "U+6D3C",
+      "IDS": [
+        "⿰氵圭"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "85.6",
+      "kTotalStrokes": "9",
+      "kCantonese": "waa1",
+      "kMandarin": "wā"
+    },
+    "菁": {
+      "字": "菁",
+      "Unicode": "U+83C1",
+      "IDS": [
+        "⿱艹靑"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "140.8",
+      "kTotalStrokes": "11",
+      "kCantonese": "zing1",
+      "kMandarin": "jīng"
+    },
+    "走": {
+      "字": "走",
+      "Unicode": "U+8D70",
+      "IDS": null,
+      "IDS记法": "本来源以字本身记录，无进一步分解",
+      "kRSUnicode": "156.0",
+      "kTotalStrokes": "7",
+      "kCantonese": "zau2",
+      "kMandarin": "zǒu"
+    },
+    "迴": {
+      "字": "迴",
+      "Unicode": "U+8FF4",
+      "IDS": [
+        "⿺辶回"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "162.6",
+      "kTotalStrokes": "9",
+      "kCantonese": "wui4",
+      "kMandarin": "huí"
+    },
+    "過": {
+      "字": "過",
+      "Unicode": "U+904E",
+      "IDS": [
+        "⿺辶咼"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "162.9",
+      "kTotalStrokes": "11",
+      "kCantonese": "gwo3",
+      "kMandarin": "guò"
+    },
+    "錯": {
+      "字": "錯",
+      "Unicode": "U+932F",
+      "IDS": [
+        "⿰金昔"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "167.8",
+      "kTotalStrokes": "16",
+      "kCantonese": "co3",
+      "kMandarin": "cuò"
+    },
+    "電": {
+      "字": "電",
+      "Unicode": "U+96FB",
+      "IDS": [
+        "⿱雨电"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "173.5",
+      "kTotalStrokes": "13",
+      "kCantonese": "din6",
+      "kMandarin": "diàn"
+    },
+    "麂": {
+      "字": "麂",
+      "Unicode": "U+9E82",
+      "IDS": [
+        "⿸鹿几"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "198.2",
+      "kTotalStrokes": "13",
+      "kCantonese": "gei2",
+      "kMandarin": "jǐ"
+    }
+  }
+}

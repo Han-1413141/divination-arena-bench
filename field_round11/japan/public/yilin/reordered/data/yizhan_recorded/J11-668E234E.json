@@ -1,0 +1,131 @@
+{
+  "case_id": "J11-668E234E",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人在笔记上用圆珠笔写的是哪个汉字？",
+        "options": [
+          "牛",
+          "木",
+          "月",
+          "川",
+          "山",
+          "王"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "坎",
+      "full_name": "坎为水",
+      "king_wen": 29,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010010"
+    },
+    "changed": {
+      "name": "涣",
+      "full_name": "风水涣",
+      "king_wen": 59,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010011"
+    },
+    "nuclear": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "king_wen": 27,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100001"
+    },
+    "complement": {
+      "name": "离",
+      "full_name": "离为火",
+      "king_wen": 30,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101101"
+    },
+    "reversed": {
+      "name": "坎",
+      "full_name": "坎为水",
+      "king_wen": 29,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010010"
+    },
+    "moving_positions": [
+      6
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "坎为水",
+      "moving_line": 6,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "29-59",
+      "reference_passage": "三足孤烏虚鳴督郵司過罰惡自賊其家毀敗為憂",
+      "external_glyphs": {}
+    }
+  }
+}

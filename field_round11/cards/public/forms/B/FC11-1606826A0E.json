@@ -1,0 +1,31 @@
+{
+  "case_id": "FC11-1606826A0E",
+  "chart": [
+    {
+      "label_zh": "头脑（奥修禅）",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Mind",
+      "study_aid": "思绪、分析、念头纷杂"
+    }
+  ],
+  "context": "遮盖图下面是几何图形。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "横向长矩形，浅黄底带细小浅青纹理。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "三个",
+      "一个",
+      "两个",
+      "四个"
+    ],
+    "prompt": "图形共有几个？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

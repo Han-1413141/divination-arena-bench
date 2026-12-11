@@ -1,0 +1,61 @@
+{
+  "cumulative": {
+    "verified_events": 101,
+    "image_packets": 3,
+    "multi_question_packets": 10,
+    "gap": 0,
+    "by_release": {
+      "field-v0.1.0": 6,
+      "field-v0.10.0": 20,
+      "field-v0.4.0": 7,
+      "field-v0.5.0": 3,
+      "field-v0.6.0": 5,
+      "field-v0.8.0": 4,
+      "field-v0.9.0": 2,
+      "v1.8.0": 36,
+      "field-v0.11.0": 18
+    }
+  },
+  "first_round": {
+    "verified_events": 100,
+    "image_packets": 3,
+    "multi_question_packets": 10,
+    "gap": 0,
+    "by_release": {
+      "field-v0.1.0": 5,
+      "field-v0.10.0": 20,
+      "field-v0.4.0": 7,
+      "field-v0.5.0": 3,
+      "field-v0.6.0": 5,
+      "field-v0.8.0": 4,
+      "field-v0.9.0": 2,
+      "v1.8.0": 36,
+      "field-v0.11.0": 18
+    }
+  },
+  "reserve": [
+    "RF-FB1A436E7D68"
+  ],
+  "verified_single_image_output": [
+    {
+      "case": "D09-934B",
+      "mime": "image/png",
+      "sha256": "c0049d25b74c466c6ced99e189406529f961d953a9214af66e8426cfc3e3bb8b"
+    },
+    {
+      "case": "D09-F8D1",
+      "mime": "image/png",
+      "sha256": "77142fedaf89e2cf4997beaefc668f7e96243c5589fc30788af99ea8cde70929"
+    },
+    {
+      "case": "FC11-2BFDA9D969",
+      "mime": "image/png",
+      "sha256": "526541965ea46b944b0a84349581e5530e49a02dd16f6084b96d68208258fd50"
+    }
+  ],
+  "official_champion_text_case": "FC11-FDA48B0CE1",
+  "indexes_sha256": {
+    "native_tarot_routes.json": "3e61791ba8b8b9883b5bffe0d77fa33edfc900b79259a2f4597a1895127ea583",
+    "native_tarot_fixed100.json": "e883a70b0f93f2d586f29307dabaa129da2269ef13c2cb2038bb072bdb4798d3"
+  }
+}

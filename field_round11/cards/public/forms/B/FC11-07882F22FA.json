@@ -1,0 +1,42 @@
+{
+  "case_id": "FC11-07882F22FA",
+  "chart": [
+    {
+      "label_zh": "宝剑二",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Two of Swords",
+      "study_aid": "权衡、犹豫、僵持"
+    },
+    {
+      "label_zh": "权杖六",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Six of Wands",
+      "study_aid": "阶段成功、公认成就"
+    }
+  ],
+  "context": "遮盖之下有彩虹七色之一。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "白色底与居中的浅灰矩形。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "橙色",
+      "绿色",
+      "黄色",
+      "浅蓝色",
+      "深蓝色",
+      "红色",
+      "紫色"
+    ],
+    "prompt": "目标颜色是哪一种？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

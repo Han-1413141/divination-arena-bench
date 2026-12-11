@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+[现代实占第十一批](field_round11/)新增 76 宗，累计 629 宗现代原案、26 个原始术数标签。原生易占 114 宗、塔罗 101 宗；塔罗已冻结可出卷的[首轮百案](study_resources/native_tarot_100/)。本批补充太乙时计、小六壬扩展六宫和占星骰，附预排盘、查盘、原始观测和分术数评分入口。 [逐案题源与许可](field_round11/RIGHTS.md) · [跨版登记](docs/modern100/registry/)
+
 [现代实占第十批](field_round10/)新增 46 宗，累计 553 宗现代原案，覆盖 23 个原始术数标签。新卷包括塔罗、小雷诺曼、Vera Sibilla、测字、金口诀、日本易占、西洋卜问和印度 KP。49 份基准卷与 49 份换序卷已冻结。 [逐案来源与许可](field_round10/RIGHTS.md) · [跨版登记和百案进度](docs/modern100/registry/)
 
 [现代实占第九批](field_round9/)新增 40 宗现代实案，累计登记 507 宗。新增有原赛冠军可比的两道塔罗题、五道测字、二十三道日本射覆、四宗时刻奇门，以及西洋和印度卜问各三宗。[图文出卷](field_round9/tarot_competition/MULTIMODAL.md) · [托特牌参考](reference_cards/README.md) · [印度 KP 编号盘](study_resources/kp_numbered/)

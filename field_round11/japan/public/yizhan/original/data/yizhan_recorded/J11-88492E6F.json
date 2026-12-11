@@ -1,0 +1,133 @@
+{
+  "case_id": "J11-88492E6F",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为电脑壁纸。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "哪一种图案是出题人这一场的电脑壁纸？",
+        "options": [
+          "罐头",
+          "交通信号灯",
+          "相扑土俵",
+          "豆腐",
+          "帐篷",
+          "向日葵"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "king_wen": 54,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110100"
+    },
+    "changed": {
+      "name": "临",
+      "full_name": "地泽临",
+      "king_wen": 19,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110000"
+    },
+    "nuclear": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "complement": {
+      "name": "渐",
+      "full_name": "风山渐",
+      "king_wen": 53,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001011"
+    },
+    "reversed": {
+      "name": "渐",
+      "full_name": "风山渐",
+      "king_wen": 53,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001011"
+    },
+    "moving_positions": [
+      4
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "雷泽归妹",
+      "moving_line": 4,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "original_cast": {
+        "base": "雷泽归妹",
+        "moving_line": 4,
+        "other_fields": "依据记录中的本卦与唯一动爻推算"
+      }
+    }
+  }
+}

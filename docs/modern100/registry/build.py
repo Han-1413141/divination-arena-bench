@@ -22,6 +22,8 @@ METHOD_NAMES = {
     "签占": "lot_oracle",
     "金口诀": "jinkoujue",
     "大六壬金口诀": "jinkoujue",
+    "太乙时计": "taiyi_hourly",
+    "小六壬扩展六宫": "xiaoliuren_extended_six_palaces",
 }
 HISTORICAL_RELEASE_COUNTS = {
     "v1.8.0": 202,
@@ -35,6 +37,7 @@ HISTORICAL_RELEASE_COUNTS = {
     "field-v0.8.0": 45,
     "field-v0.9.0": 40,
     "field-v0.10.0": 46,
+    "field-v0.11.0": 76,
 }
 
 
@@ -215,6 +218,37 @@ def collect() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     europe = read(europe_path)
     rows.append(event(release, europe["case_id"], [europe["case_id"]], [europe["method"]],
                       europe_path, evidence_layer="public_reader_then_outcome"))
+
+    release = "field-v0.11.0"
+    folder = "field_round11"
+    for card in cards(f"{folder}/cards/public", release):
+        if "FC11-FDA48B0CE1" in card["case_ids"]:
+            card["human_reference"] = "same_fact_ranked_competition_modified_input"
+        rows.append(card)
+    rows.extend(western_and_indian(f"{folder}/astro", release))
+    rows.extend(source_exam(f"{folder}/rare", release, clusters=f"{folder}/rare_clusters.json"))
+    jp_manifest = f"{folder}/japan/public/yizhan/original/manifest.json"
+    jp_clusters = {r["case_id"]: r for r in read(f"{folder}/japan/public/clusters.json")["events"]}
+    for case in read(jp_manifest)["cases"]:
+        cluster = jp_clusters[case["id"]]
+        groups = [f"session:5ch-iching:{cluster['session_group']}"]
+        for dimension in ("respondent_group", "host_group"):
+            if cluster.get(dimension):
+                groups.append(f"{dimension}:5ch-iching:{cluster[dimension]}")
+        rows.append(event(release, cluster["event_id"], [case["id"]], [case["method"]], jp_manifest,
+                          evidence_layer=cluster["chart_timing"], analysis_groups=groups))
+    community_cases = f"{folder}/english_yi/manifest.json"
+    for case in read(community_cases)["case_rows"]:
+        rows.append(event(release, case["event_id"], [case["case_id"]], case["native_methods"],
+                          community_cases, evidence_layer=case["evidence_layer"]))
+    dal = f"{folder}/contests/original.json"
+    case = read(dal)
+    rows.append(event(release, case["id"], [case["id"]], ["daliuren"], dal,
+                      evidence_layer="opening_and_later_self_report"))
+    french = f"{folder}/europe/papers.json"
+    for case_id in read(french):
+        rows.append(event(release, case_id, [case_id], ["french_cartomancy"], french,
+                          evidence_layer="public_reader_or_querent_then_outcome"))
 
     events_seen = set()
     cases_seen: dict[str, str] = {}

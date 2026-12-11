@@ -1,0 +1,30 @@
+{
+  "case_id": "FC11-CEA1329048",
+  "chart": [
+    {
+      "label_zh": "节制",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Temperance",
+      "study_aid": "调和、耐心、平衡"
+    }
+  ],
+  "context": "遮盖照片中的物件是金属制品，数量为一到三件。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "横向浅灰色遮盖，左边缘有几道浅色短线。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "三件",
+      "两件",
+      "一件"
+    ],
+    "prompt": "照片中共有几件？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

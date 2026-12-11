@@ -1,0 +1,47 @@
+{
+  "case_id": "FC11-FB658FD960",
+  "chart": [
+    {
+      "label_zh": "权杖十",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Ten of Wands",
+      "study_aid": "承担、压力、重负"
+    },
+    {
+      "label_zh": "世界",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "The World",
+      "study_aid": "完成、整合、整体"
+    },
+    {
+      "label_zh": "权杖王后",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Queen of Wands",
+      "study_aid": "热情、主动、自信"
+    }
+  ],
+  "context": "遮住的物件都同形同大小，各自只有一种颜色。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "近正方形，黑色区域覆盖主体，有窄边。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "圆环形",
+      "球形",
+      "细长杆状",
+      "立方体"
+    ],
+    "prompt": "物件是什么形状？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

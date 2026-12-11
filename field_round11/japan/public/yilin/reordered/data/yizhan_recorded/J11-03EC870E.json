@@ -1,0 +1,131 @@
+{
+  "case_id": "J11-03EC870E",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人当时的电脑壁纸画面是什么？",
+        "options": [
+          "棒球场",
+          "基督教堂",
+          "战场",
+          "佛教寺院",
+          "水族馆",
+          "自行车"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "噬嗑",
+      "full_name": "火雷噬嗑",
+      "king_wen": 21,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100101"
+    },
+    "changed": {
+      "name": "离",
+      "full_name": "离为火",
+      "king_wen": 30,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101101"
+    },
+    "nuclear": {
+      "name": "蹇",
+      "full_name": "水山蹇",
+      "king_wen": 39,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001010"
+    },
+    "complement": {
+      "name": "井",
+      "full_name": "水风井",
+      "king_wen": 48,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011010"
+    },
+    "reversed": {
+      "name": "贲",
+      "full_name": "山火贲",
+      "king_wen": 22,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101001"
+    },
+    "moving_positions": [
+      3
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "火雷噬嗑",
+      "moving_line": 3,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "21-30",
+      "reference_passage": "鵲笑鳩舞來遺我酒大喜在後授我龜紐龍喜張口超拜福祉",
+      "external_glyphs": {}
+    }
+  }
+}

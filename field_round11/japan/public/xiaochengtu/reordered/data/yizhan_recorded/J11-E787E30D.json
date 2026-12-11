@@ -1,0 +1,252 @@
+{
+  "case_id": "J11-E787E30D",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为预先选定的汉字。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人预先选中了哪一个汉字？",
+        "options": [
+          "阪",
+          "尼",
+          "寝",
+          "京",
+          "奈",
+          "堺"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "未济",
+      "full_name": "火水未济",
+      "king_wen": 64,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010101"
+    },
+    "changed": {
+      "name": "晋",
+      "full_name": "火地晋",
+      "king_wen": 35,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000101"
+    },
+    "nuclear": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "complement": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "reversed": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "moving_positions": [
+      2
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "火水未济",
+      "moving_line": 2,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "edition": "霍斐然小成图八宫",
+      "grid": [
+        [
+          4,
+          9,
+          2
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          8,
+          1,
+          6
+        ]
+      ],
+      "center": null,
+      "cells": {
+        "1": {
+          "ground": "坎",
+          "sky": "坎",
+          "from": "本下"
+        },
+        "2": {
+          "ground": "坤",
+          "sky": "离",
+          "from": "本下互"
+        },
+        "3": {
+          "ground": "震",
+          "sky": "离",
+          "from": "变上"
+        },
+        "4": {
+          "ground": "巽",
+          "sky": "坎",
+          "from": "本上互"
+        },
+        "6": {
+          "ground": "乾",
+          "sky": "艮",
+          "from": "变下互"
+        },
+        "7": {
+          "ground": "兑",
+          "sky": "坤",
+          "from": "变下"
+        },
+        "8": {
+          "ground": "艮",
+          "sky": "坎",
+          "from": "变上互"
+        },
+        "9": {
+          "ground": "离",
+          "sky": "离",
+          "from": "本上"
+        }
+      },
+      "forward_paths": {
+        "1": {
+          "visited": [
+            1
+          ],
+          "repeated": 1
+        },
+        "2": {
+          "visited": [
+            2,
+            9
+          ],
+          "repeated": 9
+        },
+        "3": {
+          "visited": [
+            3,
+            9
+          ],
+          "repeated": 9
+        },
+        "4": {
+          "visited": [
+            4,
+            1
+          ],
+          "repeated": 1
+        },
+        "6": {
+          "visited": [
+            6,
+            8,
+            1
+          ],
+          "repeated": 1
+        },
+        "7": {
+          "visited": [
+            7,
+            2,
+            9
+          ],
+          "repeated": 9
+        },
+        "8": {
+          "visited": [
+            8,
+            1
+          ],
+          "repeated": 1
+        },
+        "9": {
+          "visited": [
+            9
+          ],
+          "repeated": 9
+        }
+      },
+      "base_bottom_to_top": "010101",
+      "changed_bottom_to_top": "000101",
+      "moving_lines": [
+        2
+      ]
+    }
+  }
+}

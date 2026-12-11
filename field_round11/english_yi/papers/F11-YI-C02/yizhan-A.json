@@ -1,0 +1,72 @@
+{
+  "case_id": "F11-YI-C02",
+  "chart": {
+    "base": {
+      "bits_bottom_up": "100110",
+      "full_name": "泽雷随",
+      "king_wen": 17,
+      "lower": "震",
+      "lower_image": "雷",
+      "name": "随",
+      "upper": "兑",
+      "upper_image": "泽"
+    },
+    "changed": {
+      "bits_bottom_up": "100100",
+      "full_name": "震为雷",
+      "king_wen": 51,
+      "lower": "震",
+      "lower_image": "雷",
+      "name": "震",
+      "upper": "震",
+      "upper_image": "雷"
+    },
+    "complement": {
+      "bits_bottom_up": "011001",
+      "full_name": "山风蛊",
+      "king_wen": 18,
+      "lower": "巽",
+      "lower_image": "风",
+      "name": "蛊",
+      "upper": "艮",
+      "upper_image": "山"
+    },
+    "line_values": [
+      7,
+      8,
+      8,
+      7,
+      9,
+      8
+    ],
+    "moving_positions": [
+      5
+    ],
+    "nuclear": {
+      "bits_bottom_up": "001011",
+      "full_name": "风山渐",
+      "king_wen": 53,
+      "lower": "艮",
+      "lower_image": "山",
+      "name": "渐",
+      "upper": "巽",
+      "upper_image": "风"
+    },
+    "reversed": {
+      "bits_bottom_up": "011001",
+      "full_name": "山风蛊",
+      "king_wen": 18,
+      "lower": "巽",
+      "lower_image": "风",
+      "name": "蛊",
+      "upper": "艮",
+      "upper_image": "山"
+    }
+  },
+  "method": "yizhan",
+  "options": [
+    "收到该岗位的面试邀请",
+    "未获该岗位的面试邀请"
+  ],
+  "question": "一位求职者刚投递职位申请，想知道会不会被叫去面试。本次投递的结果是什么？"
+}

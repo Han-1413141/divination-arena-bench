@@ -1,0 +1,39 @@
+{
+  "case_id": "FC11-E696A9FF0A",
+  "chart": [
+    {
+      "label_zh": "教皇",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Hierophant",
+      "study_aid": "规范、传统、学习"
+    },
+    {
+      "label_zh": "圣杯王后",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Queen of Cups",
+      "study_aid": "同理、感情、体察"
+    }
+  ],
+  "context": "遮盖下是一个基本几何图形。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "浅灰色长方形，接近均匀。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "圆形",
+      "长方形",
+      "菱形",
+      "三角形"
+    ],
+    "prompt": "这个图形是什么形状？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

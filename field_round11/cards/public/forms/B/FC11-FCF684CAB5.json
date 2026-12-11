@@ -1,0 +1,32 @@
+{
+  "case_id": "FC11-FCF684CAB5",
+  "chart": [
+    {
+      "label_zh": "魔术师",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Magician",
+      "study_aid": "主动、工具、发挥条件"
+    }
+  ],
+  "context": "遮住的是左右各一个几何图形。只问右边形状。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "白色底，中央一大块黄绿色横向矩形。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "菱形",
+      "椭圆形",
+      "长方形",
+      "圆形",
+      "正方形"
+    ],
+    "prompt": "右边是什么形状？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

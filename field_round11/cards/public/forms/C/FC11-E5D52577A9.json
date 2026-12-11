@@ -1,0 +1,47 @@
+{
+  "case_id": "FC11-E5D52577A9",
+  "chart": [
+    {
+      "label_zh": "圣杯六",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Six of Cups",
+      "study_aid": "旧时、熟悉、童年"
+    },
+    {
+      "label_zh": "星币骑士",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Knight of Pentacles",
+      "study_aid": "进展缓慢、实际、可靠"
+    },
+    {
+      "label_zh": "星币二",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Two of Pentacles",
+      "study_aid": "兼顾、调整、流动"
+    }
+  ],
+  "context": "主持把照片遮盖并给出四类可能主体。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "长形浅黄绿色遮盖，近均匀。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "植物",
+      "动物",
+      "高尔夫球",
+      "人"
+    ],
+    "prompt": "照片主体属于哪类？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

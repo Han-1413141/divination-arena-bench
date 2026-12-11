@@ -1,0 +1,44 @@
+{
+  "case_id": "FC11-2BFDA9D969",
+  "chart": [
+    {
+      "label_zh": "皇帝",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Emperor",
+      "study_aid": "秩序、控制、结构"
+    }
+  ],
+  "context": "照片同时有有生命的主体和无生命的物品。",
+  "mask": {
+    "asset": "masks/solid-276x182.png",
+    "condition": "pixel_exact_solid_mask",
+    "description": "均匀绿色矩形，276 × 182 像素。",
+    "differing_pixels": 0,
+    "rgb": [
+      3,
+      159,
+      0
+    ],
+    "sha256": "526541965ea46b944b0a84349581e5530e49a02dd16f6084b96d68208258fd50",
+    "size": [
+      276,
+      182
+    ]
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "零件",
+      "一件",
+      "四件",
+      "三件",
+      "两件"
+    ],
+    "prompt": "照片中有几件无生命的物品？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

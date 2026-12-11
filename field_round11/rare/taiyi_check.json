@@ -1,0 +1,156 @@
+{
+  "calculator": "chart_plugins.three_styles.build",
+  "calculator_sha256": "b75e3d527fd1400421fa8a8721ece031255236dc1e3e4d0ba05ade6a4b9321f6",
+  "timezone_assumption": "原博客未写地点或时区，按北京时间 UTC+08 与民用日界复算",
+  "not_recomputed": [
+    "元",
+    "定算",
+    "其余站位及第一案附加内外圈标记"
+  ],
+  "cases": {
+    "F11-TY-001": {
+      "输入": {
+        "civil_datetime": "2009-06-23T22:25:00+08:00",
+        "count_mode": "hourly"
+      },
+      "节气": "夏至",
+      "复算": {
+        "四柱": [
+          "己丑",
+          "庚午",
+          "己亥",
+          "乙亥"
+        ],
+        "日空": [
+          "辰",
+          "巳"
+        ],
+        "遁": "阴",
+        "局": 72,
+        "主算": 31,
+        "客算": 15,
+        "太乙": "乾",
+        "文昌": "艮",
+        "始击": "午",
+        "计神": "酉"
+      },
+      "match": {
+        "四柱": true,
+        "日空": true,
+        "遁": true,
+        "局": true,
+        "主算": true,
+        "客算": true,
+        "太乙": true,
+        "文昌": true,
+        "始击": true,
+        "计神": true
+      },
+      "本地模型古本覆盖": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [
+          "strike_spirit_name",
+          "guest_count"
+        ],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": false,
+        "formal_core_chart_blocked": true
+      }
+    },
+    "F11-TY-002": {
+      "输入": {
+        "civil_datetime": "2009-06-10T10:03:00+08:00",
+        "count_mode": "hourly"
+      },
+      "节气": "小满",
+      "复算": {
+        "四柱": [
+          "己丑",
+          "庚午",
+          "丙戌",
+          "癸巳"
+        ],
+        "日空": [
+          "午",
+          "未"
+        ],
+        "遁": "阳",
+        "局": 54,
+        "主算": 38,
+        "客算": 24,
+        "太乙": "午",
+        "文昌": "坤",
+        "始击": "子",
+        "计神": "酉"
+      },
+      "match": {
+        "四柱": true,
+        "日空": true,
+        "遁": true,
+        "局": true,
+        "主算": true,
+        "客算": true,
+        "太乙": true,
+        "文昌": true,
+        "始击": true,
+        "计神": true
+      },
+      "本地模型古本覆盖": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      }
+    },
+    "F11-TY-003": {
+      "输入": {
+        "civil_datetime": "2009-06-11T20:03:00+08:00",
+        "count_mode": "hourly"
+      },
+      "节气": "小满",
+      "复算": {
+        "四柱": [
+          "己丑",
+          "庚午",
+          "丁亥",
+          "庚戌"
+        ],
+        "日空": [
+          "午",
+          "未"
+        ],
+        "遁": "阳",
+        "局": 71,
+        "主算": 29,
+        "客算": 32,
+        "太乙": "巽",
+        "文昌": "坤",
+        "始击": "巳",
+        "计神": "辰"
+      },
+      "match": {
+        "四柱": true,
+        "日空": true,
+        "遁": true,
+        "局": true,
+        "主算": true,
+        "客算": true,
+        "太乙": true,
+        "文昌": true,
+        "始击": true,
+        "计神": true
+      },
+      "本地模型古本覆盖": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      }
+    }
+  }
+}

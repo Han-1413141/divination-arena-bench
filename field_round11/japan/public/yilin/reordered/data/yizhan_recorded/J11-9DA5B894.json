@@ -1,0 +1,131 @@
+{
+  "case_id": "J11-9DA5B894",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为预先选定的语句。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人已选定一句话。六项中是哪一句？",
+        "options": [
+          "活着本身就是收获",
+          "多作善事的家庭会有福报，反之会有祸患",
+          "走到困局就应改变，改变才有出路",
+          "脚下初见薄霜，预示坚冰将至",
+          "与人交往能照见自己",
+          "以工作为乐是最大的幸福"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "中孚",
+      "full_name": "风泽中孚",
+      "king_wen": 61,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110011"
+    },
+    "changed": {
+      "name": "节",
+      "full_name": "水泽节",
+      "king_wen": 60,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110010"
+    },
+    "nuclear": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "king_wen": 27,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100001"
+    },
+    "complement": {
+      "name": "小过",
+      "full_name": "雷山小过",
+      "king_wen": 62,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001100"
+    },
+    "reversed": {
+      "name": "中孚",
+      "full_name": "风泽中孚",
+      "king_wen": 61,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110011"
+    },
+    "moving_positions": [
+      6
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "风泽中孚",
+      "moving_line": 6,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "61-60",
+      "reference_passage": "出門蹉跌看道後旅買羊逸亡所謂逃走空手握拳坐狼為咎",
+      "external_glyphs": {}
+    }
+  }
+}

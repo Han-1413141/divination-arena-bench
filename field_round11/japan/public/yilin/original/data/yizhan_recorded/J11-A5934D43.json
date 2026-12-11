@@ -1,0 +1,129 @@
+{
+  "case_id": "J11-A5934D43",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为写在笔记本的字。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人刚在笔记本里写了一个字。是哪一个？",
+        "options": [
+          "陰",
+          "陽",
+          "五",
+          "行"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "大壮",
+      "full_name": "雷天大壮",
+      "king_wen": 34,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111100"
+    },
+    "changed": {
+      "name": "夬",
+      "full_name": "泽天夬",
+      "king_wen": 43,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111110"
+    },
+    "nuclear": {
+      "name": "夬",
+      "full_name": "泽天夬",
+      "king_wen": 43,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111110"
+    },
+    "complement": {
+      "name": "观",
+      "full_name": "风地观",
+      "king_wen": 20,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000011"
+    },
+    "reversed": {
+      "name": "遁",
+      "full_name": "天山遁",
+      "king_wen": 33,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001111"
+    },
+    "moving_positions": [
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "雷天大壮",
+      "moving_line": 5,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "34-43",
+      "reference_passage": "桃李花實纍纍日息長大成熟甘美可食為我利福",
+      "external_glyphs": {}
+    }
+  }
+}

@@ -75,6 +75,11 @@ jobs:
         run: |
           python3 -X utf8 -B field_round10/verify.py
           python3 -X utf8 -B docs/modern100/registry/build.py
+      - name: Verify field v0.11 and the native Tarot hundred-case form
+        run: |
+          python3 -X utf8 -B field_round11/verify.py
+          python3 -X utf8 -B study_resources/native_tarot_100/routes.py verify
+          python3 -X utf8 -B study_resources/native_tarot_100/routes.py --fixed100 verify
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

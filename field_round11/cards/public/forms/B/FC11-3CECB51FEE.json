@@ -1,0 +1,36 @@
+{
+  "case_id": "FC11-3CECB51FEE",
+  "chart": [
+    {
+      "label_zh": "圆盘九",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Nine of Disks",
+      "study_aid": "收获、物质稳定、得到"
+    }
+  ],
+  "context": "遮盖照片中有一个立体物件，表面有一位数字。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "紫色块覆盖主体，上边缘和右边缘有极少白色小痕。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "9",
+      "4",
+      "2",
+      "8",
+      "6",
+      "3"
+    ],
+    "prompt": "数字是什么？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

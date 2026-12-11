@@ -1,0 +1,131 @@
+{
+  "case_id": "J11-EBDB8BF1",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为词典随机抽姓氏。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人从一部日本罕见姓氏词典中随机选了一个姓氏。是哪一个？",
+        "options": [
+          "海妻（かいづま）",
+          "海東（かいとう）",
+          "海保（かいほ）",
+          "海北（かいほう）",
+          "海見（かいみ）",
+          "海和（かいわ）"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "升",
+      "full_name": "地风升",
+      "king_wen": 46,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011000"
+    },
+    "changed": {
+      "name": "井",
+      "full_name": "水风井",
+      "king_wen": 48,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011010"
+    },
+    "nuclear": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "king_wen": 54,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110100"
+    },
+    "complement": {
+      "name": "无妄",
+      "full_name": "天雷无妄",
+      "king_wen": 25,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100111"
+    },
+    "reversed": {
+      "name": "萃",
+      "full_name": "泽地萃",
+      "king_wen": 45,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000110"
+    },
+    "moving_positions": [
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "地风升",
+      "moving_line": 5,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "46-48",
+      "reference_passage": "刻畫為飾毛嬙西施求事必得",
+      "external_glyphs": {}
+    }
+  }
+}

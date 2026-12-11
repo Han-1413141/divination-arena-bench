@@ -1,0 +1,130 @@
+{
+  "case_id": "J11-E1A3B337",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "一小时前，出题人的房间发生了什么意外？",
+        "options": [
+          "发现蟑螂并追打",
+          "桌上物品掉落",
+          "夫妻争吵",
+          "打碎玻璃杯导致出血",
+          "烟灰缸起火"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "睽",
+      "full_name": "火泽睽",
+      "king_wen": 38,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110101"
+    },
+    "changed": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "king_wen": 54,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110100"
+    },
+    "nuclear": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "complement": {
+      "name": "蹇",
+      "full_name": "水山蹇",
+      "king_wen": 39,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001010"
+    },
+    "reversed": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "moving_positions": [
+      6
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "火泽睽",
+      "moving_line": 6,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "38-54",
+      "reference_passage": "鉛刀攻玉無不鑽鑿龍體具舉魯般為輔三聖翼事所求必喜",
+      "external_glyphs": {}
+    }
+  }
+}

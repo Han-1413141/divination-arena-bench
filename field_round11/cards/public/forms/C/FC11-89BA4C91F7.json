@@ -1,0 +1,48 @@
+{
+  "case_id": "FC11-89BA4C91F7",
+  "chart": [
+    {
+      "label_zh": "命运之轮",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Wheel of Fortune",
+      "study_aid": "循环、转变、转机"
+    },
+    {
+      "label_zh": "宝剑九",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Nine of Swords",
+      "study_aid": "忧虑、恐惧、反思"
+    },
+    {
+      "label_zh": "权杖十",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Ten of Wands",
+      "study_aid": "承担、压力、重负"
+    }
+  ],
+  "context": "遮住的是一个物件，主办问它主要用于什么。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "浅灰色遮盖，有少量白色边缘斜痕。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "日常生活",
+      "宗教礼仪",
+      "装饰摆设",
+      "作业或技术工具",
+      "佩戴饰品"
+    ],
+    "prompt": "主持指定的用途是哪类？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

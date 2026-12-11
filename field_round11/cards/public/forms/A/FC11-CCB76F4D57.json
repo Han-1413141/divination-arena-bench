@@ -1,0 +1,30 @@
+{
+  "case_id": "FC11-CCB76F4D57",
+  "chart": [
+    {
+      "label_zh": "权杖四",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Four of Wands",
+      "study_aid": "庆祝、安定、阶段完成"
+    }
+  ],
+  "context": "遮住两个同形异色的几何图形。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "浅灰色遮盖，角与边缘有稀疏浅色线痕。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "方形类",
+      "圆形类",
+      "三角形类"
+    ],
+    "prompt": "它们对应哪类形状？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

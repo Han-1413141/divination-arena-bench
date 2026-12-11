@@ -1,0 +1,129 @@
+{
+  "case_id": "J11-4B0A4344",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人在笔记上写的是哪个字？",
+        "options": [
+          "女",
+          "男"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "否",
+      "full_name": "天地否",
+      "king_wen": 12,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000111"
+    },
+    "changed": {
+      "name": "遁",
+      "full_name": "天山遁",
+      "king_wen": 33,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001111"
+    },
+    "nuclear": {
+      "name": "渐",
+      "full_name": "风山渐",
+      "king_wen": 53,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001011"
+    },
+    "complement": {
+      "name": "泰",
+      "full_name": "地天泰",
+      "king_wen": 11,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111000"
+    },
+    "reversed": {
+      "name": "泰",
+      "full_name": "地天泰",
+      "king_wen": 11,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111000"
+    },
+    "moving_positions": [
+      3
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "天地否",
+      "moving_line": 3,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "original_cast": {
+        "base": "天地否",
+        "moving_line": 3,
+        "other_fields": "依据记录中的本卦与唯一动爻推算"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "FC11-33C1BA5782",
+  "chart": [
+    {
+      "label_zh": "女祭司",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The High Priestess",
+      "study_aid": "未知、观察、保留"
+    }
+  ],
+  "context": "遮盖下是三个不同形状且同色的平面图形。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "横向深灰色遮盖，上边缘有少量白色斜痕。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "红色",
+      "黑色",
+      "绿色",
+      "白色"
+    ],
+    "prompt": "三个图形是什么颜色？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

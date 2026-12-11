@@ -1,0 +1,131 @@
+{
+  "case_id": "J11-769BB296",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人的手机待机画面是什么？",
+        "options": [
+          "热带鱼",
+          "格纹",
+          "赤富士",
+          "花纹",
+          "工厂夜景",
+          "蓝天"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "艮",
+      "full_name": "艮为山",
+      "king_wen": 52,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001001"
+    },
+    "changed": {
+      "name": "剥",
+      "full_name": "山地剥",
+      "king_wen": 23,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000001"
+    },
+    "nuclear": {
+      "name": "解",
+      "full_name": "雷水解",
+      "king_wen": 40,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010100"
+    },
+    "complement": {
+      "name": "兑",
+      "full_name": "兑为泽",
+      "king_wen": 58,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110110"
+    },
+    "reversed": {
+      "name": "震",
+      "full_name": "震为雷",
+      "king_wen": 51,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100100"
+    },
+    "moving_positions": [
+      3
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "艮为山",
+      "moving_line": 3,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "52-23",
+      "reference_passage": "二女同室心不聊食首髮如蓬憂常在中",
+      "external_glyphs": {}
+    }
+  }
+}

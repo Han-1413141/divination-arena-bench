@@ -1,0 +1,194 @@
+{
+  "case_id": "J11-12DA80A1",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为字典随机抽字。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人从一部汉和字典随机选出一个字。是哪一个？",
+        "options": [
+          "団",
+          "男",
+          "段",
+          "断",
+          "暖",
+          "壇"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "changed": {
+      "name": "革",
+      "full_name": "泽火革",
+      "king_wen": 49,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101110"
+    },
+    "nuclear": {
+      "name": "未济",
+      "full_name": "火水未济",
+      "king_wen": 64,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010101"
+    },
+    "complement": {
+      "name": "未济",
+      "full_name": "火水未济",
+      "king_wen": 64,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010101"
+    },
+    "reversed": {
+      "name": "未济",
+      "full_name": "火水未济",
+      "king_wen": 64,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010101"
+    },
+    "moving_positions": [
+      4
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "水火既济",
+      "moving_line": 4,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "base": {
+        "name": "既济",
+        "full_name": "水火既济",
+        "bits_bottom_up": "101010",
+        "upper": "坎",
+        "lower": "离"
+      },
+      "changed": {
+        "name": "革",
+        "full_name": "泽火革",
+        "bits_bottom_up": "101110",
+        "upper": "兑",
+        "lower": "离"
+      },
+      "moving_position": 4,
+      "mutual": {
+        "name": "未济",
+        "full_name": "火水未济",
+        "bits_bottom_up": "010101",
+        "upper": "离",
+        "lower": "坎"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "lower",
+          "trigram": "离",
+          "element": "火",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "upper",
+          "trigram": "坎",
+          "element": "水",
+          "relation_to_body": "对方克体"
+        },
+        "body_mutual": {
+          "half": "lower",
+          "trigram": "坎",
+          "element": "水",
+          "relation_to_body": "对方克体"
+        },
+        "use_mutual": {
+          "half": "upper",
+          "trigram": "离",
+          "element": "火",
+          "relation_to_body": "比和"
+        },
+        "changed_use": {
+          "half": "upper",
+          "trigram": "兑",
+          "element": "金",
+          "relation_to_body": "体克对方"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

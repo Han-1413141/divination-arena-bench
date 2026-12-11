@@ -1,0 +1,130 @@
+{
+  "case_id": "J11-87E3B6FA",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "刚取出的一本书里，照片所拍的是什么？",
+        "options": [
+          "女性裸体铜像",
+          "马口铁飞碟玩具",
+          "木雕不动明王",
+          "军人画像",
+          "龙纹挂轴"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "无妄",
+      "full_name": "天雷无妄",
+      "king_wen": 25,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100111"
+    },
+    "changed": {
+      "name": "随",
+      "full_name": "泽雷随",
+      "king_wen": 17,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100110"
+    },
+    "nuclear": {
+      "name": "渐",
+      "full_name": "风山渐",
+      "king_wen": 53,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001011"
+    },
+    "complement": {
+      "name": "升",
+      "full_name": "地风升",
+      "king_wen": 46,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011000"
+    },
+    "reversed": {
+      "name": "大畜",
+      "full_name": "山天大畜",
+      "king_wen": 26,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111001"
+    },
+    "moving_positions": [
+      6
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "天雷无妄",
+      "moving_line": 6,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "25-17",
+      "reference_passage": "破亡之國天所不福難以止息",
+      "external_glyphs": {}
+    }
+  }
+}

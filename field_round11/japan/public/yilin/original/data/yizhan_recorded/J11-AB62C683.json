@@ -1,0 +1,131 @@
+{
+  "case_id": "J11-AB62C683",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为家中遇见跳蛛。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人前几天遇到了一种跳蛛。所见是哪一种？",
+        "options": [
+          "アオオビハエトリ",
+          "アダンソンハエトリ",
+          "ウデブトハエトリ",
+          "シラヒゲハエトリ",
+          "ミスジハエトリ",
+          "ヨダンハエトリ"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "未济",
+      "full_name": "火水未济",
+      "king_wen": 64,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010101"
+    },
+    "changed": {
+      "name": "解",
+      "full_name": "雷水解",
+      "king_wen": 40,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010100"
+    },
+    "nuclear": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "complement": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "reversed": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "moving_positions": [
+      6
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "火水未济",
+      "moving_line": 6,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "pair_key": "64-40",
+      "reference_passage": "隂涿川決水為吾祟使我潰心母樹枲麻居止凶殆",
+      "external_glyphs": {}
+    }
+  }
+}

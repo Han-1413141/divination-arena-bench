@@ -1,0 +1,76 @@
+{
+  "case_id": "F11-YI-R01",
+  "chart": {
+    "base": {
+      "bits_bottom_up": "110011",
+      "full_name": "风泽中孚",
+      "king_wen": 61,
+      "lower": "兑",
+      "lower_image": "泽",
+      "name": "中孚",
+      "upper": "巽",
+      "upper_image": "风"
+    },
+    "changed": {
+      "bits_bottom_up": "100000",
+      "full_name": "地雷复",
+      "king_wen": 24,
+      "lower": "震",
+      "lower_image": "雷",
+      "name": "复",
+      "upper": "坤",
+      "upper_image": "地"
+    },
+    "complement": {
+      "bits_bottom_up": "001100",
+      "full_name": "雷山小过",
+      "king_wen": 62,
+      "lower": "艮",
+      "lower_image": "山",
+      "name": "小过",
+      "upper": "震",
+      "upper_image": "雷"
+    },
+    "line_values": [
+      7,
+      9,
+      8,
+      8,
+      9,
+      9
+    ],
+    "moving_positions": [
+      2,
+      5,
+      6
+    ],
+    "nuclear": {
+      "bits_bottom_up": "100001",
+      "full_name": "山雷颐",
+      "king_wen": 27,
+      "lower": "震",
+      "lower_image": "雷",
+      "name": "颐",
+      "upper": "艮",
+      "upper_image": "山"
+    },
+    "reversed": {
+      "bits_bottom_up": "110011",
+      "full_name": "风泽中孚",
+      "king_wen": 61,
+      "lower": "兑",
+      "lower_image": "泽",
+      "name": "中孚",
+      "upper": "巽",
+      "upper_image": "风"
+    }
+  },
+  "method": "yizhan",
+  "options": [
+    "电视或收音机",
+    "无线网络路由器",
+    "洗衣机",
+    "微波炉"
+  ],
+  "question": "一位问事者在家中寻找遗失的证件，已经找了几处。他找回证件时，哪个设备在证件旁边？"
+}

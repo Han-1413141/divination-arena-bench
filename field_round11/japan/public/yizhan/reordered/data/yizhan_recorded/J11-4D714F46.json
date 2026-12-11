@@ -1,0 +1,133 @@
+{
+  "case_id": "J11-4D714F46",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为预先选定的汉字。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人选中了哪一个汉字？",
+        "options": [
+          "毒",
+          "屁",
+          "庁",
+          "諸",
+          "橘",
+          "祭"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "兑",
+      "full_name": "兑为泽",
+      "king_wen": 58,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110110"
+    },
+    "changed": {
+      "name": "随",
+      "full_name": "泽雷随",
+      "king_wen": 17,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100110"
+    },
+    "nuclear": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "complement": {
+      "name": "艮",
+      "full_name": "艮为山",
+      "king_wen": 52,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001001"
+    },
+    "reversed": {
+      "name": "巽",
+      "full_name": "巽为风",
+      "king_wen": 57,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011011"
+    },
+    "moving_positions": [
+      2
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "base": "兑为泽",
+      "moving_line": 2,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "original_cast": {
+        "base": "兑为泽",
+        "moving_line": 2,
+        "other_fields": "依据记录中的本卦与唯一动爻推算"
+      }
+    }
+  }
+}

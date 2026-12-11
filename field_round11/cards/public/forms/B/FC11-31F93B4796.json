@@ -1,0 +1,39 @@
+{
+  "case_id": "FC11-31F93B4796",
+  "chart": [
+    {
+      "label_zh": "圣杯五",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Five of Cups",
+      "study_aid": "遗憾、失落、留存"
+    },
+    {
+      "label_zh": "权杖一",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Ace of Wands",
+      "study_aid": "冲劲、启动、创造"
+    }
+  ],
+  "context": "主持遮住一张照片，要求判断其中主体的数量。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "横向浅蓝遮盖，带细碎浅黄纹及底边线。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "两个",
+      "一个",
+      "四个",
+      "三个"
+    ],
+    "prompt": "照片的主要对象有几个？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

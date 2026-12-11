@@ -1,0 +1,40 @@
+{
+  "case_id": "FC11-FDA48B0CE1",
+  "chart": [
+    {
+      "label_zh": "空气王后",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": "左侧物品",
+      "source_name": "Queen of Air",
+      "study_aid": "辨别、理解、清楚表达"
+    },
+    {
+      "label_zh": "火八",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": "左侧物品",
+      "source_name": "Eight of Fire",
+      "study_aid": "自主行动、判断与责任"
+    }
+  ],
+  "context": "主持盖住了三件实物。原题分别问左、中、右物品的身份。这道题只取左侧物品。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "灰色横向矩形覆盖照片中央，外圈保留红黑色纹理细框。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "干草药",
+      "蜂蜡块",
+      "鸟类羽毛",
+      "鸟形摆件",
+      "玻璃球"
+    ],
+    "prompt": "左侧是什么物件？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

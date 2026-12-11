@@ -1,0 +1,191 @@
+{
+  "case_id": "J11-90BB48B0",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为论坛射覆。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人所在地当时是什么天气？",
+        "options": [
+          "阴",
+          "雨",
+          "晴"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "讼",
+      "full_name": "天水讼",
+      "king_wen": 6,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010111"
+    },
+    "changed": {
+      "name": "否",
+      "full_name": "天地否",
+      "king_wen": 12,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000111"
+    },
+    "nuclear": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "complement": {
+      "name": "明夷",
+      "full_name": "地火明夷",
+      "king_wen": 36,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101000"
+    },
+    "reversed": {
+      "name": "需",
+      "full_name": "水天需",
+      "king_wen": 5,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111010"
+    },
+    "moving_positions": [
+      2
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "天水讼",
+      "moving_line": 2,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "base": {
+        "name": "讼",
+        "full_name": "天水讼",
+        "bits_bottom_up": "010111",
+        "upper": "乾",
+        "lower": "坎"
+      },
+      "changed": {
+        "name": "否",
+        "full_name": "天地否",
+        "bits_bottom_up": "000111",
+        "upper": "乾",
+        "lower": "坤"
+      },
+      "moving_position": 2,
+      "mutual": {
+        "name": "家人",
+        "full_name": "风火家人",
+        "bits_bottom_up": "101011",
+        "upper": "巽",
+        "lower": "离"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "upper",
+          "trigram": "乾",
+          "element": "金",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "lower",
+          "trigram": "坎",
+          "element": "水",
+          "relation_to_body": "体生对方"
+        },
+        "body_mutual": {
+          "half": "upper",
+          "trigram": "巽",
+          "element": "木",
+          "relation_to_body": "体克对方"
+        },
+        "use_mutual": {
+          "half": "lower",
+          "trigram": "离",
+          "element": "火",
+          "relation_to_body": "对方克体"
+        },
+        "changed_use": {
+          "half": "lower",
+          "trigram": "坤",
+          "element": "土",
+          "relation_to_body": "对方生体"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

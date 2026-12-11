@@ -1,0 +1,74 @@
+{
+  "case_id": "FC11-E2B20D9949",
+  "chart": [
+    {
+      "label_zh": "星星",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Star",
+      "study_aid": "希望、恢复、远景"
+    },
+    {
+      "label_zh": "星币国王",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "King of Pentacles",
+      "study_aid": "掌控资源、务实、积累"
+    },
+    {
+      "label_zh": "月亮",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "The Moon",
+      "study_aid": "不明朗、感受、想象"
+    },
+    {
+      "label_zh": "权杖一",
+      "orientation": "not_reported",
+      "position": 4,
+      "position_question": null,
+      "source_name": "Ace of Wands",
+      "study_aid": "冲劲、启动、创造"
+    },
+    {
+      "label_zh": "星币一",
+      "orientation": "not_reported",
+      "position": 5,
+      "position_question": null,
+      "source_name": "Ace of Pentacles",
+      "study_aid": "物质机缘、起点、可用资源"
+    }
+  ],
+  "context": "被遮盖的物件都具有相同形状，总数为一到十五件。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "浅灰色遮盖，少数细小的边缘或点状差异。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "11",
+      "14",
+      "4",
+      "13",
+      "8",
+      "12",
+      "10",
+      "5",
+      "15",
+      "1",
+      "7",
+      "9",
+      "2",
+      "6",
+      "3"
+    ],
+    "prompt": "物件数量是多少？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "FC11-73031CC076",
+  "chart": [
+    {
+      "label_zh": "星币一",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Ace of Pentacles",
+      "study_aid": "物质机缘、起点、可用资源"
+    }
+  ],
+  "context": "出题人遮住数件物品或一件物品，请判断材质。",
+  "mask": {
+    "condition": "text_adaptation",
+    "description": "蓝色块覆盖主体，边角有少量白色斜痕。"
+  },
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "木材",
+      "陶土",
+      "玻璃",
+      "金属"
+    ],
+    "prompt": "物品由什么制成？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "提供匿名文字改编与该属性的原牌。除注明独立重构的纯色遮盖外，原赛图像不随卷分发。"
+}
