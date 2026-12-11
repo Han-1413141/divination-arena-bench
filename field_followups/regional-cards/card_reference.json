@@ -1,0 +1,845 @@
+{
+  "scope": "逐题查表，以本帖揭晓前解释为范围；同一牌可随用法有不同释义。仅列明牌。术语不跨牌系替换。",
+  "lookup": {
+    "RG-784|K/S": {
+      "symbol": "K/S",
+      "source_symbol_normalized": "re di spade",
+      "label_zh": "宝剑国王",
+      "suit": "spade",
+      "rank": "re",
+      "orientation": "未记",
+      "reference_zh": "作者将其联系到机缘。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-784|N/D/r": {
+      "symbol": "N/D/r",
+      "source_symbol_normalized": "cavallo di denari",
+      "label_zh": "钱币骑士",
+      "suit": "denari",
+      "rank": "cavallo",
+      "orientation": "逆位",
+      "reference_zh": "本帖将人物牌用于交易中的接洽人。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-784|N/S": {
+      "symbol": "N/S",
+      "source_symbol_normalized": "cavallo di spade",
+      "label_zh": "宝剑骑士",
+      "suit": "spade",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": "作者用作见面的地点。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-784|3/B": {
+      "symbol": "3/B",
+      "source_symbol_normalized": "3 di bastoni",
+      "label_zh": "棍棒3",
+      "suit": "bastoni",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-784|7/D": {
+      "symbol": "7/D",
+      "source_symbol_normalized": "7 di denari",
+      "label_zh": "钱币7",
+      "suit": "denari",
+      "rank": "7",
+      "orientation": "未记",
+      "reference_zh": "作者用于收益或节省开支。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-361|9/C": {
+      "symbol": "9/C",
+      "source_symbol_normalized": "9 di coppe",
+      "label_zh": "圣杯9",
+      "suit": "coppe",
+      "rank": "9",
+      "orientation": "未记",
+      "reference_zh": "无私的帮助、慷慨。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-361|4/D": {
+      "symbol": "4/D",
+      "source_symbol_normalized": "4 di denari",
+      "label_zh": "钱币4",
+      "suit": "denari",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": "富足或收到礼物。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-361|8/B": {
+      "symbol": "8/B",
+      "source_symbol_normalized": "8 di bastoni",
+      "label_zh": "棍棒8",
+      "suit": "bastoni",
+      "rank": "8",
+      "orientation": "未记",
+      "reference_zh": "受限、事情停滞。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-592|4/B": {
+      "symbol": "4/B",
+      "source_symbol_normalized": "4 di bastoni",
+      "label_zh": "棍棒4",
+      "suit": "bastoni",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": "本帖联系到隐瞒、欺骗。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-592|4/D": {
+      "symbol": "4/D",
+      "source_symbol_normalized": "4 di denari",
+      "label_zh": "钱币4",
+      "suit": "denari",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": "联系、约束。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-592|3/C/r": {
+      "symbol": "3/C/r",
+      "source_symbol_normalized": "3 di coppe",
+      "label_zh": "圣杯3",
+      "suit": "coppe",
+      "rank": "3",
+      "orientation": "逆位",
+      "reference_zh": "作者在工作议题下与前一张合看。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-417|K/C": {
+      "symbol": "K/C",
+      "source_symbol_normalized": "re di coppe",
+      "label_zh": "圣杯国王",
+      "suit": "coppe",
+      "rank": "re",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-417|7/B": {
+      "symbol": "7/B",
+      "source_symbol_normalized": "7 di bastoni",
+      "label_zh": "棍棒7",
+      "suit": "bastoni",
+      "rank": "7",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-417|A/C": {
+      "symbol": "A/C",
+      "source_symbol_normalized": "asso di coppe",
+      "label_zh": "圣杯王牌",
+      "suit": "coppe",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": "此读者把它和工作地点联系起来。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-417|J/D": {
+      "symbol": "J/D",
+      "source_symbol_normalized": "fante di denari",
+      "label_zh": "钱币侍从",
+      "suit": "denari",
+      "rank": "fante",
+      "orientation": "未记",
+      "reference_zh": "此读者用这张人物牌指代自己。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-417|A/D": {
+      "symbol": "A/D",
+      "source_symbol_normalized": "asso di denari",
+      "label_zh": "钱币王牌",
+      "suit": "denari",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": "此读者取成功之意。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-417|4/C": {
+      "symbol": "4/C",
+      "source_symbol_normalized": "4 di coppe",
+      "label_zh": "圣杯4",
+      "suit": "coppe",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-417|K/D": {
+      "symbol": "K/D",
+      "source_symbol_normalized": "re di denari",
+      "label_zh": "钱币国王",
+      "suit": "denari",
+      "rank": "re",
+      "orientation": "未记",
+      "reference_zh": "此读者考虑用它指代对方。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|K/D/u": {
+      "symbol": "K/D/u",
+      "source_symbol_normalized": "re di denari",
+      "label_zh": "钱币国王",
+      "suit": "denari",
+      "rank": "re",
+      "orientation": "正位",
+      "reference_zh": "作者用于与钱款相关的人。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|N/C/r": {
+      "symbol": "N/C/r",
+      "source_symbol_normalized": "cavallo di coppe",
+      "label_zh": "圣杯骑士",
+      "suit": "coppe",
+      "rank": "cavallo",
+      "orientation": "逆位",
+      "reference_zh": "坏消息、停滞。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|N/D/u": {
+      "symbol": "N/D/u",
+      "source_symbol_normalized": "cavallo di denari",
+      "label_zh": "钱币骑士",
+      "suit": "denari",
+      "rank": "cavallo",
+      "orientation": "正位",
+      "reference_zh": "原作者在本题用于人物。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|L/B/r": {
+      "symbol": "L/B/r",
+      "source_symbol_normalized": "dama di bastoni",
+      "label_zh": "棍棒女士",
+      "suit": "bastoni",
+      "rank": "dama",
+      "orientation": "逆位",
+      "reference_zh": "原作者在本题用于女性人物。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|4/S/u": {
+      "symbol": "4/S/u",
+      "source_symbol_normalized": "4 di spade",
+      "label_zh": "宝剑4",
+      "suit": "spade",
+      "rank": "4",
+      "orientation": "正位",
+      "reference_zh": "独处、挫折。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|A/S/u": {
+      "symbol": "A/S/u",
+      "source_symbol_normalized": "asso di spade",
+      "label_zh": "宝剑王牌",
+      "suit": "spade",
+      "rank": "asso",
+      "orientation": "正位",
+      "reference_zh": "作者联系到挫败和不顺。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-236|N/B/u": {
+      "symbol": "N/B/u",
+      "source_symbol_normalized": "cavallo di bastoni",
+      "label_zh": "棍棒骑士",
+      "suit": "bastoni",
+      "rank": "cavallo",
+      "orientation": "正位",
+      "reference_zh": "消息。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-953|5/S": {
+      "symbol": "5/S",
+      "source_symbol_normalized": "5 di spade",
+      "label_zh": "宝剑5",
+      "suit": "spade",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": "事前讨论视为不利的开局。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-953|K/B": {
+      "symbol": "K/B",
+      "source_symbol_normalized": "re di bastoni",
+      "label_zh": "棍棒国王",
+      "suit": "bastoni",
+      "rank": "re",
+      "orientation": "未记",
+      "reference_zh": "回帖者按其体系可读作问事者的想法。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-953|5/C": {
+      "symbol": "5/C",
+      "source_symbol_normalized": "5 di coppe",
+      "label_zh": "圣杯5",
+      "suit": "coppe",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-953|A/D": {
+      "symbol": "A/D",
+      "source_symbol_normalized": "asso di denari",
+      "label_zh": "钱币王牌",
+      "suit": "denari",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-953|6/B": {
+      "symbol": "6/B",
+      "source_symbol_normalized": "6 di bastoni",
+      "label_zh": "棍棒6",
+      "suit": "bastoni",
+      "rank": "6",
+      "orientation": "未记",
+      "reference_zh": "事前讨论视为困难的收尾。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-628|3/S": {
+      "symbol": "3/S",
+      "source_symbol_normalized": "3 di spade",
+      "label_zh": "宝剑3",
+      "suit": "spade",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|6/B": {
+      "symbol": "6/B",
+      "source_symbol_normalized": "6 di bastoni",
+      "label_zh": "棍棒6",
+      "suit": "bastoni",
+      "rank": "6",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|N/B": {
+      "symbol": "N/B",
+      "source_symbol_normalized": "cavallo di bastoni",
+      "label_zh": "棍棒骑士",
+      "suit": "bastoni",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|5/C": {
+      "symbol": "5/C",
+      "source_symbol_normalized": "5 di coppe",
+      "label_zh": "圣杯5",
+      "suit": "coppe",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|5/D": {
+      "symbol": "5/D",
+      "source_symbol_normalized": "5 di denari",
+      "label_zh": "钱币5",
+      "suit": "denari",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|5/S": {
+      "symbol": "5/S",
+      "source_symbol_normalized": "5 di spade",
+      "label_zh": "宝剑5",
+      "suit": "spade",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|6/S": {
+      "symbol": "6/S",
+      "source_symbol_normalized": "6 di spade",
+      "label_zh": "宝剑6",
+      "suit": "spade",
+      "rank": "6",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|9/D": {
+      "symbol": "9/D",
+      "source_symbol_normalized": "9 di denari",
+      "label_zh": "钱币9",
+      "suit": "denari",
+      "rank": "9",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|J/B/r": {
+      "symbol": "J/B/r",
+      "source_symbol_normalized": "fante di bastoni",
+      "label_zh": "棍棒侍从",
+      "suit": "bastoni",
+      "rank": "fante",
+      "orientation": "逆位",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-628|A/S": {
+      "symbol": "A/S",
+      "source_symbol_normalized": "asso di spade",
+      "label_zh": "宝剑王牌",
+      "suit": "spade",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-805|6/B": {
+      "symbol": "6/B",
+      "source_symbol_normalized": "6 di bastoni",
+      "label_zh": "棍棒6",
+      "suit": "bastoni",
+      "rank": "6",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-805|4/B": {
+      "symbol": "4/B",
+      "source_symbol_normalized": "4 di bastoni",
+      "label_zh": "棍棒4",
+      "suit": "bastoni",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": "作者联系到疏离或妨碍。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|3/B": {
+      "symbol": "3/B",
+      "source_symbol_normalized": "3 di bastoni",
+      "label_zh": "棍棒3",
+      "suit": "bastoni",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": "协商。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|2/B": {
+      "symbol": "2/B",
+      "source_symbol_normalized": "2 di bastoni",
+      "label_zh": "棍棒2",
+      "suit": "bastoni",
+      "rank": "2",
+      "orientation": "未记",
+      "reference_zh": "分歧。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|5/D": {
+      "symbol": "5/D",
+      "source_symbol_normalized": "5 di denari",
+      "label_zh": "钱币5",
+      "suit": "denari",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": "作者与圣杯骑士合读，表示新情况。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|N/C": {
+      "symbol": "N/C",
+      "source_symbol_normalized": "cavallo di coppe",
+      "label_zh": "圣杯骑士",
+      "suit": "coppe",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": "来访或接洽者。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|3/C": {
+      "symbol": "3/C",
+      "source_symbol_normalized": "3 di coppe",
+      "label_zh": "圣杯3",
+      "suit": "coppe",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": "此帖联系到交换或置换。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|3/S": {
+      "symbol": "3/S",
+      "source_symbol_normalized": "3 di spade",
+      "label_zh": "宝剑3",
+      "suit": "spade",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": "对所议交易不利。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-805|4/D": {
+      "symbol": "4/D",
+      "source_symbol_normalized": "4 di denari",
+      "label_zh": "钱币4",
+      "suit": "denari",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": "作者提醒谨慎、提防受骗。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-149|2/S": {
+      "symbol": "2/S",
+      "source_symbol_normalized": "2 di spade",
+      "label_zh": "宝剑2",
+      "suit": "spade",
+      "rank": "2",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|7/D": {
+      "symbol": "7/D",
+      "source_symbol_normalized": "7 di denari",
+      "label_zh": "钱币7",
+      "suit": "denari",
+      "rank": "7",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|3/D": {
+      "symbol": "3/D",
+      "source_symbol_normalized": "3 di denari",
+      "label_zh": "钱币3",
+      "suit": "denari",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|5/B": {
+      "symbol": "5/B",
+      "source_symbol_normalized": "5 di bastoni",
+      "label_zh": "棍棒5",
+      "suit": "bastoni",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|8/S": {
+      "symbol": "8/S",
+      "source_symbol_normalized": "8 di spade",
+      "label_zh": "宝剑8",
+      "suit": "spade",
+      "rank": "8",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|N/B": {
+      "symbol": "N/B",
+      "source_symbol_normalized": "cavallo di bastoni",
+      "label_zh": "棍棒骑士",
+      "suit": "bastoni",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|3/C": {
+      "symbol": "3/C",
+      "source_symbol_normalized": "3 di coppe",
+      "label_zh": "圣杯3",
+      "suit": "coppe",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|5/D": {
+      "symbol": "5/D",
+      "source_symbol_normalized": "5 di denari",
+      "label_zh": "钱币5",
+      "suit": "denari",
+      "rank": "5",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|2/C": {
+      "symbol": "2/C",
+      "source_symbol_normalized": "2 di coppe",
+      "label_zh": "圣杯2",
+      "suit": "coppe",
+      "rank": "2",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|7/B": {
+      "symbol": "7/B",
+      "source_symbol_normalized": "7 di bastoni",
+      "label_zh": "棍棒7",
+      "suit": "bastoni",
+      "rank": "7",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|4/B": {
+      "symbol": "4/B",
+      "source_symbol_normalized": "4 di bastoni",
+      "label_zh": "棍棒4",
+      "suit": "bastoni",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|6/B": {
+      "symbol": "6/B",
+      "source_symbol_normalized": "6 di bastoni",
+      "label_zh": "棍棒6",
+      "suit": "bastoni",
+      "rank": "6",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|3/S": {
+      "symbol": "3/S",
+      "source_symbol_normalized": "3 di spade",
+      "label_zh": "宝剑3",
+      "suit": "spade",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|3/B": {
+      "symbol": "3/B",
+      "source_symbol_normalized": "3 di bastoni",
+      "label_zh": "棍棒3",
+      "suit": "bastoni",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|A/C": {
+      "symbol": "A/C",
+      "source_symbol_normalized": "asso di coppe",
+      "label_zh": "圣杯王牌",
+      "suit": "coppe",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": "原帖与圣杯7合读为家庭聚餐。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-149|7/C": {
+      "symbol": "7/C",
+      "source_symbol_normalized": "7 di coppe",
+      "label_zh": "圣杯7",
+      "suit": "coppe",
+      "rank": "7",
+      "orientation": "未记",
+      "reference_zh": "原帖与圣杯王牌组成一对。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-149|N/C": {
+      "symbol": "N/C",
+      "source_symbol_normalized": "cavallo di coppe",
+      "label_zh": "圣杯骑士",
+      "suit": "coppe",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|4/S": {
+      "symbol": "4/S",
+      "source_symbol_normalized": "4 di spade",
+      "label_zh": "宝剑4",
+      "suit": "spade",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|N/S": {
+      "symbol": "N/S",
+      "source_symbol_normalized": "cavallo di spade",
+      "label_zh": "宝剑骑士",
+      "suit": "spade",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|8/D": {
+      "symbol": "8/D",
+      "source_symbol_normalized": "8 di denari",
+      "label_zh": "钱币8",
+      "suit": "denari",
+      "rank": "8",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|A/D": {
+      "symbol": "A/D",
+      "source_symbol_normalized": "asso di denari",
+      "label_zh": "钱币王牌",
+      "suit": "denari",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-149|4/C": {
+      "symbol": "4/C",
+      "source_symbol_normalized": "4 di coppe",
+      "label_zh": "圣杯4",
+      "suit": "coppe",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-319|8/B": {
+      "symbol": "8/B",
+      "source_symbol_normalized": "8 di bastoni",
+      "label_zh": "棍棒8",
+      "suit": "bastoni",
+      "rank": "8",
+      "orientation": "未记",
+      "reference_zh": "作者联系到行动受到约束。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-319|A/S": {
+      "symbol": "A/S",
+      "source_symbol_normalized": "asso di spade",
+      "label_zh": "宝剑王牌",
+      "suit": "spade",
+      "rank": "asso",
+      "orientation": "未记",
+      "reference_zh": "此处用以指代合同。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-319|4/D": {
+      "symbol": "4/D",
+      "source_symbol_normalized": "4 di denari",
+      "label_zh": "钱币4",
+      "suit": "denari",
+      "rank": "4",
+      "orientation": "未记",
+      "reference_zh": "合同的益处。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-319|2/B": {
+      "symbol": "2/B",
+      "source_symbol_normalized": "2 di bastoni",
+      "label_zh": "棍棒2",
+      "suit": "bastoni",
+      "rank": "2",
+      "orientation": "未记",
+      "reference_zh": "联系到周围参与者。",
+      "reference_basis": "揭晓前本帖有相应简义"
+    },
+    "RG-319|A/D/r": {
+      "symbol": "A/D/r",
+      "source_symbol_normalized": "asso di denari",
+      "label_zh": "钱币王牌",
+      "suit": "denari",
+      "rank": "asso",
+      "orientation": "逆位",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-319|6/C": {
+      "symbol": "6/C",
+      "source_symbol_normalized": "6 di coppe",
+      "label_zh": "圣杯6",
+      "suit": "coppe",
+      "rank": "6",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-319|N/B": {
+      "symbol": "N/B",
+      "source_symbol_normalized": "cavallo di bastoni",
+      "label_zh": "棍棒骑士",
+      "suit": "bastoni",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-319|9/C": {
+      "symbol": "9/C",
+      "source_symbol_normalized": "9 di coppe",
+      "label_zh": "圣杯9",
+      "suit": "coppe",
+      "rank": "9",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-319|N/C": {
+      "symbol": "N/C",
+      "source_symbol_normalized": "cavallo di coppe",
+      "label_zh": "圣杯骑士",
+      "suit": "coppe",
+      "rank": "cavallo",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    },
+    "RG-319|3/B": {
+      "symbol": "3/B",
+      "source_symbol_normalized": "3 di bastoni",
+      "label_zh": "棍棒3",
+      "suit": "bastoni",
+      "rank": "3",
+      "orientation": "未记",
+      "reference_zh": null,
+      "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。"
+    }
+  },
+  "pair_symbols": {
+    "p2": {
+      "normalized": "coppia 2",
+      "label": "一对2"
+    },
+    "p3": {
+      "normalized": "coppia 3",
+      "label": "一对3"
+    },
+    "p7": {
+      "normalized": "coppia di 7",
+      "label": "一对7"
+    },
+    "empty": {
+      "normalized": "nessuna coppia",
+      "label": "没有出现配对"
+    },
+    "leiFBFS": {
+      "normalized": "LEI (FB–FS)",
+      "label": "女性标记（棍棒侍从、宝剑侍从）"
+    },
+    "lei": {
+      "normalized": "Lei",
+      "label": "女性标记"
+    },
+    "lui": {
+      "normalized": "Lui",
+      "label": "男性标记"
+    }
+  }
+}

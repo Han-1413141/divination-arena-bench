@@ -1,0 +1,33 @@
+{
+  "case": "X817259CD73",
+  "native": "liuyao",
+  "context": "求职者次日有一场面试，想了解该次面试的结果。所占为午月戊辰日，地山谦变风地观。",
+  "question": {
+    "id": "X817259CD73Q",
+    "stem": "求职者能通过明天的面试吗？",
+    "unit": "是否",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "谦",
+      "changed_hex": "观",
+      "moving_lines": [
+        3,
+        5,
+        6
+      ],
+      "calendar": {
+        "month_branch": "午",
+        "month_ganzhi": "庚午",
+        "day_ganzhi": "戊辰",
+        "year": "甲辰",
+        "hour": "庚申"
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "case_id": "RG-236",
+  "method": "napoletane",
+  "form": {
+    "context": "一名朋友已约四五个月没有与问事人联系。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这名朋友之后是否主动联系了问事人？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Carte napoletane",
+      "layout": "依次七张，作者逐张写出正逆位。",
+      "cards": [
+        {
+          "symbol": "K/D/u",
+          "source_symbol_normalized": "re di denari",
+          "label_zh": "钱币国王",
+          "rank": "re",
+          "suit": "denari",
+          "position": "单列／1",
+          "orientation": "正位",
+          "reference_zh": "作者用于与钱款相关的人。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Re Denari dritto"
+        },
+        {
+          "symbol": "N/C/r",
+          "source_symbol_normalized": "cavallo di coppe",
+          "label_zh": "圣杯骑士",
+          "rank": "cavallo",
+          "suit": "coppe",
+          "position": "单列／2",
+          "orientation": "逆位",
+          "reference_zh": "坏消息、停滞。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cavallo Coppe rovesciato"
+        },
+        {
+          "symbol": "N/D/u",
+          "source_symbol_normalized": "cavallo di denari",
+          "label_zh": "钱币骑士",
+          "rank": "cavallo",
+          "suit": "denari",
+          "position": "单列／3",
+          "orientation": "正位",
+          "reference_zh": "原作者在本题用于人物。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cavallo Denari dritto"
+        },
+        {
+          "symbol": "L/B/r",
+          "source_symbol_normalized": "dama di bastoni",
+          "label_zh": "棍棒女士",
+          "rank": "dama",
+          "suit": "bastoni",
+          "position": "单列／4",
+          "orientation": "逆位",
+          "reference_zh": "原作者在本题用于女性人物。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Dama Bastoni rovesciata"
+        },
+        {
+          "symbol": "4/S/u",
+          "source_symbol_normalized": "4 di spade",
+          "label_zh": "宝剑4",
+          "rank": "4",
+          "suit": "spade",
+          "position": "单列／5",
+          "orientation": "正位",
+          "reference_zh": "独处、挫折。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "4 Spade dritto"
+        },
+        {
+          "symbol": "A/S/u",
+          "source_symbol_normalized": "asso di spade",
+          "label_zh": "宝剑王牌",
+          "rank": "asso",
+          "suit": "spade",
+          "position": "单列／6",
+          "orientation": "正位",
+          "reference_zh": "作者联系到挫败和不顺。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Asso Spade dritto"
+        },
+        {
+          "symbol": "N/B/u",
+          "source_symbol_normalized": "cavallo di bastoni",
+          "label_zh": "棍棒骑士",
+          "rank": "cavallo",
+          "suit": "bastoni",
+          "position": "单列／7",
+          "orientation": "正位",
+          "reference_zh": "消息。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cavallo Bastoni dritto"
+        }
+      ],
+      "study_aids": {
+        "method_note": "原文写的是 Dama，不把人物牌擅改为同牌组别的面牌名称。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

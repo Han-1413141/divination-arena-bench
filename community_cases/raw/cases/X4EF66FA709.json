@@ -1,0 +1,31 @@
+{
+  "case": "X4EF66FA709",
+  "native": "yizhan",
+  "context": "一位作者已向小型诗歌比赛投了一首诗。作者先问自己能否获胜，又问参赛的结果，两问分别起卦。",
+  "question": {
+    "id": "X4EF66FA709Q",
+    "stem": "这位作者赢得了这场诗歌比赛吗？",
+    "unit": "是否",
+    "options": [
+      "是",
+      "否"
+    ]
+  },
+  "draws": [
+    {
+      "side": "能否获胜",
+      "base_hex": "履",
+      "changed_hex": "噬嗑",
+      "moving_lines": [
+        2,
+        5
+      ]
+    },
+    {
+      "side": "参赛的结果",
+      "base_hex": "坤",
+      "changed_hex": "坤",
+      "moving_lines": []
+    }
+  ]
+}

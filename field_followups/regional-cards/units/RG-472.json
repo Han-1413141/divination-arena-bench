@@ -1,0 +1,103 @@
+{
+  "case_id": "RG-472",
+  "method": "napoletane",
+  "form": {
+    "context": "问事人想知道一名申请人能否拿到实习资助。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "该申请人是否获得了所申请的实习资助？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Carte napoletane",
+      "layout": "那不勒斯牌双张配对法，读者不按花色记分，依原帖保留三轮。",
+      "cards": [
+        {
+          "symbol": "p3",
+          "source_symbol_normalized": "coppia 3",
+          "label_zh": "一对3",
+          "position": "第一次／1",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "Coppia 3"
+        },
+        {
+          "symbol": "p2",
+          "source_symbol_normalized": "coppia 2",
+          "label_zh": "一对2",
+          "position": "第一次／2",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "Coppia 2"
+        },
+        {
+          "symbol": "leiFBFS",
+          "source_symbol_normalized": "LEI (FB–FS)",
+          "label_zh": "女性标记（棍棒侍从、宝剑侍从）",
+          "position": "第一次／3",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "LEI (FB-FS)"
+        },
+        {
+          "symbol": "empty",
+          "source_symbol_normalized": "nessuna coppia",
+          "label_zh": "没有出现配对",
+          "position": "中间一次／1",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "nessuna coppia"
+        },
+        {
+          "symbol": "p7",
+          "source_symbol_normalized": "coppia di 7",
+          "label_zh": "一对7",
+          "position": "最后一次／1",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "Coppia di 7"
+        },
+        {
+          "symbol": "lui",
+          "source_symbol_normalized": "Lui",
+          "label_zh": "男性标记",
+          "position": "最后一次／2",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "Lui"
+        },
+        {
+          "symbol": "p3",
+          "source_symbol_normalized": "coppia 3",
+          "label_zh": "一对3",
+          "position": "最后一次／3",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "3"
+        },
+        {
+          "symbol": "lei",
+          "source_symbol_normalized": "Lei",
+          "label_zh": "女性标记",
+          "position": "最后一次／4",
+          "orientation": "不适用",
+          "type": "pair_result",
+          "source_symbol": "Lei"
+        }
+      ],
+      "study_aids": {
+        "method_note": "作者记录的是配对结果。一对3可读为口头消息或见面，一对2可指移动或书面消息，一对7联系到失望。人物标记保留原来的指代；只有第一轮女性标记明记两张花色。未公开未配对牌的顺序。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

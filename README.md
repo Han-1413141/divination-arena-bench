@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[赛事与实占第二批增补卷](field_followups/)新增公开 90 个原案与 90 道事实题，包含 5 道有同届冠军原答的赛事整题、8 道日本盲题、11 道传统牌占和 66 道日常问事。[逐题与跨术数索引](field_followups/questions.csv)可查原始数据、每种盘面和方法条件。旧百题未改动。
+
 [新增的真实问事与赛事附卷](field_editions/)收录 43 个事件、45 个不同事实问题，含新取得的冠军原答、跨牌法同案和逐案原始观测。原有 v1.8.0 和固定百题保持冻结。
 
 **[原始数据与题源](raw_data/README.md)** · [32 个分卷逐组出处](raw_data/catalog/README.md) · [249 案原始观测](raw_data/observations/cases.jsonl) · [上游原件和许可](raw_data/upstream/README.md) · [下载完整数据](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-v1.8.0-r1)

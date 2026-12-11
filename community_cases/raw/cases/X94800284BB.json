@@ -1,0 +1,31 @@
+{
+  "case": "X94800284BB",
+  "native": "liuyao",
+  "context": "求职者在今天参加了面试，自觉表现尚可，暂未获知结果。所占为未月甲申日，火风鼎变雷风恒。",
+  "question": {
+    "id": "X94800284BBQ",
+    "stem": "这次面试通过了吗？",
+    "unit": "是否",
+    "options": [
+      "是",
+      "否"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "鼎",
+      "changed_hex": "恒",
+      "moving_lines": [
+        6
+      ],
+      "calendar": {
+        "month_branch": "未",
+        "month_ganzhi": "辛未",
+        "day_ganzhi": "甲申",
+        "year": "甲辰",
+        "hour": "甲子"
+      }
+    }
+  ]
+}

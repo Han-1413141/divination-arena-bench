@@ -1,0 +1,140 @@
+{
+  "edition": "prashna-field02-1",
+  "source_tag": "field-v0.1.0",
+  "source_commit": "3d50a33cf068cafd9d5b9fa2323ec790fd342799",
+  "method": "jyotish_prashna",
+  "registry_method": "in.prasna",
+  "case_count": 4,
+  "scored_facts": 4,
+  "new_event_count": 0,
+  "source_events_evaluated": 7,
+  "layers": {
+    "prospective": 2,
+    "retrospective": 1,
+    "archive": 1
+  },
+  "human_reference": null,
+  "champion_accuracy": null,
+  "model_attempts": 0,
+  "pairs": [
+    {
+      "event_id": "HX7764E3C111",
+      "event_cluster": "HX7764E3C111",
+      "questioner_block": "Q-A",
+      "source_layer": "prospective",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "source_manifest_sha256": "4e49bff4e63cf86c044c44f22afb2d272c36775bbdb9f1d5bf1ee0cdcbfef4cc",
+      "source_path": "field_editions/horary/prospective/data/western_horary/HX7764E3C111.json",
+      "source_sha256": "14e50f49b6209148216470ebd444d9f5770858d0d2a7bffd68a2da50cd2b55bd",
+      "source_observation_sha256": "2feec6ae53aa9588ce43de6075b51b6c9d723cbe986197cfef45d2dd070f5002",
+      "form_sha256": "4a0af60c3d6bac588b78cad52972861c4d5ebe40e43f96734089b18cf4bcc73e",
+      "path": "data/HX7764E3C111.json",
+      "sha256": "5972c15e728ab44b75397d345c78823fc61840e9187848aad6b66a4b0edb5c15",
+      "origin": "https://www.astro-ciel.com/t2085-objet-perdu#31811",
+      "precision_class": "city_reference",
+      "source_scoring_identity": {
+        "manifest_sha256": "4e49bff4e63cf86c044c44f22afb2d272c36775bbdb9f1d5bf1ee0cdcbfef4cc",
+        "case_id": "HX7764E3C111",
+        "qid": "Q1"
+      }
+    },
+    {
+      "event_id": "HXC1073F6CAD",
+      "event_cluster": "HXC1073F6CAD",
+      "questioner_block": "Q-HXC1073F6CAD",
+      "source_layer": "prospective",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "source_manifest_sha256": "4e49bff4e63cf86c044c44f22afb2d272c36775bbdb9f1d5bf1ee0cdcbfef4cc",
+      "source_path": "field_editions/horary/prospective/data/western_horary/HXC1073F6CAD.json",
+      "source_sha256": "818594f949a09d46ac4bbc3bdbccee08fd6caa2169beaa934389f6130a4212ce",
+      "source_observation_sha256": "a2a902d9a3ca8d642ce304816f825606a56a3de05872cfce9d2afb914d5a41d9",
+      "form_sha256": "361a2b295383ffe201201302539f145e4879b7ce2d237db48a91c66856724213",
+      "path": "data/HXC1073F6CAD.json",
+      "sha256": "9aaa403e9e6fcf27da3e922ce13916524483644a4198e64a731339b0fdac8841",
+      "origin": "https://www.astro-ciel.com/t6017-trois-cd#102517",
+      "precision_class": "printed_arcminute",
+      "source_scoring_identity": {
+        "manifest_sha256": "4e49bff4e63cf86c044c44f22afb2d272c36775bbdb9f1d5bf1ee0cdcbfef4cc",
+        "case_id": "HXC1073F6CAD",
+        "qid": "Q1"
+      }
+    },
+    {
+      "event_id": "HX4D45C9672D",
+      "event_cluster": "HX4D45C9672D",
+      "questioner_block": "Q-HX4D45C9672D",
+      "source_layer": "retrospective",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "source_manifest_sha256": "3e4d35bb963446d50ba800d9dd5f58d62f7fcfeca6c3bc78ac16201a7c18a153",
+      "source_path": "field_editions/horary/retrospective/data/western_horary/HX4D45C9672D.json",
+      "source_sha256": "29a053e1f5b146ef9a6acd10e99e520c80e2413746ff76ac5902880e9e440cf2",
+      "source_observation_sha256": "7fdc6bbf2b809b05808fd7a57aa8148f47a9edf682062c8b87fe2a59dc631140",
+      "form_sha256": "678fddbb043384da580c19d4a2d449afe0a1146ffe26317158645bc910c8e4cc",
+      "path": "data/HX4D45C9672D.json",
+      "sha256": "564bf2a994e8d92fe621c96c61f565bbc81427a9faee82e0e7f52d523f804046",
+      "origin": "https://astropro.ru/?id=4350&p=frum",
+      "precision_class": "city_reference",
+      "source_scoring_identity": {
+        "manifest_sha256": "3e4d35bb963446d50ba800d9dd5f58d62f7fcfeca6c3bc78ac16201a7c18a153",
+        "case_id": "HX4D45C9672D",
+        "qid": "Q1"
+      }
+    },
+    {
+      "event_id": "HX9D4BE60302",
+      "event_cluster": "HX9D4BE60302",
+      "questioner_block": "Q-HX9D4BE60302",
+      "source_layer": "archive",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "source_manifest_sha256": "331b9d4ab5fd7c91e4c9a09d8dbed4793831b3dac39308cfa650f60dc3d6f3e3",
+      "source_path": "field_editions/horary/archive/data/western_horary/HX9D4BE60302.json",
+      "source_sha256": "605c870a031f739b685dbebe7b4e2720cd271a9c5c165c9ce1ca822f141ea14e",
+      "source_observation_sha256": "fcdeb5199f236efbe288a78339c22c234b24ccec0bbc2d04e22d49df76920584",
+      "form_sha256": "4cbcaf94e7a29862f2cca8707beca1d7290c00577e1c7ceab60e673a24f7b585",
+      "path": "data/HX9D4BE60302.json",
+      "sha256": "fc6e014719708f52aa610a1a90bd958f19c5193c3f6c44a9d0b8bd408561f6cc",
+      "origin": "https://www.revistastellium.com/?p=1218",
+      "precision_class": "city_reference",
+      "source_scoring_identity": {
+        "manifest_sha256": "331b9d4ab5fd7c91e4c9a09d8dbed4793831b3dac39308cfa650f60dc3d6f3e3",
+        "case_id": "HX9D4BE60302",
+        "qid": "Q1"
+      }
+    }
+  ],
+  "not_transferred": [
+    {
+      "event_id": "HX1C68A1B9A6",
+      "layer": "prospective",
+      "questioner_block": "Q-A",
+      "reason": "原盘未披露起问地点，不能独立计算印度时地问盘。",
+      "published_time_note": "未标明钟点。2013-02-08 是题帖发布日期。"
+    },
+    {
+      "event_id": "HXCE7EDC8234",
+      "layer": "prospective",
+      "questioner_block": "Q-HXCE7EDC8234",
+      "reason": "原盘未披露起问地点，不能独立计算印度时地问盘。",
+      "published_time_note": "2018-01-22 19:57（民用时间，地点仅私信提供）"
+    },
+    {
+      "event_id": "HX3CE5A44643",
+      "layer": "retrospective",
+      "questioner_block": "Q-HX3CE5A44643",
+      "reason": "原盘未披露起问地点，不能独立计算印度时地问盘。",
+      "published_time_note": "2014-05-05 19:26（民用时间，原帖未写时区）"
+    }
+  ]
+}

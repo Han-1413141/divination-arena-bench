@@ -1,0 +1,91 @@
+{
+  "case_id": "RG-953",
+  "method": "baraja_espanola",
+  "form": {
+    "context": "问事人向一个机构申请了学习补助。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这项申请是否获批并拿到补助？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Baraja española",
+      "layout": "依次五张。",
+      "cards": [
+        {
+          "symbol": "5/S",
+          "source_symbol_normalized": "5 di spade",
+          "label_zh": "宝剑5",
+          "rank": "5",
+          "suit": "spade",
+          "position": "单列／1",
+          "orientation": "未记",
+          "reference_zh": "事前讨论视为不利的开局。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "5 spade"
+        },
+        {
+          "symbol": "K/B",
+          "source_symbol_normalized": "re di bastoni",
+          "label_zh": "棍棒国王",
+          "rank": "re",
+          "suit": "bastoni",
+          "position": "单列／2",
+          "orientation": "未记",
+          "reference_zh": "回帖者按其体系可读作问事者的想法。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "re bastoni"
+        },
+        {
+          "symbol": "5/C",
+          "source_symbol_normalized": "5 di coppe",
+          "label_zh": "圣杯5",
+          "rank": "5",
+          "suit": "coppe",
+          "position": "单列／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "5 coppe"
+        },
+        {
+          "symbol": "A/D",
+          "source_symbol_normalized": "asso di denari",
+          "label_zh": "钱币王牌",
+          "rank": "asso",
+          "suit": "denari",
+          "position": "单列／4",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "asso denari"
+        },
+        {
+          "symbol": "6/B",
+          "source_symbol_normalized": "6 di bastoni",
+          "label_zh": "棍棒6",
+          "rank": "6",
+          "suit": "bastoni",
+          "position": "单列／5",
+          "orientation": "未记",
+          "reference_zh": "事前讨论视为困难的收尾。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "6 bastoni"
+        }
+      ],
+      "study_aids": {
+        "method_note": "简义只采用揭晓前独立回复中能对应到的牌。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

@@ -22,6 +22,8 @@ jobs:
           python3 -B raw_data/package.py --out "$RUNNER_TEMP/divination-source-export"
           python3 -B -m unittest discover -s raw_data/observations -p 'test_*.py'
       - name: Verify independent field editions and their source observations
+        run: python3 -B field_followups/verify.py
+      - name: Verify original field editions and their source observations
         run: |
           python3 -B field_editions/catalog.py
           python3 -B field_editions/italian-sibilla/verify.py

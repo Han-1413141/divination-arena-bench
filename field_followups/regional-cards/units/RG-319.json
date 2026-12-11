@@ -1,0 +1,151 @@
+{
+  "case_id": "RG-319",
+  "method": "baraja_espanola",
+  "form": {
+    "context": "问事人正在设法给一名学生落实工作合同。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "在这次安排中，是否最终为该学生办成了合同？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Baraja española",
+      "layout": "Baraja 倒金字塔，行内从左到右。",
+      "cards": [
+        {
+          "symbol": "8/B",
+          "source_symbol_normalized": "8 di bastoni",
+          "label_zh": "棍棒8",
+          "rank": "8",
+          "suit": "bastoni",
+          "position": "第1行／1",
+          "orientation": "未记",
+          "reference_zh": "作者联系到行动受到约束。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "8b"
+        },
+        {
+          "symbol": "A/S",
+          "source_symbol_normalized": "asso di spade",
+          "label_zh": "宝剑王牌",
+          "rank": "asso",
+          "suit": "spade",
+          "position": "第1行／2",
+          "orientation": "未记",
+          "reference_zh": "此处用以指代合同。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "As"
+        },
+        {
+          "symbol": "4/D",
+          "source_symbol_normalized": "4 di denari",
+          "label_zh": "钱币4",
+          "rank": "4",
+          "suit": "denari",
+          "position": "第1行／3",
+          "orientation": "未记",
+          "reference_zh": "合同的益处。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "4d"
+        },
+        {
+          "symbol": "2/B",
+          "source_symbol_normalized": "2 di bastoni",
+          "label_zh": "棍棒2",
+          "rank": "2",
+          "suit": "bastoni",
+          "position": "第1行／4",
+          "orientation": "未记",
+          "reference_zh": "联系到周围参与者。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "2b"
+        },
+        {
+          "symbol": "A/D/r",
+          "source_symbol_normalized": "asso di denari",
+          "label_zh": "钱币王牌",
+          "rank": "asso",
+          "suit": "denari",
+          "position": "第2行／1",
+          "orientation": "逆位",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "AdR"
+        },
+        {
+          "symbol": "6/C",
+          "source_symbol_normalized": "6 di coppe",
+          "label_zh": "圣杯6",
+          "rank": "6",
+          "suit": "coppe",
+          "position": "第2行／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "6c"
+        },
+        {
+          "symbol": "N/B",
+          "source_symbol_normalized": "cavallo di bastoni",
+          "label_zh": "棍棒骑士",
+          "rank": "cavallo",
+          "suit": "bastoni",
+          "position": "第2行／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "Cavb"
+        },
+        {
+          "symbol": "9/C",
+          "source_symbol_normalized": "9 di coppe",
+          "label_zh": "圣杯9",
+          "rank": "9",
+          "suit": "coppe",
+          "position": "第3行／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "9c"
+        },
+        {
+          "symbol": "N/C",
+          "source_symbol_normalized": "cavallo di coppe",
+          "label_zh": "圣杯骑士",
+          "rank": "cavallo",
+          "suit": "coppe",
+          "position": "第3行／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "Cavc"
+        },
+        {
+          "symbol": "3/B",
+          "source_symbol_normalized": "3 di bastoni",
+          "label_zh": "棍棒3",
+          "rank": "3",
+          "suit": "bastoni",
+          "position": "第4行／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3b"
+        }
+      ],
+      "study_aids": {
+        "method_note": "依原文保留 8、9 点与逆位钱币王牌。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

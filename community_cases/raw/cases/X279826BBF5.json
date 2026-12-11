@@ -1,0 +1,31 @@
+{
+  "case": "X279826BBF5",
+  "native": "liuyao",
+  "context": "求职者正在和一家公司面谈，投币问自己最终能否通过面试。所占为戌月辛酉日，坤为地变雷地豫。",
+  "question": {
+    "id": "X279826BBF5Q",
+    "stem": "求职者最终会收到这家公司的录取通知吗？",
+    "unit": "是否",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "坤",
+      "changed_hex": "豫",
+      "moving_lines": [
+        4
+      ],
+      "calendar": {
+        "month_branch": "戌",
+        "month_ganzhi": "丙戌",
+        "day_ganzhi": "辛酉",
+        "year": "乙巳",
+        "hour": "丙申"
+      }
+    }
+  ]
+}

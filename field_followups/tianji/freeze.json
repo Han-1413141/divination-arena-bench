@@ -1,0 +1,33 @@
+{
+  "edition": "tianji-field02-whole-1.0.0",
+  "manifest_sha256": "b85e3b0c945bffe14b4ec382233461258d089f9e76ac60e3735641a890670b0c",
+  "scorebook_commitment_sha256": "39873fea7576cb6a6b6b2de30557cda75130a02d3853c0874a3217be46a9a448",
+  "new_to_compared_manifests": 5,
+  "reference_liuyao_signatures": 146,
+  "whole_items": 5,
+  "unique_source_events": 5,
+  "rounds": 4,
+  "historical_grade_by_round": {
+    "4": {
+      "covered": 2,
+      "correct": 1
+    },
+    "5": {
+      "covered": 1,
+      "correct": 0
+    },
+    "6": {
+      "covered": 1,
+      "correct": 0
+    },
+    "17": {
+      "covered": 1,
+      "correct": 0
+    }
+  },
+  "historical_correct": 1,
+  "historical_covered": 5,
+  "distinct_winner_accounts": 3,
+  "model_attempts": 0,
+  "old_local_single_outcome_recovered_as_whole": 3
+}

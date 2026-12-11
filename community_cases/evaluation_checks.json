@@ -1,0 +1,106 @@
+{
+  "synthetic_scoring_controls": [
+    {
+      "method": "liuyao",
+      "variant": "main",
+      "forms": 52,
+      "all_correct_replayed": 52,
+      "wrong_or_abstained": 52,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "liuyao",
+      "variant": "rotate",
+      "forms": 48,
+      "all_correct_replayed": 48,
+      "wrong_or_abstained": 48,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "meihua_single",
+      "variant": "main",
+      "forms": 35,
+      "all_correct_replayed": 35,
+      "wrong_or_abstained": 35,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "meihua_single",
+      "variant": "rotate",
+      "forms": 33,
+      "all_correct_replayed": 33,
+      "wrong_or_abstained": 33,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "xiaochengtu",
+      "variant": "main",
+      "forms": 66,
+      "all_correct_replayed": 66,
+      "wrong_or_abstained": 66,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "xiaochengtu",
+      "variant": "rotate",
+      "forms": 62,
+      "all_correct_replayed": 62,
+      "wrong_or_abstained": 62,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "yilin",
+      "variant": "main",
+      "forms": 66,
+      "all_correct_replayed": 66,
+      "wrong_or_abstained": 66,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "yilin",
+      "variant": "rotate",
+      "forms": 62,
+      "all_correct_replayed": 62,
+      "wrong_or_abstained": 62,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "yizhan",
+      "variant": "main",
+      "forms": 66,
+      "all_correct_replayed": 66,
+      "wrong_or_abstained": 66,
+      "one_missing_does_not_yield_accuracy": true
+    },
+    {
+      "method": "yizhan",
+      "variant": "rotate",
+      "forms": 62,
+      "all_correct_replayed": 62,
+      "wrong_or_abstained": 62,
+      "one_missing_does_not_yield_accuracy": true
+    }
+  ],
+  "binary_no_information_control": {
+    "yizhan": {
+      "binary": 12,
+      "always_no_hits": 7
+    },
+    "liuyao": {
+      "binary": 48,
+      "always_no_hits": 23
+    }
+  },
+  "binary_option_positions": {
+    "yizhan": {
+      "否在前": 6,
+      "是在前": 6
+    },
+    "liuyao": {
+      "否在前": 24,
+      "是在前": 24
+    }
+  },
+  "real_model_submissions": 0,
+  "note": "固定答否参照只覆盖是非题。用于测试评分器的人工输入没有调用模型。"
+}

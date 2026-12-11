@@ -1,0 +1,169 @@
+{
+  "initial": [
+    {
+      "case_id": "YA-2D187B6F",
+      "reply_post": 174,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-2D187B6F",
+      "reply_post": 175,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-2D187B6F",
+      "reply_post": 178,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-C9DE0573",
+      "reply_post": 196,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-C9DE0573",
+      "reply_post": 198,
+      "first_state": "correct"
+    },
+    {
+      "case_id": "YA-A670C41E",
+      "reply_post": 496,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-A670C41E",
+      "reply_post": 498,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-A670C41E",
+      "reply_post": 500,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-8310BFA5",
+      "reply_post": 869,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-8310BFA5",
+      "reply_post": 871,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-F3D4821C",
+      "reply_post": 913,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-F3D4821C",
+      "reply_post": 916,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-157ACE29",
+      "reply_post": 444,
+      "first_state": "ambiguous"
+    },
+    {
+      "case_id": "YA-157ACE29",
+      "reply_post": 445,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-157ACE29",
+      "reply_post": 446,
+      "first_state": "ambiguous"
+    },
+    {
+      "case_id": "YA-157ACE29",
+      "reply_post": 447,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-157ACE29",
+      "reply_post": 448,
+      "first_state": "correct"
+    },
+    {
+      "case_id": "YA-CC318E74",
+      "reply_post": 510,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-CC318E74",
+      "reply_post": 563,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-CC318E74",
+      "reply_post": 564,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-CC318E74",
+      "reply_post": 566,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "reply_post": 901,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "reply_post": 902,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "reply_post": 905,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "reply_post": 907,
+      "first_state": "correct"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "reply_post": 909,
+      "first_state": "incorrect"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "reply_post": 910,
+      "first_state": "incorrect"
+    }
+  ],
+  "revisions": [
+    {
+      "case_id": "YA-157ACE29",
+      "original_post": 446,
+      "later_post": 449,
+      "final_state": "correct",
+      "phase": "揭晓前改答，原本非唯一"
+    },
+    {
+      "case_id": "YA-CC318E74",
+      "original_post": 566,
+      "later_post": 567,
+      "final_state": "incorrect",
+      "phase": "保持原选"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "original_post": 902,
+      "later_post": 903,
+      "final_state": "incorrect",
+      "phase": "更正宫属、没有改选"
+    },
+    {
+      "case_id": "YA-E29D740B",
+      "original_post": 907,
+      "later_post": 908,
+      "final_state": "correct",
+      "phase": "在两个候选之间考虑，最后保持原选"
+    }
+  ]
+}

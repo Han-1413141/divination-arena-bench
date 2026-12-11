@@ -1,0 +1,151 @@
+{
+  "case_id": "RG-628",
+  "method": "baraja_espanola",
+  "form": {
+    "context": "两人此前有过往来，问事人询问对方的下一步。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "对方后来是否与问事人取得联系？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Baraja española",
+      "layout": "倒金字塔，从上至下，行内从左到右。",
+      "cards": [
+        {
+          "symbol": "3/S",
+          "source_symbol_normalized": "3 di spade",
+          "label_zh": "宝剑3",
+          "rank": "3",
+          "suit": "spade",
+          "position": "第1行／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3s"
+        },
+        {
+          "symbol": "6/B",
+          "source_symbol_normalized": "6 di bastoni",
+          "label_zh": "棍棒6",
+          "rank": "6",
+          "suit": "bastoni",
+          "position": "第1行／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "6b"
+        },
+        {
+          "symbol": "N/B",
+          "source_symbol_normalized": "cavallo di bastoni",
+          "label_zh": "棍棒骑士",
+          "rank": "cavallo",
+          "suit": "bastoni",
+          "position": "第1行／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "cavb"
+        },
+        {
+          "symbol": "5/C",
+          "source_symbol_normalized": "5 di coppe",
+          "label_zh": "圣杯5",
+          "rank": "5",
+          "suit": "coppe",
+          "position": "第1行／4",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "5c"
+        },
+        {
+          "symbol": "5/D",
+          "source_symbol_normalized": "5 di denari",
+          "label_zh": "钱币5",
+          "rank": "5",
+          "suit": "denari",
+          "position": "第2行／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "5d"
+        },
+        {
+          "symbol": "5/S",
+          "source_symbol_normalized": "5 di spade",
+          "label_zh": "宝剑5",
+          "rank": "5",
+          "suit": "spade",
+          "position": "第2行／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "5s"
+        },
+        {
+          "symbol": "6/S",
+          "source_symbol_normalized": "6 di spade",
+          "label_zh": "宝剑6",
+          "rank": "6",
+          "suit": "spade",
+          "position": "第2行／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "6s"
+        },
+        {
+          "symbol": "9/D",
+          "source_symbol_normalized": "9 di denari",
+          "label_zh": "钱币9",
+          "rank": "9",
+          "suit": "denari",
+          "position": "第3行／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "9d"
+        },
+        {
+          "symbol": "J/B/r",
+          "source_symbol_normalized": "fante di bastoni",
+          "label_zh": "棍棒侍从",
+          "rank": "fante",
+          "suit": "bastoni",
+          "position": "第3行／2",
+          "orientation": "逆位",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "fbR"
+        },
+        {
+          "symbol": "A/S",
+          "source_symbol_normalized": "asso di spade",
+          "label_zh": "宝剑王牌",
+          "rank": "asso",
+          "suit": "spade",
+          "position": "第4行／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "As"
+        }
+      ],
+      "study_aids": {
+        "method_note": "作者以整组牌解释关系远近，未给单牌通用释义。9 为原文所写点数，不能套用删去 8、9 的四十张版本。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

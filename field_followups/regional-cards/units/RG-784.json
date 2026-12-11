@@ -1,0 +1,91 @@
+{
+  "case_id": "RG-784",
+  "method": "baraja_espanola",
+  "form": {
+    "context": "买家打算添置一台洗衣机。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "买家最后是否以优惠价格买到洗衣机？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Baraja española",
+      "layout": "40 张 Baraja，依次五张。",
+      "cards": [
+        {
+          "symbol": "K/S",
+          "source_symbol_normalized": "re di spade",
+          "label_zh": "宝剑国王",
+          "rank": "re",
+          "suit": "spade",
+          "position": "单列／1",
+          "orientation": "未记",
+          "reference_zh": "作者将其联系到机缘。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Resp"
+        },
+        {
+          "symbol": "N/D/r",
+          "source_symbol_normalized": "cavallo di denari",
+          "label_zh": "钱币骑士",
+          "rank": "cavallo",
+          "suit": "denari",
+          "position": "单列／2",
+          "orientation": "逆位",
+          "reference_zh": "本帖将人物牌用于交易中的接洽人。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cavdnr"
+        },
+        {
+          "symbol": "N/S",
+          "source_symbol_normalized": "cavallo di spade",
+          "label_zh": "宝剑骑士",
+          "rank": "cavallo",
+          "suit": "spade",
+          "position": "单列／3",
+          "orientation": "未记",
+          "reference_zh": "作者用作见面的地点。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cavsp"
+        },
+        {
+          "symbol": "3/B",
+          "source_symbol_normalized": "3 di bastoni",
+          "label_zh": "棍棒3",
+          "rank": "3",
+          "suit": "bastoni",
+          "position": "单列／4",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3bs"
+        },
+        {
+          "symbol": "7/D",
+          "source_symbol_normalized": "7 di denari",
+          "label_zh": "钱币7",
+          "rank": "7",
+          "suit": "denari",
+          "position": "单列／5",
+          "orientation": "未记",
+          "reference_zh": "作者用于收益或节省开支。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "7dn"
+        }
+      ],
+      "study_aids": {
+        "method_note": "采用本帖事前所述牌义。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

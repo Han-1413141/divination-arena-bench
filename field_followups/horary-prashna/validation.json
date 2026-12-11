@@ -1,0 +1,122 @@
+{
+  "source_commit": "3d50a33cf068cafd9d5b9fa2323ec790fd342799",
+  "engine": "Astronomy Engine 2.1.19 vs Swiss Ephemeris/Moshier",
+  "swiss_runtime_version": "2.10.03",
+  "comparison_scope": "九曜黄经和上升的角距误差核对各中心盘。在每个格点另核九曜落宫、星座、月宿、足、D9落宫与星座，上升四个离散字段和五支。",
+  "source_time_zone_verified": true,
+  "case_count": 4,
+  "grid_points": 108,
+  "distinct_source_events_added": 0,
+  "max_center_graha_error_deg": 0.002519,
+  "max_center_lagna_error_deg": 8.45e-05,
+  "grid_graha_field_matches": 5832,
+  "grid_lagna_field_matches": 432,
+  "grid_panchanga_matches": 540,
+  "details": {
+    "HX7764E3C111": {
+      "central_graha_errors_deg": {
+        "Sun": 0.0001238,
+        "Moon": 9.27e-05,
+        "Mercury": 0.0006311,
+        "Venus": 3.2e-05,
+        "Mars": 8.95e-05,
+        "Jupiter": 0.0005351,
+        "Saturn": 0.0001811,
+        "Rahu": 4.36e-05,
+        "Ketu": 4.36e-05
+      },
+      "central_lagna_error_deg": 4.58e-05,
+      "grid_matches": 27,
+      "graha_categorical_fields_per_grid": 54,
+      "lagna_fields_per_grid": 4,
+      "panchanga_fields_per_grid": 5,
+      "center_D1": "Tula",
+      "center_D9": "Mesha",
+      "D1_scenarios": [
+        "Tula"
+      ],
+      "D9_scenarios": [
+        "Mesha"
+      ]
+    },
+    "HXC1073F6CAD": {
+      "central_graha_errors_deg": {
+        "Sun": 0.0001018,
+        "Moon": 6.36e-05,
+        "Mercury": 0.0003528,
+        "Venus": 8.85e-05,
+        "Mars": 0.0009268,
+        "Jupiter": 0.0002889,
+        "Saturn": 0.0002007,
+        "Rahu": 4.4e-05,
+        "Ketu": 4.4e-05
+      },
+      "central_lagna_error_deg": 4.87e-05,
+      "grid_matches": 27,
+      "graha_categorical_fields_per_grid": 54,
+      "lagna_fields_per_grid": 4,
+      "panchanga_fields_per_grid": 5,
+      "center_D1": "Karka",
+      "center_D9": "Kanya",
+      "D1_scenarios": [
+        "Karka"
+      ],
+      "D9_scenarios": [
+        "Kanya"
+      ]
+    },
+    "HX4D45C9672D": {
+      "central_graha_errors_deg": {
+        "Sun": 0.000231,
+        "Moon": 0.0001141,
+        "Mercury": 0.0016281,
+        "Venus": 0.002519,
+        "Mars": 2.69e-05,
+        "Jupiter": 0.0003918,
+        "Saturn": 0.0012147,
+        "Rahu": 4.33e-05,
+        "Ketu": 4.33e-05
+      },
+      "central_lagna_error_deg": 8.45e-05,
+      "grid_matches": 27,
+      "graha_categorical_fields_per_grid": 54,
+      "lagna_fields_per_grid": 4,
+      "panchanga_fields_per_grid": 5,
+      "center_D1": "Meena",
+      "center_D9": "Tula",
+      "D1_scenarios": [
+        "Meena"
+      ],
+      "D9_scenarios": [
+        "Tula",
+        "Vrishchika"
+      ]
+    },
+    "HX9D4BE60302": {
+      "central_graha_errors_deg": {
+        "Sun": 0.0002664,
+        "Moon": 0.0006611,
+        "Mercury": 0.0002845,
+        "Venus": 0.0009784,
+        "Mars": 0.0002194,
+        "Jupiter": 0.0009179,
+        "Saturn": 0.0005719,
+        "Rahu": 4.49e-05,
+        "Ketu": 4.49e-05
+      },
+      "central_lagna_error_deg": 4.91e-05,
+      "grid_matches": 27,
+      "graha_categorical_fields_per_grid": 54,
+      "lagna_fields_per_grid": 4,
+      "panchanga_fields_per_grid": 5,
+      "center_D1": "Simha",
+      "center_D9": "Mesha",
+      "D1_scenarios": [
+        "Simha"
+      ],
+      "D9_scenarios": [
+        "Mesha"
+      ]
+    }
+  }
+}

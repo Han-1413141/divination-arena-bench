@@ -1,0 +1,307 @@
+{
+  "case_id": "RG-149",
+  "method": "napoletane",
+  "form": {
+    "context": "问事人想知道，接下来一个星期某人是否会到其工作的场所。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "所问的人在这七天内是否来过？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Carte napoletane",
+      "layout": "切牌后，按周二至次周一每天三张。圣杯国王事先指定为所问的人，再放回牌堆。",
+      "cards": [
+        {
+          "symbol": "2/S",
+          "source_symbol_normalized": "2 di spade",
+          "label_zh": "宝剑2",
+          "rank": "2",
+          "suit": "spade",
+          "position": "切牌／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "2spad"
+        },
+        {
+          "symbol": "7/D",
+          "source_symbol_normalized": "7 di denari",
+          "label_zh": "钱币7",
+          "rank": "7",
+          "suit": "denari",
+          "position": "切牌／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "7den"
+        },
+        {
+          "symbol": "3/D",
+          "source_symbol_normalized": "3 di denari",
+          "label_zh": "钱币3",
+          "rank": "3",
+          "suit": "denari",
+          "position": "周二／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3den"
+        },
+        {
+          "symbol": "5/B",
+          "source_symbol_normalized": "5 di bastoni",
+          "label_zh": "棍棒5",
+          "rank": "5",
+          "suit": "bastoni",
+          "position": "周二／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "5bast"
+        },
+        {
+          "symbol": "2/S",
+          "source_symbol_normalized": "2 di spade",
+          "label_zh": "宝剑2",
+          "rank": "2",
+          "suit": "spade",
+          "position": "周二／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "2spad"
+        },
+        {
+          "symbol": "8/S",
+          "source_symbol_normalized": "8 di spade",
+          "label_zh": "宝剑8",
+          "rank": "8",
+          "suit": "spade",
+          "position": "周三／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "8spad"
+        },
+        {
+          "symbol": "N/B",
+          "source_symbol_normalized": "cavallo di bastoni",
+          "label_zh": "棍棒骑士",
+          "rank": "cavallo",
+          "suit": "bastoni",
+          "position": "周三／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "cav bast"
+        },
+        {
+          "symbol": "3/C",
+          "source_symbol_normalized": "3 di coppe",
+          "label_zh": "圣杯3",
+          "rank": "3",
+          "suit": "coppe",
+          "position": "周三／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3cop"
+        },
+        {
+          "symbol": "5/D",
+          "source_symbol_normalized": "5 di denari",
+          "label_zh": "钱币5",
+          "rank": "5",
+          "suit": "denari",
+          "position": "周四／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "5den"
+        },
+        {
+          "symbol": "2/C",
+          "source_symbol_normalized": "2 di coppe",
+          "label_zh": "圣杯2",
+          "rank": "2",
+          "suit": "coppe",
+          "position": "周四／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "2cop"
+        },
+        {
+          "symbol": "7/B",
+          "source_symbol_normalized": "7 di bastoni",
+          "label_zh": "棍棒7",
+          "rank": "7",
+          "suit": "bastoni",
+          "position": "周四／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "7bast"
+        },
+        {
+          "symbol": "4/B",
+          "source_symbol_normalized": "4 di bastoni",
+          "label_zh": "棍棒4",
+          "rank": "4",
+          "suit": "bastoni",
+          "position": "周五／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "4bas"
+        },
+        {
+          "symbol": "6/B",
+          "source_symbol_normalized": "6 di bastoni",
+          "label_zh": "棍棒6",
+          "rank": "6",
+          "suit": "bastoni",
+          "position": "周五／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "6bas"
+        },
+        {
+          "symbol": "3/S",
+          "source_symbol_normalized": "3 di spade",
+          "label_zh": "宝剑3",
+          "rank": "3",
+          "suit": "spade",
+          "position": "周五／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3spa"
+        },
+        {
+          "symbol": "3/B",
+          "source_symbol_normalized": "3 di bastoni",
+          "label_zh": "棍棒3",
+          "rank": "3",
+          "suit": "bastoni",
+          "position": "周六／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "3bast"
+        },
+        {
+          "symbol": "A/C",
+          "source_symbol_normalized": "asso di coppe",
+          "label_zh": "圣杯王牌",
+          "rank": "asso",
+          "suit": "coppe",
+          "position": "周六／2",
+          "orientation": "未记",
+          "reference_zh": "原帖与圣杯7合读为家庭聚餐。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "asso cop"
+        },
+        {
+          "symbol": "7/C",
+          "source_symbol_normalized": "7 di coppe",
+          "label_zh": "圣杯7",
+          "rank": "7",
+          "suit": "coppe",
+          "position": "周六／3",
+          "orientation": "未记",
+          "reference_zh": "原帖与圣杯王牌组成一对。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "7cop"
+        },
+        {
+          "symbol": "N/C",
+          "source_symbol_normalized": "cavallo di coppe",
+          "label_zh": "圣杯骑士",
+          "rank": "cavallo",
+          "suit": "coppe",
+          "position": "周日／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "cav cop"
+        },
+        {
+          "symbol": "4/S",
+          "source_symbol_normalized": "4 di spade",
+          "label_zh": "宝剑4",
+          "rank": "4",
+          "suit": "spade",
+          "position": "周日／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "4spa"
+        },
+        {
+          "symbol": "N/S",
+          "source_symbol_normalized": "cavallo di spade",
+          "label_zh": "宝剑骑士",
+          "rank": "cavallo",
+          "suit": "spade",
+          "position": "周日／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "cav spa"
+        },
+        {
+          "symbol": "8/D",
+          "source_symbol_normalized": "8 di denari",
+          "label_zh": "钱币8",
+          "rank": "8",
+          "suit": "denari",
+          "position": "周一／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "8den"
+        },
+        {
+          "symbol": "A/D",
+          "source_symbol_normalized": "asso di denari",
+          "label_zh": "钱币王牌",
+          "rank": "asso",
+          "suit": "denari",
+          "position": "周一／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "1den"
+        },
+        {
+          "symbol": "4/C",
+          "source_symbol_normalized": "4 di coppe",
+          "label_zh": "圣杯4",
+          "rank": "4",
+          "suit": "coppe",
+          "position": "周一／3",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "4cop"
+        }
+      ],
+      "study_aids": {
+        "method_note": "作者用 Predire Vos 释义，保留其数字写法和三张每日变式。原牌数字8不擅改为现代牌名。切牌不等于日位。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

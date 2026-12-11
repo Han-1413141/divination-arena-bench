@@ -1,0 +1,139 @@
+{
+  "case_id": "RG-805",
+  "method": "napoletane",
+  "form": {
+    "context": "这套房屋已经准备出售。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "房主在这一次挂牌期间是否卖掉了房屋？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Carte napoletane",
+      "layout": "三行各三张，Sora Marisa 牌阵。",
+      "cards": [
+        {
+          "symbol": "6/B",
+          "source_symbol_normalized": "6 di bastoni",
+          "label_zh": "棍棒6",
+          "rank": "6",
+          "suit": "bastoni",
+          "position": "原因／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "Sei di bastoni"
+        },
+        {
+          "symbol": "4/B",
+          "source_symbol_normalized": "4 di bastoni",
+          "label_zh": "棍棒4",
+          "rank": "4",
+          "suit": "bastoni",
+          "position": "原因／2",
+          "orientation": "未记",
+          "reference_zh": "作者联系到疏离或妨碍。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Quattro di bastoni"
+        },
+        {
+          "symbol": "3/B",
+          "source_symbol_normalized": "3 di bastoni",
+          "label_zh": "棍棒3",
+          "rank": "3",
+          "suit": "bastoni",
+          "position": "原因／3",
+          "orientation": "未记",
+          "reference_zh": "协商。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Tre di bastoni"
+        },
+        {
+          "symbol": "2/B",
+          "source_symbol_normalized": "2 di bastoni",
+          "label_zh": "棍棒2",
+          "rank": "2",
+          "suit": "bastoni",
+          "position": "发展／1",
+          "orientation": "未记",
+          "reference_zh": "分歧。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Due di bastoni"
+        },
+        {
+          "symbol": "5/D",
+          "source_symbol_normalized": "5 di denari",
+          "label_zh": "钱币5",
+          "rank": "5",
+          "suit": "denari",
+          "position": "发展／2",
+          "orientation": "未记",
+          "reference_zh": "作者与圣杯骑士合读，表示新情况。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cinque di denari"
+        },
+        {
+          "symbol": "N/C",
+          "source_symbol_normalized": "cavallo di coppe",
+          "label_zh": "圣杯骑士",
+          "rank": "cavallo",
+          "suit": "coppe",
+          "position": "发展／3",
+          "orientation": "未记",
+          "reference_zh": "来访或接洽者。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Cavallo di coppe"
+        },
+        {
+          "symbol": "3/C",
+          "source_symbol_normalized": "3 di coppe",
+          "label_zh": "圣杯3",
+          "rank": "3",
+          "suit": "coppe",
+          "position": "结果／1",
+          "orientation": "未记",
+          "reference_zh": "此帖联系到交换或置换。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Tre di coppe"
+        },
+        {
+          "symbol": "3/S",
+          "source_symbol_normalized": "3 di spade",
+          "label_zh": "宝剑3",
+          "rank": "3",
+          "suit": "spade",
+          "position": "结果／2",
+          "orientation": "未记",
+          "reference_zh": "对所议交易不利。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Tre di spade"
+        },
+        {
+          "symbol": "4/D",
+          "source_symbol_normalized": "4 di denari",
+          "label_zh": "钱币4",
+          "rank": "4",
+          "suit": "denari",
+          "position": "结果／3",
+          "orientation": "未记",
+          "reference_zh": "作者提醒谨慎、提防受骗。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "Quattro di denari"
+        }
+      ],
+      "study_aids": {
+        "method_note": "发题人明确说使用那不勒斯牌，借用西比拉牌阵和在论坛标作 Flora Vecchi 皮亚琴察牌的释义。遇到牌义差异依本次读法。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

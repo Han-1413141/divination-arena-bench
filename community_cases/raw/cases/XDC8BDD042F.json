@@ -1,0 +1,31 @@
+{
+  "case": "XDC8BDD042F",
+  "native": "liuyao",
+  "context": "一名求职者当天上午参加面试，下午问这次面试能否成功。所占为戌月辛酉日，风雷益变水雷屯。",
+  "question": {
+    "id": "XDC8BDD042FQ",
+    "stem": "这次面试能成功吗？",
+    "unit": "是否",
+    "options": [
+      "是",
+      "否"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "益",
+      "changed_hex": "屯",
+      "moving_lines": [
+        6
+      ],
+      "calendar": {
+        "month_branch": "戌",
+        "month_ganzhi": "甲戌",
+        "day_ganzhi": "辛酉",
+        "year": "甲辰",
+        "hour": "乙未"
+      }
+    }
+  ]
+}

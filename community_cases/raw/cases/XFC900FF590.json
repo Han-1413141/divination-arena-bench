@@ -1,0 +1,32 @@
+{
+  "case": "XFC900FF590",
+  "native": "liuyao",
+  "context": "求问者代表团队投一个项目，下周二开标，以硬币摇卦。所占为寅月丁巳日，天风姤变泽山咸。",
+  "question": {
+    "id": "XFC900FF590Q",
+    "stem": "团队这次能中标吗？",
+    "unit": "是否",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "姤",
+      "changed_hex": "咸",
+      "moving_lines": [
+        2,
+        6
+      ],
+      "calendar": {
+        "month_branch": "寅",
+        "month_ganzhi": "丙寅",
+        "day_ganzhi": "丁巳",
+        "year": "甲辰",
+        "hour": "乙巳"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "case": "X077C3FF52C",
+  "native": "liuyao",
+  "context": "系统故障导致多趟航班延误。旅客两天后早上要坐飞机，想知道自己这班会不会长时间延误。",
+  "question": {
+    "id": "X077C3FF52CQ-original",
+    "stem": "这班飞机实际发生了问事人担心的长时间延误吗？",
+    "unit": "是否",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "晋",
+      "changed_hex": "蒙",
+      "moving_lines": [
+        2,
+        4
+      ],
+      "calendar": {
+        "month_branch": "未",
+        "month_ganzhi": "辛未",
+        "day_ganzhi": "乙酉",
+        "year": "甲辰",
+        "hour": "丙子"
+      }
+    }
+  ]
+}

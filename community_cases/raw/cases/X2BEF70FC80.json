@@ -1,0 +1,29 @@
+{
+  "case": "X2BEF70FC80",
+  "native": "liuyao",
+  "context": "问事人的团队正在谈一项合作，对方答应周一回复。到周三主动询问，团队仍未获答复，项目需要继续进行。",
+  "question": {
+    "id": "X2BEF70FC80Q",
+    "stem": "在原帖指定的这个星期内，对方公司答应合作了吗？",
+    "unit": "是否在当周答应",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "艮",
+      "changed_hex": "艮",
+      "moving_lines": [],
+      "calendar": {
+        "month_branch": "卯",
+        "month_ganzhi": "己卯",
+        "day_ganzhi": "甲戌",
+        "year": "乙巳",
+        "hour": "乙丑"
+      }
+    }
+  ]
+}

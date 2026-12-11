@@ -1,0 +1,35 @@
+{
+  "case": "XAF29E3A0FC",
+  "native": "liuyao",
+  "context": "一名求职者离开工作多年的单位后，参加了新单位的面谈。谈话气氛不错，对方请其回去等消息。",
+  "question": {
+    "id": "XAF29E3A0FCQ",
+    "stem": "这家单位后来发来录取通知了吗？",
+    "unit": "是否收到录取通知",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "否",
+      "changed_hex": "大壮",
+      "moving_lines": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "calendar": {
+        "month_branch": "卯",
+        "month_ganzhi": "乙卯",
+        "day_ganzhi": "甲戌",
+        "year": "癸卯",
+        "hour": "己巳"
+      }
+    }
+  ]
+}

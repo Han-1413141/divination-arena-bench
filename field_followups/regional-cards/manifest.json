@@ -1,0 +1,156 @@
+{
+  "edition": "regional-cards-field02-0.1.0",
+  "case_count": 11,
+  "question_count": 11,
+  "printed_question_count": 11,
+  "event_groups": 11,
+  "methods": {
+    "baraja_espanola": 7,
+    "napoletane": 4
+  },
+  "cases": [
+    {
+      "id": "RG-784",
+      "path": "units/RG-784.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E784",
+      "related_series": null,
+      "stratum": "public_before_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "85141de73b7db95cdbf3462d9eb12aa5cddd57218310cf40d4e5d7eada2597cf"
+    },
+    {
+      "id": "RG-361",
+      "path": "units/RG-361.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E361",
+      "related_series": null,
+      "stratum": "public_before_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "1eee21a7db5a74e97ff6100234f1b980959ebc54ce4e0a46ac4f6b2576c1ce0c"
+    },
+    {
+      "id": "RG-592",
+      "path": "units/RG-592.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E592",
+      "related_series": null,
+      "stratum": "public_before_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "8726738fd6a09f213c051a0476810550df101ce429a352f26beb41b9084bc653"
+    },
+    {
+      "id": "RG-417",
+      "path": "units/RG-417.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E417",
+      "related_series": "SER-12",
+      "stratum": "public_before_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "cb3795d3ac9401885cd34b336be76dc54e0b751dc0dac8bdea6a2cb012f43a2d"
+    },
+    {
+      "id": "RG-236",
+      "path": "units/RG-236.json",
+      "method": "napoletane",
+      "event_group": "RG-E236",
+      "related_series": null,
+      "stratum": "public_before_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "3d0dac7c436375a3c49f435591fdb427ef388e0766f1e6bef3a4021b30c3ac33"
+    },
+    {
+      "id": "RG-953",
+      "path": "units/RG-953.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E953",
+      "related_series": null,
+      "stratum": "chart_edited_after_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "8191fface5c4b4c3f43a41722ba6ecef7d89fefdf3dfae2acd4bdf394b53a1e9"
+    },
+    {
+      "id": "RG-628",
+      "path": "units/RG-628.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E628",
+      "related_series": null,
+      "stratum": "chart_edited_after_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "2535685b70200a3f27149b0c82eefa68ade3774ff9bba3c018210bb99d005c14"
+    },
+    {
+      "id": "RG-805",
+      "path": "units/RG-805.json",
+      "method": "napoletane",
+      "event_group": "RG-E805",
+      "related_series": null,
+      "stratum": "chart_edited_after_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "1e43538193718b8ea4862736651b81bbc2b65e54fee69ba603991b7aa3112766"
+    },
+    {
+      "id": "RG-149",
+      "path": "units/RG-149.json",
+      "method": "napoletane",
+      "event_group": "RG-E149",
+      "related_series": "SER-12",
+      "stratum": "chart_edited_after_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "754a01c2c88352830403e84907376fc260eab72b35ef56f257427e372a4db956"
+    },
+    {
+      "id": "RG-472",
+      "path": "units/RG-472.json",
+      "method": "napoletane",
+      "event_group": "RG-E472",
+      "related_series": null,
+      "stratum": "original_pair_outputs_only",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "20f02358446f5d9b332bcef121c95041c022cb62be47011b26af171cf85f717c"
+    },
+    {
+      "id": "RG-319",
+      "path": "units/RG-319.json",
+      "method": "baraja_espanola",
+      "event_group": "RG-E319",
+      "related_series": null,
+      "stratum": "chart_edited_before_feedback",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "2c26c1f936232e8090839e67db848187f28b216846148f6b7efc0c3c895733a1"
+    }
+  ]
+}

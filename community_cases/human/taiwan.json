@@ -1,0 +1,253 @@
+{
+  "version": "community-field02/tw-release16-review-1",
+  "notes": {
+    "scope": "两站 v1.2.0 原 17 案排除短期出租时间窗未界定的 X2B80F436A5。新卷 16 案的 X41D3922F0A 改回具体寻获地点；保留旧版撤回前的17案审查。",
+    "counting": "准确率分母为该层合格首答；读者覆盖率分母为各来源入卷题数。原答方法仅凭选中帖明示的用法判断，同一读者不同回复可能归入不同方法；无法把未作可比答的人分配给某种术数。",
+    "event_unit": "一个独立论坛主题一案。未按同一读者重复答题视作独立参赛者。",
+    "source_role": "两家华语网站上的公共读者答帖，不能据署名推断真实身份或是否使用辅助工具。所有结局来自发题者反馈，均无冠军。",
+    "target_excluded": "X2B80F436A5",
+    "reworded_new_question": "X41D3922F0A",
+    "no_answer_breakdown": {
+      "无同精度可判定位断语": 1,
+      "只有条件": 1,
+      "没有所问粒度": 1
+    },
+    "new_question_secondary_only": {
+      "metric": "第一条具体建议地点是否命中，未作为明确/有倾向的定位断语，不计主表",
+      "correct": 0,
+      "eligible": 1
+    },
+    "model_submissions": 0,
+    "official_champion_accuracy": null
+  },
+  "overall": {
+    "roster_cases": 16,
+    "eligible_reader_answers": 13,
+    "correct": 7,
+    "without_comparable_answer": 3,
+    "reader_coverage": 0.8125,
+    "accuracy_among_eligible": 0.5384615384615384,
+    "distinct_pseudonymous_reader_groups": 6,
+    "by_answer_strength": {
+      "明确": {
+        "correct": 1,
+        "eligible": 2
+      },
+      "有倾向": {
+        "correct": 6,
+        "eligible": 11
+      }
+    }
+  },
+  "by_source_site": {
+    "DestinyNet": {
+      "roster_cases": 14,
+      "eligible_reader_answers": 11,
+      "correct": 6,
+      "without_comparable_answer": 3,
+      "reader_coverage": 0.7857142857142857,
+      "accuracy_among_eligible": 0.5454545454545454,
+      "distinct_pseudonymous_reader_groups": 4,
+      "by_answer_strength": {
+        "明确": {
+          "correct": 1,
+          "eligible": 2
+        },
+        "有倾向": {
+          "correct": 5,
+          "eligible": 9
+        }
+      }
+    },
+    "易学网": {
+      "roster_cases": 2,
+      "eligible_reader_answers": 2,
+      "correct": 1,
+      "without_comparable_answer": 0,
+      "reader_coverage": 1.0,
+      "accuracy_among_eligible": 0.5,
+      "distinct_pseudonymous_reader_groups": 2,
+      "by_answer_strength": {
+        "明确": {
+          "correct": 0,
+          "eligible": 0
+        },
+        "有倾向": {
+          "correct": 1,
+          "eligible": 2
+        }
+      }
+    }
+  },
+  "by_selected_readers_actual_method": {
+    "原答未说明方法": {
+      "correct": 2,
+      "eligible_reader_answers": 5,
+      "accuracy_among_eligible": 0.4,
+      "distinct_pseudonymous_reader_groups": 4,
+      "by_answer_strength": {
+        "明确": {
+          "correct": 1,
+          "eligible": 1
+        },
+        "有倾向": {
+          "correct": 1,
+          "eligible": 4
+        }
+      }
+    },
+    "周易爻辞": {
+      "correct": 3,
+      "eligible_reader_answers": 5,
+      "accuracy_among_eligible": 0.6,
+      "distinct_pseudonymous_reader_groups": 1,
+      "by_answer_strength": {
+        "明确": {
+          "correct": 0,
+          "eligible": 1
+        },
+        "有倾向": {
+          "correct": 3,
+          "eligible": 4
+        }
+      }
+    },
+    "纳甲六爻": {
+      "correct": 1,
+      "eligible_reader_answers": 2,
+      "accuracy_among_eligible": 0.5,
+      "distinct_pseudonymous_reader_groups": 1,
+      "by_answer_strength": {
+        "明确": {
+          "correct": 0,
+          "eligible": 0
+        },
+        "有倾向": {
+          "correct": 1,
+          "eligible": 2
+        }
+      }
+    },
+    "纳甲六爻及周易义理并用": {
+      "correct": 1,
+      "eligible_reader_answers": 1,
+      "accuracy_among_eligible": 1.0,
+      "distinct_pseudonymous_reader_groups": 1,
+      "by_answer_strength": {
+        "明确": {
+          "correct": 0,
+          "eligible": 0
+        },
+        "有倾向": {
+          "correct": 1,
+          "eligible": 1
+        }
+      }
+    }
+  },
+  "cross_site_actual_method": [
+    {
+      "source": "DestinyNet",
+      "selected_reader_method": "原答未说明方法",
+      "eligible_reader_answers": 4,
+      "correct": 2,
+      "distinct_pseudonymous_reader_groups": 3
+    },
+    {
+      "source": "DestinyNet",
+      "selected_reader_method": "周易爻辞",
+      "eligible_reader_answers": 5,
+      "correct": 3,
+      "distinct_pseudonymous_reader_groups": 1
+    },
+    {
+      "source": "DestinyNet",
+      "selected_reader_method": "纳甲六爻",
+      "eligible_reader_answers": 2,
+      "correct": 1,
+      "distinct_pseudonymous_reader_groups": 1
+    },
+    {
+      "source": "易学网",
+      "selected_reader_method": "原答未说明方法",
+      "eligible_reader_answers": 1,
+      "correct": 0,
+      "distinct_pseudonymous_reader_groups": 1
+    },
+    {
+      "source": "易学网",
+      "selected_reader_method": "纳甲六爻及周易义理并用",
+      "eligible_reader_answers": 1,
+      "correct": 1,
+      "distinct_pseudonymous_reader_groups": 1
+    }
+  ],
+  "source_roster": [
+    {
+      "case_id": "X17511F4041",
+      "source_url": "https://destiny.to/ubbthreads/topic/252036"
+    },
+    {
+      "case_id": "X2BEF70FC80",
+      "source_url": "https://destiny.to/ubbthreads/topic/257681"
+    },
+    {
+      "case_id": "X323278C487",
+      "source_url": "https://destiny.to/ubbthreads/topic/253596"
+    },
+    {
+      "case_id": "X35F47423F3",
+      "source_url": "https://destiny.to/ubbthreads/topic/254137"
+    },
+    {
+      "case_id": "X3B65F093A3",
+      "source_url": "https://destiny.to/ubbthreads/topic/252756"
+    },
+    {
+      "case_id": "X41D3922F0A",
+      "source_url": "https://destiny.to/ubbthreads/topic/109421"
+    },
+    {
+      "case_id": "X44454DEDD7",
+      "source_url": "https://destiny.to/ubbthreads/topic/250432"
+    },
+    {
+      "case_id": "X59B865BF53",
+      "source_url": "https://destiny.to/ubbthreads/topic/257433"
+    },
+    {
+      "case_id": "X6ED3B8FA4D",
+      "source_url": "https://www.eee-learning.com/forum/4773"
+    },
+    {
+      "case_id": "X78F7A41864",
+      "source_url": "https://destiny.to/ubbthreads/topic/244973"
+    },
+    {
+      "case_id": "X7E0384809F",
+      "source_url": "https://destiny.to/ubbthreads/topic/219510"
+    },
+    {
+      "case_id": "X8D8A0FE5D6",
+      "source_url": "https://destiny.to/ubbthreads/topic/255871"
+    },
+    {
+      "case_id": "XAF29E3A0FC",
+      "source_url": "https://destiny.to/ubbthreads/topic/251642"
+    },
+    {
+      "case_id": "XCDB614C743",
+      "source_url": "https://destiny.to/ubbthreads/topic/258414"
+    },
+    {
+      "case_id": "XD646FEB1FB",
+      "source_url": "https://www.eee-learning.com/forum/4512"
+    },
+    {
+      "case_id": "XF941A20E1A",
+      "source_url": "https://destiny.to/ubbthreads/topic/251864"
+    }
+  ],
+  "cannot_assign_reader_method_without_answer": 3,
+  "rule_sha256": "08f246949b32d35bb953d98d91825fe61955a34ccb44a16c89ef7a07fbb8aceb"
+}

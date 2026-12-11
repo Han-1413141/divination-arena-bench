@@ -1,0 +1,31 @@
+{
+  "case": "XB6E978EEA5",
+  "native": "liuyao",
+  "context": "求职者次日上午将参加一场面试，想知道能否被这家单位录用。所占为戌月己巳日，水山蹇变地山谦。",
+  "question": {
+    "id": "XB6E978EEA5Q",
+    "stem": "这次面试会让求职者得到这个岗位吗？",
+    "unit": "是否",
+    "options": [
+      "否",
+      "是"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "蹇",
+      "changed_hex": "谦",
+      "moving_lines": [
+        5
+      ],
+      "calendar": {
+        "month_branch": "戌",
+        "month_ganzhi": "丙戌",
+        "day_ganzhi": "己巳",
+        "year": "乙巳",
+        "hour": "庚午"
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "case_id": "RG-417",
+  "method": "baraja_espanola",
+  "form": {
+    "context": "问事人希望结识一名曾有机会到其工作场所的人。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "截至所问那个星期日，问事人是否如愿结识对方？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Baraja española",
+      "layout": "依次七张。",
+      "cards": [
+        {
+          "symbol": "K/C",
+          "source_symbol_normalized": "re di coppe",
+          "label_zh": "圣杯国王",
+          "rank": "re",
+          "suit": "coppe",
+          "position": "单列／1",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "re coppe"
+        },
+        {
+          "symbol": "7/B",
+          "source_symbol_normalized": "7 di bastoni",
+          "label_zh": "棍棒7",
+          "rank": "7",
+          "suit": "bastoni",
+          "position": "单列／2",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "7bast"
+        },
+        {
+          "symbol": "A/C",
+          "source_symbol_normalized": "asso di coppe",
+          "label_zh": "圣杯王牌",
+          "rank": "asso",
+          "suit": "coppe",
+          "position": "单列／3",
+          "orientation": "未记",
+          "reference_zh": "此读者把它和工作地点联系起来。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "1coppe"
+        },
+        {
+          "symbol": "J/D",
+          "source_symbol_normalized": "fante di denari",
+          "label_zh": "钱币侍从",
+          "rank": "fante",
+          "suit": "denari",
+          "position": "单列／4",
+          "orientation": "未记",
+          "reference_zh": "此读者用这张人物牌指代自己。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "fante di den"
+        },
+        {
+          "symbol": "A/D",
+          "source_symbol_normalized": "asso di denari",
+          "label_zh": "钱币王牌",
+          "rank": "asso",
+          "suit": "denari",
+          "position": "单列／5",
+          "orientation": "未记",
+          "reference_zh": "此读者取成功之意。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "1den"
+        },
+        {
+          "symbol": "4/C",
+          "source_symbol_normalized": "4 di coppe",
+          "label_zh": "圣杯4",
+          "rank": "4",
+          "suit": "coppe",
+          "position": "单列／6",
+          "orientation": "未记",
+          "reference_zh": null,
+          "reference_basis": "原帖未逐张释义，沿用已列牌名、花色和牌位。",
+          "source_symbol": "4cop"
+        },
+        {
+          "symbol": "K/D",
+          "source_symbol_normalized": "re di denari",
+          "label_zh": "钱币国王",
+          "rank": "re",
+          "suit": "denari",
+          "position": "单列／7",
+          "orientation": "未记",
+          "reference_zh": "此读者考虑用它指代对方。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "re di den"
+        }
+      ],
+      "study_aids": {
+        "method_note": "本题沿用当时所读的西班牙牌。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}

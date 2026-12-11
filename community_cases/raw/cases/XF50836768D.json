@@ -1,0 +1,31 @@
+{
+  "case": "XF50836768D",
+  "native": "liuyao",
+  "context": "工资发放已由集团领导签字。员工在当天上午询问财务能否在当天发放工资。",
+  "question": {
+    "id": "XF50836768DQ",
+    "stem": "这笔工资在起卦当日到账了吗？",
+    "unit": "是否",
+    "options": [
+      "是",
+      "否"
+    ]
+  },
+  "draws": [
+    {
+      "side": "本例",
+      "base_hex": "蒙",
+      "changed_hex": "涣",
+      "moving_lines": [
+        5
+      ],
+      "calendar": {
+        "month_branch": "子",
+        "month_ganzhi": "丙子",
+        "day_ganzhi": "辛酉",
+        "year": "甲辰",
+        "hour": "壬辰"
+      }
+    }
+  ]
+}

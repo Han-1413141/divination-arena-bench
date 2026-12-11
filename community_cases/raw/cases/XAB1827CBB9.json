@@ -1,0 +1,36 @@
+{
+  "case": "XAB1827CBB9",
+  "native": "yizhan",
+  "context": "同一申请季，一位申请者向两所大学申请研究生项目，先为甲校的录取机会起卦，次日为乙校的录取机会起卦。",
+  "question": {
+    "id": "XAB1827CBB9Q",
+    "stem": "最后是哪所学校发出了录取通知？",
+    "unit": "学校代号",
+    "options": [
+      "仅甲校",
+      "仅乙校",
+      "两所都发",
+      "两所都没发"
+    ]
+  },
+  "draws": [
+    {
+      "side": "甲校",
+      "base_hex": "坎",
+      "changed_hex": "屯",
+      "moving_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "side": "乙校",
+      "base_hex": "渐",
+      "changed_hex": "旅",
+      "moving_lines": [
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "RG-592",
+  "method": "baraja_espanola",
+  "form": {
+    "context": "原定星期五开一次工作会议。",
+    "instructions": "按原问选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这场工作会议是否在原定星期五召开？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Baraja española",
+      "layout": "40 张 Baraja，依次三张。",
+      "cards": [
+        {
+          "symbol": "4/B",
+          "source_symbol_normalized": "4 di bastoni",
+          "label_zh": "棍棒4",
+          "rank": "4",
+          "suit": "bastoni",
+          "position": "单列／1",
+          "orientation": "未记",
+          "reference_zh": "本帖联系到隐瞒、欺骗。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "4bs"
+        },
+        {
+          "symbol": "4/D",
+          "source_symbol_normalized": "4 di denari",
+          "label_zh": "钱币4",
+          "rank": "4",
+          "suit": "denari",
+          "position": "单列／2",
+          "orientation": "未记",
+          "reference_zh": "联系、约束。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "4dn"
+        },
+        {
+          "symbol": "3/C/r",
+          "source_symbol_normalized": "3 di coppe",
+          "label_zh": "圣杯3",
+          "rank": "3",
+          "suit": "coppe",
+          "position": "单列／3",
+          "orientation": "逆位",
+          "reference_zh": "作者在工作议题下与前一张合看。",
+          "reference_basis": "揭晓前本帖有相应简义",
+          "source_symbol": "3cp rov"
+        }
+      ],
+      "study_aids": {
+        "method_note": "原帖只标记第三张逆位，另外两张方向未写。",
+        "card_lookups": "每张牌的中文名、花色、点数和可核简义随牌位给出。没有记载的方向保留为未记。"
+      }
+    }
+  }
+}
