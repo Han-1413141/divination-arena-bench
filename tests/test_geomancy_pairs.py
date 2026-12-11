@@ -23,6 +23,12 @@ class GeomancyPairTest(unittest.TestCase):
                 self.assertEqual(view["chart"]["mothers_top_down"], native[:4])
             self.assertEqual([r["dot_rows"] for r in west["chart"]["figures"]], native[:15])
             compared = ["".join(map(str, r["marks"])) for r in arabic["chart"]["figures"]]
+            for row in arabic["chart"]["figures"]:
+                self.assertTrue(row["names_in_1920_comparative_table"])
+                if row["marks"] == [1, 2, 1, 2]:
+                    evidence = row["name_comparison_1952"]
+                    self.assertIsNone(evidence["unambiguous_name"])
+                    self.assertGreaterEqual(len(evidence["readings"]), 2)
             self.assertEqual(len(compared), 16)
             self.assertEqual(compared[:4], native[:4])
             changed_counts.append(sum(left != right for left, right in zip(compared, native)))

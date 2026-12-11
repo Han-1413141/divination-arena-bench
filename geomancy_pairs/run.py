@@ -52,7 +52,19 @@ def paper(source, case_id, profile, order="primary"):
     else:
         inputs = [[int(mark) for mark in mother] for mother in mothers]
         figures = chart.build("is.raml", {"mothers": inputs})["result"]["figures"]
-        definition = "四母从第一至第四输入，每图从顶到底读点。第五图取第四至第一母的底行，其后依次向上取行。图十六合第一图与第十五图。"
+        names = bench.read(HERE / "arabic_zanati_1952_by_marks.json")["figures"]
+        comparative = {row["code_4_top_to_bottom"]: row["ar_printed_readings"]
+                       for row in bench.read(HERE / "tannery_1920.json")["rows"]}
+        for figure in figures:
+            code = "".join(map(str, figure["marks"]))
+            entry = names[code]
+            figure["names_in_1920_comparative_table"] = comparative[code]
+            figure["name_comparison_1952"] = {"unambiguous_name": entry["single_supported_name"],
+                                             "readings": [{"name": c["name_ar"], "printed_pages": c["observed_pages"]}
+                                                          for c in entry["candidates"]]}
+        definition = ("四母从第一至第四输入，每图从顶到底读点。第五图取第四至第一母的底行，其后依次向上取行。"
+                      "图十六合第一图与第十五图。图名对照分列 1920 年学术比较表和 1952 年开罗刊本。"
+                      "后者各页有分歧时列候选，唯一图名留空。")
     return {"case_id": case_id, "profile": profile, "tradition": TITLES[profile], "form": form,
             "chart": {"mothers_top_down": mothers, "construction": definition, "figures": figures}}
 

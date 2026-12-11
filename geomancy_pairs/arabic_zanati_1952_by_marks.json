@@ -1,0 +1,293 @@
+{
+  "edition": "ZAN1952-PRINT",
+  "direction": "每个具名图从上到下，点为1、短横为2；横排名称和图栏按该印本从右到左对齐。",
+  "source_sha256": "4367f5c87a6a78fffac5fbf2cecb2ceb8339d7f27ba9a18cbcd9116eed66ea81",
+  "unique_scope": "只在这次核过的具名完整图单元中检验。只有该点串无第二名，且该名字无第二种点形，才填 single_supported_name。空值为缺证或冲突。",
+  "source_rows": 16,
+  "stable_name_to_code": 10,
+  "single_supported_code_to_name": 5,
+  "figures": {
+    "1111": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "طريق",
+          "row_id": "ZAN1952-13",
+          "observed_pages": [
+            8
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "1112": {
+      "single_supported_name": "عتبة خارجة",
+      "candidates": [
+        {
+          "name_ar": "عتبة خارجة",
+          "row_id": "ZAN1952-06",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "1121": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "جودلة",
+          "row_id": "ZAN1952-01",
+          "observed_pages": [
+            39,
+            6
+          ],
+          "name_to_pattern_uncontested": true
+        },
+        {
+          "name_ar": "نقي الخد",
+          "row_id": "ZAN1952-05",
+          "observed_pages": [
+            11
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "1122": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "انكيس",
+          "row_id": "ZAN1952-08",
+          "observed_pages": [
+            8
+          ],
+          "name_to_pattern_uncontested": false
+        },
+        {
+          "name_ar": "نصرة خارجة",
+          "row_id": "ZAN1952-09",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "1211": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "نقي الخد",
+          "row_id": "ZAN1952-05",
+          "observed_pages": [
+            39
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "1212": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "نقي الخد",
+          "row_id": "ZAN1952-05",
+          "observed_pages": [
+            8
+          ],
+          "name_to_pattern_uncontested": false
+        },
+        {
+          "name_ar": "قبض خارج",
+          "row_id": "ZAN1952-14",
+          "observed_pages": [
+            8
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "1221": {
+      "single_supported_name": "عقلة",
+      "candidates": [
+        {
+          "name_ar": "عقلة",
+          "row_id": "ZAN1952-10",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "1222": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "أحيان",
+          "row_id": "ZAN1952-02",
+          "observed_pages": [
+            8,
+            11
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "2111": {
+      "single_supported_name": "راية الفرح",
+      "candidates": [
+        {
+          "name_ar": "راية الفرح",
+          "row_id": "ZAN1952-03",
+          "observed_pages": [
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "2112": {
+      "single_supported_name": "اجتماع",
+      "candidates": [
+        {
+          "name_ar": "اجتماع",
+          "row_id": "ZAN1952-11",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "2121": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "قبض خارج",
+          "row_id": "ZAN1952-14",
+          "observed_pages": [
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": false
+        },
+        {
+          "name_ar": "قبض داخل",
+          "row_id": "ZAN1952-16",
+          "observed_pages": [
+            8,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "2122": {
+      "single_supported_name": null,
+      "candidates": []
+    },
+    "2211": {
+      "single_supported_name": "نصرة داخلة",
+      "candidates": [
+        {
+          "name_ar": "نصرة داخلة",
+          "row_id": "ZAN1952-12",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    },
+    "2212": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "بياض",
+          "row_id": "ZAN1952-04",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        },
+        {
+          "name_ar": "حمرة",
+          "row_id": "ZAN1952-07",
+          "observed_pages": [
+            39
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "2221": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "أحيان",
+          "row_id": "ZAN1952-02",
+          "observed_pages": [
+            39
+          ],
+          "name_to_pattern_uncontested": false
+        },
+        {
+          "name_ar": "حمرة",
+          "row_id": "ZAN1952-07",
+          "observed_pages": [
+            8
+          ],
+          "name_to_pattern_uncontested": false
+        },
+        {
+          "name_ar": "انكيس",
+          "row_id": "ZAN1952-08",
+          "observed_pages": [
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": false
+        }
+      ]
+    },
+    "2222": {
+      "single_supported_name": null,
+      "candidates": [
+        {
+          "name_ar": "طريق",
+          "row_id": "ZAN1952-13",
+          "observed_pages": [
+            11
+          ],
+          "name_to_pattern_uncontested": false
+        },
+        {
+          "name_ar": "جماعة",
+          "row_id": "ZAN1952-15",
+          "observed_pages": [
+            8,
+            11,
+            39
+          ],
+          "name_to_pattern_uncontested": true
+        }
+      ]
+    }
+  }
+}

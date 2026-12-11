@@ -11,6 +11,10 @@
 
 西方盘在每个位置直接列拉丁名、中文名、简义及传统配属。点形以自上而下的四行记数，两份不同的早期印本逐图核对，16 图 64 行均可对应。中文简义由本项目依据历史版本重新撰写，未复制馆藏图像。[Cattan，1591 年英译本，第 12 页](https://wellcomecollection.org/works/gk8r8xpn/items?canvas=40) · [Turner，1655 年英译本，第 3 页](https://en.wikisource.org/wiki/Page:Fourth_Book_of_Occult_Philosophy,_1655.djvu/27) · [结构化释义](western_figures.json)
 
+伊斯兰盘每个位置附有另一刊本的图名对照。开罗 1952 年《الفصل في أصول علم الرمل》印刷第 8、11、39 页自顶向下读点。十六个名字中，十个可以稳定读出四行图形；从点形反查名称时，只有五形的名称单一且各页相符。程序为其余十一形保留空的唯一名称，并给出能由具名印区核定的各个读法及页码。这份参考与构盘用的刊行图例分别标明，所取为术语、读数和自行撰写的索引。[1952 年刊本](https://archive.org/details/AAlexandrina-091908) · [逐形对照](arabic_zanati_1952_by_marks.json) · [西方旧刊与权利说明](western_sources.json)
+
+同盘还列出 Paul Tannery 文集 1920 年第四卷第 410 页比较表中的阿文图名。这张表的 16 行各配一种不同点形，有些格内列多种拼写。原表逐行未给出单一阿文抄本页码，因此程序直接标示为该比较表的记录。[比较表原页](https://archive.org/details/in.ernet.dli.2015.377302/page/n436/mode/1up) · [16 行结构化校录](tannery_1920.json)
+
 ## 出卷、查询和评分
 
 在仓库根目录运行，Python 只需标准库。研究者可用 `verify` 获得各条件的摘要。单案出卷直接给出全盘。查盘只读取同案指定位置，题面保留原来的选项顺序。换序检查另外使用 `--order rotated`，答卷按显示的内容评分。
