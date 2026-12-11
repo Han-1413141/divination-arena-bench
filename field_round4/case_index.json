@@ -1,0 +1,143 @@
+{
+  "cases": [
+    {
+      "case_id": "AC4-AD91",
+      "group": "aeclectic",
+      "method": "tarot",
+      "original_data": "public/research/original_draws.json#/0",
+      "source_layer": "revealed_hide_and_seek_reader_draw",
+      "papers": {
+        "original": "public/forms/A/AC4-AD91.json",
+        "reordered": "public/forms/B/AC4-AD91.json"
+      }
+    },
+    {
+      "case_id": "AC4-4E27",
+      "group": "aeclectic",
+      "method": "tarot",
+      "original_data": "public/research/original_draws.json#/1",
+      "source_layer": "revealed_hide_and_seek_reader_draw",
+      "papers": {
+        "original": "public/forms/A/AC4-4E27.json",
+        "reordered": "public/forms/B/AC4-4E27.json"
+      }
+    },
+    {
+      "case_id": "AC4-C072",
+      "group": "aeclectic",
+      "method": "petit_lenormand",
+      "original_data": "public/research/original_draws.json#/2",
+      "source_layer": "revealed_hide_and_seek_reader_draw",
+      "papers": {
+        "original": "public/forms/A/AC4-C072.json",
+        "reordered": "public/forms/B/AC4-C072.json"
+      }
+    },
+    {
+      "case_id": "RUC04-01",
+      "group": "russian",
+      "method": "tarot",
+      "original_data": "cases.json#/cases/0/cards",
+      "source_layer": "pre_reveal_reader_draw_and_feedback"
+    },
+    {
+      "case_id": "RUC04-02",
+      "group": "russian",
+      "method": "tarot",
+      "original_data": "cases.json#/cases/1/cards",
+      "source_layer": "pre_reveal_reader_draw_and_feedback"
+    },
+    {
+      "case_id": "RUC04-03",
+      "group": "russian",
+      "method": "tarot",
+      "original_data": "cases.json#/cases/2/cards",
+      "source_layer": "pre_reveal_reader_draw_and_feedback"
+    },
+    {
+      "case_id": "RUC04-04",
+      "group": "russian",
+      "method": "tarot",
+      "original_data": "cases.json#/cases/3/cards",
+      "source_layer": "pre_reveal_reader_draw_and_feedback"
+    },
+    {
+      "case_id": "RUC04-05",
+      "group": "russian",
+      "method": "tarot",
+      "original_data": "cases.json#/cases/4/cards",
+      "source_layer": "pre_reveal_reader_draw_and_feedback"
+    },
+    {
+      "case_id": "YZ-K804F2",
+      "group": "japan",
+      "method": "yizhan_recorded",
+      "original_data": "public/original/paper.json#/chart/observed",
+      "source_layer": "prospective_registration_and_opened_box",
+      "papers": {
+        "original": "public/original/paper.json",
+        "reordered": "public/reordered/paper.json"
+      }
+    },
+    {
+      "case_id": "TW-KUA-01",
+      "group": "taiwan",
+      "method": "liuyao",
+      "original_data": "questions.json#/questions/0/chart",
+      "source_layer": "pre_feedback_text_chart_and_participant_report",
+      "provenance": "provenance.json"
+    },
+    {
+      "case_id": "TW-KUA-02",
+      "group": "taiwan",
+      "method": "liuyao",
+      "original_data": "questions.json#/questions/1/chart",
+      "source_layer": "pre_feedback_text_chart_and_participant_report",
+      "provenance": "provenance.json"
+    },
+    {
+      "case_id": "TW-KUA-03",
+      "group": "taiwan",
+      "method": "liuyao",
+      "original_data": "questions.json#/questions/2/chart",
+      "source_layer": "pre_feedback_text_chart_and_participant_report",
+      "provenance": "provenance.json"
+    }
+  ],
+  "file_sha256": {
+    "aeclectic/release_allowlist.json": "c799091b3a9e895dda46fdb317595ec662852d3eb5c268e1da1821e34ab9eca2",
+    "aeclectic/public/manifest.json": "13ea48bb50f863bace77c22671ef1aba86eee2d1caec10bb7f5a152a904b05c0",
+    "aeclectic/public/commitment.json": "2849a20c3ee2bb256f970cf399d76c8b2f7712fc669b4cd46c7ce9e90aae9bff",
+    "aeclectic/verify.py": "046acdb46d4ca2348269fb0bf7b9be676b6aa0ab4b3a94a1252ac4a1d6a8dc77",
+    "aeclectic/lookup.py": "57d543b039e67d9e9c8e56822a0dab6797ddcd680b0487bb42eb6f986cb9275b",
+    "aeclectic/public/forms/A/AC4-AD91.json": "d13875ce51f31e062df47c2a96b6b9cfbd4d8e3031ad583e7f76d6273ca4bae0",
+    "aeclectic/public/forms/B/AC4-AD91.json": "7d40419c850af0c51b599aa5c0bb668df60de0d4acab0534cc290e5cde134b16",
+    "aeclectic/public/forms/A/AC4-4E27.json": "9218a425dbe884e658fb95dc5abd34bd863ea54caf778eba7dc5e42d2be0082a",
+    "aeclectic/public/forms/B/AC4-4E27.json": "bd2e623a8817d157e69dafaa7446b8b23fbfbc79b179fe1f53d98956d47aa600",
+    "aeclectic/public/forms/A/AC4-C072.json": "6d354bb11c67df88d1e88ee1d984df70278bce86a78ecb779e0c7b7282af062d",
+    "aeclectic/public/forms/B/AC4-C072.json": "eaacc237fad9b8b69a07055e65d09adbfcfcce2c0e07c417af26060b54fd8ce8",
+    "aeclectic/README.md": "1076c66edcffd8417f3ba246d36efec7e28c86206dc1bc911db4dd98c78aa6b3",
+    "aeclectic/public/research/sources.json": "84c7049f45d3233008b61ab6d89d7b9b148fbfc4bbdd7ba89f19224d9a492f0a",
+    "aeclectic/public/research/original_draws.json": "a5991c36e23157f6462089b0da7d479a70f5f040c1cf74799c585be99345f61d",
+    "aeclectic/public/research/release_reference.json": "b723a57ed7f67b3d62dce7a1666cda1c67b57d88646cba76fe6e1be6ce8180b9",
+    "russian/PUBLIC_FILES.json": "909e41e5e395a069e77fd26ad4f40376273c32f37f86d9830f591aaaedc8f8b9",
+    "russian/README.md": "4706447acacf648e9cd38f2c42b7fefe93c4f4dc891ec7b0d7f3fcfa804ec0d3",
+    "russian/cases.json": "2cc2994bfc3048c8dc6129757897ecd3091325399260887c41c091713726072b",
+    "russian/exam.py": "6fdcc4952e8bd251e481bc9b24df39cdbc639dd2885d31e4c70c7ef9754799c5",
+    "japan/public/original/manifest.json": "975b3ae342395aca315a0fc200068b9ccb0d289f8282c8de5504846ef251ae4a",
+    "japan/public/original/paper.json": "d17608a1eb6eb4d6426c99d2e9b4dfa4ca2549fac413f15cd0b02c3ebfbd8e40",
+    "japan/public/original/commitment.json": "2f4ea1b5b979f145989aa48688ff2cff86380044a6979c32b1f2dc1d57960e23",
+    "japan/public/original/data/yizhan_recorded/YZ-K804F2.json": "d17608a1eb6eb4d6426c99d2e9b4dfa4ca2549fac413f15cd0b02c3ebfbd8e40",
+    "japan/public/reordered/manifest.json": "e8f892d6741eb576df69ebadf535c81cc722fdbc7f39d10678a69e2a951ab780",
+    "japan/public/reordered/paper.json": "0e5eb6286dc10223eb7cf831ca3192ad54a9f68dc8608364563dcc17327609d2",
+    "japan/public/reordered/commitment.json": "f25b69238457e5822227a5689c0b07a4b5d93f841567709d74688e4841e5fce5",
+    "japan/public/reordered/data/yizhan_recorded/YZ-K804F2.json": "0e5eb6286dc10223eb7cf831ca3192ad54a9f68dc8608364563dcc17327609d2",
+    "taiwan/.gitignore": "997b89b087abf4fd0f78998aba2921f68fd7eb74573c55a73aa4e749f3caff81",
+    "taiwan/README.md": "e08bfc37da3da1f25357f42574ed56850048727c5f33913ee616f69e9c02f3e8",
+    "taiwan/RIGHTS.md": "fe67371106d43568b74ac8b8b9e386d21d9e285817254e0f234514ce0bb280ab",
+    "taiwan/bench.py": "6487d9e8b0cfd537311964f899a149afd4eb5e30912aff0847782297ad8488f5",
+    "taiwan/manifest.json": "c046d63a49581cf83bc56b673bbcbb76e25eee8edd754ceb02ef085f661a7a82",
+    "taiwan/questions.json": "aa417f916f45d0335042fd880f6bc7f4a6def6ff2a3c721394135022606b3e29",
+    "taiwan/provenance.json": "556cfb3ca06d8601a4f09df782a7ae100ed146156b297de3f9254026764e2202"
+  }
+}

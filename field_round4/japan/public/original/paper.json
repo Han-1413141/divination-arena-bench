@@ -1,0 +1,122 @@
+{
+  "case_id": "YZ-K804F2",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "出题人把三个候选物中的一件放进带盖的方形纸盒。题图中有一根黑柄金属指示棒、一只放在深色盘子上的白色包子，以及一袋桑叶茶和一杯茶。另一张题图中的纸盒盖着盖子，放在红花桌布上。公开答题期间，一位参加者报告火风鼎初爻。下列盘依据这条卦记录整理。",
+    "instructions": "只提交所选物件的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "纸盒中的物品是哪一件？",
+        "options": [
+          "可伸缩指示棒",
+          "黑胡椒猪肉包",
+          "桑叶茶"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "observed": {
+      "base": "火风鼎",
+      "moving_line": 1,
+      "order": "从下至上"
+    },
+    "computed": {
+      "base": {
+        "name": "鼎",
+        "full_name": "火风鼎",
+        "king_wen": 50,
+        "upper": "离",
+        "upper_image": "火",
+        "lower": "巽",
+        "lower_image": "风",
+        "bits_bottom_up": "011101"
+      },
+      "changed": {
+        "name": "大有",
+        "full_name": "火天大有",
+        "king_wen": 14,
+        "upper": "离",
+        "upper_image": "火",
+        "lower": "乾",
+        "lower_image": "天",
+        "bits_bottom_up": "111101"
+      },
+      "nuclear": {
+        "name": "夬",
+        "full_name": "泽天夬",
+        "king_wen": 43,
+        "upper": "兑",
+        "upper_image": "泽",
+        "lower": "乾",
+        "lower_image": "天",
+        "bits_bottom_up": "111110"
+      },
+      "complement": {
+        "name": "屯",
+        "full_name": "水雷屯",
+        "king_wen": 3,
+        "upper": "坎",
+        "upper_image": "水",
+        "lower": "震",
+        "lower_image": "雷",
+        "bits_bottom_up": "100010"
+      },
+      "reversed": {
+        "name": "革",
+        "full_name": "泽火革",
+        "king_wen": 49,
+        "upper": "兑",
+        "upper_image": "泽",
+        "lower": "离",
+        "lower_image": "火",
+        "bits_bottom_up": "101110"
+      },
+      "lines": [
+        {
+          "position": 1,
+          "title": "初六",
+          "polarity": "阴",
+          "moving": true,
+          "changed_polarity": "阳"
+        },
+        {
+          "position": 2,
+          "title": "九二",
+          "polarity": "阳",
+          "moving": false,
+          "changed_polarity": "阳"
+        },
+        {
+          "position": 3,
+          "title": "九三",
+          "polarity": "阳",
+          "moving": false,
+          "changed_polarity": "阳"
+        },
+        {
+          "position": 4,
+          "title": "九四",
+          "polarity": "阳",
+          "moving": false,
+          "changed_polarity": "阳"
+        },
+        {
+          "position": 5,
+          "title": "六五",
+          "polarity": "阴",
+          "moving": false,
+          "changed_polarity": "阴"
+        },
+        {
+          "position": 6,
+          "title": "上九",
+          "polarity": "阳",
+          "moving": false,
+          "changed_polarity": "阳"
+        }
+      ]
+    }
+  }
+}

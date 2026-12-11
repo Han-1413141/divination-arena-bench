@@ -1,0 +1,33 @@
+{
+  "case_id": "AC4-AD91",
+  "chart": [
+    {
+      "label_zh": "逆位宝剑六",
+      "orientation": "reversed",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Six of Swords",
+      "study_aid": "宝剑六常用于描述转移、渡过或离开；逆位可延伸为停留、迟滞或受阻。"
+    },
+    {
+      "label_zh": "逆位圣杯八",
+      "orientation": "reversed",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Eight of Cups",
+      "study_aid": "圣杯八常用于描述放下或离去；逆位可延伸为返回、迟疑或不愿离开。"
+    }
+  ],
+  "context": "家中的一盏金属烛灯已被藏好。灯的外壳仿旧式样，有一扇可以打开的小门。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "放在高处",
+      "放在接近地面的地方"
+    ],
+    "prompt": "这盏灯是摆在高处，还是放在接近地面的地方？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "保留一名揭晓前答手的原牌。原站图片、他人猜测、原答手解读未随题提供。"
+}

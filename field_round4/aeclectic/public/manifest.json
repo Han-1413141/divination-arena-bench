@@ -1,0 +1,73 @@
+{
+  "case_count": 3,
+  "case_rows": [
+    {
+      "case_id": "AC4-AD91",
+      "era": "modern",
+      "event_id": "AEC-212947-lantern",
+      "forms": {
+        "A": {
+          "path": "forms/A/AC4-AD91.json",
+          "sha256": "d13875ce51f31e062df47c2a96b6b9cfbd4d8e3031ad583e7f76d6273ca4bae0"
+        },
+        "B": {
+          "path": "forms/B/AC4-AD91.json",
+          "sha256": "7d40419c850af0c51b599aa5c0bb668df60de0d4acab0534cc290e5cde134b16"
+        }
+      },
+      "method": "tarot",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "same_edition_root": "AEC-212947"
+    },
+    {
+      "case_id": "AC4-4E27",
+      "era": "modern",
+      "event_id": "AEC-212947-mini-deck",
+      "forms": {
+        "A": {
+          "path": "forms/A/AC4-4E27.json",
+          "sha256": "9218a425dbe884e658fb95dc5abd34bd863ea54caf778eba7dc5e42d2be0082a"
+        },
+        "B": {
+          "path": "forms/B/AC4-4E27.json",
+          "sha256": "bd2e623a8817d157e69dafaa7446b8b23fbfbc79b179fe1f53d98956d47aa600"
+        }
+      },
+      "method": "tarot",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "same_edition_root": "AEC-212947"
+    },
+    {
+      "case_id": "AC4-C072",
+      "era": "modern",
+      "event_id": "AEC-212947-ceramic-dog",
+      "forms": {
+        "A": {
+          "path": "forms/A/AC4-C072.json",
+          "sha256": "6d354bb11c67df88d1e88ee1d984df70278bce86a78ecb779e0c7b7282af062d"
+        },
+        "B": {
+          "path": "forms/B/AC4-C072.json",
+          "sha256": "eaacc237fad9b8b69a07055e65d09adbfcfcce2c0e07c417af26060b54fd8ce8"
+        }
+      },
+      "method": "petit_lenormand",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "same_edition_root": "AEC-212947"
+    }
+  ],
+  "edition": "field04-aeclectic-text-1",
+  "method_counts": {
+    "petit_lenormand": 1,
+    "tarot": 2
+  }
+}

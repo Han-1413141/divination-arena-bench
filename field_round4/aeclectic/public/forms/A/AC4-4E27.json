@@ -1,0 +1,43 @@
+{
+  "case_id": "AC4-4E27",
+  "chart": [
+    {
+      "label_zh": "逆位宝剑一",
+      "orientation": "reversed",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Ace of Swords",
+      "study_aid": "宝剑一常关联判断、突破或清理；逆位可延伸为犹疑、混乱或受阻。"
+    },
+    {
+      "label_zh": "逆位正义",
+      "orientation": "reversed",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Justice",
+      "study_aid": "正义常关联衡量、规则和公正；逆位可延伸为失衡或错误判断。"
+    },
+    {
+      "label_zh": "星币九（方向未记）",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Nine of Pentacles",
+      "study_aid": "星币九常关联个人所有、独处及物质环境。原答没有明确该牌方向。"
+    }
+  ],
+  "context": "一副迷你扑克牌原本装在透明塑料盒内。出题人已把它藏在家里。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "小塑料袋",
+      "金属杯",
+      "布制笔袋",
+      "硬纸信封"
+    ],
+    "prompt": "除牌盒本身，揭晓时提到它被紧紧装进了哪种东西？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "保留一名揭晓前答手的原牌。原站图片、他人猜测、原答手解读未随题提供。"
+}

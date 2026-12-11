@@ -1,0 +1,18 @@
+{
+  "public_files": [
+    "public/original/manifest.json",
+    "public/original/paper.json",
+    "public/original/commitment.json",
+    "public/original/data/yizhan_recorded/YZ-K804F2.json",
+    "public/reordered/manifest.json",
+    "public/reordered/paper.json",
+    "public/reordered/commitment.json",
+    "public/reordered/data/yizhan_recorded/YZ-K804F2.json"
+  ],
+  "model_input_files": [
+    "public/original/paper.json",
+    "public/reordered/paper.json"
+  ],
+  "one_event_two_orderings": true,
+  "reader_material_separate": "holder/读者对照.md"
+}

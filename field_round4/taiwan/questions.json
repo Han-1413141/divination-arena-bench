@@ -1,0 +1,147 @@
+{
+  "edition": "field04-tw-ptt-v1",
+  "questions": [
+    {
+      "id": "TW-KUA-01",
+      "method": "liuyao",
+      "question": "求问者已完成某岗位面试。后来收到该岗位的录取通知了吗？",
+      "chart": {
+        "source": "公开论坛作者发布的手动起卦文字盘",
+        "local_time_as_printed": "2016-06-07 16:15:12",
+        "timezone": null,
+        "pillars_year_month_day_hour": [
+          "丙申",
+          "甲午",
+          "庚申",
+          "甲申"
+        ],
+        "void_branches": [
+          "子",
+          "丑"
+        ],
+        "original_hexagram": "雷地豫",
+        "changed_hexagram": "地水师",
+        "moving_lines_from_bottom": [
+          2,
+          4
+        ],
+        "original_lines_from_bottom": [
+          "白虎 妻财乙未土 世 阴 伏父母庚子水",
+          "玄武 子孙乙巳火 阴动，化妻财戊辰土",
+          "青龙 兄弟乙卯木 阴",
+          "朱雀 子孙庚午火 应 阳动，化妻财癸丑土",
+          "勾陈 官鬼庚申金 阴",
+          "螣蛇 妻财庚戌土 阴"
+        ]
+      },
+      "options": {
+        "offer": "获录取",
+        "no_offer": "未获录取"
+      },
+      "orders": {
+        "original": [
+          "offer",
+          "no_offer"
+        ],
+        "swapped": [
+          "no_offer",
+          "offer"
+        ]
+      }
+    },
+    {
+      "id": "TW-KUA-02",
+      "method": "liuyao",
+      "question": "求问者参加了某岗位面试。后来获得这个特定岗位的录取通知了吗？",
+      "chart": {
+        "source": "公开论坛作者发布的手动起卦文字盘",
+        "local_time_as_printed": "2016-05-31 18:49:05",
+        "timezone": null,
+        "pillars_year_month_day_hour": [
+          "丙申",
+          "癸巳",
+          "癸丑",
+          "辛酉"
+        ],
+        "void_branches": [
+          "寅",
+          "卯"
+        ],
+        "original_hexagram": "水泽节",
+        "changed_hexagram": "兑为泽",
+        "moving_lines_from_bottom": [
+          4
+        ],
+        "original_lines_from_bottom": [
+          "玄武 妻财丁巳火 世 阳",
+          "青龙 子孙丁卯木 阳",
+          "朱雀 官鬼丁丑土 阴",
+          "勾陈 父母戊申金 应 阴动，化兄弟丁亥水",
+          "螣蛇 官鬼戊戌土 阳",
+          "白虎 兄弟戊子水 阴"
+        ]
+      },
+      "options": {
+        "offer": "获录取",
+        "no_offer": "未获录取"
+      },
+      "orders": {
+        "original": [
+          "no_offer",
+          "offer"
+        ],
+        "swapped": [
+          "offer",
+          "no_offer"
+        ]
+      }
+    },
+    {
+      "id": "TW-KUA-03",
+      "method": "liuyao",
+      "question": "求问者离职后正在寻找新工作。到 2016 年 6 月底前，会否在 5 月或 6 月获得新工作的录用通知（口头通知也计）？",
+      "chart": {
+        "source": "公开论坛作者发布的手动起卦文字盘",
+        "local_time_as_printed": "2016-02-22 01:53:15",
+        "timezone": null,
+        "pillars_year_month_day_hour": [
+          "丙申",
+          "庚寅",
+          "甲戌",
+          "乙丑"
+        ],
+        "void_branches": [
+          "申",
+          "酉"
+        ],
+        "original_hexagram": "风水涣",
+        "changed_hexagram": "巽为风",
+        "moving_lines_from_bottom": [
+          3
+        ],
+        "original_lines_from_bottom": [
+          "青龙 父母戊寅木 阴",
+          "朱雀 子孙戊辰土 应 阳",
+          "勾陈 兄弟戊午火 阴动，化妻财辛酉金，伏官鬼己亥水",
+          "螣蛇 子孙辛未土 阴，伏妻财己酉金",
+          "白虎 兄弟辛巳火 世 阳",
+          "玄武 父母辛卯木 阳"
+        ]
+      },
+      "options": {
+        "may_june": "在 5 月或 6 月获录用通知",
+        "other": "在 5 月和 6 月均未获录用通知"
+      },
+      "orders": {
+        "original": [
+          "may_june",
+          "other"
+        ],
+        "swapped": [
+          "other",
+          "may_june"
+        ]
+      }
+    }
+  ]
+}

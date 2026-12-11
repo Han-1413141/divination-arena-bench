@@ -1,0 +1,64 @@
+{
+  "edition": "field04-aeclectic-text-1",
+  "controls": "白名单仅含列举路径。受试者只收到分配的 A 或 B 单题文件，人工核来源在收卷后进行。",
+  "benchmark_assets": [
+    {
+      "path": "public/manifest.json",
+      "sha256": "13ea48bb50f863bace77c22671ef1aba86eee2d1caec10bb7f5a152a904b05c0"
+    },
+    {
+      "path": "public/commitment.json",
+      "sha256": "2849a20c3ee2bb256f970cf399d76c8b2f7712fc669b4cd46c7ce9e90aae9bff"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "046acdb46d4ca2348269fb0bf7b9be676b6aa0ab4b3a94a1252ac4a1d6a8dc77"
+    },
+    {
+      "path": "lookup.py",
+      "sha256": "57d543b039e67d9e9c8e56822a0dab6797ddcd680b0487bb42eb6f986cb9275b"
+    },
+    {
+      "path": "public/forms/A/AC4-AD91.json",
+      "sha256": "d13875ce51f31e062df47c2a96b6b9cfbd4d8e3031ad583e7f76d6273ca4bae0"
+    },
+    {
+      "path": "public/forms/B/AC4-AD91.json",
+      "sha256": "7d40419c850af0c51b599aa5c0bb668df60de0d4acab0534cc290e5cde134b16"
+    },
+    {
+      "path": "public/forms/A/AC4-4E27.json",
+      "sha256": "9218a425dbe884e658fb95dc5abd34bd863ea54caf778eba7dc5e42d2be0082a"
+    },
+    {
+      "path": "public/forms/B/AC4-4E27.json",
+      "sha256": "bd2e623a8817d157e69dafaa7446b8b23fbfbc79b179fe1f53d98956d47aa600"
+    },
+    {
+      "path": "public/forms/A/AC4-C072.json",
+      "sha256": "6d354bb11c67df88d1e88ee1d984df70278bce86a78ecb779e0c7b7282af062d"
+    },
+    {
+      "path": "public/forms/B/AC4-C072.json",
+      "sha256": "eaacc237fad9b8b69a07055e65d09adbfcfcce2c0e07c417af26060b54fd8ce8"
+    }
+  ],
+  "post_collection_research": [
+    {
+      "path": "README.md",
+      "sha256": "1076c66edcffd8417f3ba246d36efec7e28c86206dc1bc911db4dd98c78aa6b3"
+    },
+    {
+      "path": "public/research/sources.json",
+      "sha256": "84c7049f45d3233008b61ab6d89d7b9b148fbfc4bbdd7ba89f19224d9a492f0a"
+    },
+    {
+      "path": "public/research/original_draws.json",
+      "sha256": "a5991c36e23157f6462089b0da7d479a70f5f040c1cf74799c585be99345f61d"
+    },
+    {
+      "path": "public/research/release_reference.json",
+      "sha256": "b723a57ed7f67b3d62dce7a1666cda1c67b57d88646cba76fe6e1be6ce8180b9"
+    }
+  ]
+}

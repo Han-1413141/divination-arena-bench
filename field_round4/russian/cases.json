@@ -1,0 +1,350 @@
+{
+  "schema": "field04-ru-cards/1",
+  "cases": [
+    {
+      "id": "RUC04-01",
+      "method": "tarot",
+      "design": "retrospective",
+      "question_zh": "2014 年 11 月 25 日，提问者的生活中发生了什么事？",
+      "deck": "韦特塔罗",
+      "visual_input": "原发题无图；指定答帖以文字记牌",
+      "withheld": "人名、出生日期与揭晓日期移除；其余保留题意",
+      "cards": [
+        {
+          "card_id": "C1",
+          "source_lexeme": "дьявол",
+          "name_zh": "恶魔",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "束缚",
+            "欲望"
+          ]
+        },
+        {
+          "card_id": "C2",
+          "source_lexeme": "8 мечей",
+          "name_zh": "宝剑八",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "受限",
+            "进退两难"
+          ]
+        },
+        {
+          "card_id": "C3",
+          "source_lexeme": "3 кубков",
+          "name_zh": "圣杯三",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "聚会",
+            "分享"
+          ]
+        },
+        {
+          "card_id": "C4",
+          "source_lexeme": "солнце",
+          "name_zh": "太阳",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "明朗",
+            "活力"
+          ]
+        },
+        {
+          "card_id": "C5",
+          "source_lexeme": "шут",
+          "name_zh": "愚者",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "起步",
+            "未知"
+          ]
+        }
+      ],
+      "order_variants": {
+        "source": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ],
+        "permuted": [
+          "C3",
+          "C4",
+          "C5",
+          "C2",
+          "C1"
+        ]
+      }
+    },
+    {
+      "id": "RUC04-02",
+      "method": "tarot",
+      "design": "retrospective",
+      "question_zh": "2016 年 6 月 11 日，这个人经历了什么事？",
+      "deck": "Логинова 塔罗",
+      "visual_input": "原发题无图；指定答帖以文字记牌",
+      "withheld": "人名、出生日期与揭晓日期移除；其余保留题意",
+      "cards": [
+        {
+          "card_id": "C1",
+          "source_lexeme": "Паж Кубков",
+          "name_zh": "圣杯侍从",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "情感消息",
+            "好奇"
+          ]
+        },
+        {
+          "card_id": "C2",
+          "source_lexeme": "3 Пентаклей",
+          "name_zh": "星币三",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "合作",
+            "共同建设"
+          ]
+        },
+        {
+          "card_id": "C3",
+          "source_lexeme": "Шут",
+          "name_zh": "愚者",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "新阶段",
+            "探索"
+          ]
+        }
+      ],
+      "order_variants": {
+        "source": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "permuted": [
+          "C2",
+          "C3",
+          "C1"
+        ]
+      }
+    },
+    {
+      "id": "RUC04-03",
+      "method": "tarot",
+      "design": "retrospective",
+      "question_zh": "2016 年 9 月 6 日，乌法当地时间 16:58，提问者收到一条与个人感情生活和家庭无关的消息。消息是什么？她觉得高兴还是难过？",
+      "deck": "马赛塔罗",
+      "visual_input": "原发题无图；指定答帖以文字记牌",
+      "withheld": "人名、出生日期与揭晓日期移除；其余保留题意",
+      "cards": [
+        {
+          "card_id": "C1",
+          "source_lexeme": "10 мечей",
+          "name_zh": "宝剑十",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "终结",
+            "压力"
+          ]
+        },
+        {
+          "card_id": "C2",
+          "source_lexeme": "6 посохов",
+          "name_zh": "权杖六",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "认可",
+            "进展"
+          ]
+        },
+        {
+          "card_id": "C3",
+          "source_lexeme": "4 пентаклей",
+          "name_zh": "星币四",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "持有",
+            "保守"
+          ]
+        },
+        {
+          "card_id": "C4",
+          "source_lexeme": "справедливость",
+          "name_zh": "正义",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "平衡",
+            "责任"
+          ]
+        }
+      ],
+      "order_variants": {
+        "source": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "permuted": [
+          "C1",
+          "C3",
+          "C4",
+          "C2"
+        ]
+      }
+    },
+    {
+      "id": "RUC04-04",
+      "method": "tarot",
+      "design": "retrospective",
+      "question_zh": "2016 年 10 月 8 日约 16:00–20:00，提问者与丈夫去丈夫的侄子家做客。大家在庆祝什么？",
+      "deck": "马赛塔罗",
+      "visual_input": "原发题无图；指定答帖以文字记牌",
+      "withheld": "人名、出生日期与揭晓日期移除；其余保留题意",
+      "cards": [
+        {
+          "card_id": "C1",
+          "source_lexeme": "паж кубков",
+          "name_zh": "圣杯侍从",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "情感消息",
+            "邀请"
+          ]
+        },
+        {
+          "card_id": "C2",
+          "source_lexeme": "4 посохов",
+          "name_zh": "权杖四",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "庆祝",
+            "稳定"
+          ]
+        },
+        {
+          "card_id": "C3",
+          "source_lexeme": "дьявол",
+          "name_zh": "恶魔",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "欲望",
+            "束缚"
+          ]
+        },
+        {
+          "card_id": "C4",
+          "source_lexeme": "9 пентаклей",
+          "name_zh": "星币九",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "自足",
+            "物质成果"
+          ]
+        }
+      ],
+      "order_variants": {
+        "source": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "permuted": [
+          "C1",
+          "C2",
+          "C4",
+          "C3"
+        ]
+      }
+    },
+    {
+      "id": "RUC04-05",
+      "method": "tarot",
+      "design": "retrospective",
+      "question_zh": "2017 年 6 月 17 日，提问者当天经历了什么事？请答她的主要活动或当天发生的一件重要事。",
+      "deck": "韦特塔罗",
+      "visual_input": "原发题无图；指定答帖以文字记牌",
+      "withheld": "人名、出生日期与揭晓日期移除；其余保留题意",
+      "cards": [
+        {
+          "card_id": "C1",
+          "source_lexeme": "2к.",
+          "name_zh": "圣杯二",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "会面",
+            "结伴"
+          ]
+        },
+        {
+          "card_id": "C2",
+          "source_lexeme": "Жрица",
+          "name_zh": "女祭司",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "内省",
+            "隐情"
+          ]
+        },
+        {
+          "card_id": "C3",
+          "source_lexeme": "6м.",
+          "name_zh": "宝剑六",
+          "orientation": "未注明",
+          "role": "列出",
+          "traditional_keywords": [
+            "过渡",
+            "出行"
+          ]
+        },
+        {
+          "card_id": "C4",
+          "source_lexeme": "3п.",
+          "name_zh": "星币三",
+          "orientation": "未注明",
+          "role": "补牌",
+          "traditional_keywords": [
+            "协作",
+            "学习"
+          ]
+        }
+      ],
+      "order_variants": {
+        "source": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "permuted": [
+          "C2",
+          "C3",
+          "C1",
+          "C4"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "rows": [
+    {
+      "case_id": "AC4-AD91",
+      "event_id": "AEC-212947-lantern",
+      "era": "modern",
+      "year": 2014,
+      "method": "tarot",
+      "original_draw": {
+        "annotation": "原牌读者另结合自述的视觉联想；研究卷只保留两张明记逆位的牌。",
+        "case_id": "AC4-AD91",
+        "declared_sequence": [
+          {
+            "orientation": "reversed",
+            "source_name": "Six of Swords"
+          },
+          {
+            "orientation": "reversed",
+            "source_name": "Eight of Cups"
+          }
+        ],
+        "draw_source": {
+          "archived_post_section_sha256": "e2408260fd942c1ee4c0776040c3999fd7f63a922b64c39cb82343ebc8486113",
+          "post_id": "3864676",
+          "post_number": 12,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3864676",
+          "snapshot_file_sha256": "bcd6440815a4950cb6e179b6b4322b0852ce4e898d2f57585dc46328fe1efcc6",
+          "snapshot_url": "https://web.archive.org/web/20150331040359id_/http://tarotforum.net/showthread.php?t=212947&page=2",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-2"
+        },
+        "positions": null,
+        "source_deck_edition": "unknown"
+      },
+      "source_evidence": {
+        "opening": {
+          "archived_post_section_sha256": "e048ea203a99cf1a317a0bcdb548017dc786816594fe4bc317ba2f5fb60e8a80",
+          "post_id": "3863282",
+          "post_number": 2,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3863282",
+          "snapshot_file_sha256": "6271676966162af4511ccc50c81df674f6e691196964886c58dccbb11d8cd3ce",
+          "snapshot_url": "https://web.archive.org/web/20150401011432id_/http://tarotforum.net/showthread.php?t=212947",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/"
+        },
+        "photo_at_opening": {
+          "archived_post_section_sha256": "3372a01919f8d9da5522974891b135b1d88939f5f0a4a6c976e68495ae3cb27c",
+          "post_id": "3863292",
+          "post_number": 4,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3863292",
+          "snapshot_file_sha256": "6271676966162af4511ccc50c81df674f6e691196964886c58dccbb11d8cd3ce",
+          "snapshot_url": "https://web.archive.org/web/20150401011432id_/http://tarotforum.net/showthread.php?t=212947",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/"
+        },
+        "pre_reveal_reader": {
+          "archived_post_section_sha256": "e2408260fd942c1ee4c0776040c3999fd7f63a922b64c39cb82343ebc8486113",
+          "post_id": "3864676",
+          "post_number": 12,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3864676",
+          "snapshot_file_sha256": "bcd6440815a4950cb6e179b6b4322b0852ce4e898d2f57585dc46328fe1efcc6",
+          "snapshot_url": "https://web.archive.org/web/20150331040359id_/http://tarotforum.net/showthread.php?t=212947&page=2",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-2"
+        },
+        "judge_post": {
+          "archived_post_section_sha256": "bba288f4ddacf017b0c03049938ac7bbd951f834a8a15c6d0d5d08314ffd235b",
+          "post_id": "3865515",
+          "post_number": 15,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3865515",
+          "snapshot_file_sha256": "bcd6440815a4950cb6e179b6b4322b0852ce4e898d2f57585dc46328fe1efcc6",
+          "snapshot_url": "https://web.archive.org/web/20150331040359id_/http://tarotforum.net/showthread.php?t=212947&page=2",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-2"
+        },
+        "winner_submission": {
+          "archived_post_section_sha256": "951c9420b1538c0030d9e9a3022cbe31abbbd53bcffa69a44e3d1f2dd3f7d0ac",
+          "post_id": "3863645",
+          "post_number": 5,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3863645",
+          "snapshot_file_sha256": "6271676966162af4511ccc50c81df674f6e691196964886c58dccbb11d8cd3ce",
+          "snapshot_url": "https://web.archive.org/web/20150401011432id_/http://tarotforum.net/showthread.php?t=212947",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/"
+        }
+      },
+      "reference_counts": {
+        "historical_participants": 3,
+        "announced_round_winners": 1,
+        "pre_reveal_human_answers_using_released_draw": 1,
+        "answers_from_round_winner_using_released_draw": 0,
+        "humans_given_benchmark_options_and_same_inputs": 0
+      },
+      "condition_differences": {
+        "historical_prompt": "公开自由作答寻找藏物，主持人判断最接近的猜测。",
+        "benchmark_prompt": "中文单属性选择题。同一抽牌记录，新增选项和牌义辅助。",
+        "original_pictures_included": false,
+        "original_reader_interpretation_included": false,
+        "previous_guesses_included": false,
+        "same_conditions": false
+      },
+      "reuse": {
+        "package": "匿名改写题面、必要事实、原始抽牌事实和来源定位链接。",
+        "original_photos_republication_authorized": false,
+        "original_post_text_included": false,
+        "source_license": "未核实可授权转载的开放许可"
+      }
+    },
+    {
+      "case_id": "AC4-4E27",
+      "event_id": "AEC-212947-mini-deck",
+      "era": "modern",
+      "year": 2014,
+      "method": "tarot",
+      "original_draw": {
+        "annotation": "第三张只写牌名；按未报告处理。",
+        "case_id": "AC4-4E27",
+        "declared_sequence": [
+          {
+            "orientation": "reversed",
+            "source_name": "Ace of Swords"
+          },
+          {
+            "orientation": "reversed",
+            "source_name": "Justice"
+          },
+          {
+            "orientation": "not_reported",
+            "source_name": "Nine of Pentacles"
+          }
+        ],
+        "draw_source": {
+          "archived_post_section_sha256": "f5e65a5469c10d825faf77d4d361a2d3dca283ecdf3462f944c1224c3d5d0759",
+          "post_id": "3868099",
+          "post_number": 25,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3868099",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        },
+        "positions": null,
+        "source_deck_edition": "unknown"
+      },
+      "source_evidence": {
+        "opening": {
+          "archived_post_section_sha256": "3b7c15bb1ea2a06d444446111a20d5d2b5ca621cb05d0db650a85e11decfb88b",
+          "post_id": "3866769",
+          "post_number": 19,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3866769",
+          "snapshot_file_sha256": "bcd6440815a4950cb6e179b6b4322b0852ce4e898d2f57585dc46328fe1efcc6",
+          "snapshot_url": "https://web.archive.org/web/20150331040359id_/http://tarotforum.net/showthread.php?t=212947&page=2",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-2"
+        },
+        "photo_at_opening": {
+          "archived_post_section_sha256": "25e5e7446301e582e73c975def0cca24b704242e2f2bda0526b931cf43f95395",
+          "post_id": "3867009",
+          "post_number": 20,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3867009",
+          "snapshot_file_sha256": "bcd6440815a4950cb6e179b6b4322b0852ce4e898d2f57585dc46328fe1efcc6",
+          "snapshot_url": "https://web.archive.org/web/20150331040359id_/http://tarotforum.net/showthread.php?t=212947&page=2",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-2"
+        },
+        "pre_reveal_reader": {
+          "archived_post_section_sha256": "f5e65a5469c10d825faf77d4d361a2d3dca283ecdf3462f944c1224c3d5d0759",
+          "post_id": "3868099",
+          "post_number": 25,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3868099",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        },
+        "judge_post": {
+          "archived_post_section_sha256": "6e9ba29e920d81fdee695548d59f6a9706bb1fbf2c810dcb3926f7aced86d3c4",
+          "post_id": "3868350",
+          "post_number": 27,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3868350",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        },
+        "winner_submission": {
+          "archived_post_section_sha256": "1a98c142d16e04b7052e675649f1cf77d7262ea485baada802dc219cdea1143f",
+          "post_id": "3867403",
+          "post_number": 21,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3867403",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        }
+      },
+      "reference_counts": {
+        "historical_participants": 3,
+        "announced_round_winners": 1,
+        "pre_reveal_human_answers_using_released_draw": 1,
+        "answers_from_round_winner_using_released_draw": 0,
+        "humans_given_benchmark_options_and_same_inputs": 0
+      },
+      "condition_differences": {
+        "historical_prompt": "公开自由作答寻找藏物，主持人判断最接近的猜测。",
+        "benchmark_prompt": "中文单属性选择题。同一抽牌记录，新增选项和牌义辅助。",
+        "original_pictures_included": false,
+        "original_reader_interpretation_included": false,
+        "previous_guesses_included": false,
+        "same_conditions": false
+      },
+      "reuse": {
+        "package": "匿名改写题面、必要事实、原始抽牌事实和来源定位链接。",
+        "original_photos_republication_authorized": false,
+        "original_post_text_included": false,
+        "source_license": "未核实可授权转载的开放许可"
+      }
+    },
+    {
+      "case_id": "AC4-C072",
+      "event_id": "AEC-212947-ceramic-dog",
+      "era": "modern",
+      "year": 2014,
+      "method": "petit_lenormand",
+      "original_draw": {
+        "annotation": "三张位置问题由原答手明示，未给反向或特定商业版本。",
+        "case_id": "AC4-C072",
+        "declared_sequence": [
+          {
+            "orientation": "not_reported",
+            "source_name": "Garden"
+          },
+          {
+            "orientation": "not_reported",
+            "source_name": "Snake"
+          },
+          {
+            "orientation": "not_reported",
+            "source_name": "Fox"
+          }
+        ],
+        "draw_source": {
+          "archived_post_section_sha256": "a2b0014266a42269efe9ae3f411412ddf33e5e3683c3f0f6adfe8dfe70df67bf",
+          "post_id": "3869953",
+          "post_number": 33,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3869953",
+          "snapshot_file_sha256": "409e2c28017d857032cc2f550dbc745ef68f4a5899bc2b3e438dd2de4947e965",
+          "snapshot_url": "https://web.archive.org/web/20150331032816id_/http://tarotforum.net/showthread.php?t=212947&page=4",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-4"
+        },
+        "positions": [
+          "用来断房间",
+          "用来断高低",
+          "用来断具体位置"
+        ],
+        "source_deck_edition": "unknown"
+      },
+      "source_evidence": {
+        "opening": {
+          "archived_post_section_sha256": "879161b24370ea33c1566a0eed3a77de3250d7e30dca11eea2b51235c46efa4e",
+          "post_id": "3869225",
+          "post_number": 29,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3869225",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        },
+        "photo_at_opening": {
+          "archived_post_section_sha256": "879161b24370ea33c1566a0eed3a77de3250d7e30dca11eea2b51235c46efa4e",
+          "post_id": "3869225",
+          "post_number": 29,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3869225",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        },
+        "pre_reveal_reader": {
+          "archived_post_section_sha256": "a2b0014266a42269efe9ae3f411412ddf33e5e3683c3f0f6adfe8dfe70df67bf",
+          "post_id": "3869953",
+          "post_number": 33,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3869953",
+          "snapshot_file_sha256": "409e2c28017d857032cc2f550dbc745ef68f4a5899bc2b3e438dd2de4947e965",
+          "snapshot_url": "https://web.archive.org/web/20150331032816id_/http://tarotforum.net/showthread.php?t=212947&page=4",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-4"
+        },
+        "judge_post": {
+          "archived_post_section_sha256": "ed4e361a25d1a0db2b3c82dcfc3d76e5430902b870e62b07cda92ae462697a7e",
+          "post_id": "3870079",
+          "post_number": 35,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3870079",
+          "snapshot_file_sha256": "409e2c28017d857032cc2f550dbc745ef68f4a5899bc2b3e438dd2de4947e965",
+          "snapshot_url": "https://web.archive.org/web/20150331032816id_/http://tarotforum.net/showthread.php?t=212947&page=4",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-4"
+        },
+        "winner_submission": {
+          "archived_post_section_sha256": "4228adf70d881dc296b48a971dd21dfc3478d157d34515553011b76e9e22cac6",
+          "post_id": "3869636",
+          "post_number": 30,
+          "primary_old_url": "https://tarotforum.net/showpost.php?p=3869636",
+          "snapshot_file_sha256": "d24477f16f98a738c3fc92b43e2ebc1981fa2ae0925d26afaf45161a290d2508",
+          "snapshot_url": "https://web.archive.org/web/20150401005026id_/http://tarotforum.net/showthread.php?t=212947&page=3",
+          "thread_page_url": "https://tarotforum.net/threads/divination-game-where-is-it-2.212947/page-3"
+        }
+      },
+      "reference_counts": {
+        "historical_participants": 3,
+        "announced_round_winners": 1,
+        "pre_reveal_human_answers_using_released_draw": 1,
+        "answers_from_round_winner_using_released_draw": 0,
+        "humans_given_benchmark_options_and_same_inputs": 0
+      },
+      "condition_differences": {
+        "historical_prompt": "公开自由作答寻找藏物，主持人判断最接近的猜测。",
+        "benchmark_prompt": "中文单属性选择题。同一抽牌记录，新增选项和牌义辅助。",
+        "original_pictures_included": false,
+        "original_reader_interpretation_included": false,
+        "previous_guesses_included": false,
+        "same_conditions": false
+      },
+      "reuse": {
+        "package": "匿名改写题面、必要事实、原始抽牌事实和来源定位链接。",
+        "original_photos_republication_authorized": false,
+        "original_post_text_included": false,
+        "source_license": "未核实可授权转载的开放许可"
+      }
+    }
+  ],
+  "excluded_overlap": [
+    {
+      "case_id": "AC4-F38B",
+      "existing_id": "IX86478216521B",
+      "basis": "相同藏物事件、同一开题帖和同一 Pagan Cats 三张牌记录。"
+    }
+  ]
+}

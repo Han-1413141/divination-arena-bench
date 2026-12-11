@@ -1,0 +1,43 @@
+{
+  "case_id": "AC4-C072",
+  "chart": [
+    {
+      "label_zh": "花园",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": "用来断房间",
+      "source_name": "Garden",
+      "study_aid": "花园常用于描述公共空间、社交与聚集。"
+    },
+    {
+      "label_zh": "蛇",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": "用来断高低",
+      "source_name": "Snake",
+      "study_aid": "蛇常用于描述曲折、复杂或缠绕。"
+    },
+    {
+      "label_zh": "狐狸",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": "用来断具体位置",
+      "source_name": "Fox",
+      "study_aid": "狐狸常用于描述警觉、机巧和隐蔽。"
+    }
+  ],
+  "context": "出题人把一件多年前获赠的陶瓷小狗摆件藏在家中。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "浴室",
+      "厨房",
+      "客厅",
+      "卧室"
+    ],
+    "prompt": "揭晓时，摆件位于哪个房间？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "保留一名揭晓前答手的原牌。原站图片、他人猜测、原答手解读未随题提供。"
+}

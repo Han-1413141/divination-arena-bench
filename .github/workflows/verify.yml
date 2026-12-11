@@ -39,6 +39,14 @@ jobs:
           python3 -X utf8 -B era_sets/deliver.py verify --era classical
           python3 -X utf8 -B era_sets/scores/test_scores.py
           python3 -X utf8 -B study_resources/hexagram_views_by_source/verify.py --repo .
+      - name: Verify modern field v0.4 and the hundred-case method comparison
+        run: |
+          python3 -X utf8 -B field_round4/cases.py verify
+          python3 -X utf8 -B study_resources/modern100_paired/exam.py verify
+          python3 -X utf8 -B docs/modern100/build.py . --out "$RUNNER_TEMP/modern100-count"
+          for f in methods.csv question_registry.csv catalog_entries.csv paired_core_views.csv summary.json; do
+            cmp "docs/modern100/$f" "$RUNNER_TEMP/modern100-count/$f"
+          done
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations
