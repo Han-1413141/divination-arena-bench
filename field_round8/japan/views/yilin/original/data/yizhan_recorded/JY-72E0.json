@@ -1,0 +1,137 @@
+{
+  "case_id": "JY-72E0",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏的是哪一种礼券？",
+        "options": [
+          "QUO 礼品卡",
+          "花卉绿植礼券",
+          "百货店通用商品券",
+          "冰淇淋礼券",
+          "大米券",
+          "JEF 餐饮礼券"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "蛊",
+      "full_name": "山风蛊",
+      "king_wen": 18,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011001"
+    },
+    "changed": {
+      "name": "鼎",
+      "full_name": "火风鼎",
+      "king_wen": 50,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011101"
+    },
+    "nuclear": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "king_wen": 54,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110100"
+    },
+    "complement": {
+      "name": "随",
+      "full_name": "泽雷随",
+      "king_wen": 17,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100110"
+    },
+    "reversed": {
+      "name": "随",
+      "full_name": "泽雷随",
+      "king_wen": 17,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100110"
+    },
+    "moving_positions": [
+      4
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "本卦": "山风蛊",
+      "原载动爻": 4,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "pair_key": "18-50",
+      "reference_passage": "獐鹿雉&KR0693;羣聚東國盧黄白脊俱往追逐九齚十得主君有喜",
+      "external_glyphs": {
+        "&KR0693;": {
+          "asset": "yilin_assets/KR0693.png",
+          "sha256": "af79291b1ac1836bbbcb6b108477053a05b43bcdcf8b022a90f3017b198919a6"
+        }
+      }
+    }
+  }
+}

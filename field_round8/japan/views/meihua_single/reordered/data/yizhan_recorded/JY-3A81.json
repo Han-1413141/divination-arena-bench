@@ -1,0 +1,195 @@
+{
+  "case_id": "JY-3A81",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏的是哪一种礼券？",
+        "options": [
+          "图书卡",
+          "啤酒券",
+          "冰淇淋礼券",
+          "花卉绿植礼券",
+          "百货店通用商品券",
+          "QUO 礼品卡"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "丰",
+      "full_name": "雷火丰",
+      "king_wen": 55,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101100"
+    },
+    "changed": {
+      "name": "明夷",
+      "full_name": "地火明夷",
+      "king_wen": 36,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101000"
+    },
+    "nuclear": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "king_wen": 28,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011110"
+    },
+    "complement": {
+      "name": "涣",
+      "full_name": "风水涣",
+      "king_wen": 59,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010011"
+    },
+    "reversed": {
+      "name": "旅",
+      "full_name": "火山旅",
+      "king_wen": 56,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001101"
+    },
+    "moving_positions": [
+      4
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "雷火丰",
+      "原载动爻": 4,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "base": {
+        "name": "丰",
+        "full_name": "雷火丰",
+        "bits_bottom_up": "101100",
+        "upper": "震",
+        "lower": "离"
+      },
+      "changed": {
+        "name": "明夷",
+        "full_name": "地火明夷",
+        "bits_bottom_up": "101000",
+        "upper": "坤",
+        "lower": "离"
+      },
+      "moving_position": 4,
+      "mutual": {
+        "name": "大过",
+        "full_name": "泽风大过",
+        "bits_bottom_up": "011110",
+        "upper": "兑",
+        "lower": "巽"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "lower",
+          "trigram": "离",
+          "element": "火",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "upper",
+          "trigram": "震",
+          "element": "木",
+          "relation_to_body": "对方生体"
+        },
+        "body_mutual": {
+          "half": "lower",
+          "trigram": "巽",
+          "element": "木",
+          "relation_to_body": "对方生体"
+        },
+        "use_mutual": {
+          "half": "upper",
+          "trigram": "兑",
+          "element": "金",
+          "relation_to_body": "体克对方"
+        },
+        "changed_use": {
+          "half": "upper",
+          "trigram": "坤",
+          "element": "土",
+          "relation_to_body": "体生对方"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

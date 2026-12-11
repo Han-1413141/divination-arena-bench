@@ -1,0 +1,252 @@
+{
+  "case_id": "JY-93CC",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏着的东西是哪一地的特产？",
+        "options": [
+          "千叶县",
+          "广岛县",
+          "兵库县",
+          "岩手县",
+          "爱媛县",
+          "福冈县"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "困",
+      "full_name": "泽水困",
+      "king_wen": 47,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010110"
+    },
+    "changed": {
+      "name": "兑",
+      "full_name": "兑为泽",
+      "king_wen": 58,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110110"
+    },
+    "nuclear": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "complement": {
+      "name": "贲",
+      "full_name": "山火贲",
+      "king_wen": 22,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101001"
+    },
+    "reversed": {
+      "name": "井",
+      "full_name": "水风井",
+      "king_wen": 48,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011010"
+    },
+    "moving_positions": [
+      1
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "泽水困",
+      "原载动爻": 1,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "edition": "霍斐然小成图八宫",
+      "grid": [
+        [
+          4,
+          9,
+          2
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          8,
+          1,
+          6
+        ]
+      ],
+      "center": null,
+      "cells": {
+        "1": {
+          "ground": "坎",
+          "sky": "坎",
+          "from": "本下"
+        },
+        "2": {
+          "ground": "坤",
+          "sky": "离",
+          "from": "本下互"
+        },
+        "3": {
+          "ground": "震",
+          "sky": "兑",
+          "from": "变上"
+        },
+        "4": {
+          "ground": "巽",
+          "sky": "巽",
+          "from": "本上互"
+        },
+        "6": {
+          "ground": "乾",
+          "sky": "离",
+          "from": "变下互"
+        },
+        "7": {
+          "ground": "兑",
+          "sky": "兑",
+          "from": "变下"
+        },
+        "8": {
+          "ground": "艮",
+          "sky": "巽",
+          "from": "变上互"
+        },
+        "9": {
+          "ground": "离",
+          "sky": "兑",
+          "from": "本上"
+        }
+      },
+      "forward_paths": {
+        "1": {
+          "visited": [
+            1
+          ],
+          "repeated": 1
+        },
+        "2": {
+          "visited": [
+            2,
+            9,
+            7
+          ],
+          "repeated": 7
+        },
+        "3": {
+          "visited": [
+            3,
+            7
+          ],
+          "repeated": 7
+        },
+        "4": {
+          "visited": [
+            4
+          ],
+          "repeated": 4
+        },
+        "6": {
+          "visited": [
+            6,
+            9,
+            7
+          ],
+          "repeated": 7
+        },
+        "7": {
+          "visited": [
+            7
+          ],
+          "repeated": 7
+        },
+        "8": {
+          "visited": [
+            8,
+            4
+          ],
+          "repeated": 4
+        },
+        "9": {
+          "visited": [
+            9,
+            7
+          ],
+          "repeated": 7
+        }
+      },
+      "base_bottom_to_top": "010110",
+      "changed_bottom_to_top": "110110",
+      "moving_lines": [
+        1
+      ]
+    }
+  }
+}

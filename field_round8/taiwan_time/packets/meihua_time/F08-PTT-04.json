@@ -1,0 +1,171 @@
+{
+  "case_id": "F08-PTT-04",
+  "method": "meihua_time",
+  "question": "截至问事者最后一次公开回报时是否已找回丢失的钥匙？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "节",
+        "full_name": "水泽节",
+        "upper": "坎",
+        "lower": "兑",
+        "bits_bottom_up": "110010",
+        "upper_element": "水",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "颐",
+        "full_name": "山雷颐",
+        "upper": "艮",
+        "lower": "震",
+        "bits_bottom_up": "100001",
+        "upper_element": "土",
+        "lower_element": "木"
+      },
+      "changed": {
+        "name": "中孚",
+        "full_name": "风泽中孚",
+        "upper": "巽",
+        "lower": "兑",
+        "bits_bottom_up": "110011",
+        "upper_element": "木",
+        "lower_element": "金"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 6,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "不出戶庭，无咎。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "不出門庭，凶。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "不節若，則嗟若，无咎。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "安節，亨。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "甘節，吉；往有尚。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "苦節，貞凶，悔亡。"
+      }
+    ],
+    "relations": {
+      "body": "兑",
+      "body_half": "下",
+      "body_element": "金",
+      "use": "坎",
+      "use_half": "上",
+      "use_element": "水",
+      "changed_use": "巽",
+      "changed_use_element": "木",
+      "base_relation": "体生用",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "上互生体",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "己未",
+      "hour_branch": "亥",
+      "season_for_lookup": "冬",
+      "seasonal_prosperous": [
+        "坎"
+      ],
+      "seasonal_weak": [
+        "离"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "丙寅"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "庚午"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "辛未"
+        }
+      ]
+    }
+  }
+}

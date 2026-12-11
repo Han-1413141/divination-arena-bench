@@ -1,0 +1,132 @@
+{
+  "case_id": "JY-B296",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏的是哪一种日式点心？",
+        "options": [
+          "草莓大福",
+          "铜锣烧",
+          "最中饼",
+          "葛饼",
+          "樱饼",
+          "甜酱油团子"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "changed": {
+      "name": "贲",
+      "full_name": "山火贲",
+      "king_wen": 22,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101001"
+    },
+    "nuclear": {
+      "name": "未济",
+      "full_name": "火水未济",
+      "king_wen": 64,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010101"
+    },
+    "complement": {
+      "name": "解",
+      "full_name": "雷水解",
+      "king_wen": 40,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010100"
+    },
+    "reversed": {
+      "name": "睽",
+      "full_name": "火泽睽",
+      "king_wen": 38,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110101"
+    },
+    "moving_positions": [
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "本卦": "风火家人",
+      "原载动爻": 5,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "pair_key": "37-22",
+      "reference_passage": "畫龍頭頸文章不成甘言美語詭辭無名",
+      "external_glyphs": {}
+    }
+  }
+}

@@ -60,6 +60,12 @@ jobs:
           python3 -X utf8 -B field_round7/taiwan_time/verify.py
           python3 -X utf8 -B -m unittest discover -s field_round7 -p 'test_score.py'
           python3 -X utf8 -B study_resources/modern_time_comparison/exam.py verify
+      - name: Verify modern field v0.8, time-matched 100 and numbered KP horary
+        run: |
+          python3 -X utf8 -B field_round8/astro/exam.py verify
+          python3 -X utf8 -B field_round8/oracles/bench.py verify
+          python3 -X utf8 -B field_round8/verify.py
+          python3 -X utf8 -B study_resources/kp_numbered/exam.py verify
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

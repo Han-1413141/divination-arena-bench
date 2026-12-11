@@ -1,0 +1,193 @@
+{
+  "case_id": "F08-PTT-17",
+  "method": "daliuren",
+  "question": "问事者能否在本次公务员高考中取得录取资格？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "general_rule": "liuren_daquan",
+    "noble_origin": "未",
+    "day_markers": {
+      "day_horse": "申",
+      "ding_horse": "丑",
+      "day_virtue": "巳",
+      "day_prosperity": "巳",
+      "day_blade": "午",
+      "day_ghosts": [
+        "寅",
+        "卯"
+      ],
+      "heaven_horse": "辰"
+    },
+    "day_gz": "戊寅",
+    "hour_branch": "亥",
+    "month_general": "未",
+    "day_night": "night",
+    "xunkong": [
+      "申",
+      "酉"
+    ],
+    "heaven_earth": [
+      {
+        "earth": "子",
+        "heaven": "申",
+        "general": "螣蛇",
+        "hidden_stem": null,
+        "five_rat_stem": "庚",
+        "kin": "子孙",
+        "xunkong": true
+      },
+      {
+        "earth": "丑",
+        "heaven": "酉",
+        "general": "朱雀",
+        "hidden_stem": null,
+        "five_rat_stem": "辛",
+        "kin": "子孙",
+        "xunkong": true
+      },
+      {
+        "earth": "寅",
+        "heaven": "戌",
+        "general": "六合",
+        "hidden_stem": "甲",
+        "five_rat_stem": "壬",
+        "kin": "兄弟",
+        "xunkong": false
+      },
+      {
+        "earth": "卯",
+        "heaven": "亥",
+        "general": "勾陈",
+        "hidden_stem": "乙",
+        "five_rat_stem": "癸",
+        "kin": "妻财",
+        "xunkong": false
+      },
+      {
+        "earth": "辰",
+        "heaven": "子",
+        "general": "青龙",
+        "hidden_stem": "丙",
+        "five_rat_stem": "壬",
+        "kin": "妻财",
+        "xunkong": false
+      },
+      {
+        "earth": "巳",
+        "heaven": "丑",
+        "general": "天空",
+        "hidden_stem": "丁",
+        "five_rat_stem": "癸",
+        "kin": "兄弟",
+        "xunkong": false
+      },
+      {
+        "earth": "午",
+        "heaven": "寅",
+        "general": "白虎",
+        "hidden_stem": "戊",
+        "five_rat_stem": "甲",
+        "kin": "官鬼",
+        "xunkong": false
+      },
+      {
+        "earth": "未",
+        "heaven": "卯",
+        "general": "太常",
+        "hidden_stem": "己",
+        "five_rat_stem": "乙",
+        "kin": "官鬼",
+        "xunkong": false
+      },
+      {
+        "earth": "申",
+        "heaven": "辰",
+        "general": "玄武",
+        "hidden_stem": "庚",
+        "five_rat_stem": "丙",
+        "kin": "兄弟",
+        "xunkong": false
+      },
+      {
+        "earth": "酉",
+        "heaven": "巳",
+        "general": "太阴",
+        "hidden_stem": "辛",
+        "five_rat_stem": "丁",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "戌",
+        "heaven": "午",
+        "general": "天后",
+        "hidden_stem": "壬",
+        "five_rat_stem": "戊",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "亥",
+        "heaven": "未",
+        "general": "贵人",
+        "hidden_stem": "癸",
+        "five_rat_stem": "己",
+        "kin": "兄弟",
+        "xunkong": false
+      }
+    ],
+    "lessons": [
+      {
+        "n": 1,
+        "lower": "戊",
+        "upper": "丑",
+        "general": "天空"
+      },
+      {
+        "n": 2,
+        "lower": "丑",
+        "upper": "酉",
+        "general": "朱雀"
+      },
+      {
+        "n": 3,
+        "lower": "寅",
+        "upper": "戌",
+        "general": "六合"
+      },
+      {
+        "n": 4,
+        "lower": "戌",
+        "upper": "午",
+        "general": "天后"
+      }
+    ],
+    "course": "重审",
+    "transmissions": [
+      {
+        "branch": "戌",
+        "hidden_stem": "甲",
+        "xunkong": false,
+        "general": "六合",
+        "kin": "兄弟"
+      },
+      {
+        "branch": "午",
+        "hidden_stem": "壬",
+        "xunkong": false,
+        "general": "天后",
+        "kin": "父母"
+      },
+      {
+        "branch": "寅",
+        "hidden_stem": "戊",
+        "xunkong": false,
+        "general": "白虎",
+        "kin": "官鬼"
+      }
+    ]
+  }
+}

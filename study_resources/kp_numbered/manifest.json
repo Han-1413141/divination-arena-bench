@@ -1,0 +1,54 @@
+{
+  "cases": {
+    "P079B2D": {
+      "factual_question_id": "P079B2DQ",
+      "geometry_check": {
+        "ascendant_difference_deg": 3e-10,
+        "max_cusps_difference_deg": 0.0003500717,
+        "max_planets_difference_deg": 0.001171227
+      },
+      "native_release": "field-v0.7.0",
+      "native_sha256": "376b1abe5e46f5fe2e34d816b971ef971af8193915eca2d35dbd51e43d33ec88",
+      "papers": {
+        "alternate": "fe78383c0f79b2e525e7def78556f41fee37bdfe592a3c80379af645b7522be1",
+        "original": "701aa630edc0e5788697bb459c2be0b15b1e8c1dbabac3ca36838b61b9a6eb30"
+      },
+      "same_event": "P079B2D",
+      "source_layer": "publisher_case_report"
+    },
+    "P07A9E2": {
+      "factual_question_id": "P07A9E2Q",
+      "geometry_check": {
+        "ascendant_difference_deg": 2e-10,
+        "max_cusps_difference_deg": 0.0019088471,
+        "max_planets_difference_deg": 0.0008663492
+      },
+      "native_release": "field-v0.7.0",
+      "native_sha256": "541a6979f06ad777fd32f72738414bc24d1be00713d722354f022a143ba7f050",
+      "papers": {
+        "alternate": "e2e1a15723eb3e2ee12aef9523b7e3f9c598583cef37fcc22ecb077bbbf715e7",
+        "original": "6232eb7cb25498b41b287f4045c627e18bd4083fcef291882829511904a2a183"
+      },
+      "same_event": "P07A9E2",
+      "source_layer": "publisher_case_report"
+    },
+    "P08BD64": {
+      "factual_question_id": "P08BD64Q",
+      "geometry_check": {
+        "ascendant_difference_deg": 0.0,
+        "max_cusps_difference_deg": 0.0009098186,
+        "max_planets_difference_deg": 0.0011950833
+      },
+      "native_release": "field-v0.8.0",
+      "native_sha256": "aa242a15758cc226a363a403cefccb31b664306b78a63ca46372c6a226ddd3c0",
+      "papers": {
+        "alternate": "5f2440e7cab808f385a34811e6b75c7f4c1f1a113e319471f15facda2570d0de",
+        "original": "46c13c519b20aa7dc23ace42902becd4ad4406a725318d44153f8e9d7a284af2"
+      },
+      "same_event": "P08BD64",
+      "source_layer": "publisher_case_report"
+    }
+  },
+  "new_distinct_events": 0,
+  "schema": "kp-numbered-placidus-v1"
+}

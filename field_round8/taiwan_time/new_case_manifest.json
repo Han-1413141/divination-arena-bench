@@ -1,0 +1,576 @@
+{
+  "edition": "field08-taiwan-source-frozen",
+  "cases": [
+    {
+      "case_id": "F08-PTT-01",
+      "question": "所问岗位是否发出录取通知？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-01.json",
+          "sha256": "2c0b11af64c28922dc20bfea44a292af5e5f8e5a5ea8e8119984d3bd7fae17be"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-01.json",
+          "sha256": "2336895747f04075122afac21e859afdba7637df068f7f5235fda0e66fbab40d"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-01.json",
+          "sha256": "87c28693df4acd9ebe77b719fb81637be4f962eee65887228e3069ca12cf62b9"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-01.json",
+          "sha256": "e6e2e480cfbf07ebafd362c50851e6647608061348d741ed6f03855441a58729"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-01.json",
+          "sha256": "b5fb424040e6ca9a9a8c8b8b468148933150f144dc0feffd677bb761beea6866"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-02",
+      "question": "问事者是否取得此次面试所问公司的岗位录取？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-02.json",
+          "sha256": "e64204536797331550c8637273a53eb5b3dae452d7b278d20b034b3d3ec7816d"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-02.json",
+          "sha256": "d6b6b3bed66e2b423acf0d226f51a7887113b7ff6feb4e5a336a084c9bbd0167"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-02.json",
+          "sha256": "a7b1747e3ad59cc801567769aefd0911b78f69b657557a129c0e4b58c58cd7b1"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-02.json",
+          "sha256": "e0cc991b673de8b2f107a3a9d326a0cec95770a841f0c19feb3676a71e306d37"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-03",
+      "question": "问事者此次面试的岗位是否发出录取通知？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-03.json",
+          "sha256": "d9f237e624d5a3d23b4325ce9588fa15f1147b0e2217fa9fac6f45d3619869dd"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-03.json",
+          "sha256": "bec63e9eaae33efe51d305099e826efd897265cca106f341de3ba255dcec294a"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-03.json",
+          "sha256": "4931c6428b2dd692f316ad6d2653417a56c22018ff82744b1b1f5662025c0ce5"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-03.json",
+          "sha256": "3b8eedb07d1176a24bc3f3be2a90b172035c6b9e4f84976808fbfeddbab8e732"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-04",
+      "question": "截至问事者最后一次公开回报时是否已找回丢失的钥匙？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-04.json",
+          "sha256": "4f13d6e43a4781a737c472875ab6b2b6244d4c01dd2dda1dca32b270b1c816a1"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-04.json",
+          "sha256": "4f6e4ac801f0692b948a9cd40911c53efe5c10a5490459a8ff54fde37a305c97"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-04.json",
+          "sha256": "73515dede9a09bf1814f71895cf3fcc7f34ef66f80a024ffa683645176dd0f91"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-04.json",
+          "sha256": "6a110585e74cedca12980551ef8bc7fefe642d5f2d9be4444ba442ff2f25b125"
+        }
+      },
+      "strict_comparison": false
+    },
+    {
+      "case_id": "F08-PTT-05",
+      "question": "搬家过程中遗失的物品是否找回？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-05.json",
+          "sha256": "35b2f3dd85b325966e9a5928692a329dab379fa96b9ff8fb7c3bc8883c354125"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-05.json",
+          "sha256": "bf1793e79552b13b19ce4e6ee2dd5b19a91c2b79b666e92e29ee988bd4ceb58c"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-05.json",
+          "sha256": "2cfad77c22693bbdae182664f3927064d80c90b1aeae5d11a3d0cffd59d89c4f"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-05.json",
+          "sha256": "6915be20d41e656d3abc6e18f0fb3bc5189eceb38d0da7aea2cce0428665e0ee"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-05.json",
+          "sha256": "9b0e36d943d0e541ffb231b82d7e04ccf6ecda6afb0f34a5ce6c7b0f970bdc17"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-06",
+      "question": "这一次面试的岗位是否发出录取通知？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-06.json",
+          "sha256": "30341e34f3144601495ed2b8028c2c64440884056b5117c2fee6a60fc8881693"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-06.json",
+          "sha256": "989fec443e49dbce800c9e38a4c692c28c3f45d3cec726aecc38456d9505eb56"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-06.json",
+          "sha256": "96cc864a5589cb7ee0c81575644d14524b0000bcba19b7382a9174acc8564b60"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-06.json",
+          "sha256": "69419fd933214e47d887bf064a847c03d038a729e67a6c825959437599bb60e4"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-06.json",
+          "sha256": "4ceb8099e226a15702365b6dfa0393bc20de3b4f6ba6b937b4c78bf3e5c5497f"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-07",
+      "question": "此次面试所问组别的岗位是否发出录取通知？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-07.json",
+          "sha256": "cfae90851a69dc255d5ba71f6b96f6e3f2f4f28903f9f7f946ced041f1d93a93"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-07.json",
+          "sha256": "6002f15f7c02fc2e681c2ec1082f90361604dc6ec077ee10c6253a3968b67489"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-07.json",
+          "sha256": "ca3dc2ff317afe3469f1937452351669d44e7086c8682d449a0ed70de6ba4d5d"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-07.json",
+          "sha256": "c562a13168e1e2a360535cd98eaee9d171f09dc389e59780adc0502e81d10c26"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-08",
+      "question": "这次面试所问组别是否发出录取通知？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-08.json",
+          "sha256": "e0c219c23f5063a46b38d04d97fa2bf5b9469da397d52677c535f2071aec9ab4"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-08.json",
+          "sha256": "cb65f2ca42577ff8ca0a0786f1a7b17b998905be741c6ccfe0547e3ea1f1de53"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-08.json",
+          "sha256": "589dbea8eec9ef75d1368e632486cdf39e374ed470dd76c2ed3e77dba7549566"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-08.json",
+          "sha256": "4937960740a528af74ff4b3680f893a280b013f548d7f7e9063a74b112799401"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-08.json",
+          "sha256": "6009df617f45d776211ee366f6bb260de33262e958d54265afa00f906d596a2d"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-09",
+      "question": "这次面试所问岗位是否发出录取通知？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-09.json",
+          "sha256": "c43b7b059d298a6f3dfaf742c67509740d590a6f468d85c35245765159719325"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-09.json",
+          "sha256": "9e4c3eab6315240991d27740c0020a0b103975a3b780f9cc1f3805ad544cca42"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-09.json",
+          "sha256": "3a9cb55329ec07f1d3a9bc803e6e5100179c27bc723a334181f99f56ec2d0a68"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-09.json",
+          "sha256": "02485760aecb49a66630f64da73c0a32231d2e0d2565156fd69f3181f52ba923"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-10",
+      "question": "这次面试的公司最终会录用问事者吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-10.json",
+          "sha256": "a8c323bd7e40417e0d847e5fc0de7c1152c7f14410cb66ab7387bcec7c69bac5"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-10.json",
+          "sha256": "58ef9cb6af2e59ddcf1013cade50d9144a410812d78d55c5bd3dbfbe86f4bd62"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-10.json",
+          "sha256": "1e351e825e7777ca1f6ba414e8edf564c7dd641db6dfe2421675c4e53a252cac"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-10.json",
+          "sha256": "b0bb6f70951030ede824e391f04cd523be16ad5ee0a877c85e26bd97c6180b1d"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-10.json",
+          "sha256": "160fd8885de008e62cb3bf0a9c7474b9b7794dce6efb4c49e065fd390fdd66f6"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-11",
+      "question": "问事者在这轮求职中于公历几月收到录取通知？",
+      "options": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-11.json",
+          "sha256": "4f442238dacd5c17c5360f9c8809b57e9eb9baf3e67167ea14f9a6ba16c8df27"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-11.json",
+          "sha256": "95da438f743ccc6f91049c2b0fd9cb3071f4130f5c908ed6d20dd0e896c418a5"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-11.json",
+          "sha256": "33ab011d2d70b813fb1ea6aa44c7f518397e9e987cb5079c31bbba346fd470ec"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-11.json",
+          "sha256": "4d31f213c04d1a1056874d0c514167b21d4658f3571b750a1509851b5622f0d3"
+        }
+      },
+      "strict_comparison": false
+    },
+    {
+      "case_id": "F08-PTT-12",
+      "question": "按照原问正文，问事者这次托福成绩是否超过100分？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-12.json",
+          "sha256": "b94b62572b0e354b476d06bf45a731e4545c035e07b501dfa2aac0701184ca17"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-12.json",
+          "sha256": "66e71eae024e009bdc0bc33995d3878c15d7f63735dc8d2a6a4d120b0a622fef"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-12.json",
+          "sha256": "05cd1f73785c9d2923b4e2a8a100c65c6066c384ef45ac054385b20922ea9537"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-12.json",
+          "sha256": "588bbac33ed960535d58ed856b95fccb2e806978397f3b968b4245e2ca1cddf7"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-13",
+      "question": "托福成绩复查后能达到问事者原来设定的标准吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-13.json",
+          "sha256": "3cfe60512a7fcdf198ac18bbd37c8959a869cfd58f1512311354c17e1ef3d59a"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-13.json",
+          "sha256": "90cd2ab831abe4efd36220626716b0599b258bda266684982e4b61771c6f81ce"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-13.json",
+          "sha256": "df07aee6744b018e0be7f909ccc25dbd516860e96b0e9c1398c47c2590a72157"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-13.json",
+          "sha256": "d0dae3d8dcaeb59e1e173068326793faf3177c2fad9142294a7b2ac6b5a10147"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-13.json",
+          "sha256": "38a452c81286fcbbb76d729a27c218925c7d445a98abeaea16d9e9e8cc010c4f"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-14",
+      "question": "此次面试后问事者能否获原单位录用而回去工作？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-14.json",
+          "sha256": "8c002aeb897b0ee4eab86c5bacce0883784e54be3a2169ccf87538a2de9cd443"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-14.json",
+          "sha256": "803e6b9ff77fb8cf6d88190a7c78920b878dd780510fb9c30e5619febf41133f"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-14.json",
+          "sha256": "13064d127e8cc39718121959a5a03adf4e744c44806a1596082702524cdf5b7f"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-14.json",
+          "sha256": "f657dde652b6bb5ad7887836c74c2edc31ec920a70d64eed3bb9ff1631a42fcf"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-14.json",
+          "sha256": "297399fe67e838b03b7337a695308951815ff3ea8f7d4fc589223eddab82336c"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-15",
+      "question": "问事者此次面试的岗位能否录取？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-15.json",
+          "sha256": "46eb0d2db0bbceaff997bf31df23f322a2615b8d8635005d77235e36cb6edf90"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-15.json",
+          "sha256": "570b30e34d7cde85a849e717591db84fee2150387cc0fb9a0798cbc289f6cf6a"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-15.json",
+          "sha256": "6dfb323219e3aee7a7c13584bc77049bb5b5f655e3d079420dcb20d65d273382"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-15.json",
+          "sha256": "69461ed02d8a439fe48f6c2cf025c3c41151a8c39adc297a76e375f4de735a19"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-15.json",
+          "sha256": "4b38130dd7be1e7d14a9f7e0f3f8485956fe44710401a0be94cee1aa742e37bd"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-16",
+      "question": "问事者在所问转学考试中能否获得学校的录取资格？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-16.json",
+          "sha256": "d0befe1549d0a942e1279bacb5bc0c55e8b01d379d115128ccd21a553df56071"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-16.json",
+          "sha256": "7f86eeef36e47578b4382060b7a024d624ce7c0bdfbacc82c96b1a27e6b7773a"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-16.json",
+          "sha256": "8d66883d6c8a2ecbf2ae79ace1e9179aafc95dd2b81f59278286ec0a0088122a"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-16.json",
+          "sha256": "f8b7957f1f590fba35f71ad5f6fd976e4656fbf7834829b694d30b6060d2cbde"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-16.json",
+          "sha256": "9fe76508dd7efa08fe954533975d922d60e8286ce34c0e01d031edce7e605593"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-17",
+      "question": "问事者能否在本次公务员高考中取得录取资格？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-17.json",
+          "sha256": "31977696ddcfb69ef28b60b53dc5d75313d8ad3dbfee640dca144abeda50cc40"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-17.json",
+          "sha256": "2a41b0f9c81b6cb7f7c3b22083788322a4f587a924914b241627cfb1cfda3f52"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-17.json",
+          "sha256": "1960bb3f2c04c846d1d4a9504f5093f6593139f6913af3711390c314ef5c4d82"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-17.json",
+          "sha256": "a15069e5419acbf2872c8897547081fa05365f091d24463df30cb86398dd7b69"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-17.json",
+          "sha256": "9269778c4afe21ef2a2587d4d846666c8040b70a29ec83e9daa2de62587db57a"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-18",
+      "question": "问事者所问的国家考试能否上榜？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-18.json",
+          "sha256": "0e264bed9049cd402a739559c0ba72c20e6e0a7e83b48ceac5ad5ab5b1881a49"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-18.json",
+          "sha256": "4c381b23ef953be880d37a02ae8df708f4ddc0a88f71c164a5b29d08cdcbeee3"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-18.json",
+          "sha256": "2c46a1dbc5b932e3cf316c043a3a89a2473e4c1f1a49f4f62cd645f2648da51f"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-18.json",
+          "sha256": "b0023ba8e9c6e23481411695012347dcff2c9353963b2bba024eacb23dcd890d"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-18.json",
+          "sha256": "f081d850afe77522a12ca50b94c991093a31302a927a69e5376c2fe5c6d5c15a"
+        }
+      },
+      "strict_comparison": true
+    },
+    {
+      "case_id": "F08-PTT-19",
+      "question": "被代问者会得到该公司的第三次面试机会并获录取吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "packets/daliuren/F08-PTT-19.json",
+          "sha256": "929280c22bc9fc20c3e942b92edee6ee4944432745c6a1612ea3d5bdfa5fe216"
+        },
+        "qimen_time": {
+          "path": "packets/qimen_time/F08-PTT-19.json",
+          "sha256": "15148f00562c67eedb813b4d3b402742616e788756330e6453506007a941e712"
+        },
+        "xiaoliuren": {
+          "path": "packets/xiaoliuren/F08-PTT-19.json",
+          "sha256": "bcab7deba86ff3c55acc693e10482f0e55d555c6db03ac92d2ab0e737c18fe34"
+        },
+        "meihua_time": {
+          "path": "packets/meihua_time/F08-PTT-19.json",
+          "sha256": "d39e7717bc7aee7fab20f054f6f1f80f504f9b40f29dfd0b70c72851ee86192e"
+        },
+        "taiyi": {
+          "path": "packets/taiyi/F08-PTT-19.json",
+          "sha256": "f3aa932099798915d9400f53254e8bb3b51e3f0f735a4ce544e6953bf7dd1f44"
+        }
+      },
+      "strict_comparison": true
+    }
+  ]
+}

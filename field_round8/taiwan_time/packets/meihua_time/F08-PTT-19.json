@@ -1,0 +1,172 @@
+{
+  "case_id": "F08-PTT-19",
+  "method": "meihua_time",
+  "question": "被代问者会得到该公司的第三次面试机会并获录取吗？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "坤",
+        "full_name": "坤为地",
+        "upper": "坤",
+        "lower": "坤",
+        "bits_bottom_up": "000000",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "复",
+        "full_name": "地雷复",
+        "upper": "坤",
+        "lower": "震",
+        "bits_bottom_up": "100000",
+        "upper_element": "土",
+        "lower_element": "木"
+      },
+      "changed": {
+        "name": "师",
+        "full_name": "地水师",
+        "upper": "坤",
+        "lower": "坎",
+        "bits_bottom_up": "010000",
+        "upper_element": "土",
+        "lower_element": "水"
+      },
+      "mutual_basis": "变卦"
+    },
+    "moving_line": 2,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "履霜，堅冰至。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "直方大，不習无不利。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "含章，可貞。或從王事，无成有終。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "括囊，无咎无譽。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "黃裳，元吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "龍戰于野，其血玄黃。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "上",
+      "body_element": "土",
+      "use": "坤",
+      "use_half": "下",
+      "use_element": "土",
+      "changed_use": "坎",
+      "changed_use_element": "水",
+      "base_relation": "体与用比和",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "下互克体"
+    },
+    "calendar": {
+      "day_ganzhi": "丙申",
+      "hour_branch": "未",
+      "season_for_lookup": "夏",
+      "seasonal_prosperous": [
+        "离"
+      ],
+      "seasonal_weak": [
+        "乾",
+        "兑"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "丁酉"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "戊戌"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "己亥"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "庚子"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "辛丑"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "壬寅"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "癸卯"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "甲辰"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "乙巳"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "丙午"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "丁未"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "戊申"
+        }
+      ]
+    }
+  }
+}

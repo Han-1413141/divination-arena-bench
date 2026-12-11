@@ -1,0 +1,195 @@
+{
+  "case_id": "JY-4D9A",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏着的点心是哪一地的特产？",
+        "options": [
+          "北海道",
+          "福岛县",
+          "新潟县",
+          "京都",
+          "爱媛县",
+          "福冈县"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "king_wen": 28,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011110"
+    },
+    "changed": {
+      "name": "井",
+      "full_name": "水风井",
+      "king_wen": 48,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011010"
+    },
+    "nuclear": {
+      "name": "乾",
+      "full_name": "乾为天",
+      "king_wen": 1,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111111"
+    },
+    "complement": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "king_wen": 27,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100001"
+    },
+    "reversed": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "king_wen": 28,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011110"
+    },
+    "moving_positions": [
+      4
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "泽风大过",
+      "原载动爻": 4,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "base": {
+        "name": "大过",
+        "full_name": "泽风大过",
+        "bits_bottom_up": "011110",
+        "upper": "兑",
+        "lower": "巽"
+      },
+      "changed": {
+        "name": "井",
+        "full_name": "水风井",
+        "bits_bottom_up": "011010",
+        "upper": "坎",
+        "lower": "巽"
+      },
+      "moving_position": 4,
+      "mutual": {
+        "name": "乾",
+        "full_name": "乾为天",
+        "bits_bottom_up": "111111",
+        "upper": "乾",
+        "lower": "乾"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "lower",
+          "trigram": "巽",
+          "element": "木",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "upper",
+          "trigram": "兑",
+          "element": "金",
+          "relation_to_body": "对方克体"
+        },
+        "body_mutual": {
+          "half": "lower",
+          "trigram": "乾",
+          "element": "金",
+          "relation_to_body": "对方克体"
+        },
+        "use_mutual": {
+          "half": "upper",
+          "trigram": "乾",
+          "element": "金",
+          "relation_to_body": "对方克体"
+        },
+        "changed_use": {
+          "half": "upper",
+          "trigram": "坎",
+          "element": "水",
+          "relation_to_body": "对方生体"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

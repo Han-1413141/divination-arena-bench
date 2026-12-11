@@ -1,0 +1,173 @@
+{
+  "case_id": "F08-PTT-02",
+  "method": "meihua_time",
+  "question": "问事者是否取得此次面试所问公司的岗位录取？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "小畜",
+        "full_name": "风天小畜",
+        "upper": "巽",
+        "lower": "乾",
+        "bits_bottom_up": "111011",
+        "upper_element": "木",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "睽",
+        "full_name": "火泽睽",
+        "upper": "离",
+        "lower": "兑",
+        "bits_bottom_up": "110101",
+        "upper_element": "火",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "巽",
+        "full_name": "巽为风",
+        "upper": "巽",
+        "lower": "巽",
+        "bits_bottom_up": "011011",
+        "upper_element": "木",
+        "lower_element": "木"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 1,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "復自道，何其咎，吉。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "牽復，吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "車說輹，夫妻反目。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "有孚，血去惕出，无咎。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "有孚攣如，富以其鄰。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "既雨既處，尚得載，婦貞厲，月幾望，君子征凶。"
+      }
+    ],
+    "relations": {
+      "body": "巽",
+      "body_half": "上",
+      "body_element": "木",
+      "use": "乾",
+      "use_half": "下",
+      "use_element": "金",
+      "changed_use": "巽",
+      "changed_use_element": "木",
+      "base_relation": "用克体",
+      "changed_relation": "体与变用比和",
+      "mutual_upper_relation": "体生上互",
+      "mutual_lower_relation": "下互克体"
+    },
+    "calendar": {
+      "day_ganzhi": "癸巳",
+      "hour_branch": "亥",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "甲午"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "乙未"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丙申"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丁酉"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "戊戌"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "己亥"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "庚子"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "辛丑"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "壬寅"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "癸卯"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "甲辰"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "乙巳"
+        }
+      ]
+    }
+  }
+}

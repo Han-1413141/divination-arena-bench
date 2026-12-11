@@ -1,0 +1,261 @@
+{
+  "case_id": "JY-625D",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏的是哪一种礼券？",
+        "options": [
+          "冰淇淋礼券",
+          "百货店通用商品券",
+          "JEF 餐饮礼券",
+          "花卉绿植礼券",
+          "QUO 礼品卡",
+          "啤酒券"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "萃",
+      "full_name": "泽地萃",
+      "king_wen": 45,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000110"
+    },
+    "changed": {
+      "name": "豫",
+      "full_name": "雷地豫",
+      "king_wen": 16,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000100"
+    },
+    "nuclear": {
+      "name": "渐",
+      "full_name": "风山渐",
+      "king_wen": 53,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001011"
+    },
+    "complement": {
+      "name": "大畜",
+      "full_name": "山天大畜",
+      "king_wen": 26,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111001"
+    },
+    "reversed": {
+      "name": "升",
+      "full_name": "地风升",
+      "king_wen": 46,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011000"
+    },
+    "moving_positions": [
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "泽地萃",
+      "原载动爻": 5,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "edition": "霍斐然小成图八宫",
+      "grid": [
+        [
+          4,
+          9,
+          2
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          8,
+          1,
+          6
+        ]
+      ],
+      "center": null,
+      "cells": {
+        "1": {
+          "ground": "坎",
+          "sky": "坤",
+          "from": "本下"
+        },
+        "2": {
+          "ground": "坤",
+          "sky": "艮",
+          "from": "本下互"
+        },
+        "3": {
+          "ground": "震",
+          "sky": "震",
+          "from": "变上"
+        },
+        "4": {
+          "ground": "巽",
+          "sky": "巽",
+          "from": "本上互"
+        },
+        "6": {
+          "ground": "乾",
+          "sky": "艮",
+          "from": "变下互"
+        },
+        "7": {
+          "ground": "兑",
+          "sky": "坤",
+          "from": "变下"
+        },
+        "8": {
+          "ground": "艮",
+          "sky": "坎",
+          "from": "变上互"
+        },
+        "9": {
+          "ground": "离",
+          "sky": "兑",
+          "from": "本上"
+        }
+      },
+      "forward_paths": {
+        "1": {
+          "visited": [
+            1,
+            2,
+            8
+          ],
+          "repeated": 1
+        },
+        "2": {
+          "visited": [
+            2,
+            8,
+            1
+          ],
+          "repeated": 2
+        },
+        "3": {
+          "visited": [
+            3
+          ],
+          "repeated": 3
+        },
+        "4": {
+          "visited": [
+            4
+          ],
+          "repeated": 4
+        },
+        "6": {
+          "visited": [
+            6,
+            8,
+            1,
+            2
+          ],
+          "repeated": 8
+        },
+        "7": {
+          "visited": [
+            7,
+            2,
+            8,
+            1
+          ],
+          "repeated": 2
+        },
+        "8": {
+          "visited": [
+            8,
+            1,
+            2
+          ],
+          "repeated": 8
+        },
+        "9": {
+          "visited": [
+            9,
+            7,
+            2,
+            8,
+            1
+          ],
+          "repeated": 2
+        }
+      },
+      "base_bottom_to_top": "000110",
+      "changed_bottom_to_top": "000100",
+      "moving_lines": [
+        5
+      ]
+    }
+  }
+}

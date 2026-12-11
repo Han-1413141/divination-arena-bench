@@ -18,10 +18,10 @@ CHECKSUM = HOME / "manifest.sha256"
 FOUR = ("daliuren", "qimen_time", "xiaoliuren", "meihua_time")
 FIVE = FOUR + ("taiyi",)
 COHORTS = {
-    "four-derived": ("common_four_paired", FOUR, 83),
-    "five-derived": ("common_five_paired", FIVE, 40),
-    "four-with-recorded": ("common_four_including_native_recorded_six_ren", FOUR, 91),
-    "five-with-recorded": ("common_five_including_native_recorded_six_ren", FIVE, 44),
+    "four-derived": ("common_four_paired", FOUR, 100),
+    "five-derived": ("common_five_paired", FIVE, 52),
+    "four-with-recorded": ("common_four_including_native_recorded_six_ren", FOUR, 108),
+    "five-with-recorded": ("common_five_including_native_recorded_six_ren", FIVE, 56),
 }
 STATES = {"correct", "incorrect", "partial", "abstained", "invalid", "not_received", "pending_review"}
 
@@ -29,6 +29,7 @@ sys.path[:0] = [str(ERA), str(ROOT)]
 from build_inventory import check_subject
 from deliver import lookup, open_scope, render
 from field_round7.taiwan_time.paper import Taiwan
+from field_round8.taiwan_time.paper import TaiwanEight
 from native import Native
 from paired import Paired
 from paired_charts import EraCharts
@@ -77,10 +78,16 @@ class Loader:
             for case in event["case_ids"]:
                 check(case not in self.events, f"Ambiguous contemporary case: {case}")
                 self.events[case] = (event["release"], event["event_group"], event["era_evidence_level"])
-        self.taiwan = Taiwan()
-        for case, row in self.taiwan.rows.items():
-            check(case not in self.events, f"PTT case already registered: {case}")
-            self.events[case] = (row["release"], row["participant_group"], "documented_cast_and_feedback")
+        self.taiwan_7, self.taiwan_8 = Taiwan(), TaiwanEight()
+        self.taiwan = {}
+        for source, included in ((self.taiwan_7, self.taiwan_7.rows), (self.taiwan_8, self.taiwan_8.strict_cases)):
+            for case in included:
+                row = source.rows[case]
+                check(case not in self.events, f"PTT case already registered: {case}")
+                self.taiwan[case] = source
+                cluster = self.taiwan_8.prior_case_groups.get(case, row["participant_group"])
+                self.events[case] = (row["release"], cluster, row.get("evidence_layer", "documented_cast_and_feedback"))
+        check(set(self.taiwan_8.prior_case_groups) <= self.taiwan_7.rows.keys(), "Unregistered older participant case")
         self.legacy = {method: Paired(method) for method in FIVE}
         self.scope, rows = open_scope(ERA, "modern")
         self.recorded = {r["case_id"]: r for r in rows if r["method"] == "daliuren_recorded" and r["primary_variant"]}
@@ -91,9 +98,10 @@ class Loader:
                            if row["status"] == "available"}
 
     def choose(self, case, method, allow_recorded):
-        if case in self.taiwan.rows:
-            row = self.taiwan.rows[case]
-            doc = self.taiwan.issue(case, method)
+        if case in self.taiwan:
+            provider = self.taiwan[case]
+            row = provider.rows[case]
+            doc = provider.issue(case, method)
             source = {"form": {"context": doc["context"], "questions": doc["questions"]},
                       "chart": doc["chart"], "calendar": doc["reference_calendar"]}
             return self.pack(source, [row["question_id"]], "ptt_dated", row["packets"][method]["sha256"])
@@ -142,7 +150,7 @@ class Loader:
     def instance(self, case, methods):
         check(case in self.events, f"Unclassified modern case: {case}")
         release, cluster, chronology = self.events[case]
-        allow_recorded = case not in self.coverage["common_four_paired"] and case not in self.taiwan.rows
+        allow_recorded = case not in self.coverage["common_four_paired"] and case not in self.taiwan
         views = {method: self.choose(case, method, allow_recorded) for method in methods}
         baseline = views["qimen_time"]
         references = baseline["form"]["questions"]
@@ -198,11 +206,13 @@ def rotate(packet):
 
 
 def build(loader):
-    loader.taiwan.verify()
+    loader.taiwan_7.verify()
+    loader.taiwan_8.verify()
     cohorts = {}
     all_cases = {}
     for name, (key, methods, expected) in COHORTS.items():
-        ptt_cases = [case for case, row in loader.taiwan.rows.items() if set(methods) <= set(row["packets"])]
+        ptt_cases = [case for case, provider in loader.taiwan.items()
+                     if set(methods) <= set(provider.rows[case]["packets"])]
         cases = sorted([*loader.coverage[key], *ptt_cases])
         check(len(set(cases)) == len(cases) == expected, f"Cohort changed: {name}")
         cohorts[name] = {"cases": cases, "methods": methods}
@@ -223,10 +233,11 @@ def build(loader):
     cluster_members = {}
     for case, row in rows.items():
         cluster_members.setdefault(row["event_group"], []).append(case)
-    repeated = {k: set(v) for k, v in cluster_members.items() if len(v) > 1}
-    check(repeated == {"TW-KUA-B": {"TW-KUA-02", "TW-KUA-03"}}, "Unexpected repeated participant or event")
-    return {"schema": "divination.modern-time-comparison.v1", "time_coverage_sha256": loader.coverage_sha,
-            "ptt_index_sha256": loader.taiwan.index_sha,
+    repeated = {group: members for group, members in cluster_members.items() if len(members) > 1}
+    check(all(set(members) <= loader.taiwan.keys() for members in repeated.values()), "Unexpected repeated event")
+    check(repeated.get("TW-KUA-B") == ["TW-KUA-02", "TW-KUA-03"], "The recorded older participant split")
+    return {"schema": "divination.modern-time-comparison.v2", "time_coverage_sha256": loader.coverage_sha,
+            "ptt_index_sha256": loader.taiwan_7.index_sha, "later_ptt_index_sha256": loader.taiwan_8.index_sha,
             "modern_scope": loader.scope["scope_id"], "cohorts": cohorts, "rows": rows}
 
 
@@ -281,7 +292,8 @@ def choose_paper(manifest, case, group, method, order):
     check(expected is not None, "Original open-response question has no option-order alternative")
     loader = Loader()
     check(loader.coverage_sha == manifest["time_coverage_sha256"] and
-          loader.taiwan.index_sha == manifest["ptt_index_sha256"] and
+          loader.taiwan_7.index_sha == manifest["ptt_index_sha256"] and
+          loader.taiwan_8.index_sha == manifest["later_ptt_index_sha256"] and
           loader.scope["scope_id"] == manifest["modern_scope"], "Source collection changed")
     available = tuple(m for m in FIVE if m in row["papers"])
     packet = loader.instance(case, available)["papers"][method][order]

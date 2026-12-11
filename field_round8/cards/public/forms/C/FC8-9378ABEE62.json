@@ -1,0 +1,43 @@
+{
+  "case_id": "FC8-9378ABEE62",
+  "chart": [
+    {
+      "label_zh": "信件",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": "原答另用小雷诺曼问物品是什么",
+      "source_name": "Letter",
+      "study_aid": "文字、通知、往来"
+    },
+    {
+      "label_zh": "女士",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": "原答另用小雷诺曼问物品是什么",
+      "source_name": "Woman",
+      "study_aid": "女性或牌阵指定的人"
+    },
+    {
+      "label_zh": "高塔",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": "原答另用小雷诺曼问物品是什么",
+      "source_name": "Tower",
+      "study_aid": "机构、距离、界限"
+    }
+  ],
+  "context": "主持人请参与者判断遮盖照片中几件物品的用途。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "办公室文书处理",
+      "园艺修剪",
+      "打台球",
+      "厨房烘焙"
+    ],
+    "prompt": "照片中的物件主要用于哪种活动？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

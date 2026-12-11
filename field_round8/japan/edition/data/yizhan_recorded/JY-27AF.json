@@ -1,0 +1,127 @@
+{
+  "case_id": "JY-27AF",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏的是哪一种礼券？",
+        "options": [
+          "花卉绿植礼券",
+          "JEF 餐饮礼券",
+          "QUO 礼品卡",
+          "啤酒券",
+          "冰淇淋礼券",
+          "大米券"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "比",
+      "full_name": "水地比",
+      "king_wen": 8,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000010"
+    },
+    "changed": {
+      "name": "坎",
+      "full_name": "坎为水",
+      "king_wen": 29,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010010"
+    },
+    "nuclear": {
+      "name": "剥",
+      "full_name": "山地剥",
+      "king_wen": 23,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000001"
+    },
+    "complement": {
+      "name": "大有",
+      "full_name": "火天大有",
+      "king_wen": 14,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111101"
+    },
+    "reversed": {
+      "name": "师",
+      "full_name": "地水师",
+      "king_wen": 7,
+      "upper": "坤",
+      "upper_image": "地",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010000"
+    },
+    "moving_positions": [
+      2
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "水地比",
+      "原载动爻": 2,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    }
+  }
+}

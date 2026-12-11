@@ -1,0 +1,172 @@
+{
+  "case_id": "F08-PTT-10",
+  "method": "meihua_time",
+  "question": "这次面试的公司最终会录用问事者吗？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "震",
+        "full_name": "震为雷",
+        "upper": "震",
+        "lower": "震",
+        "bits_bottom_up": "100100",
+        "upper_element": "木",
+        "lower_element": "木"
+      },
+      "mutual": {
+        "name": "蹇",
+        "full_name": "水山蹇",
+        "upper": "坎",
+        "lower": "艮",
+        "bits_bottom_up": "001010",
+        "upper_element": "水",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "复",
+        "full_name": "地雷复",
+        "upper": "坤",
+        "lower": "震",
+        "bits_bottom_up": "100000",
+        "upper_element": "土",
+        "lower_element": "木"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "震來虩虩，後笑言啞啞，吉。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "震來厲，億喪貝，躋于九陵，勿逐，七日得。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "震蘇蘇，震行无眚。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "震遂泥。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "震往來厲，億无喪，有事。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "震索索，視矍矍，征凶。震不于其躬，于其鄰，无咎。婚媾有言。"
+      }
+    ],
+    "relations": {
+      "body": "震",
+      "body_half": "下",
+      "body_element": "木",
+      "use": "震",
+      "use_half": "上",
+      "use_element": "木",
+      "changed_use": "坤",
+      "changed_use_element": "土",
+      "base_relation": "体与用比和",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "上互生体",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "壬午",
+      "hour_branch": "未",
+      "season_for_lookup": "夏",
+      "seasonal_prosperous": [
+        "离"
+      ],
+      "seasonal_weak": [
+        "乾",
+        "兑"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "癸未"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "甲申"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "乙酉"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丙戌"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "丁亥"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "戊子"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "己丑"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "庚寅"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "辛卯"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "壬辰"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "癸巳"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "甲午"
+        }
+      ]
+    }
+  }
+}

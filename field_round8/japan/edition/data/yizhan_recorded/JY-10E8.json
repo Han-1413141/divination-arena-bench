@@ -1,0 +1,127 @@
+{
+  "case_id": "JY-10E8",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏着的点心出自哪里？",
+        "options": [
+          "冲绳县",
+          "京都",
+          "北海道",
+          "名古屋",
+          "大阪",
+          "新潟县"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "咸",
+      "full_name": "泽山咸",
+      "king_wen": 31,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001110"
+    },
+    "changed": {
+      "name": "小过",
+      "full_name": "雷山小过",
+      "king_wen": 62,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001100"
+    },
+    "nuclear": {
+      "name": "姤",
+      "full_name": "天风姤",
+      "king_wen": 44,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011111"
+    },
+    "complement": {
+      "name": "损",
+      "full_name": "山泽损",
+      "king_wen": 41,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110001"
+    },
+    "reversed": {
+      "name": "恒",
+      "full_name": "雷风恒",
+      "king_wen": 32,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011100"
+    },
+    "moving_positions": [
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": true,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "泽山咸",
+      "原载动爻": 5,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    }
+  }
+}

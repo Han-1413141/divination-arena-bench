@@ -1,0 +1,173 @@
+{
+  "case_id": "F08-PTT-08",
+  "method": "meihua_time",
+  "question": "这次面试所问组别是否发出录取通知？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "艮",
+        "full_name": "艮为山",
+        "upper": "艮",
+        "lower": "艮",
+        "bits_bottom_up": "001001",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "解",
+        "full_name": "雷水解",
+        "upper": "震",
+        "lower": "坎",
+        "bits_bottom_up": "010100",
+        "upper_element": "木",
+        "lower_element": "水"
+      },
+      "changed": {
+        "name": "贲",
+        "full_name": "山火贲",
+        "upper": "艮",
+        "lower": "离",
+        "bits_bottom_up": "101001",
+        "upper_element": "土",
+        "lower_element": "火"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 1,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "艮其趾，无咎，利永貞。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "艮其腓，不拯其隨，其心不快。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "艮其限，裂其夤，厲閽心。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "艮其身，无咎。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "艮其輔，言有孚，悔亡。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "敦艮，吉。"
+      }
+    ],
+    "relations": {
+      "body": "艮",
+      "body_half": "上",
+      "body_element": "土",
+      "use": "艮",
+      "use_half": "下",
+      "use_element": "土",
+      "changed_use": "离",
+      "changed_use_element": "火",
+      "base_relation": "体与用比和",
+      "changed_relation": "变用生体",
+      "mutual_upper_relation": "上互克体",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "庚戌",
+      "hour_branch": "未",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "辛亥"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "壬子"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "癸丑"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "甲寅"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "乙卯"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "丙辰"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "丁巳"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "戊午"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "壬戌"
+        }
+      ]
+    }
+  }
+}

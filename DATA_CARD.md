@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+[现代实占第八批](field_round8/)新增 45 宗，含台湾原盘、日本射覆、俄语塔罗与小雷诺曼、签占、西洋卜问和印度 KP。[四法同案时刻百题](study_resources/modern_time_comparison/)冻结 100 道，五法共用 52 道。[印度 KP 编号盘](study_resources/kp_numbered/)独立排出原案上升和十二宫。
+
 [现代实占第七批](field_round7/)新增 23 个现代案例，覆盖六爻、签占、小雷诺曼、西洋卜问和印度 KP 编号卜问。新卷按原案证据分层。[同案时刻比较](study_resources/modern_time_comparison/)可离线出卷，四法共用 83 案，五法共用 40 案。
 
 [现代实占第六批](field_round6/)新增 16 个真实事件。八道西洋卜问盘、五道塔罗、一道 Kipper、两道大六壬。[单动爻梅花现代百题](study_resources/modern_meihua_100/)另可用真实原卦测试 100 个已登记事件。[五种时刻换盘](study_resources/modern_time_charts/)新增 126 份盘。

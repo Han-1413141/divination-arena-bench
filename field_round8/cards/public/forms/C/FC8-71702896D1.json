@@ -1,0 +1,41 @@
+{
+  "case_id": "FC8-71702896D1",
+  "chart": [
+    {
+      "label_zh": "宝剑二",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": "原答对应形状是否相同",
+      "source_name": "Two of Swords",
+      "study_aid": "僵持、权衡、暂缓选择"
+    },
+    {
+      "label_zh": "权杖八",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": "原答对应形状是否相同",
+      "source_name": "Eight of Wands",
+      "study_aid": "速度、传递、进展"
+    },
+    {
+      "label_zh": "星币九",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": "原答对应形状是否相同",
+      "source_name": "Nine of Pentacles",
+      "study_aid": "个人所得、独立、丰足"
+    }
+  ],
+  "context": "主持人发布了一张遮盖照片，只说其中有若干日常物品。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "全部一样",
+      "并非全部一样"
+    ],
+    "prompt": "主持人揭晓时，这些物品的形状是否全都一样？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

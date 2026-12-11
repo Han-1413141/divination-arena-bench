@@ -1,0 +1,195 @@
+{
+  "case_id": "JY-93CC",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "一次公开记载的线下射覆活动。下列卦来自当时一位参与者。",
+    "instructions": "从六个备选项中选一个，只提交所选物件或地点的完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "藏着的东西是哪一地的特产？",
+        "options": [
+          "兵库县",
+          "岩手县",
+          "爱媛县",
+          "福冈县",
+          "千叶县",
+          "广岛县"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "困",
+      "full_name": "泽水困",
+      "king_wen": 47,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010110"
+    },
+    "changed": {
+      "name": "兑",
+      "full_name": "兑为泽",
+      "king_wen": 58,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110110"
+    },
+    "nuclear": {
+      "name": "家人",
+      "full_name": "风火家人",
+      "king_wen": 37,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101011"
+    },
+    "complement": {
+      "name": "贲",
+      "full_name": "山火贲",
+      "king_wen": 22,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101001"
+    },
+    "reversed": {
+      "name": "井",
+      "full_name": "水风井",
+      "king_wen": 48,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011010"
+    },
+    "moving_positions": [
+      1
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "六三",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      }
+    ],
+    "observation": {
+      "本卦": "泽水困",
+      "原载动爻": 1,
+      "爻序": "从下至上",
+      "其余盘项": "依据原载本卦及单动爻计算"
+    },
+    "view": {
+      "base": {
+        "name": "困",
+        "full_name": "泽水困",
+        "bits_bottom_up": "010110",
+        "upper": "兑",
+        "lower": "坎"
+      },
+      "changed": {
+        "name": "兑",
+        "full_name": "兑为泽",
+        "bits_bottom_up": "110110",
+        "upper": "兑",
+        "lower": "兑"
+      },
+      "moving_position": 1,
+      "mutual": {
+        "name": "家人",
+        "full_name": "风火家人",
+        "bits_bottom_up": "101011",
+        "upper": "巽",
+        "lower": "离"
+      },
+      "mutual_basis": "本卦",
+      "mutual_lower_positions": [
+        2,
+        3,
+        4
+      ],
+      "mutual_upper_positions": [
+        3,
+        4,
+        5
+      ],
+      "roles": {
+        "body": {
+          "half": "upper",
+          "trigram": "兑",
+          "element": "金",
+          "relation_to_body": "比和"
+        },
+        "use": {
+          "half": "lower",
+          "trigram": "坎",
+          "element": "水",
+          "relation_to_body": "体生对方"
+        },
+        "body_mutual": {
+          "half": "upper",
+          "trigram": "巽",
+          "element": "木",
+          "relation_to_body": "体克对方"
+        },
+        "use_mutual": {
+          "half": "lower",
+          "trigram": "离",
+          "element": "火",
+          "relation_to_body": "对方克体"
+        },
+        "changed_use": {
+          "half": "lower",
+          "trigram": "兑",
+          "element": "金",
+          "relation_to_body": "比和"
+        }
+      },
+      "month_qi": null
+    }
+  }
+}

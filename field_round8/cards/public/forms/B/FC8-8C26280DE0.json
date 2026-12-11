@@ -1,0 +1,43 @@
+{
+  "case_id": "FC8-8C26280DE0",
+  "chart": [
+    {
+      "label_zh": "死神",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": "原答数量牌组",
+      "source_name": "Death",
+      "study_aid": "结束、过渡、更替"
+    },
+    {
+      "label_zh": "宝剑九",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": "原答数量牌组",
+      "source_name": "Nine of Swords",
+      "study_aid": "焦虑、反思、担忧"
+    },
+    {
+      "label_zh": "圣杯五",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": "原答数量牌组",
+      "source_name": "Five of Cups",
+      "study_aid": "失落、遗憾、仍有余地"
+    }
+  ],
+  "context": "主持人请参与者判断照片中有多少个同类物件。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "5 件",
+      "1 件",
+      "9 件",
+      "2 件"
+    ],
+    "prompt": "主持人揭晓确认了几件？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

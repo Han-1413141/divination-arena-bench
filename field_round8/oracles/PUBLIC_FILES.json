@@ -1,0 +1,31 @@
+{
+  "destination": "field_round8/oracles",
+  "files": [
+    {
+      "source": "bench.py",
+      "destination": "bench.py",
+      "sha256": "bda2ceb5b71973618592189b52a4d6051d27cdf152676fdfccbe251a5fe5a33c"
+    },
+    {
+      "source": "exam.json",
+      "destination": "exam.json",
+      "sha256": "4ff142426a31a311e51830b1f84fb607e06ea8c162e2147da2b5c7890318da82"
+    },
+    {
+      "source": "exam_swapped.json",
+      "destination": "exam_swapped.json",
+      "sha256": "4586a330037a5ea475c5e5c377d75b32a3f8fb13a7196039f5c869b8f9a2c8ac"
+    },
+    {
+      "source": "commitment.json",
+      "destination": "commitment.json",
+      "sha256": "2bdafdcff2ac33ef9d6afb4f03afc92fb8fbf3323aefcbd057f6691ef05fae98"
+    },
+    {
+      "source": "README.md",
+      "destination": "README.md",
+      "sha256": "e36c4321931db6c932d64c5e4864ddb14d429ec45549f155f7b4027466ce9934"
+    }
+  ],
+  "manifest_included": true
+}

@@ -2,6 +2,18 @@
   "cohorts": {
     "five-derived": {
       "cases": [
+        "F08-PTT-01",
+        "F08-PTT-05",
+        "F08-PTT-06",
+        "F08-PTT-08",
+        "F08-PTT-10",
+        "F08-PTT-13",
+        "F08-PTT-14",
+        "F08-PTT-15",
+        "F08-PTT-16",
+        "F08-PTT-17",
+        "F08-PTT-18",
+        "F08-PTT-19",
         "FQ7A555E6312BE",
         "NX13826606EAA3",
         "NX27F73EEBD036",
@@ -53,6 +65,18 @@
     },
     "five-with-recorded": {
       "cases": [
+        "F08-PTT-01",
+        "F08-PTT-05",
+        "F08-PTT-06",
+        "F08-PTT-08",
+        "F08-PTT-10",
+        "F08-PTT-13",
+        "F08-PTT-14",
+        "F08-PTT-15",
+        "F08-PTT-16",
+        "F08-PTT-17",
+        "F08-PTT-18",
+        "F08-PTT-19",
         "FQ7A555E6312BE",
         "HR2105EFE9968",
         "HR481E294ECE1",
@@ -110,6 +134,23 @@
       "cases": [
         "F07-PTT-1316232197",
         "F07-PTT-1725380942",
+        "F08-PTT-01",
+        "F08-PTT-02",
+        "F08-PTT-03",
+        "F08-PTT-05",
+        "F08-PTT-06",
+        "F08-PTT-07",
+        "F08-PTT-08",
+        "F08-PTT-09",
+        "F08-PTT-10",
+        "F08-PTT-12",
+        "F08-PTT-13",
+        "F08-PTT-14",
+        "F08-PTT-15",
+        "F08-PTT-16",
+        "F08-PTT-17",
+        "F08-PTT-18",
+        "F08-PTT-19",
         "FQ7A555E6312BE",
         "FQ8DEDDEEDAE9F",
         "NX13826606EAA3",
@@ -203,6 +244,23 @@
       "cases": [
         "F07-PTT-1316232197",
         "F07-PTT-1725380942",
+        "F08-PTT-01",
+        "F08-PTT-02",
+        "F08-PTT-03",
+        "F08-PTT-05",
+        "F08-PTT-06",
+        "F08-PTT-07",
+        "F08-PTT-08",
+        "F08-PTT-09",
+        "F08-PTT-10",
+        "F08-PTT-12",
+        "F08-PTT-13",
+        "F08-PTT-14",
+        "F08-PTT-15",
+        "F08-PTT-16",
+        "F08-PTT-17",
+        "F08-PTT-18",
+        "F08-PTT-19",
         "FQ7A555E6312BE",
         "FQ8DEDDEEDAE9F",
         "HR2105EFE9968",
@@ -301,6 +359,7 @@
       ]
     }
   },
+  "later_ptt_index_sha256": "45a6522e7774f2bb02e61b29a7bc4ea3a535fddecb9afc33191cb1ebd60710ac",
   "modern_scope": "modern/a61681374ba6b90b81d9dc5e71b88545c31313bfd66ada21a49afe5b3048f10d",
   "ptt_index_sha256": "69634e503e15495e56c596d69199708d34ad2ce89fdb1f6ecef729533527ecc9",
   "rows": {
@@ -346,7 +405,7 @@
       "case_id": "F07-PTT-1725380942",
       "cohort_can_use_recorded_chart": false,
       "era_evidence": "documented_cast_and_feedback",
-      "event_group": "F07-PTT-1725380942",
+      "event_group": "F08-P06",
       "included_in_published_fixed100_plan": false,
       "papers": {
         "daliuren": {
@@ -379,6 +438,724 @@
       ],
       "shared_stimulus_sha256": "8fa9c3e8b65ce4fea7bbceb291213088b858543ee1bfd50c49c2e4c1fe2ec7d5",
       "source_release": "field-v0.7.0"
+    },
+    "F08-PTT-01": {
+      "case_id": "F08-PTT-01",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P01",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "53dc5b0971668c6ccdacf20c3c86de3625ecce7db41080f44bd58f04d4ae4334",
+          "origin": "ptt_dated",
+          "original": "e72c8e69f3bb01b15fe0e19423a3b3a3da50256d63aaeba473cc387e4c6023fc",
+          "upstream_sha256": "2c0b11af64c28922dc20bfea44a292af5e5f8e5a5ea8e8119984d3bd7fae17be"
+        },
+        "meihua_time": {
+          "alternate": "6c914c8a424d8f38efae31b08f9b54b11d953ca3f918be1d58e3e5fe65c7c3dd",
+          "origin": "ptt_dated",
+          "original": "26f1ff7882dbcd885f7c7a23f39464f3025bb2738e18cba9a3f2c8ea1af4a47d",
+          "upstream_sha256": "e6e2e480cfbf07ebafd362c50851e6647608061348d741ed6f03855441a58729"
+        },
+        "qimen_time": {
+          "alternate": "6224cd6824be3d3f434b18f2a6e12a00817a3e81078d783cc188a956a9308dca",
+          "origin": "ptt_dated",
+          "original": "fc9e5e351b88835029fa99dc96349a6c612f732312a5a5dd0b8e5ccd35cdbd5b",
+          "upstream_sha256": "2336895747f04075122afac21e859afdba7637df068f7f5235fda0e66fbab40d"
+        },
+        "taiyi": {
+          "alternate": "2cb3723f80d57f9ccbcdade3a63b55b7addf94a36bab952b69e2d7a8603dc32f",
+          "origin": "ptt_dated",
+          "original": "e5203770bc9bd22b37588b46464e39bb73f40b24da8bccb806ecb81381788c68",
+          "upstream_sha256": "b5fb424040e6ca9a9a8c8b8b468148933150f144dc0feffd677bb761beea6866"
+        },
+        "xiaoliuren": {
+          "alternate": "1e1274b73e272223829e279b378ed1696ba8b8d4efd3249649b9a0ab6ceb035a",
+          "origin": "ptt_dated",
+          "original": "b0fb737ff8c8566bf984955131bf1335b419d251c0b74588d396f23e69d7058a",
+          "upstream_sha256": "87c28693df4acd9ebe77b719fb81637be4f962eee65887228e3069ca12cf62b9"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-01"
+      ],
+      "shared_stimulus_sha256": "4db05d76a39ba8c3b1e3088d5476df058447a934b6c8396403c627bef78f664f",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-02": {
+      "case_id": "F08-PTT-02",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P02",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "03b66d6c9fb0ffdb7e9eda6c200797b27892edc635b4e01791b3cd57e52106b3",
+          "origin": "ptt_dated",
+          "original": "b3d3ccacecf807aa2236e04017128eb13fc1423820beb1281ec5b7b5711673d0",
+          "upstream_sha256": "e64204536797331550c8637273a53eb5b3dae452d7b278d20b034b3d3ec7816d"
+        },
+        "meihua_time": {
+          "alternate": "58f98cabe72a696905f1a9cf0a6fe5ceffb3b1766c8700288e349b60f53e1c69",
+          "origin": "ptt_dated",
+          "original": "99f6a6fb47c4c2cfba627ad82484282e07ccbd0da7021affd54b1db43e3f4b23",
+          "upstream_sha256": "e0cc991b673de8b2f107a3a9d326a0cec95770a841f0c19feb3676a71e306d37"
+        },
+        "qimen_time": {
+          "alternate": "66354025da4d76106b86c2a6b675eb34c870cd70fd6de0ddd86edaf6a3d78ad5",
+          "origin": "ptt_dated",
+          "original": "f25854516b0be21b7a9af8f84a153591caae43ac20be84240b262b2b20d00287",
+          "upstream_sha256": "d6b6b3bed66e2b423acf0d226f51a7887113b7ff6feb4e5a336a084c9bbd0167"
+        },
+        "xiaoliuren": {
+          "alternate": "83ed94a4d572fa044e53c071117a041a951d09d49cf53592aec77551f12d636d",
+          "origin": "ptt_dated",
+          "original": "bafcea7e7bfda9c222bdf5e91f19afcbbc33bece3c4e110293707a488d498257",
+          "upstream_sha256": "a7b1747e3ad59cc801567769aefd0911b78f69b657557a129c0e4b58c58cd7b1"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-02"
+      ],
+      "shared_stimulus_sha256": "f07a16bfe6f58ad840b03a9a47cdd33b4c3a5da3db3c9a98f8dc33e9263417b3",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-03": {
+      "case_id": "F08-PTT-03",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P03",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "fa28970f80551a04224241a4a1826a27b13c6eda87a516d4fc9b419ee93e960c",
+          "origin": "ptt_dated",
+          "original": "467a352b37b841053b75f8464e4d53b7c1b2ae61739746e69679b496f9d74370",
+          "upstream_sha256": "d9f237e624d5a3d23b4325ce9588fa15f1147b0e2217fa9fac6f45d3619869dd"
+        },
+        "meihua_time": {
+          "alternate": "b5efc6722ce617693ff5262b69b93eb753a039344fdbc7266da3db3cd08a7a92",
+          "origin": "ptt_dated",
+          "original": "d2de458a08fd98cc579bff83710a54f71afe51e127aa2fb636b833dc144d431a",
+          "upstream_sha256": "3b8eedb07d1176a24bc3f3be2a90b172035c6b9e4f84976808fbfeddbab8e732"
+        },
+        "qimen_time": {
+          "alternate": "3fb9ce207378d5fcd6c42cba905564be08560ed47d95c995762a58e10600906a",
+          "origin": "ptt_dated",
+          "original": "dd4e8ba06d57f02163ee9f0d60dcfc6aa667cb26da8cc8650d660e83ab73fcbb",
+          "upstream_sha256": "bec63e9eaae33efe51d305099e826efd897265cca106f341de3ba255dcec294a"
+        },
+        "xiaoliuren": {
+          "alternate": "24ca1947a2a271bd66645631c8a805fe84d183c25372512addd6c5292a0dd08d",
+          "origin": "ptt_dated",
+          "original": "75ddef4f912ffe448e73c1e48ca1c4c1a621c1606ebc2f77621d38f6beb209a8",
+          "upstream_sha256": "4931c6428b2dd692f316ad6d2653417a56c22018ff82744b1b1f5662025c0ce5"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-03"
+      ],
+      "shared_stimulus_sha256": "252fcbab14ecad2d0e4f6a39ea09b3502f6183e1fb65cbe36324d564ae994e41",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-05": {
+      "case_id": "F08-PTT-05",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P05",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "fd2aaf8060810d9622e7b4988a02ea63404c79b26fcb1774164b7c957da25e9a",
+          "origin": "ptt_dated",
+          "original": "5906074a02f41bd852dda1db7341cea9ad52e3309943cde955f90f41a4f10e18",
+          "upstream_sha256": "35b2f3dd85b325966e9a5928692a329dab379fa96b9ff8fb7c3bc8883c354125"
+        },
+        "meihua_time": {
+          "alternate": "ad3b725331deaa6bde736872a853677689a52df80c5c1efa0a4c350588cc5e34",
+          "origin": "ptt_dated",
+          "original": "02fe596aa9e432387cbf64e11cfd13fb472e2b3b7784969fa9f5d913c78314f3",
+          "upstream_sha256": "6915be20d41e656d3abc6e18f0fb3bc5189eceb38d0da7aea2cce0428665e0ee"
+        },
+        "qimen_time": {
+          "alternate": "e27dfd9444fdbb2d1681a101dfa3532374412880567cec0f7c4b19438d9fc3d7",
+          "origin": "ptt_dated",
+          "original": "9ecb7d5fc67ef7f630cb206874df97d9609a7b87375ad21055f79fd21d65ab62",
+          "upstream_sha256": "bf1793e79552b13b19ce4e6ee2dd5b19a91c2b79b666e92e29ee988bd4ceb58c"
+        },
+        "taiyi": {
+          "alternate": "867505640882e1554df947e3d3e4e2c697c0701b4fdcc7e5b7478cef6dc37409",
+          "origin": "ptt_dated",
+          "original": "5bda3e7a242d9c44ed6813a8971cd3228878a4a300d7c82fac4e4da267aaf87c",
+          "upstream_sha256": "9b0e36d943d0e541ffb231b82d7e04ccf6ecda6afb0f34a5ce6c7b0f970bdc17"
+        },
+        "xiaoliuren": {
+          "alternate": "edc8414754f1a4a5e20b90cbf77a36fa76d853bbc53f7a9ffc12ec0860034341",
+          "origin": "ptt_dated",
+          "original": "78009fc6a8d5fcaaf671d9e4690b4b6958f15a7cf5b25a6ed099b56ac369fd32",
+          "upstream_sha256": "2cfad77c22693bbdae182664f3927064d80c90b1aeae5d11a3d0cffd59d89c4f"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-05"
+      ],
+      "shared_stimulus_sha256": "147504a794045989e107c3e40d8388393a44c38879aefbf96038786c6b4de1dd",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-06": {
+      "case_id": "F08-PTT-06",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P06",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "ea4fc0569b77071729e1c42b52bdd8ecee9617a6757aa5cc51ad4b9c00c79741",
+          "origin": "ptt_dated",
+          "original": "72e98a26e988200d1228ec4845fcad7c42307ff0c0f3b356de3050ecddac2cdb",
+          "upstream_sha256": "30341e34f3144601495ed2b8028c2c64440884056b5117c2fee6a60fc8881693"
+        },
+        "meihua_time": {
+          "alternate": "38768971fa026254a6ecaf6a44336c8184768c5bdb27f80872f3aace53ba1d0b",
+          "origin": "ptt_dated",
+          "original": "309f9eda47d30cc73ded64cf7cd39f49190b689e93cf480ccbf85953ae01ee47",
+          "upstream_sha256": "69419fd933214e47d887bf064a847c03d038a729e67a6c825959437599bb60e4"
+        },
+        "qimen_time": {
+          "alternate": "283d4eace059566d357932c17e37eed915780f448d2d8bf88aedafa5418e0241",
+          "origin": "ptt_dated",
+          "original": "7a64366fdeab4bab0bcd6f3135c2ccf0a4e430a2f624d06077189407f96ae8ee",
+          "upstream_sha256": "989fec443e49dbce800c9e38a4c692c28c3f45d3cec726aecc38456d9505eb56"
+        },
+        "taiyi": {
+          "alternate": "7328950c1c66a7b1c757bfac04fd53b7953f6141c04ba467952da4d10ea0773c",
+          "origin": "ptt_dated",
+          "original": "0771c349e8256dbbf22a5fac349094fc52aabca8c1982cdee4a7298909c0ddd0",
+          "upstream_sha256": "4ceb8099e226a15702365b6dfa0393bc20de3b4f6ba6b937b4c78bf3e5c5497f"
+        },
+        "xiaoliuren": {
+          "alternate": "cf59ef67ff40f42795f61d98ae0815a05717a7d1f6a408220677cf66a1c4fdc0",
+          "origin": "ptt_dated",
+          "original": "ba0265a5a0d52ca893bdb3ffc92de9be72f3a48d8f6d98e377fdd3fcccca41df",
+          "upstream_sha256": "96cc864a5589cb7ee0c81575644d14524b0000bcba19b7382a9174acc8564b60"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-06"
+      ],
+      "shared_stimulus_sha256": "e2a4e9092f44a160b5551741622a5bc5b1aa04287af8ff780c0fe1b27fea99e7",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-07": {
+      "case_id": "F08-PTT-07",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P06",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "3a69edd08fe73452ff1b7a614de134554dafd447a8d1ed9787e9ef55547179a3",
+          "origin": "ptt_dated",
+          "original": "8b120328b86886123474e31f65ea10e0d8288e0119982b2a351e9993e9f1897b",
+          "upstream_sha256": "cfae90851a69dc255d5ba71f6b96f6e3f2f4f28903f9f7f946ced041f1d93a93"
+        },
+        "meihua_time": {
+          "alternate": "af0ec318fb76351dec42f5ae7b0da8d9cb27bb0711c32f3a5a71f6978177c4de",
+          "origin": "ptt_dated",
+          "original": "7debae8d37103e3f28b93ce4083ff594122428e7decad1a638d079a39ca8b94f",
+          "upstream_sha256": "c562a13168e1e2a360535cd98eaee9d171f09dc389e59780adc0502e81d10c26"
+        },
+        "qimen_time": {
+          "alternate": "13d77fd725121150945ace5e9d7e8e5edab94ce2331b83a9a504f8364596fe05",
+          "origin": "ptt_dated",
+          "original": "b9c7b53e6fef4be26faf2693b2b557ca90f477590596c97a290e905a3aad334c",
+          "upstream_sha256": "6002f15f7c02fc2e681c2ec1082f90361604dc6ec077ee10c6253a3968b67489"
+        },
+        "xiaoliuren": {
+          "alternate": "531882ba6e35fd68f3fe9287cb7865bfa8f87618ff701701f2336e8fee6c0219",
+          "origin": "ptt_dated",
+          "original": "45b6c60ca9bf7d3a0f6fad1a5e8f72dc0a2bfa9cd61fa9e0f54a812702a59568",
+          "upstream_sha256": "ca3dc2ff317afe3469f1937452351669d44e7086c8682d449a0ed70de6ba4d5d"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-07"
+      ],
+      "shared_stimulus_sha256": "d748de28fbd71ae70700a46ccc5155b813e0a6ba743f22c75d1523fc555dcaab",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-08": {
+      "case_id": "F08-PTT-08",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P06",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "7e23c2eb19ad7250edaf7f9c2688aadb3a5971eaf51bafddabad1f1d88f755d3",
+          "origin": "ptt_dated",
+          "original": "573e14bbf1734cc4b89e7bf2a133327777209c84ce8ea9ec36aa29e9313c0d45",
+          "upstream_sha256": "e0c219c23f5063a46b38d04d97fa2bf5b9469da397d52677c535f2071aec9ab4"
+        },
+        "meihua_time": {
+          "alternate": "89cf79c9b30c21522e5f58b8688ada8e12059e53a3097ceebe481c6755938c1f",
+          "origin": "ptt_dated",
+          "original": "702b98b0765050ec8a24bce894fb83c58eaccf4406bf44c5738f4281b35e7fb0",
+          "upstream_sha256": "4937960740a528af74ff4b3680f893a280b013f548d7f7e9063a74b112799401"
+        },
+        "qimen_time": {
+          "alternate": "119ebf53b801ee17c3a21dfc953b72f09d192c2aca443d2a0a21ddf6850b4fef",
+          "origin": "ptt_dated",
+          "original": "94d20c3d27757805be12d145e9941ee99ad0c2b894080945d5e5aebadb7bc622",
+          "upstream_sha256": "cb65f2ca42577ff8ca0a0786f1a7b17b998905be741c6ccfe0547e3ea1f1de53"
+        },
+        "taiyi": {
+          "alternate": "962f90b29669f35b12e1b99c209f98c0dc679445cbd18e861a6b4d91930ced24",
+          "origin": "ptt_dated",
+          "original": "e6d2169bbdfc31efb9f5eb5699f076399c4829896d55de383b6f4969f932c230",
+          "upstream_sha256": "6009df617f45d776211ee366f6bb260de33262e958d54265afa00f906d596a2d"
+        },
+        "xiaoliuren": {
+          "alternate": "b42b4c43b7aed7f621bd80f26363011d42a74f3adb8e8960e3ff7bad0e86b1ff",
+          "origin": "ptt_dated",
+          "original": "cd795b62f3e02de4cda49d8dd70d89bf82b0f436612cf999d0362fac8678a81c",
+          "upstream_sha256": "589dbea8eec9ef75d1368e632486cdf39e374ed470dd76c2ed3e77dba7549566"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-08"
+      ],
+      "shared_stimulus_sha256": "138612d6a59094ffea352b42371782d9ef516e91723498b1e4983e339ce0f080",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-09": {
+      "case_id": "F08-PTT-09",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P06",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "39ed7a6655302d8f9b89d31c4cfab44fa026951065da259009688fc10240b028",
+          "origin": "ptt_dated",
+          "original": "814072ffd14e73b6c99e1a770361232c16c0168e2ac8144d437e54ca34037c6e",
+          "upstream_sha256": "c43b7b059d298a6f3dfaf742c67509740d590a6f468d85c35245765159719325"
+        },
+        "meihua_time": {
+          "alternate": "660582d76e70f6edb35d8296fa9571a260bfad17e435f56b21581ac408fe8d0d",
+          "origin": "ptt_dated",
+          "original": "dabc50c90ab57fafafba15fac6540e081e2c9799417a1930e53168c2e9fefa7d",
+          "upstream_sha256": "02485760aecb49a66630f64da73c0a32231d2e0d2565156fd69f3181f52ba923"
+        },
+        "qimen_time": {
+          "alternate": "8c27db9b0ab1536981d5feb418a82f3536d9115f8b9c4b65239fb3eb47719c02",
+          "origin": "ptt_dated",
+          "original": "26f879de856a7538a70da07512b694b2d0470467c626c28d04487feb92eb5346",
+          "upstream_sha256": "9e4c3eab6315240991d27740c0020a0b103975a3b780f9cc1f3805ad544cca42"
+        },
+        "xiaoliuren": {
+          "alternate": "cada9b525087657d7bb3978840c30303501f28a36a74fe5d31e495fe43246fc3",
+          "origin": "ptt_dated",
+          "original": "3fe96ec143e9dba10ff2f8451cd519751c66ab9155fa89f6a50889bf7cbbd918",
+          "upstream_sha256": "3a9cb55329ec07f1d3a9bc803e6e5100179c27bc723a334181f99f56ec2d0a68"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-09"
+      ],
+      "shared_stimulus_sha256": "11bcc6dc6e4acb211d50705ab5762540a285fc008349c78aee107a69916cadde",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-10": {
+      "case_id": "F08-PTT-10",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P06",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "da9268606d9a6d2d3fba0ab5f185278611fa5fd42034cf811b6e68bc4f58036e",
+          "origin": "ptt_dated",
+          "original": "1ac96708a4c623e31b6f176d3cbe7f900af092947dda0f0fb75fb69c27f38a08",
+          "upstream_sha256": "a8c323bd7e40417e0d847e5fc0de7c1152c7f14410cb66ab7387bcec7c69bac5"
+        },
+        "meihua_time": {
+          "alternate": "0fed0fb03a14f28c723f13cc36b4ab99b24e171e3107d848e1aab4da1a1c315e",
+          "origin": "ptt_dated",
+          "original": "3a26422e7c1361bc64bf7795907539ab822556abcd3f19a432bf995b4f1bdef4",
+          "upstream_sha256": "b0bb6f70951030ede824e391f04cd523be16ad5ee0a877c85e26bd97c6180b1d"
+        },
+        "qimen_time": {
+          "alternate": "175ebc4394d84b40725123faa1d9df7e6f695677bb9601aaa9a0800f2e5981aa",
+          "origin": "ptt_dated",
+          "original": "e6ab76e2a9860f673498ce627267d680c6ad22480a7436cf88eb0aaaa4a19f84",
+          "upstream_sha256": "58ef9cb6af2e59ddcf1013cade50d9144a410812d78d55c5bd3dbfbe86f4bd62"
+        },
+        "taiyi": {
+          "alternate": "677eb8631b4655a9006d27c937d038a2427d98bc329b0aa02712abda5e7e1b0d",
+          "origin": "ptt_dated",
+          "original": "bb17a53b45bb4fe70e1c9b55f72ff1d0cb6390eb3d48cd1102c4895f04d4af17",
+          "upstream_sha256": "160fd8885de008e62cb3bf0a9c7474b9b7794dce6efb4c49e065fd390fdd66f6"
+        },
+        "xiaoliuren": {
+          "alternate": "05ef5f05556dea9bcd300ecd044d68e32de0e197044dd062b09162d6a0b9ac92",
+          "origin": "ptt_dated",
+          "original": "819edf1fafd33bd469e0495f338c8e8f27cfb838cbc043203ce992b3d071c03f",
+          "upstream_sha256": "1e351e825e7777ca1f6ba414e8edf564c7dd641db6dfe2421675c4e53a252cac"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-10"
+      ],
+      "shared_stimulus_sha256": "c740522b84054b9c99f38d5caaedbedae609e8001811d2ab4382041e605af46e",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-12": {
+      "case_id": "F08-PTT-12",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P08",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "1d7c16c70cc14b6015de35c7cba43e927b824b24f81ca8ba4fb1627f596dec3a",
+          "origin": "ptt_dated",
+          "original": "b9001ccc6850ba4c636480bf0c812f3db4a70cf8bd02f890c061484d5116e8d8",
+          "upstream_sha256": "b94b62572b0e354b476d06bf45a731e4545c035e07b501dfa2aac0701184ca17"
+        },
+        "meihua_time": {
+          "alternate": "facc0f36f52c9d70215778e941f5a44b5f933522d248045cc672c215c7c85514",
+          "origin": "ptt_dated",
+          "original": "a9970bbc3a0e8171bbfe7f0d99bf90df9a7b69af31e6e8289fcf9004b8e88466",
+          "upstream_sha256": "588bbac33ed960535d58ed856b95fccb2e806978397f3b968b4245e2ca1cddf7"
+        },
+        "qimen_time": {
+          "alternate": "c557e30df9217b71ca8af6f27a20d479a69d2625e3b2210ed9c1dc068214b5e7",
+          "origin": "ptt_dated",
+          "original": "154a0eb11ed9817d8dab0906d827dd13e9795f1a274349eb276f972d6ed3c385",
+          "upstream_sha256": "66e71eae024e009bdc0bc33995d3878c15d7f63735dc8d2a6a4d120b0a622fef"
+        },
+        "xiaoliuren": {
+          "alternate": "d400915362f27e76c3f4021f1814e7dfd85e10a4bd16f7f5fbedfcb28c581c76",
+          "origin": "ptt_dated",
+          "original": "c89d89052562bf80baed4c761efc834bee4d3a9ccae482c7886f2f5b2ea57d8d",
+          "upstream_sha256": "05cd1f73785c9d2923b4e2a8a100c65c6066c384ef45ac054385b20922ea9537"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-12"
+      ],
+      "shared_stimulus_sha256": "8785fcf4bd5730dfdad8b56a840c43730bedb1435ab228bbfb2b66e0a8d950ab",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-13": {
+      "case_id": "F08-PTT-13",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P08",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "c66b9e595ea7145aa24a2f1a229cb96c873145ff6af8852748f17e18e7fb2818",
+          "origin": "ptt_dated",
+          "original": "c97d9f73cbee6f807159b8b49b835143591c16c52c088a96cfb7277a211c4bea",
+          "upstream_sha256": "3cfe60512a7fcdf198ac18bbd37c8959a869cfd58f1512311354c17e1ef3d59a"
+        },
+        "meihua_time": {
+          "alternate": "3df702ea474d70fd0617335a39586f514df3cfa35451d3f01fcc445eceab29b8",
+          "origin": "ptt_dated",
+          "original": "bb25b51f14e8db583e7c9af8f816b96adecedf5ad000ec5e564576cb359782a3",
+          "upstream_sha256": "d0dae3d8dcaeb59e1e173068326793faf3177c2fad9142294a7b2ac6b5a10147"
+        },
+        "qimen_time": {
+          "alternate": "0bfe4079dcfe88c87d6bf8ebe6efaab862dc57b20eaa20e22b1874aaf29691fd",
+          "origin": "ptt_dated",
+          "original": "82b8da44a9be419715f976fb7215e0d1cbb8926d415aa9b109cd8cb4154ad29d",
+          "upstream_sha256": "90cd2ab831abe4efd36220626716b0599b258bda266684982e4b61771c6f81ce"
+        },
+        "taiyi": {
+          "alternate": "bccd9c915964f45e7245d8f4c20eac286c8e5bed99de328025cf84936ef05c0a",
+          "origin": "ptt_dated",
+          "original": "85c696455844fcd9fa6dbd52e3c15aa692520920472d3342dfc744614cc6f58a",
+          "upstream_sha256": "38a452c81286fcbbb76d729a27c218925c7d445a98abeaea16d9e9e8cc010c4f"
+        },
+        "xiaoliuren": {
+          "alternate": "5ee83dc5f01ff4caf5411b1d6dcaca5058f168ed7902a291f4c8ddf632931687",
+          "origin": "ptt_dated",
+          "original": "8e4b7c366cab9284015a51affe2c4c82e3a2f2820be7f0d5f168470bd13961e8",
+          "upstream_sha256": "df07aee6744b018e0be7f909ccc25dbd516860e96b0e9c1398c47c2590a72157"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-13"
+      ],
+      "shared_stimulus_sha256": "3b7a5ec6c1798582126afe103ef638db12f0eeffdb737782d31b9f744a0e5d10",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-14": {
+      "case_id": "F08-PTT-14",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P02",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "3b07410fb91af07caf629f3b543817fdd881fa570f441bb87b3df036e26efb27",
+          "origin": "ptt_dated",
+          "original": "97df808fc7850d6eb88d2b22e73e9e5fb9ac9de63e0b405fdfcfc5e64814ad41",
+          "upstream_sha256": "8c002aeb897b0ee4eab86c5bacce0883784e54be3a2169ccf87538a2de9cd443"
+        },
+        "meihua_time": {
+          "alternate": "3bb2bfdc7d0902bd0131355c3750c7714067b03c2cf60f301b47d272dcb38b89",
+          "origin": "ptt_dated",
+          "original": "368153c82f4751281698e01a368e401a6961b66223f4395bf181abc62936a779",
+          "upstream_sha256": "f657dde652b6bb5ad7887836c74c2edc31ec920a70d64eed3bb9ff1631a42fcf"
+        },
+        "qimen_time": {
+          "alternate": "44ce61d43853cbe1e5ee356b7548857b808bb337672a41f7b0668c6f51f93448",
+          "origin": "ptt_dated",
+          "original": "16cad75df2b01e3e8af875b25dc9f2384d7c623b3c0f294d26cbbee028ec916b",
+          "upstream_sha256": "803e6b9ff77fb8cf6d88190a7c78920b878dd780510fb9c30e5619febf41133f"
+        },
+        "taiyi": {
+          "alternate": "c998057d1ac797c525553f11e26449f89789e7b81499bba0b0ada8b40cacdbf4",
+          "origin": "ptt_dated",
+          "original": "47594e6e330c94e25adcb2baaa9aafcea081c6a1a0e673d84671196f14a71c76",
+          "upstream_sha256": "297399fe67e838b03b7337a695308951815ff3ea8f7d4fc589223eddab82336c"
+        },
+        "xiaoliuren": {
+          "alternate": "385c3eea7d9ddd2aad85e7a88c2251380d0643554651f637c2fb2fa2049e37a9",
+          "origin": "ptt_dated",
+          "original": "d1fee778440aa54ed1e942b2b62a5115c76f4df64174882f0fc71cf5349828d7",
+          "upstream_sha256": "13064d127e8cc39718121959a5a03adf4e744c44806a1596082702524cdf5b7f"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-14"
+      ],
+      "shared_stimulus_sha256": "d5b76cdcbd2baee2d294762b11d64c9824e59040def094364418bf592faf5ddf",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-15": {
+      "case_id": "F08-PTT-15",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P02",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "67d4855475369395a569ce92ba6ba2be89bb9420d7dbb06c217304623791db0c",
+          "origin": "ptt_dated",
+          "original": "6a0b1a60ead1a854f02988be1599067a33fbeb74573fef732bcb7fc579d6841d",
+          "upstream_sha256": "46eb0d2db0bbceaff997bf31df23f322a2615b8d8635005d77235e36cb6edf90"
+        },
+        "meihua_time": {
+          "alternate": "d35d0bb8b554ec5d2c7f7e3724b6c7c55b4397b3f4490cccd3ebee6db5d67c93",
+          "origin": "ptt_dated",
+          "original": "9b1ccd613b18280e55c8c29c760cf00e5cf5865ca9913a7511431eb6c99edc2f",
+          "upstream_sha256": "69461ed02d8a439fe48f6c2cf025c3c41151a8c39adc297a76e375f4de735a19"
+        },
+        "qimen_time": {
+          "alternate": "4b22d298db1717fdb853a09ed721b35de7fc5d2dd8f0fc59b016c14e199aac87",
+          "origin": "ptt_dated",
+          "original": "441b62733f8c6e4ca81efa897862bd751d61ef51ea44761a00c322f6c586082d",
+          "upstream_sha256": "570b30e34d7cde85a849e717591db84fee2150387cc0fb9a0798cbc289f6cf6a"
+        },
+        "taiyi": {
+          "alternate": "7d76a9fae630fdc3da54daec36da36b82dbc3ae8962607c4f1bef66ad0ac77f4",
+          "origin": "ptt_dated",
+          "original": "fc56eae16e7e6d1a7f77618d29c199558b183917ab612571955105d00bbd8a70",
+          "upstream_sha256": "4b38130dd7be1e7d14a9f7e0f3f8485956fe44710401a0be94cee1aa742e37bd"
+        },
+        "xiaoliuren": {
+          "alternate": "66a10dd3cf409cbbed815f0a8ddc182718ee0cd5e5f93dde8f1cad027c26b5f8",
+          "origin": "ptt_dated",
+          "original": "cef0106e1abf6c0f73b7957fd1390d006cb191e5996ed69a289d7dd86e794a03",
+          "upstream_sha256": "6dfb323219e3aee7a7c13584bc77049bb5b5f655e3d079420dcb20d65d273382"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-15"
+      ],
+      "shared_stimulus_sha256": "ed50465c853559c68a297b698a93f15146138e2458726795dbabfd1ea6792e44",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-16": {
+      "case_id": "F08-PTT-16",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P09",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "50afaec92ce927bd837782b5ce428e30336cbf793de3c9a746a4139ba2796721",
+          "origin": "ptt_dated",
+          "original": "81a966773c1e43f71976664741bb96cf9bd815464a8c72564ea889efdacb1adb",
+          "upstream_sha256": "d0befe1549d0a942e1279bacb5bc0c55e8b01d379d115128ccd21a553df56071"
+        },
+        "meihua_time": {
+          "alternate": "041af9833a2a36b3e5889cf8e636c3943121954f872598a9590fd60143d58baf",
+          "origin": "ptt_dated",
+          "original": "c0e75c0d459a925a24f5d13a9d8a4a52f38808efc16d6659f87b78fd2b6726f2",
+          "upstream_sha256": "f8b7957f1f590fba35f71ad5f6fd976e4656fbf7834829b694d30b6060d2cbde"
+        },
+        "qimen_time": {
+          "alternate": "5d091f7a87452d69c76a974d191f0f845b23bc267aba71fdd738ad2ebe3d5cbf",
+          "origin": "ptt_dated",
+          "original": "df427bbd8e80a68576e2c0ad153721f1f23d4fc5888c8dc5cb45c9f821c30ed5",
+          "upstream_sha256": "7f86eeef36e47578b4382060b7a024d624ce7c0bdfbacc82c96b1a27e6b7773a"
+        },
+        "taiyi": {
+          "alternate": "6ad6e63ecaf53ec92084b317a26e7ca52dd7487939e3d9449f550783e51bc996",
+          "origin": "ptt_dated",
+          "original": "b1dcb2efc314781dfac0ced953561e2a637400630f98691f36ba5b3557fb1ff4",
+          "upstream_sha256": "9fe76508dd7efa08fe954533975d922d60e8286ce34c0e01d031edce7e605593"
+        },
+        "xiaoliuren": {
+          "alternate": "5fd3f8780b43352621a458b68a1659dd5a5f7fb3ed1575591d48f04364fc5d36",
+          "origin": "ptt_dated",
+          "original": "187b046c5840bf1af8b6fba2ec1e376d588d553bd0fa346a5860aee1d3292cb9",
+          "upstream_sha256": "8d66883d6c8a2ecbf2ae79ace1e9179aafc95dd2b81f59278286ec0a0088122a"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-16"
+      ],
+      "shared_stimulus_sha256": "67132de726c76894a02df1d3d988899b9c9b72bb9f324168f5dfac8b1c6c097a",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-17": {
+      "case_id": "F08-PTT-17",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P03",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "83be0e1d6fd6262c492c3468aaf1b10d9f67cba3df04dc2f16537a392bb0a576",
+          "origin": "ptt_dated",
+          "original": "862891ac0b0dd2755f3f6a91289e2ed4937a54465f6ae670604814e16184c4f1",
+          "upstream_sha256": "31977696ddcfb69ef28b60b53dc5d75313d8ad3dbfee640dca144abeda50cc40"
+        },
+        "meihua_time": {
+          "alternate": "92da5a1f39a006f1b35cb4352e308c53c43118f80b91eacb3a4d9d9217a253ce",
+          "origin": "ptt_dated",
+          "original": "6b7a91dffcfa888d926cf73d0a88d9621c58ba13195c91624280a0dda0012a96",
+          "upstream_sha256": "a15069e5419acbf2872c8897547081fa05365f091d24463df30cb86398dd7b69"
+        },
+        "qimen_time": {
+          "alternate": "b36c80dd6acbb23bca3d46d777d34c34316baf28b4904fcdd0cdd4342f0a607f",
+          "origin": "ptt_dated",
+          "original": "9a9ddfa1f56bcab64c4c691953f37d069fe6474f878294d64650405f77380911",
+          "upstream_sha256": "2a41b0f9c81b6cb7f7c3b22083788322a4f587a924914b241627cfb1cfda3f52"
+        },
+        "taiyi": {
+          "alternate": "603f372510801036e2090882f169df75ffaab9a1ef1eba9c425359d61011510a",
+          "origin": "ptt_dated",
+          "original": "d76ff86a62bd02734c19e63dea3262477716b5a621f564861970e5e758023143",
+          "upstream_sha256": "9269778c4afe21ef2a2587d4d846666c8040b70a29ec83e9daa2de62587db57a"
+        },
+        "xiaoliuren": {
+          "alternate": "3aa468864bdac05a7a6f9da1392277c165943f3692e16524329b18efd1fdc5ca",
+          "origin": "ptt_dated",
+          "original": "2e14bcf5f9583739ffcc250db814f3e69fc3b9f7112f63288bbcb537a0723136",
+          "upstream_sha256": "1960bb3f2c04c846d1d4a9504f5093f6593139f6913af3711390c314ef5c4d82"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-17"
+      ],
+      "shared_stimulus_sha256": "d1b8585a00bfafd608c481481463afc875fafb61045e50f59fb9e1c1c8138642",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-18": {
+      "case_id": "F08-PTT-18",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P10",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "5b838414a8b2f8c3e8703a9d99dc013d3376cbb9fa57273aee17146c476d1928",
+          "origin": "ptt_dated",
+          "original": "e9814eaacd00cc1d8a75bbe94f11560b4aa367b1b8bdeae31c6e73c69f76d0a9",
+          "upstream_sha256": "0e264bed9049cd402a739559c0ba72c20e6e0a7e83b48ceac5ad5ab5b1881a49"
+        },
+        "meihua_time": {
+          "alternate": "7001729db7170ec2afd4593e63483dc17a6df091fdddac0315412ee3da545906",
+          "origin": "ptt_dated",
+          "original": "0b8793ba164b215288faac1aa845a166599e12c4732df60ec30a7c1802860e22",
+          "upstream_sha256": "b0023ba8e9c6e23481411695012347dcff2c9353963b2bba024eacb23dcd890d"
+        },
+        "qimen_time": {
+          "alternate": "fb1b6d92ba16f1d486fe9c9403145f8e96a2c1356a2f71a4d39e3fe2b0883958",
+          "origin": "ptt_dated",
+          "original": "e01f2d98d5f426b8597df25dbd00ca4e70532b11222292bd421f691f85572a49",
+          "upstream_sha256": "4c381b23ef953be880d37a02ae8df708f4ddc0a88f71c164a5b29d08cdcbeee3"
+        },
+        "taiyi": {
+          "alternate": "4a6befe419d4dd5751e863cffad732b2408f3a0a2709d32b1dbe65854206ef83",
+          "origin": "ptt_dated",
+          "original": "9fbefbf29e91a3b953229ba4dee82147f3e637d194a0f60fa03a9d54b7c57d68",
+          "upstream_sha256": "f081d850afe77522a12ca50b94c991093a31302a927a69e5376c2fe5c6d5c15a"
+        },
+        "xiaoliuren": {
+          "alternate": "3c3c62cd891e7346ea9d4c96a35c7556e96903078a0752b7b9a92e2bc8de0562",
+          "origin": "ptt_dated",
+          "original": "3c61df8bee8243b566f50b99fad984c0b502452aa1c2aca1b7a1876cdfa4913c",
+          "upstream_sha256": "2c46a1dbc5b932e3cf316c043a3a89a2473e4c1f1a49f4f62cd645f2648da51f"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-18"
+      ],
+      "shared_stimulus_sha256": "77d064f65e1c73c76044fee238c2514f8d9dfce5a991fb512bc830cceae3ba8f",
+      "source_release": "field-v0.8.0"
+    },
+    "F08-PTT-19": {
+      "case_id": "F08-PTT-19",
+      "cohort_can_use_recorded_chart": false,
+      "era_evidence": "independent_opening",
+      "event_group": "F08-P11",
+      "included_in_published_fixed100_plan": false,
+      "papers": {
+        "daliuren": {
+          "alternate": "27a1a580e3fc5926675d1103d777876bd0a417271d29ca6cea4dc9efb9d167f2",
+          "origin": "ptt_dated",
+          "original": "71700760112f75f77cfa053906036175f196c3517ad558846d0f2c4120c2035f",
+          "upstream_sha256": "929280c22bc9fc20c3e942b92edee6ee4944432745c6a1612ea3d5bdfa5fe216"
+        },
+        "meihua_time": {
+          "alternate": "39984a976d4f6dd9c5ad7164547f3d7c36c35ee90128ce224151fab1cb3ce18d",
+          "origin": "ptt_dated",
+          "original": "3c02f7881916b278891072215515a8bfe5089b8766cc2dfade2936c69f4eadc8",
+          "upstream_sha256": "d39e7717bc7aee7fab20f054f6f1f80f504f9b40f29dfd0b70c72851ee86192e"
+        },
+        "qimen_time": {
+          "alternate": "b96222073fd9112f78e8bf155a3381803c0803cd34ffe77691e9487d53dadbcc",
+          "origin": "ptt_dated",
+          "original": "50fbbe8e8cc238f2683ce2fd6ada96dee132842f5f66dbb4388e5681b3eb76de",
+          "upstream_sha256": "15148f00562c67eedb813b4d3b402742616e788756330e6453506007a941e712"
+        },
+        "taiyi": {
+          "alternate": "06034130c87938ecde37312fb98cda03f7466ef484c97e33bdce3bf8df61e2c4",
+          "origin": "ptt_dated",
+          "original": "a12e82c2993802f9c9315ab717a4281252b3ab78ba58428ea0cda5e545b7c5d3",
+          "upstream_sha256": "f3aa932099798915d9400f53254e8bb3b51e3f0f735a4ce544e6953bf7dd1f44"
+        },
+        "xiaoliuren": {
+          "alternate": "76302f71eab785901fe5eee4850ec8f143b986d46423e5db26a9d7a46841f7b5",
+          "origin": "ptt_dated",
+          "original": "525badd71cb302cbd404b992d0a9e57224855e3efe1be9e5c74125fff312bb9b",
+          "upstream_sha256": "bcab7deba86ff3c55acc693e10482f0e55d555c6db03ac92d2ab0e737c18fe34"
+        }
+      },
+      "question_ids": [
+        "F08-PTT-19"
+      ],
+      "shared_stimulus_sha256": "95669e5c0075caebd347d57430020bc9670acdb0aa4ccfda0a7f7619891bc696",
+      "source_release": "field-v0.8.0"
     },
     "FQ7A555E6312BE": {
       "case_id": "FQ7A555E6312BE",
@@ -4027,6 +4804,6 @@
       "source_release": "field-v0.2.0"
     }
   },
-  "schema": "divination.modern-time-comparison.v1",
+  "schema": "divination.modern-time-comparison.v2",
   "time_coverage_sha256": "25f1db8dedcfb55be0ec1030df69b3fa70ae4af61d8c1f07c7c6571999ecfd5c"
 }

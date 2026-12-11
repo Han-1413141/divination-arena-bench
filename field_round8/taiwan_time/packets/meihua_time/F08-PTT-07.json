@@ -1,0 +1,173 @@
+{
+  "case_id": "F08-PTT-07",
+  "method": "meihua_time",
+  "question": "此次面试所问组别的岗位是否发出录取通知？",
+  "options": [
+    "是",
+    "否"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "豫",
+        "full_name": "雷地豫",
+        "upper": "震",
+        "lower": "坤",
+        "bits_bottom_up": "000100",
+        "upper_element": "木",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "蹇",
+        "full_name": "水山蹇",
+        "upper": "坎",
+        "lower": "艮",
+        "bits_bottom_up": "001010",
+        "upper_element": "水",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "坤",
+        "full_name": "坤为地",
+        "upper": "坤",
+        "lower": "坤",
+        "bits_bottom_up": "000000",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 4,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "鳴豫，凶。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "介于石，不終日，貞吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "盱豫，悔。遲有悔。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "由豫，大有得。勿疑。朋盍戠。"
+      },
+      {
+        "position": 5,
+        "line_name": "六五",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "貞疾，恆不死。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "冥豫，成有渝，无咎。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "下",
+      "body_element": "土",
+      "use": "震",
+      "use_half": "上",
+      "use_element": "木",
+      "changed_use": "坤",
+      "changed_use_element": "土",
+      "base_relation": "用克体",
+      "changed_relation": "体与变用比和",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "戊午",
+      "hour_branch": "亥",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "丙寅"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "庚午"
+        }
+      ]
+    }
+  }
+}
