@@ -219,6 +219,8 @@ def compile_facts():
     files = ["editions.json", "paired/index.json", "supplements.json", "jp_views/manifest.json"]
     index = read(RELEASE / files[0])
     humans = read(RELEASE / "results/human_reference.json")["collection"]
+    historic_path = "results/international_human_reference.json"
+    historic = read(RELEASE / historic_path)["by_edition"]
     for method, counts in index["by_method"].items():
         human = humans.get(method)
         sets[PUBLISHED_TO_ENTRY[method]].append({
@@ -247,6 +249,13 @@ def compile_facts():
             }
             if evidence:
                 group["event_evidence"] = {k: v for k, v in evidence.items() if k != "method"}
+                comparison = historic[spec["root"]]
+                if comparison["manifest_sha256"] != spec["manifest_sha256"]:
+                    raise ValueError(f"{location} 人答与原卷摘要不符")
+                group["historical_responses"] = {
+                    "source": historic_path, "formal_first_place_items": comparison["formal_first_place_items"],
+                    "observations": comparison["observations"],
+                }
             sets[PUBLISHED_TO_ENTRY[key]].append(group)
     jp = read(RELEASE / files[3])
     for method, count in jp["method_views"].items():
@@ -255,7 +264,7 @@ def compile_facts():
             "scored_slots": sum(len(row["qids"]) for row in jp["pairs"] if method in row["derived"]),
             "human_condition": "普通参赛者使用易占，其余三法由同卦重排", "human": None,
         })
-    return sets, {f: sha(RELEASE / f) for f in files + ["results/human_reference.json"]}
+    return sets, {f: sha(RELEASE / f) for f in files + ["results/human_reference.json", historic_path]}
 
 def build_public_registry():
     locator = RELEASE / "chart_plugins/public_registry.json"
@@ -308,9 +317,21 @@ def build_public_registry():
             return "recorded", ["draws"], "原投符序、朝向、符名、核定本诗对照；未注明的朝向独立标记。"
         raise ValueError("世界方法尚待核实目录对应关系 " + code)
 
+    def indic_method(module, code):
+        card = module.describe(code)
+        return card["level"], card["inputs"], card["fields"]
+
     register_module("other_traditions", "tests/test_other_traditions.py", other_method)
     register_module("recorded_practices", "tests/test_recorded_practices.py", recorded_method)
     register_module("world_charts", "tests/test_world_charts.py", world_method)
+    register_module("indic_charts", "tests/test_indic_charts.py", indic_method)
+    special = RELEASE / "chinese_special_v13"
+    special_receipt = special / "validation.json"
+    if special_receipt.is_file() and read(special_receipt)["ok"]:
+        for code, card in read(special / "manifest.json")["methods"].items():
+            description = text_value(card["fields"]) + "。" + card["scope"]
+            register(code, "chinese_special_v13", card["level"], "chinese_special_v13/validation.json",
+                     card["inputs"], description)
     birth = RELEASE / "birth_support/validation.json"
     if birth.is_file() and read(birth)["ok"]:
         for code, card in read(birth.with_name("methods.json")).items():

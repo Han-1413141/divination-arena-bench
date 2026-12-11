@@ -34,6 +34,7 @@ jobs:
         run: |
           python3 -B -m chart_plugins verify
           python3 -B birth_support/verify.py
+          python3 -B -m chinese_special_v13 verify
       - name: Verify the frozen 100-question pilot
         run: python3 -B pilot.py verify
       - name: Verify all paired charts, question IDs and source hashes

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "status": "passed",
+  "method_checks": {
+    "zhanchamulun": {
+      "wheel_groups": 3,
+      "reachable_totals_including_blank": 190,
+      "numbered_texts": 189
+    },
+    "wuyin_xingli": {
+      "catalogued_surnames": 22,
+      "tones": 5,
+      "complete_eight_generals_six_pairs_tables": 1
+    },
+    "jinkoujue": {
+      "source_records": 54,
+      "four_positions_agree": 40,
+      "one_or_more_positions_differ": 14
+    }
+  },
+  "participant_data_reads": [
+    "data/wheel_glossary.json"
+  ],
+  "new_scored_event_questions": 0,
+  "model_requests": 0
+}

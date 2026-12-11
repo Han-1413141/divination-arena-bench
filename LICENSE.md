@@ -16,6 +16,10 @@
 
 新增六爻案例的五种时间盘另见[增补时间盘权利说明](paired/RIGHTS_TIME_ADDITIONAL.md)。
 
+## v1.3 大六壬、卜问星占与新增程序
+
+v1.3 的西洋卜问与大六壬采用重写的题面、盘面符号和由原始时地重算的星位。[原赛权利说明](docs/V13_EVENT_SOURCES.md)列明可公开的部分。新增占察木轮的经文辞典采用 CBETA 的 CC BY-NC-SA 4.0，仅适用于所指明的经文材料。转载须遵守该部分的署名、非商业及相同方式共享条件。[中国三法及逐项许可](chinese_special_v13/RIGHTS.md) · [印度星盘与七政四余所用软件和对照资料](method_support/indic_charts_sources.md)
+
 ## v1.2 国际题源与程序
 
 国际题面使用研究者整理的事实和问题。论坛原帖、牌面美术、参赛者全文答卷与赛题原图的权利由相应权利人保有。各分卷的作者、机构、史料及使用范围见[国际题源说明](docs/INTERNATIONAL_SOURCES.md)。日本射覆附卷的经文和转录分别保留其署名与许可，详见[四法附卷权利说明](jp_views/RIGHTS.md)。

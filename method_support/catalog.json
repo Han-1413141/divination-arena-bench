@@ -2855,11 +2855,26 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "qizheng_siyu"
+      ],
+      "public_preparation": [
+        {
+          "method": "qizheng_siyu",
+          "entry_point": "method_support.indic_charts",
+          "level": "partial",
+          "required": [
+            "mode",
+            "time_role",
+            "datetime + latitude + longitude，或赛前实录的星位与历元",
+            "可选的原载命度、二十八宿界"
+          ],
+          "scope": "十一曜黄经与运动、十二地支度。原盘给足命度或宿界时，分别推十二宫或宿度。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "cn.guolao",
@@ -3433,6 +3448,27 @@
             "chart_condition": "题主所刊天地盘、十二天将、四课、三传。个别三传与程序复算不同，采用原刊。题面不含原帖附件。",
             "human_reference_scope": "每案首份事前可判的普通回答。原赛未设冠军，部分答者未说明使用大六壬。",
             "reading_program": "method_support/event_family.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "earliest_determinate_pre_reveal_reply",
+                "correct": 3,
+                "total": 9,
+                "unit": "one_participant_response_per_case",
+                "distinct_participant_accounts": 6,
+                "distinct_hosts": 3,
+                "cases_by_host": [
+                  7,
+                  1,
+                  1
+                ],
+                "method_used_by_every_reader_confirmed": false,
+                "original_attachments_in_packet": false
+              }
+            ]
           }
         }
       ],
@@ -3509,11 +3545,27 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "jinkoujue"
+      ],
+      "public_preparation": [
+        {
+          "method": "jinkoujue",
+          "entry_point": "chinese_special_v13",
+          "level": "partial",
+          "required": [
+            "日干支",
+            "时支",
+            "实有地分",
+            "月将或原书月序",
+            "可选的事前昼夜记录"
+          ],
+          "scope": "人元、贵神、将神、地分、将神和贵神遁干、四位五行阴阳、用位、旬空、顺逆与贵人位置。《六壬神课金口诀古本》四位按固定规则排定。54个古本盘的40组相合、14组相异分别保留。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "cn.xiaoliuren",
@@ -5207,11 +5259,23 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "wuyin_xingli"
+      ],
+      "public_preparation": [
+        {
+          "method": "wuyin_xingli",
+          "entry_point": "chinese_special_v13",
+          "level": "partial",
+          "required": [
+            "原案姓氏或明确采用的姓音"
+          ],
+          "scope": "姓音候选、五行方位生克、角音八将六对。《重校正地理新书》卷一22个例姓，五音均有生克，角音另有八将六对。异归未定时保留候选。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "cn.bahui",
@@ -7272,11 +7336,25 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "zhanchamulun"
+      ],
+      "public_preparation": [
+        {
+          "method": "zhanchamulun",
+          "entry_point": "chinese_special_v13",
+          "level": "computed",
+          "required": [
+            "phase",
+            "wheels（初轮十项）",
+            "casts（第二轮逐项）或 throws（第二轮特例或第三轮逐次轮面）"
+          ],
+          "scope": "逐轮实录、分类与小计、第三组总数、轮相编号与经文。T17n0839卷上三组木轮。全空总数0另述，189条轮相仅按传统索引查阅。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "ti.mo",
@@ -8245,11 +8323,25 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "jyotish_natal"
+      ],
+      "public_preparation": [
+        {
+          "method": "jyotish_natal",
+          "entry_point": "method_support.indic_charts",
+          "level": "computed",
+          "required": [
+            "mode",
+            "time_role",
+            "datetime + latitude + longitude，或赛前实录的星位与历元"
+          ],
+          "scope": "Lahiri 恒星黄道、整宫 D1/D9、九曜、月宿四足、历法五支。本命盘另列出生时大运余额与后续行运。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "in.prasna",
@@ -8309,11 +8401,25 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "jyotish_prashna"
+      ],
+      "public_preparation": [
+        {
+          "method": "jyotish_prashna",
+          "entry_point": "method_support.indic_charts",
+          "level": "computed",
+          "required": [
+            "mode",
+            "time_role",
+            "datetime + latitude + longitude，或赛前实录的星位与历元"
+          ],
+          "scope": "Lahiri 恒星黄道、整宫 D1/D9、九曜、月宿四足、历法五支。问盘列十二宫主、宫主落宫、月亮与上升主星。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "in.muhurta",
@@ -8372,11 +8478,25 @@
           "scope": "此类目的背景，未逐项证明本支规则"
         }
       ],
-      "public_interface_ids": [],
-      "public_preparation": [],
+      "public_interface_ids": [
+        "jyotish_muhurta"
+      ],
+      "public_preparation": [
+        {
+          "method": "jyotish_muhurta",
+          "entry_point": "method_support.indic_charts",
+          "level": "computed",
+          "required": [
+            "mode",
+            "time_role",
+            "datetime + latitude + longitude，或赛前实录的星位与历元"
+          ],
+          "scope": "Lahiri 恒星黄道、整宫 D1/D9、九曜、月宿四足、历法五支。时地路由另给当地白昼八段中的 Rahu、Yamaganda、Gulika 及候选时刻所属。"
+        }
+      ],
       "scored_sets": [],
       "case_view_routes": [],
-      "support_level": "local_version"
+      "support_level": "public_interface"
     },
     {
       "id": "in.samhita",
@@ -10926,6 +11046,28 @@
             "chart_condition": "按原赛公布的问事时刻及城市中心近似坐标重建，提供 Regiomontanus 与 Placidus 两种宫制。原赛所用宫制未公布。",
             "human_reference_scope": "同一届实际第二、第三名均有这两项事实的原答。第一名空缺。",
             "reading_program": "method_support/world_charts.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "organizer_rank",
+                "rank": 2,
+                "correct": 1,
+                "total": 2,
+                "unit": "case_fact",
+                "chart_condition": "source_clock_and_city_two_house_systems"
+              },
+              {
+                "reference": "organizer_rank",
+                "rank": 3,
+                "correct": 1,
+                "total": 2,
+                "unit": "case_fact",
+                "chart_condition": "source_clock_and_city_two_house_systems"
+              }
+            ]
           }
         }
       ],
@@ -18296,6 +18438,84 @@
       ],
       "scope": "36张原序、各牌行列、相邻牌。"
     },
+    "jyotish_natal": {
+      "entry_point": "method_support.indic_charts",
+      "level": "computed",
+      "verification": "tests/test_indic_charts.py",
+      "requirements": [
+        "mode",
+        "time_role",
+        "datetime + latitude + longitude，或赛前实录的星位与历元"
+      ],
+      "scope": "Lahiri 恒星黄道、整宫 D1/D9、九曜、月宿四足、历法五支。本命盘另列出生时大运余额与后续行运。"
+    },
+    "jyotish_prashna": {
+      "entry_point": "method_support.indic_charts",
+      "level": "computed",
+      "verification": "tests/test_indic_charts.py",
+      "requirements": [
+        "mode",
+        "time_role",
+        "datetime + latitude + longitude，或赛前实录的星位与历元"
+      ],
+      "scope": "Lahiri 恒星黄道、整宫 D1/D9、九曜、月宿四足、历法五支。问盘列十二宫主、宫主落宫、月亮与上升主星。"
+    },
+    "jyotish_muhurta": {
+      "entry_point": "method_support.indic_charts",
+      "level": "computed",
+      "verification": "tests/test_indic_charts.py",
+      "requirements": [
+        "mode",
+        "time_role",
+        "datetime + latitude + longitude，或赛前实录的星位与历元"
+      ],
+      "scope": "Lahiri 恒星黄道、整宫 D1/D9、九曜、月宿四足、历法五支。时地路由另给当地白昼八段中的 Rahu、Yamaganda、Gulika 及候选时刻所属。"
+    },
+    "qizheng_siyu": {
+      "entry_point": "method_support.indic_charts",
+      "level": "partial",
+      "verification": "tests/test_indic_charts.py",
+      "requirements": [
+        "mode",
+        "time_role",
+        "datetime + latitude + longitude，或赛前实录的星位与历元",
+        "可选的原载命度、二十八宿界"
+      ],
+      "scope": "十一曜黄经与运动、十二地支度。原盘给足命度或宿界时，分别推十二宫或宿度。"
+    },
+    "zhanchamulun": {
+      "entry_point": "chinese_special_v13",
+      "level": "computed",
+      "verification": "chinese_special_v13/validation.json",
+      "requirements": [
+        "phase",
+        "wheels（初轮十项）",
+        "casts（第二轮逐项）或 throws（第二轮特例或第三轮逐次轮面）"
+      ],
+      "scope": "逐轮实录、分类与小计、第三组总数、轮相编号与经文。T17n0839卷上三组木轮。全空总数0另述，189条轮相仅按传统索引查阅。"
+    },
+    "wuyin_xingli": {
+      "entry_point": "chinese_special_v13",
+      "level": "partial",
+      "verification": "chinese_special_v13/validation.json",
+      "requirements": [
+        "原案姓氏或明确采用的姓音"
+      ],
+      "scope": "姓音候选、五行方位生克、角音八将六对。《重校正地理新书》卷一22个例姓，五音均有生克，角音另有八将六对。异归未定时保留候选。"
+    },
+    "jinkoujue": {
+      "entry_point": "chinese_special_v13",
+      "level": "partial",
+      "verification": "chinese_special_v13/validation.json",
+      "requirements": [
+        "日干支",
+        "时支",
+        "实有地分",
+        "月将或原书月序",
+        "可选的事前昼夜记录"
+      ],
+      "scope": "人元、贵神、将神、地分、将神和贵神遁干、四位五行阴阳、用位、旬空、顺逆与贵人位置。《六壬神课金口诀古本》四位按固定规则排定。54个古本盘的40组相合、14组相异分别保留。"
+    },
     "birth_pillars": {
       "entry_point": "birth_support",
       "level": "computed",
@@ -18381,13 +18601,14 @@
     "paired/index.json": "c37ae64ed64419ba53d1bb34b591df49a4e7af3a58ff105fdf0f0908893e4201",
     "supplements.json": "6add346c1c1d1aa58a7a22456325061238e9d8fc09b09ab5408f38cfedd12c86",
     "jp_views/manifest.json": "9e252932a32d9f9bafc72643ec6c230f51c045bafe40977e0a805ab40a93c3b2",
-    "results/human_reference.json": "af9e4db55211d48ffb67bda94058d93c0e606110b1c91a224465cb86a613398c"
+    "results/human_reference.json": "af9e4db55211d48ffb67bda94058d93c0e606110b1c91a224465cb86a613398c",
+    "results/international_human_reference.json": "174f1f301638a40f5f4846044c170ada5cde0fde0c09beafdb6132a1e653c89f"
   },
   "coverage": {
     "taxonomy_entries": 209,
     "name_records": 578,
     "local_interface_ids": 68,
-    "public_interface_ids": 75,
+    "public_interface_ids": 82,
     "by_entry_class": {
       "具体方法、观测法或历史类型": 103,
       "名称待考": 4,
@@ -18404,10 +18625,9 @@
       "classification_only": 65
     },
     "by_support_level": {
-      "public_interface": 67,
+      "public_interface": 74,
       "registration_only": 131,
       "external_project": 3,
-      "local_version": 7,
       "published_cases": 1
     },
     "entries_with_any_scored_set": 14,
@@ -18417,8 +18637,8 @@
       "supplement": 7,
       "jp_views": 4
     },
-    "entries_with_public_interface": 67,
-    "concrete_entries_with_public_interface": 45,
+    "entries_with_public_interface": 74,
+    "concrete_entries_with_public_interface": 52,
     "entries_with_original_champion_reference": 3,
     "layer_counts": {
       "original": {

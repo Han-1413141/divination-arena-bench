@@ -4,6 +4,8 @@ v1.3.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、
 
 [各术数的单案自动辅助](docs/METHOD_ASSISTANCE.md) · [术数目录](method_support/catalog.json) · [牌义资料](reference_cards/README.md) · [已验证的排盘程序](chart_plugins/public_registry.json)
 
+v1.3 也公开了七个此前仅在研究目录内可用的入口。印度本命、卜问和择时均按相应时刻预排，七政四余的命度及宿界依原件给定。占察木轮可按原投结果索引 189 条轮相，金口诀可对照原载四位，五姓宅法提供已核姓音及方位。各门的输入精度、可计算部分及版本依据见[印度星盘与七政四余](method_support/indic_charts_sources.md)和[中国三法说明](chinese_special_v13/README.md)。
+
 ### 赛事卷
 
 | 原赛方法 | 案例 | 计分项 | 原赛第一名在对应事实上的命中 | 固定首测中的命中 |
