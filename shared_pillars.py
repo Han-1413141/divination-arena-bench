@@ -37,11 +37,14 @@ def recorded(doc):
         return doc["chart"].get("calendar_ganzhi") or doc["chart"].get("calendar",{}).get("year_month_day_hour",[])
     raise ValueError("该分卷没有登记四柱来源")
 def cases():
-    catalog=json.loads((ROOT/"editions.json").read_bytes())
-    for ed in catalog["editions"]:
-        src=ROOT/ed["root"]
-        for row in json.loads((src/"manifest.json").read_bytes())["cases"]:
-            yield src,row
+    for filename in ("editions.json", "supplements.json"):
+        registry = json.loads((ROOT / filename).read_bytes())
+        for edition in registry["editions"]:
+            source = ROOT / edition["root"]
+            manifest = json.loads((source / "manifest.json").read_bytes())
+            for row in manifest["cases"]:
+                if filename == "editions.json" or row["method"] in ("liuyao", "qimen"):
+                    yield source, row
 def by_id(case):
     for src,row in cases():
         if row["id"]==case:
