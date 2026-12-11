@@ -1,0 +1,72 @@
+{
+  "edition": "west-african-geomancy-1.5.0",
+  "manifest_sha256": "a9fe94d1aabf316bbb3e3ee21d43286b91384281b0bbfafe9446a55081c4d220",
+  "upstream_case_packs": [
+    {
+      "input_manifest_sha256": "472a80eab077b5bd6e8675de7389441b42a2465660320f5d4879340214d36d0e",
+      "case_ids": [
+        "EV-C87D6A52B4"
+      ]
+    },
+    {
+      "input_manifest_sha256": "eb1cee2556d889bd9e463505ae73cfef93a996c732d76387882f55699653f574",
+      "case_ids": [
+        "EV-D065984EFF",
+        "EV-D855F90C22",
+        "EV-8E75C322BC"
+      ]
+    },
+    {
+      "input_manifest_sha256": "1e1846bc823deb4b1c61dc130345ba2cc8738f599e132fc9dae98371a2d29c4c",
+      "case_ids": [
+        "EV-1257E60F3D",
+        "EV-9E32D07358"
+      ]
+    }
+  ],
+  "cases": {
+    "EV-C87D6A52B4": {
+      "unit_sha256": "6051f9854ecf7b5c4262b6c779e17652b2b95d592bcb526f164f734a8d522437",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "assisted_paper_sha256": "b54c7b4a82a52d65c22614009e568d8396591fa024a57a46a5bf907aa5e0f03d"
+    },
+    "EV-D065984EFF": {
+      "unit_sha256": "04bf249e6e07a5fcdafaea77006c9d1ec22cb017304549cf40eac2ffdea615c7",
+      "qids": [
+        "Q1"
+      ],
+      "assisted_paper_sha256": "5230f6477b3d6475945c34422d9a2b0018fc76d55b7628e1fa18c18cf48c7a8f"
+    },
+    "EV-D855F90C22": {
+      "unit_sha256": "b49f33bf429dbe981c0816d5de39c9a785c72327f67cadd0d681af2774876654",
+      "qids": [
+        "Q1"
+      ],
+      "assisted_paper_sha256": "b893dfefe30425501a5406fa19dec2da68b6c0b1d364570659520d43547b27fa"
+    },
+    "EV-8E75C322BC": {
+      "unit_sha256": "65662a180ba0b8bdabb8aea397b59d1e3139fe72e4b462d564e5704fefc72807",
+      "qids": [
+        "Q1"
+      ],
+      "assisted_paper_sha256": "0095b62efdc4195efed08d2ed74175fa609c8e10775ef9f2f958335ef47c27d2"
+    },
+    "EV-1257E60F3D": {
+      "unit_sha256": "e718a46958776ea8893aefcb0545e4769eea2d7c533001c99165259f70e9af79",
+      "qids": [
+        "Q1"
+      ],
+      "assisted_paper_sha256": "b32f1dabea45f5b36b561e64fbcc8e531f682e890e44e84f6652226e2e23a2e8"
+    },
+    "EV-9E32D07358": {
+      "unit_sha256": "c9405d4f26f4dd17e480223f9bff586735e57a79a7efbfc4df6f60e312b47d05",
+      "qids": [
+        "Q1"
+      ],
+      "assisted_paper_sha256": "684577c42d5a317b0dd8ed0034d7a6bbb36e5eaf206aa6a7340d95ec158020fa"
+    }
+  }
+}

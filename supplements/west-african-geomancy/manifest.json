@@ -1,0 +1,81 @@
+{
+  "edition": "west-african-geomancy-1.5.0",
+  "case_count": 6,
+  "question_count": 7,
+  "printed_question_count": 7,
+  "methods": {
+    "is.raml": {
+      "cases": 6,
+      "question_count": 7
+    }
+  },
+  "cases": [
+    {
+      "id": "EV-C87D6A52B4",
+      "method": "is.raml",
+      "path": "data/is.raml/EV-C87D6A52B4.json",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2,
+      "sha256": "6051f9854ecf7b5c4262b6c779e17652b2b95d592bcb526f164f734a8d522437",
+      "subset": "first_reader_self_report"
+    },
+    {
+      "id": "EV-D065984EFF",
+      "method": "is.raml",
+      "path": "data/is.raml/EV-D065984EFF.json",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "04bf249e6e07a5fcdafaea77006c9d1ec22cb017304549cf40eac2ffdea615c7",
+      "subset": "poster_report_open_forum"
+    },
+    {
+      "id": "EV-D855F90C22",
+      "method": "is.raml",
+      "path": "data/is.raml/EV-D855F90C22.json",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "b49f33bf429dbe981c0816d5de39c9a785c72327f67cadd0d681af2774876654",
+      "subset": "poster_report_open_forum"
+    },
+    {
+      "id": "EV-8E75C322BC",
+      "method": "is.raml",
+      "path": "data/is.raml/EV-8E75C322BC.json",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "65662a180ba0b8bdabb8aea397b59d1e3139fe72e4b462d564e5704fefc72807",
+      "subset": "poster_report_open_forum"
+    },
+    {
+      "id": "EV-1257E60F3D",
+      "method": "is.raml",
+      "path": "data/is.raml/EV-1257E60F3D.json",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "e718a46958776ea8893aefcb0545e4769eea2d7c533001c99165259f70e9af79",
+      "subset": "mother_chart_and_original_horizon"
+    },
+    {
+      "id": "EV-9E32D07358",
+      "method": "is.raml",
+      "path": "data/is.raml/EV-9E32D07358.json",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "c9405d4f26f4dd17e480223f9bff586735e57a79a7efbfc4df6f60e312b47d05",
+      "subset": "family_followup_horizon"
+    }
+  ]
+}

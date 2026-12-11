@@ -171,7 +171,7 @@ def build_base(root):
             "source_section": row["source_section"], "sources": deduplicate(refs, "url"),
         })
     return {
-        "schema": "divination.method-support/1.0", "version": "1.4", "classification_sources": CLASSIFICATION,
+        "schema": "divination.method-support/1.0", "version": "1.5", "classification_sources": CLASSIFICATION,
         "classification_crosswalk": taxonomy["source_class_crosswalk"], "prior_taxonomy_sha256": sha(taxonomy_file),
         "source_scope": SCOPE, "interfaces": cards, "entries": entries,
     }
@@ -372,7 +372,7 @@ def build_public_registry():
     return public
 
 def refresh(base):
-    base["version"] = "1.4"
+    base["version"] = "1.5"
     facts, stamps = compile_facts()
     public = build_public_registry()
     new = regional_rows()

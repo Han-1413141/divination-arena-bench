@@ -1,0 +1,201 @@
+{
+  "case_id": "EV-1257E60F3D",
+  "method": "is.raml",
+  "form": {
+    "instructions": "选出一个结果，写出选项内容。只判断所问月份内是否出现好转。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "问事人于7月末说，自己正为日常生计发愁。他想知道，在接下来的8月内，自己的经济状况有没有出现具体好转？",
+        "options": [
+          "当月出现了具体的经济好转",
+          "当月没有出现经济好转"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "tradition": "法语西非地占，四母依原帖顺序排女",
+    "notation": "由上而下，一点记作 1，两点记作 2。",
+    "houses": [
+      {
+        "house": 1,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 2,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      {
+        "house": 3,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      {
+        "house": 4,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      {
+        "house": 5,
+        "marks": "1221"
+      },
+      {
+        "house": 6,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      {
+        "house": 7,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      {
+        "house": 8,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      {
+        "house": 9,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 10,
+        "marks": "1121"
+      },
+      {
+        "house": 11,
+        "marks": "1211",
+        "local_name": "Younous"
+      },
+      {
+        "house": 12,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 13,
+        "marks": "2111",
+        "local_name": "Mahdiou"
+      },
+      {
+        "house": 14,
+        "marks": "2221",
+        "local_name": "Ayoub"
+      },
+      {
+        "house": 15,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      {
+        "house": 16,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      }
+    ],
+    "four_mothers_as_recorded": [
+      {
+        "house": 1,
+        "marks": "1212"
+      },
+      {
+        "house": 2,
+        "marks": "2222"
+      },
+      {
+        "house": 3,
+        "marks": "2121"
+      },
+      {
+        "house": 4,
+        "marks": "1222"
+      }
+    ]
+  },
+  "lookup": {
+    "house": {
+      "1": {
+        "house": 1,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "2": {
+        "house": 2,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      "3": {
+        "house": 3,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      "4": {
+        "house": 4,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      "5": {
+        "house": 5,
+        "marks": "1221"
+      },
+      "6": {
+        "house": 6,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      "7": {
+        "house": 7,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      "8": {
+        "house": 8,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      "9": {
+        "house": 9,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "10": {
+        "house": 10,
+        "marks": "1121"
+      },
+      "11": {
+        "house": 11,
+        "marks": "1211",
+        "local_name": "Younous"
+      },
+      "12": {
+        "house": 12,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "13": {
+        "house": 13,
+        "marks": "2111",
+        "local_name": "Mahdiou"
+      },
+      "14": {
+        "house": 14,
+        "marks": "2221",
+        "local_name": "Ayoub"
+      },
+      "15": {
+        "house": 15,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      "16": {
+        "house": 16,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      }
+    }
+  }
+}

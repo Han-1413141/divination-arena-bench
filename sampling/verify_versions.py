@@ -56,7 +56,7 @@ def main():
         root = Path(fixture)
         for first, second, reason in [
             ("1.3.0", "1.4.0", "版本不一致"),
-            ("1.5.0", "1.5.0", "仅接受"),
+            ("9.9.0", "9.9.0", "仅接受"),
         ]:
             (root / "editions.json").write_text(json.dumps({"version": first}), encoding="utf8")
             (root / "supplements.json").write_text(json.dumps({"version": second}), encoding="utf8")

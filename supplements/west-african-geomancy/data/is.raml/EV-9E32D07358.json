@@ -1,0 +1,194 @@
+{
+  "case_id": "EV-9E32D07358",
+  "method": "is.raml",
+  "form": {
+    "instructions": "只判断这次历史事件，选择一项，无需诊断或提出治疗建议。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "从起盘时起观察约十一天，家属担心的死亡在这段时间内发生了吗？",
+        "options": [
+          "已经去世",
+          "当时仍在世"
+        ]
+      }
+    ],
+    "context": "一位妻子为丈夫起盘。她说，一位晚辈亲属前一晚梦见丈夫去世，丈夫自己梦见受到毒蛇攻击，她也做了怪梦。她担心丈夫的安危，请人解读。"
+  },
+  "chart": {
+    "tradition": "法语西非地占，四母依原帖顺序排女",
+    "notation": "由上而下，一点记作 1，两点记作 2。",
+    "houses": [
+      {
+        "house": 1,
+        "marks": "1211",
+        "local_name": "Younous"
+      },
+      {
+        "house": 2,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      {
+        "house": 3,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      {
+        "house": 4,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      {
+        "house": 5,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 6,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 7,
+        "marks": "1121",
+        "local_name": "Youssouf"
+      },
+      {
+        "house": 8,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      {
+        "house": 9,
+        "marks": "1221",
+        "local_name": "Souleymane"
+      },
+      {
+        "house": 10,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 11,
+        "marks": "1221",
+        "local_name": "Souleymane"
+      },
+      {
+        "house": 12,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      {
+        "house": 13,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 14,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      {
+        "house": 15,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      {
+        "house": 16,
+        "marks": "2122",
+        "local_name": "Omar"
+      }
+    ],
+    "mother_names_in_source_order": [
+      "Younouss",
+      "Idriss",
+      "Kalalaw",
+      "Ali"
+    ]
+  },
+  "lookup": {
+    "house": {
+      "1": {
+        "house": 1,
+        "marks": "1211",
+        "local_name": "Younous"
+      },
+      "2": {
+        "house": 2,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      "3": {
+        "house": 3,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      "4": {
+        "house": 4,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      "5": {
+        "house": 5,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "6": {
+        "house": 6,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "7": {
+        "house": 7,
+        "marks": "1121",
+        "local_name": "Youssouf"
+      },
+      "8": {
+        "house": 8,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      "9": {
+        "house": 9,
+        "marks": "1221",
+        "local_name": "Souleymane"
+      },
+      "10": {
+        "house": 10,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "11": {
+        "house": 11,
+        "marks": "1221",
+        "local_name": "Souleymane"
+      },
+      "12": {
+        "house": 12,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      "13": {
+        "house": 13,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "14": {
+        "house": 14,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      "15": {
+        "house": 15,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      "16": {
+        "house": 16,
+        "marks": "2122",
+        "local_name": "Omar"
+      }
+    }
+  }
+}

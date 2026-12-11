@@ -1433,5 +1433,24 @@
         "title": "cn.taisu 版本来源 7"
       }
     ]
+  },
+  "west_african_raml_16": {
+    "entry_id": "is.raml",
+    "entry_point": "method_support.west_african_geomancy",
+    "builder_module": "method_support.west_african_geomancy",
+    "level": "computed",
+    "requirements": [
+      "mothers：四个四位点数字符串，从上到下，各位为 1 或 2。"
+    ],
+    "scope": "本地校例的顺序。四母依原次序排四女和十六宫，按宫查询生成过程和已核当地名称。",
+    "implementation": "method_support/west_african_geomancy.py",
+    "verification": "tests/test_west_african_geomancy.py",
+    "guide": "docs/WEST_AFRICAN_GEOMANCY.md",
+    "source_links": [
+      {
+        "title": "Géomancie Africaine，法语地占盘例与术语",
+        "url": "https://bodediop.com/"
+      }
+    ]
   }
 }

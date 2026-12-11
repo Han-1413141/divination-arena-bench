@@ -55,13 +55,27 @@ PUBLISHED_TO_ENTRY = {
     "meihua_time": "cn.meihua", "qimen_time": "cn.qimen", "daliuren": "cn.liuren",
     "xiaoliuren": "cn.xiaoliuren", "taiyi": "cn.taiyi", "petit_lenormand": "eu.lenormand",
     "tarot": "eu.tarot", "tarot_rws": "eu.tarot", "runes": "eu.runes", "yizhan_recorded": "cn.yizhan",
-    "oracle_cards": "eu.oraclecards",
+    "oracle_cards": "eu.oraclecards", "is.raml": "is.raml",
     "daliuren_recorded": "cn.liuren", "western_horary": "eu.horary",
 }
 
 # These notes describe the input and the human comparison of the released
 # historical rounds. Actual packet and question counts come from their manifests.
 NATIVE_EVENT_SUPPLEMENTS = {
+    "supplements/liuyao-first-question": {
+        "method": "liuyao",
+        "source_family": "天机公开赛六届，主办方汇录问事人的结果",
+        "chart_condition": "按原盘生成六爻盘，保留原载四柱、旬空、农历月日和神煞。",
+        "human_reference_scope": "原赛冠军回答复合题。本卷只取原题的独立首问，按逐问的明确结论给分。",
+        "reading_program": "method_support/event_family.py",
+    },
+    "supplements/west-african-geomancy": {
+        "method": "is.raml",
+        "source_family": "法语西非地占论坛，按首问原盘与题主反馈整理",
+        "chart_condition": "四母来自事前原帖，按同站校例的母序排成十六宫。数字表示点数，数位从上至下。",
+        "human_reference_scope": "同四母、同问事背景下的普通读者首答。优先原问时限，家属随访改问另报。读者可手排，模型取得预排十六宫。",
+        "reading_program": "method_support/west_african_geomancy.py",
+    },
     "supplements/daliuren-recorded": {
         "method": "daliuren_recorded",
         "source_family": "元亨利贞国际站大六壬射覆，三位题主公开揭晓",

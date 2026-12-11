@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "reference_scope": "每行只比较来源、题意和条件对应的答卷。不同分母不相加。",
   "by_edition": {
     "editions/lenormand-ranked": {
@@ -919,6 +919,182 @@
         "total": 6,
         "unit": "binary_fact"
       }
+    },
+    "supplements/west-african-geomancy": {
+      "manifest_sha256": "a9fe94d1aabf316bbb3e3ee21d43286b91384281b0bbfafe9446a55081c4d220",
+      "formal_first_place_items": 0,
+      "observations": [
+        {
+          "reference": "first_reader_same_original_mothers_including_adapted_followup",
+          "unit": "one_reader_per_comparable_scored_fact",
+          "correct": 4,
+          "total": 4,
+          "opportunities": 7,
+          "covered": 4,
+          "coverage": 0.5714285714285714
+        },
+        {
+          "reference": "first_reader_original_question_horizon",
+          "correct": 3,
+          "total": 3,
+          "covered": 3,
+          "opportunities": 7,
+          "coverage": 0.42857142857142855,
+          "excludes_adapted_followup": [
+            "EV-9E32D07358"
+          ]
+        },
+        {
+          "reference": "demonstrably_identical_all_sixteen_houses",
+          "correct": 0,
+          "total": 0,
+          "covered": 0,
+          "opportunities": 7,
+          "accuracy": null,
+          "known_sixth_house_disagreement": [
+            "EV-9E32D07358"
+          ]
+        }
+      ],
+      "denominator_by_case": {
+        "EV-C87D6A52B4": {
+          "Q1": 1,
+          "Q2": 0
+        },
+        "EV-D065984EFF": {
+          "Q1": 0
+        },
+        "EV-D855F90C22": {
+          "Q1": 0
+        },
+        "EV-8E75C322BC": {
+          "Q1": 1
+        },
+        "EV-1257E60F3D": {
+          "Q1": 1
+        },
+        "EV-9E32D07358": {
+          "Q1": 1
+        }
+      },
+      "original_input_by_case": {
+        "EV-C87D6A52B4": {
+          "revealer": "question_author",
+          "reporting_relation": "owner_self_report",
+          "reader": "first_ordinary_pre_reveal_response",
+          "source_language": "fr",
+          "paper_language": "zh",
+          "source_representation": "original_mother_figures_and_pre_reading_context",
+          "paper_representation": "reconstructed_sixteen_houses_with_rewritten_context",
+          "historical_reader_used_same_precomputed_board": "unknown",
+          "full_outside_confirmation": false,
+          "coverage_note": "地点问列出多处，无唯一优先寻找位置。"
+        },
+        "EV-D065984EFF": {
+          "revealer": "question_author",
+          "reporting_relation": "first_person_trip_report",
+          "reader": "first_ordinary_pre_reveal_response",
+          "source_language": "fr",
+          "paper_language": "zh",
+          "source_representation": "original_mother_figures_and_pre_reading_context",
+          "paper_representation": "reconstructed_sixteen_houses_with_rewritten_context",
+          "historical_reader_used_same_precomputed_board": "unknown",
+          "full_outside_confirmation": false,
+          "coverage_note": "同盘首答只谈私事。后来涉及行程的读者已经知道了新线索。"
+        },
+        "EV-D855F90C22": {
+          "revealer": "question_author",
+          "reporting_relation": "participant_reports_self_and_child",
+          "reader": "first_ordinary_pre_reveal_response",
+          "source_language": "fr",
+          "paper_language": "zh",
+          "source_representation": "original_mother_figures_and_pre_reading_context",
+          "paper_representation": "reconstructed_sixteen_houses_with_rewritten_context",
+          "historical_reader_used_same_precomputed_board": "unknown",
+          "full_outside_confirmation": false,
+          "coverage_note": "首答评价体验，未明确判定母子健康抵达并过节。"
+        },
+        "EV-8E75C322BC": {
+          "revealer": "question_author",
+          "reporting_relation": "first_person_funding_report",
+          "reader": "first_ordinary_pre_reveal_response",
+          "source_language": "fr",
+          "paper_language": "zh",
+          "source_representation": "original_mother_figures_and_pre_reading_context",
+          "paper_representation": "reconstructed_sixteen_houses_with_rewritten_context",
+          "historical_reader_used_same_precomputed_board": "unknown",
+          "full_outside_confirmation": false,
+          "coverage_note": "首答明确判定原问所指人士是否提供资金。"
+        },
+        "EV-1257E60F3D": {
+          "revealer": "question_author",
+          "reporting_relation": "first_person_financial_report",
+          "reader": "first_ordinary_pre_reveal_response",
+          "source_language": "fr",
+          "paper_language": "zh",
+          "source_representation": "four_mothers_as_dot_counts",
+          "paper_representation": "reconstructed_sixteen_houses",
+          "historical_reader_used_same_precomputed_board": "four_named_positions_match_full_board_unverified",
+          "full_outside_confirmation": false,
+          "coverage_note": "原问限定八月，有按月目标的明确原答。"
+        },
+        "EV-9E32D07358": {
+          "revealer": "question_author",
+          "reporting_relation": "spouse_reports_family_followup",
+          "reader": "first_ordinary_pre_reveal_response",
+          "source_language": "fr",
+          "paper_language": "zh",
+          "source_representation": "four_mother_names_no_original_horizon",
+          "paper_representation": "reconstructed_sixteen_houses_and_observed_followup_window",
+          "historical_reader_used_same_precomputed_board": false,
+          "full_outside_confirmation": false,
+          "coverage_note": "原问未限天数，现代题以真实回访日封口。首答明引的第六宫与重算盘不同。"
+        }
+      }
+    },
+    "supplements/liuyao-first-question": {
+      "manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+      "formal_first_place_items": 6,
+      "observations": [
+        {
+          "reference": "original_champion_strict_first_binary_endpoint",
+          "unit": "one_winner_per_original_round",
+          "correct": 4,
+          "total": 6,
+          "distinct_rounds": 6,
+          "distinct_champion_accounts": 5,
+          "strict_clear_forecasts": 4,
+          "strict_clear_coverage": 0.6666666666666666,
+          "direction_only": 2
+        },
+        {
+          "reference": "constant_affirmative",
+          "correct": 5,
+          "total": 6
+        }
+      ],
+      "denominator_by_case": {
+        "FQ7A555E6312BE": {
+          "FQ7A555E6312BEQ": 1
+        },
+        "FQ89103136C8EE": {
+          "FQ89103136C8EEQ": 1
+        },
+        "FQ8DEDDEEDAE9F": {
+          "FQ8DEDDEEDAE9FQ": 1
+        },
+        "FQ9F4A41E6DE4B": {
+          "FQ9F4A41E6DE4BQ": 1
+        },
+        "FQC3A7561D8860": {
+          "FQC3A7561D8860Q": 1
+        },
+        "FQFC1208D2C692": {
+          "FQFC1208D2C692Q": 1
+        }
+      },
+      "input_relation": "原冠军作答原复合题；本卷只给出原题首个明确的是非事项。计分要求明确承诺一项结论，表示倾向、并列对立结果或不作答都记零。",
+      "outcome_evidence": "主办方汇录问事人反馈，无独立物证或机构凭证。"
     }
   }
 }

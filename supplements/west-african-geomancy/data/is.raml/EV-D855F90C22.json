@@ -1,0 +1,191 @@
+{
+  "case_id": "EV-D855F90C22",
+  "method": "is.raml",
+  "form": {
+    "instructions": "只选一个符合判断的选项，以选项内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "一位母亲和孩子打算傍晚出发，去村里与家人一起过宰牲节。她担心路上的安全。他们后来是否健康抵达并过了节？",
+        "options": [
+          "健康抵达并过节",
+          "没有健康抵达并过节"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "tradition": "法语西非地占，四母依原帖顺序排女",
+    "notation": "由上至下，一点记作 1，两点记作 2。",
+    "mother_names_in_source_order": [
+      "Moussa",
+      "Kalalaw",
+      "Issa",
+      "Souleymane"
+    ],
+    "houses": [
+      {
+        "house": 1,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      {
+        "house": 2,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      {
+        "house": 3,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 4,
+        "marks": "1221"
+      },
+      {
+        "house": 5,
+        "marks": "2111",
+        "local_name": "Mahdiou"
+      },
+      {
+        "house": 6,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      {
+        "house": 7,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      {
+        "house": 8,
+        "marks": "2221",
+        "local_name": "Ayoub"
+      },
+      {
+        "house": 9,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      {
+        "house": 10,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 11,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 12,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 13,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      {
+        "house": 14,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      {
+        "house": 15,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      {
+        "house": 16,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      }
+    ]
+  },
+  "lookup": {
+    "house": {
+      "1": {
+        "house": 1,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      "2": {
+        "house": 2,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      "3": {
+        "house": 3,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "4": {
+        "house": 4,
+        "marks": "1221"
+      },
+      "5": {
+        "house": 5,
+        "marks": "2111",
+        "local_name": "Mahdiou"
+      },
+      "6": {
+        "house": 6,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      "7": {
+        "house": 7,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      "8": {
+        "house": 8,
+        "marks": "2221",
+        "local_name": "Ayoub"
+      },
+      "9": {
+        "house": 9,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      "10": {
+        "house": 10,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "11": {
+        "house": 11,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "12": {
+        "house": 12,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "13": {
+        "house": 13,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      "14": {
+        "house": 14,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      "15": {
+        "house": 15,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      "16": {
+        "house": 16,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      }
+    }
+  }
+}

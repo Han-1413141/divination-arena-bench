@@ -1,6 +1,6 @@
 {
   "schema": "divination.method-support/1.0",
-  "version": "1.4",
+  "version": "1.5",
   "classification_sources": [
     {
       "title": "《汉书·艺文志》术数略",
@@ -3982,6 +3982,43 @@
             "champion_covered": 132,
             "champion_accuracy": 0.6818181818181818
           }
+        },
+        {
+          "layer": "supplement",
+          "method": "liuyao",
+          "manifest": "supplements/liuyao-first-question/manifest.json",
+          "case_packets": 6,
+          "scored_slots": 6,
+          "human_condition": "ranked_original_first_binary_only",
+          "human": null,
+          "event_evidence": {
+            "source_family": "天机公开赛六届，主办方汇录问事人的结果",
+            "chart_condition": "按原盘生成六爻盘，保留原载四柱、旬空、农历月日和神煞。",
+            "human_reference_scope": "原赛冠军回答复合题。本卷只取原题的独立首问，按逐问的明确结论给分。",
+            "reading_program": "method_support/event_family.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 6,
+            "observations": [
+              {
+                "reference": "original_champion_strict_first_binary_endpoint",
+                "unit": "one_winner_per_original_round",
+                "correct": 4,
+                "total": 6,
+                "distinct_rounds": 6,
+                "distinct_champion_accounts": 5,
+                "strict_clear_forecasts": 4,
+                "strict_clear_coverage": 0.6666666666666666,
+                "direction_only": 2
+              },
+              {
+                "reference": "constant_affirmative",
+                "correct": 5,
+                "total": 6
+              }
+            ]
+          }
         }
       ],
       "case_view_routes": [
@@ -3990,6 +4027,14 @@
           "layer": "original",
           "entry_point": "assist.py",
           "ability": "仅查公开单案的预排盘及已提供资料"
+        },
+        {
+          "method": "liuyao",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/liuyao-first-question/manifest.json",
+          "reading_program": "method_support/event_family.py"
         }
       ],
       "support_level": "public_interface"
@@ -11656,6 +11701,11 @@
           "scope": "该程序所据版本"
         },
         {
+          "title": "Géomancie Africaine，法语地占盘例与术语",
+          "url": "https://bodediop.com/",
+          "scope": "该程序所据版本"
+        },
+        {
           "title": "《伊朗百科全书》Divination",
           "url": "https://www.iranicaonline.org/articles/divination/",
           "scope": "此类目的背景，未逐项证明本支规则"
@@ -11667,7 +11717,8 @@
         }
       ],
       "public_interface_ids": [
-        "is.raml"
+        "is.raml",
+        "west_african_raml_16"
       ],
       "public_preparation": [
         {
@@ -11679,10 +11730,81 @@
             "houses"
           ],
           "scope": "依刊行算式由四母推出十六图。宫位名称取自指定地占器的铭文，最后一位合第一与第十五图。"
+        },
+        {
+          "method": "west_african_raml_16",
+          "entry_point": "method_support.west_african_geomancy",
+          "level": "computed",
+          "required": [
+            "mothers：四个四位点数字符串，从上到下，各位为 1 或 2。"
+          ],
+          "scope": "本地校例的顺序。四母依原次序排四女和十六宫，按宫查询生成过程和已核当地名称。"
         }
       ],
-      "scored_sets": [],
-      "case_view_routes": [],
+      "scored_sets": [
+        {
+          "layer": "supplement",
+          "method": "is.raml",
+          "manifest": "supplements/west-african-geomancy/manifest.json",
+          "case_packets": 6,
+          "scored_slots": 7,
+          "human_condition": "ordinary_reader_poster_feedback",
+          "human": null,
+          "event_evidence": {
+            "source_family": "法语西非地占论坛，按首问原盘与题主反馈整理",
+            "chart_condition": "四母来自事前原帖，按同站校例的母序排成十六宫。数字表示点数，数位从上至下。",
+            "human_reference_scope": "同四母、同问事背景下的普通读者首答。优先原问时限，家属随访改问另报。读者可手排，模型取得预排十六宫。",
+            "reading_program": "method_support/west_african_geomancy.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "first_reader_same_original_mothers_including_adapted_followup",
+                "unit": "one_reader_per_comparable_scored_fact",
+                "correct": 4,
+                "total": 4,
+                "opportunities": 7,
+                "covered": 4,
+                "coverage": 0.5714285714285714
+              },
+              {
+                "reference": "first_reader_original_question_horizon",
+                "correct": 3,
+                "total": 3,
+                "covered": 3,
+                "opportunities": 7,
+                "coverage": 0.42857142857142855,
+                "excludes_adapted_followup": [
+                  "EV-9E32D07358"
+                ]
+              },
+              {
+                "reference": "demonstrably_identical_all_sixteen_houses",
+                "correct": 0,
+                "total": 0,
+                "covered": 0,
+                "opportunities": 7,
+                "accuracy": null,
+                "known_sixth_house_disagreement": [
+                  "EV-9E32D07358"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "case_view_routes": [
+        {
+          "method": "is.raml",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/west-african-geomancy/manifest.json",
+          "reading_program": "method_support/west_african_geomancy.py"
+        }
+      ],
       "support_level": "public_interface"
     },
     {
@@ -20701,22 +20823,34 @@
       "verification": "chinese_final_observations/taisu_verify.py",
       "guide": "chinese_final_observations/README.md",
       "builder_module": "chinese_final_observations"
+    },
+    "west_african_raml_16": {
+      "entry_point": "method_support.west_african_geomancy",
+      "level": "computed",
+      "requirements": [
+        "mothers：四个四位点数字符串，从上到下，各位为 1 或 2。"
+      ],
+      "scope": "本地校例的顺序。四母依原次序排四女和十六宫，按宫查询生成过程和已核当地名称。",
+      "implementation": "method_support/west_african_geomancy.py",
+      "verification": "tests/test_west_african_geomancy.py",
+      "guide": "docs/WEST_AFRICAN_GEOMANCY.md",
+      "builder_module": "method_support.west_african_geomancy"
     }
   },
   "edition_index_sha256": {
-    "editions.json": "509e3b1e38036343bf71081e3add488ddadeabe5194c27c566763f49c3a60a84",
+    "editions.json": "20a9e5ec513f4aa401bbfb14359a56d6f1d74f5e3a828e63572c18656344e613",
     "paired/index.json": "c37ae64ed64419ba53d1bb34b591df49a4e7af3a58ff105fdf0f0908893e4201",
-    "supplements.json": "3674b534b2f96e7b00b97e5a6295f3977c3757236c7e757c49b41adcd2257f22",
+    "supplements.json": "35f86381efdc26f842a3cbff94fedb6711a5691bc800fce0e5216df250877a47",
     "jp_views/manifest.json": "9e252932a32d9f9bafc72643ec6c230f51c045bafe40977e0a805ab40a93c3b2",
     "prashna_pairs/manifest.json": "4f112ddd61c43ea4f261de9c51416e8c118b842c79e2d48f186252df623ed463",
     "results/human_reference.json": "af9e4db55211d48ffb67bda94058d93c0e606110b1c91a224465cb86a613398c",
-    "results/international_human_reference.json": "7970da2dc285ce2dd6d979bb7fbb31ac5de43c3c4c6d2eaef73093334b17c269"
+    "results/international_human_reference.json": "59f42a58f7b196501b6f0d4d5bd0e38988f7ede1ba53c8fc521a437facc54adc"
   },
   "coverage": {
     "taxonomy_entries": 209,
     "name_records": 578,
     "local_interface_ids": 68,
-    "public_interface_ids": 137,
+    "public_interface_ids": 138,
     "by_entry_class": {
       "具体方法、观测法或历史类型": 104,
       "名称待考": 3,
@@ -20738,11 +20872,11 @@
       "external_project": 3,
       "published_cases": 1
     },
-    "entries_with_any_scored_set": 15,
+    "entries_with_any_scored_set": 16,
     "entries_by_scored_layer": {
       "original": 3,
       "paired": 8,
-      "supplement": 7,
+      "supplement": 9,
       "jp_views": 4,
       "prashna_pairs": 1
     },
@@ -20759,8 +20893,8 @@
         "scored_slots_across_methods": 718
       },
       "supplement": {
-        "method_conditions": 19,
-        "scored_slots_across_methods": 86
+        "method_conditions": 21,
+        "scored_slots_across_methods": 99
       },
       "jp_views": {
         "method_conditions": 4,

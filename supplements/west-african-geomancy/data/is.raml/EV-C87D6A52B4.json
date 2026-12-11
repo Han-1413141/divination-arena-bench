@@ -1,0 +1,192 @@
+{
+  "case_id": "EV-C87D6A52B4",
+  "method": "is.raml",
+  "form": {
+    "context": "一位读者急于寻找丢失的手机。里面有联系人资料、家庭照片和视频。他说自己去过图书馆，可能是手机从外套里掉了出来，也可能是忘在桌上。馆里当时人很多，包括儿童和学生。馆方让他第二天上午再去问。",
+    "instructions": "依据给出的西非地占盘回答两个问题。两问涉及同一件失物。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "失主最终会找回手机吗？",
+        "options": [
+          "未找回",
+          "能找回"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "无论第一问如何判断，最值得重点寻找的具体位置在哪里？请只给一处。"
+      }
+    ]
+  },
+  "chart": {
+    "tradition": "西非地占，依本盘的排女次序",
+    "notation": "四行点从上到下记作四个数位；1 表示一个点，2 表示两个点。以下十六宫已经按本盘使用的次序排好。",
+    "houses": [
+      {
+        "house": 1,
+        "marks": "2111",
+        "local_name": "Mahdiou"
+      },
+      {
+        "house": 2,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      {
+        "house": 3,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      {
+        "house": 4,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      {
+        "house": 5,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      {
+        "house": 6,
+        "marks": "1112",
+        "local_name": "Al Hassane / Loussiné"
+      },
+      {
+        "house": 7,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      {
+        "house": 8,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      {
+        "house": 9,
+        "marks": "1211",
+        "local_name": "Younous"
+      },
+      {
+        "house": 10,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      {
+        "house": 11,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 12,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      {
+        "house": 13,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      {
+        "house": 14,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      {
+        "house": 15,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      {
+        "house": 16,
+        "marks": "2212",
+        "local_name": "Idriss"
+      }
+    ]
+  },
+  "lookup": {
+    "house": {
+      "1": {
+        "house": 1,
+        "marks": "2111",
+        "local_name": "Mahdiou"
+      },
+      "2": {
+        "house": 2,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      "3": {
+        "house": 3,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      "4": {
+        "house": 4,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      "5": {
+        "house": 5,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      "6": {
+        "house": 6,
+        "marks": "1112",
+        "local_name": "Al Hassane / Loussiné"
+      },
+      "7": {
+        "house": 7,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      "8": {
+        "house": 8,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      "9": {
+        "house": 9,
+        "marks": "1211",
+        "local_name": "Younous"
+      },
+      "10": {
+        "house": 10,
+        "marks": "2122",
+        "local_name": "Omar"
+      },
+      "11": {
+        "house": 11,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "12": {
+        "house": 12,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      "13": {
+        "house": 13,
+        "marks": "1111",
+        "local_name": "Ibrahim / Tariki"
+      },
+      "14": {
+        "house": 14,
+        "marks": "1212",
+        "local_name": "Issa"
+      },
+      "15": {
+        "house": 15,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      "16": {
+        "house": 16,
+        "marks": "2212",
+        "local_name": "Idriss"
+      }
+    }
+  }
+}

@@ -285,10 +285,12 @@ def audit(bank, paper):
     if contract["sampler_sha256"] != digest(Path(__file__)) or contract["reader_sha256"] != digest(
         HERE / "public_bank.py"
     ):
-        archive = HERE / "frozen_v13"
+        archive_names = {"1.3.0": "frozen_v13", "1.4.0": "frozen_v14"}
+        need(contract["bank_version"] in archive_names, "没有与该卷承诺匹配的程序版本")
+        archive = HERE / archive_names[contract["bank_version"]]
+        script = "prashna_sampler.py" if "prashna_pairs/manifest.json" in contract["public_metadata_sha256"] else "sampler.py"
         need(
-            contract["bank_version"] == "1.3.0"
-            and (archive / "sampler.py").is_file()
+            (archive / "sampler.py").is_file()
             and (archive / "public_bank.py").is_file()
             and digest(archive / "sampler.py") == contract["sampler_sha256"]
             and digest(archive / "public_bank.py") == contract["reader_sha256"],
@@ -304,7 +306,7 @@ def audit(bank, paper):
                     "-B",
                     "-X",
                     "utf8",
-                    str(archive / "sampler.py"),
+                    str(archive / script),
                     "verify",
                     "--root",
                     bank["root"],

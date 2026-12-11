@@ -22,6 +22,7 @@ jobs:
         run: python3 -B verify_suite.py
       - name: Verify international editions and source-event groups
         run: |
+          python3 -B archives/horary-timing/evaluate.py verify
           python3 -B verify_supplements.py
           python3 -B verify_native_annexes.py
           python3 -B jp_views/verify.py
@@ -45,11 +46,17 @@ jobs:
           python3 -B method_support/world_records_next/verify.py
           python3 -B -m chinese_final_observations verify
           python3 -B regional_final_observations/verify.py
-      - name: Reproduce the clustered multilingual paper
+      - uses: actions/checkout@v4
+        with:
+          ref: 55fd831a0e204de301204a2db7f684be36dda8a1
+          path: historical-releases/v14
+          persist-credentials: false
+      - name: Reproduce current and frozen clustered papers
         run: |
           python3 -m pip install -r sampling/requirements.txt
-          python3 -B sampling/sampler.py verify --root . --paper sampling/v14_loading_example.json
-          python3 -B sampling/prashna_sampler.py verify --include-prashna --root . --paper sampling/prashna_example.json
+          python3 -B sampling/sampler.py verify --root . --paper sampling/v15_loading_example.json
+          python3 -B sampling/sampler.py verify --root historical-releases/v14 --paper sampling/v14_loading_example.json
+          python3 -B sampling/prashna_sampler.py verify --include-prashna --root historical-releases/v14 --paper sampling/prashna_example.json
       - name: Verify all paired charts, question IDs and source hashes
         run: python3 -B paired.py verify
       - name: Verify shared calendrical features

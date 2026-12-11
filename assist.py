@@ -53,7 +53,7 @@ def case_material(case, method):
         from prashna_pairs import case_material as prashna_material
         return prashna_material(case)
 
-    native_event_methods = ("daliuren_recorded", "western_horary")
+    native_event_methods = ("daliuren_recorded", "western_horary", "is.raml")
     if original in native_event_methods or method in native_event_methods:
         bench.check(method == original, "该原生盘方法与当前案例不符")
 
@@ -71,6 +71,10 @@ def case_material(case, method):
         paired = Paired(method)
         bench.check(case in paired.index, "此案缺少该方法的起盘资料")
         unit = paired.paper(case)
+
+    if method == "is.raml":
+        from method_support.west_african_geomancy import explain_unit
+        return unit, explain_unit(unit)
 
     if method in ("tarot", "petit_lenormand", "oracle_cards"):
         from reference_cards import explain_unit

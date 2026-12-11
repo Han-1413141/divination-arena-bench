@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "editions": [
     {
       "name": "小雷诺曼共用原牌",
@@ -153,6 +153,24 @@
       "level": "ordinary_first_reader_shared_icons_transcribed",
       "manifest_sha256": "081ff0fa995e12ab2d3c54f76083e0531d692f026b5a4a09163cf4c58e2cfef2",
       "scorebook_commitment": "610abd45de2dcf88c109fdb5e6138e4fb15a7f32d81de46b0271cbb16d039b9b"
+    },
+    {
+      "name": "法语西非地占，问事人反馈",
+      "root": "supplements/west-african-geomancy",
+      "cases": 6,
+      "scored_targets": 7,
+      "level": "ordinary_reader_poster_feedback",
+      "manifest_sha256": "a9fe94d1aabf316bbb3e3ee21d43286b91384281b0bbfafe9446a55081c4d220",
+      "scorebook_commitment": "652022a9d30115d5835044d33394e70ed9f137bb567d0ec9c0396296292a060e"
+    },
+    {
+      "name": "天机六爻赛事，复合原题首问",
+      "root": "supplements/liuyao-first-question",
+      "level": "ranked_original_first_binary_only",
+      "cases": 6,
+      "scored_targets": 6,
+      "manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+      "scorebook_commitment": "8f625b66b3481de8e3ffdab30049fbd7e23f350ffddefbbf735bac339bbb2c21"
     }
   ]
 }

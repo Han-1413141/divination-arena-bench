@@ -15,7 +15,8 @@ object_records_next/** -text
 chinese_records_next/** -text
 method_support/world_records_next/** -text
 translations/**/*.json -text
-sampling/** -text
+sampling/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
 chinese_final_observations/** -text
 regional_final_observations/** -text
 prashna_pairs/** -text
+supplements/west-african-geomancy/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

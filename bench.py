@@ -12,7 +12,7 @@ from datetime import date
 from pathlib import Path
 
 METHODS = ("liuyao", "qimen", "astrology", "petit_lenormand", "tarot", "yizhan_recorded", "runes", "oracle_cards",
-           "daliuren_recorded", "western_horary")
+           "daliuren_recorded", "western_horary", "is.raml")
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 PRIVATE_FIELDS = {"gold", "official_key", "official_answer", "correct_answer", "champion_answer",
                   "champion_hit", "answer_key", "required_route", "answer_field", "key_commitment_private",
@@ -148,6 +148,8 @@ class Edition:
         # Do not include identifiers linking to evidence, other cases, score slots, or any private material.
         source=doc.get("form") or doc
         form={k:source[k] for k in ("context","instructions","questions","rationale") if k in source}
+        if self.manifest.get("edition") == "liuyao-ranked-first-question-1.0.0":
+            form["source_chart_observations"] = source["source_chart_observations"]
         return {"case_id":case,"method":doc["method"],"form":form,"chart":doc["chart"]}
 
 
@@ -318,6 +320,7 @@ def score(edition, submissions, key, decisions, method=None, include_champion=Fa
     reports={}
     for m in chosen:
         states=Counter();details=[]; cases=0; champion_known=0;champion_hits=0;source_conditions=Counter()
+        response_classes = Counter()
         for case,row in edition.index.items():
             if row["method"]!=m:continue
             cases+=1
@@ -340,7 +343,12 @@ def score(edition, submissions, key, decisions, method=None, include_champion=Fa
                     check(human is None or type(human) is bool,"历史冠军同题判定应为布尔值或空")
                     champion_known+=human is not None
                     champion_hits+=human is True
-                    if human is not None:source_conditions[rule.get("historical_input_relation","not_specified")]+=1
+                    if human is not None:
+                        relation = rule.get("historical_input_relation", "not_specified")
+                        if edition.manifest.get("edition") == "liuyao-ranked-first-question-1.0.0":
+                            relation = "winner_answered_original_compound_question"
+                            response_classes[rule["champion_response_class"]] += 1
+                        source_conditions[relation] += 1
                 status=rec_status
                 if status=="completed":
                     hit=grade_slot(rule,answer,printed)
@@ -366,6 +374,10 @@ def score(edition, submissions, key, decisions, method=None, include_champion=Fa
                     "coverage":champion_known/n,"accuracy_on_all_matched_source_facts":champion_hits/n if champion_known==n else None,
                     "reference":"historical_original_competition_answers","input_relation_by_slot":dict(source_conditions),
                     "accuracy_on_covered":champion_hits/champion_known if champion_known else None}
+            if response_classes:
+                reports[m]["champion_reference"]["original_response_class_counts"] = dict(response_classes)
+                reports[m]["champion_reference"]["unambiguous_opportunities"] = response_classes["明确"]
+                reports[m]["champion_reference"]["unambiguous_coverage"] = response_classes["明确"] / n
     return {"manifest_sha256":edition.sha256,"by_method":reports}
 
 

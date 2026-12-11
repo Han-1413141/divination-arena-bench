@@ -1,0 +1,194 @@
+{
+  "case_id": "EV-D065984EFF",
+  "method": "is.raml",
+  "form": {
+    "instructions": "依据已排好的盘，只选一项。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "求问者这趟行程会一路顺利，还是会在途中遇到阻碍？",
+        "options": [
+          "一路顺利",
+          "途中遇到阻碍"
+        ]
+      }
+    ],
+    "context": "求问者准备到约 180 公里外的一个地方办事，这趟行程也涉及一件私事。他请读者根据下面这张盘判断行程。同一天，他此前也贴过一张出行盘，在那段对话中说将行程推迟一天，还提到与曾经同住的人关系不睦。原帖未说明这两次问盘是否指同一趟出行。本题使用后来贴出的这张盘。"
+  },
+  "chart": {
+    "tradition": "法语西非地占，四母依原帖顺序排女",
+    "notation": "由上至下，一点记作 1，两点记作 2。",
+    "mother_names_in_source_order": [
+      "Nouhou",
+      "Idriss",
+      "Hussein",
+      "Kalalaw"
+    ],
+    "houses": [
+      {
+        "house": 1,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 2,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      {
+        "house": 3,
+        "marks": "1112",
+        "local_name": "Al Hassane / Loussiné"
+      },
+      {
+        "house": 4,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      {
+        "house": 5,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 6,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 7,
+        "marks": "1112",
+        "local_name": "Al Hassane / Loussiné"
+      },
+      {
+        "house": 8,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      {
+        "house": 9,
+        "marks": "2221",
+        "local_name": "Ayoub"
+      },
+      {
+        "house": 10,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      {
+        "house": 11,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      {
+        "house": 12,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      {
+        "house": 13,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      {
+        "house": 14,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      {
+        "house": 15,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      {
+        "house": 16,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      }
+    ]
+  },
+  "lookup": {
+    "house": {
+      "1": {
+        "house": 1,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "2": {
+        "house": 2,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      "3": {
+        "house": 3,
+        "marks": "1112",
+        "local_name": "Al Hassane / Loussiné"
+      },
+      "4": {
+        "house": 4,
+        "marks": "1122",
+        "local_name": "Allahou Taala / Kallalah"
+      },
+      "5": {
+        "house": 5,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "6": {
+        "house": 6,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "7": {
+        "house": 7,
+        "marks": "1112",
+        "local_name": "Al Hassane / Loussiné"
+      },
+      "8": {
+        "house": 8,
+        "marks": "1222",
+        "local_name": "Adama"
+      },
+      "9": {
+        "house": 9,
+        "marks": "2221",
+        "local_name": "Ayoub"
+      },
+      "10": {
+        "house": 10,
+        "marks": "2212",
+        "local_name": "Idriss"
+      },
+      "11": {
+        "house": 11,
+        "marks": "2222",
+        "local_name": "Moussa"
+      },
+      "12": {
+        "house": 12,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      "13": {
+        "house": 13,
+        "marks": "2211",
+        "local_name": "Nouh"
+      },
+      "14": {
+        "house": 14,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      },
+      "15": {
+        "house": 15,
+        "marks": "2121",
+        "local_name": "Ousmane"
+      },
+      "16": {
+        "house": 16,
+        "marks": "2112",
+        "local_name": "Badra Aliou"
+      }
+    }
+  }
+}
