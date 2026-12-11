@@ -1,0 +1,287 @@
+{
+  "case_id": "YA-157ACE29",
+  "original_method": "yizhan_recorded",
+  "group": "jp02",
+  "context": "出题者在发帖时身处哪处？\n此份赛前答帖所用本卦为水天需，动第5爻。\n有一条更早的回帖猜第二或第五项，没有定下唯一选择。",
+  "instructions": "从列出的六项中选择一种，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "40c873ade4f047b68e1cff083a862c11ce5d9a0234893a0fbfc33d1303fc0af8",
+      "native_unit_sha256": "331813823b54488f3fe10b625de19bf96414440a6161ffbef962a381d1aa3e3c",
+      "source_relative_path": "data/yizhan_recorded/YA-157ACE29.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "发题时的位置是哪一个？",
+          "options": [
+            "卧室的床上",
+            "楼顶长椅",
+            "家庭餐厅",
+            "车站前的路上",
+            "洗手间",
+            "公园长椅"
+          ]
+        }
+      ],
+      "original_form_sha256": "ab66497f33f4686d295d4c10d2c17f9c75e4e3b6ce37ac580da98f30747e98f6"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "水天需",
+        "changed_hex": null,
+        "moving_lines": [
+          5
+        ]
+      },
+      "calculated": {
+        "base_hex": "需",
+        "changed_hex": "泰",
+        "moving_lines": [
+          5
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "乾",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "兑",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "坤",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "离",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "兑",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "乾",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "震",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "坎",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              6,
+              7
+            ],
+            "repeated": 6
+          },
+          "2": {
+            "visited": [
+              2,
+              7,
+              6
+            ],
+            "repeated": 7
+          },
+          "3": {
+            "visited": [
+              3,
+              2,
+              7,
+              6
+            ],
+            "repeated": 7
+          },
+          "4": {
+            "visited": [
+              4,
+              9,
+              1,
+              6,
+              7
+            ],
+            "repeated": 6
+          },
+          "6": {
+            "visited": [
+              6,
+              7
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              6
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              3,
+              2,
+              7,
+              6
+            ],
+            "repeated": 7
+          },
+          "9": {
+            "visited": [
+              9,
+              1,
+              6,
+              7
+            ],
+            "repeated": 6
+          }
+        },
+        "base_bottom_to_top": "111010",
+        "changed_bottom_to_top": "111000",
+        "moving_lines": [
+          5
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "05-11",
+        "base_hex": "需",
+        "changed_hex": "泰",
+        "king_wen": [
+          5,
+          11
+        ],
+        "chapter_row": 11,
+        "printed_target": "泰",
+        "reference_passage": "楚靈暴虐罷及民力禍起乾溪棄疾作毒扶杖奔逃身死亥室",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_001-21b",
+        "leaf_end": "KR3g0029_WYG_001-21b",
+        "volume": 1
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "需",
+          "full_name": "水天需",
+          "bits_bottom_up": "111010",
+          "upper": "坎",
+          "lower": "乾"
+        },
+        "changed": {
+          "name": "泰",
+          "full_name": "地天泰",
+          "bits_bottom_up": "111000",
+          "upper": "坤",
+          "lower": "乾"
+        },
+        "moving_position": 5,
+        "mutual": {
+          "name": "睽",
+          "full_name": "火泽睽",
+          "bits_bottom_up": "110101",
+          "upper": "离",
+          "lower": "兑"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "lower",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体生对方"
+          },
+          "body_mutual": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use_mutual": {
+            "half": "upper",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          },
+          "changed_use": {
+            "half": "upper",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "对方生体"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

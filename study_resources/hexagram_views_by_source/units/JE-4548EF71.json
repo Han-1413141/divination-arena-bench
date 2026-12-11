@@ -1,0 +1,586 @@
+{
+  "case_id": "JE-4548EF71",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_random",
+  "context": "出题时间为日本当地时间 2016/10/08(土) 12:38:46.35，预告揭晓时间为10月11日22时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "adc3b13bd0d5d247b1056a5a78d1efa677d830002bfe6e19cf4a2d50aa28c2b1",
+      "native_unit_sha256": "198cd808deab3be99060ba3d9df62c6cb2f6e1b4d02710ac6e0cefe2d1220531",
+      "source_relative_path": "data/yizhan_recorded/JE-4548EF71.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人随机翻查汉和字典时抽中了哪个字？",
+          "options": [
+            "十",
+            "汁",
+            "充",
+            "柔",
+            "重",
+            "銃"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "出题人随机翻查四字熟语词典时抽中了哪个词？ 各词按次序意为外柔内刚、坦诚待人、灰心丧气、回心转意、郑重盟誓、才华盖世。",
+          "options": [
+            "外柔内剛",
+            "開心見誠",
+            "灰心喪気",
+            "回心転意",
+            "海誓山盟",
+            "蓋世之才"
+          ]
+        }
+      ],
+      "original_form_sha256": "0cb9bafe52f2cd0d5193f40383fbe35cd17d00f2a4d278c2a028d51fd2c9574c"
+    },
+    "A": {
+      "native_manifest_sha256": "48f550861dfe79b84a3c6731db945396472b797f0b9bd266c03c0b388d01baaf",
+      "native_unit_sha256": "a652756c5410e5f516529e8fd49c2428aaf049f21e0d9eb346b247dc55a9c69c",
+      "source_relative_path": "data/yizhan_recorded/JE-4548EF71.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人随机翻查汉和字典时抽中了哪个字？",
+          "options": [
+            "銃",
+            "充",
+            "柔",
+            "十",
+            "汁",
+            "重"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "出题人随机翻查四字熟语词典时抽中了哪个词？ 各词按次序意为外柔内刚、坦诚待人、灰心丧气、回心转意、郑重盟誓、才华盖世。",
+          "options": [
+            "回心転意",
+            "開心見誠",
+            "外柔内剛",
+            "海誓山盟",
+            "蓋世之才",
+            "灰心喪気"
+          ]
+        }
+      ],
+      "original_form_sha256": "750952b66a91165c988212fd437c0de17f75df0f4de85ede0b146a28094ea154"
+    },
+    "B": {
+      "native_manifest_sha256": "39a1cfd84586f01255613259ca4c74632822c2254574671b2bad63ef02de01b2",
+      "native_unit_sha256": "4e3d9f010ff9226b6ff925b600a2a20ba339c53610d74a64485141b8fc084a09",
+      "source_relative_path": "data/yizhan_recorded/JE-4548EF71.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人随机翻查汉和字典时抽中了哪个字？",
+          "options": [
+            "十",
+            "銃",
+            "重",
+            "汁",
+            "柔",
+            "充"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "出题人随机翻查四字熟语词典时抽中了哪个词？ 各词按次序意为外柔内刚、坦诚待人、灰心丧气、回心转意、郑重盟誓、才华盖世。",
+          "options": [
+            "回心転意",
+            "外柔内剛",
+            "海誓山盟",
+            "灰心喪気",
+            "開心見誠",
+            "蓋世之才"
+          ]
+        }
+      ],
+      "original_form_sha256": "7ea28f64ee797fd024e96aa4d4a713403cffd8604c5e5710e96e34728404e7aa"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "山泽损",
+        "changed_hex": null,
+        "moving_lines": [
+          5
+        ]
+      },
+      "calculated": {
+        "base_hex": "损",
+        "changed_hex": "中孚",
+        "moving_lines": [
+          5
+        ]
+      },
+      "month_branch": null
+    },
+    "Q2": {
+      "recorded": {
+        "base_hex": "水泽节",
+        "changed_hex": null,
+        "moving_lines": [
+          1
+        ]
+      },
+      "calculated": {
+        "base_hex": "节",
+        "changed_hex": "坎",
+        "moving_lines": [
+          1
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "兑",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "震",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "巽",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "坤",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "震",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "兑",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "艮",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "艮",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "2": {
+            "visited": [
+              2,
+              3,
+              4
+            ],
+            "repeated": 2
+          },
+          "3": {
+            "visited": [
+              3,
+              4,
+              2
+            ],
+            "repeated": 3
+          },
+          "4": {
+            "visited": [
+              4,
+              2,
+              3
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              3,
+              4,
+              2
+            ],
+            "repeated": 3
+          },
+          "7": {
+            "visited": [
+              7
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              8
+            ],
+            "repeated": 8
+          }
+        },
+        "base_bottom_to_top": "110001",
+        "changed_bottom_to_top": "110011",
+        "moving_lines": [
+          5
+        ]
+      },
+      "Q2": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "兑",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "震",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "坎",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "艮",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "震",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坎",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "艮",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "坎",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              7
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              3,
+              1,
+              7
+            ],
+            "repeated": 1
+          },
+          "3": {
+            "visited": [
+              3,
+              1,
+              7
+            ],
+            "repeated": 1
+          },
+          "4": {
+            "visited": [
+              4,
+              8
+            ],
+            "repeated": 8
+          },
+          "6": {
+            "visited": [
+              6,
+              3,
+              1,
+              7
+            ],
+            "repeated": 1
+          },
+          "7": {
+            "visited": [
+              7,
+              1
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              1,
+              7
+            ],
+            "repeated": 1
+          }
+        },
+        "base_bottom_to_top": "110010",
+        "changed_bottom_to_top": "010010",
+        "moving_lines": [
+          1
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "41-61",
+        "base_hex": "损",
+        "changed_hex": "中孚",
+        "king_wen": [
+          41,
+          61
+        ],
+        "chapter_row": 61,
+        "printed_target": "中孚",
+        "reference_passage": "鄰不顧我而望玉女身疾瘡癩誰肯媚者",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_003-57a",
+        "leaf_end": "KR3g0029_WYG_003-57a",
+        "volume": 3
+      },
+      "Q2": {
+        "pair_key": "60-29",
+        "base_hex": "节",
+        "changed_hex": "坎",
+        "king_wen": [
+          60,
+          29
+        ],
+        "chapter_row": 30,
+        "printed_target": "坎",
+        "reference_passage": "羣隊虎狼嚙彼牛羊道路不通妨人害商",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_004-85b",
+        "leaf_end": "KR3g0029_WYG_004-85b",
+        "volume": 4
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "损",
+          "full_name": "山泽损",
+          "bits_bottom_up": "110001",
+          "upper": "艮",
+          "lower": "兑"
+        },
+        "changed": {
+          "name": "中孚",
+          "full_name": "风泽中孚",
+          "bits_bottom_up": "110011",
+          "upper": "巽",
+          "lower": "兑"
+        },
+        "moving_position": 5,
+        "mutual": {
+          "name": "复",
+          "full_name": "地雷复",
+          "bits_bottom_up": "100000",
+          "upper": "坤",
+          "lower": "震"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "upper",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "对方生体"
+          },
+          "body_mutual": {
+            "half": "lower",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "use_mutual": {
+            "half": "upper",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "对方生体"
+          },
+          "changed_use": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          }
+        },
+        "month_qi": null
+      },
+      "Q2": {
+        "base": {
+          "name": "节",
+          "full_name": "水泽节",
+          "bits_bottom_up": "110010",
+          "upper": "坎",
+          "lower": "兑"
+        },
+        "changed": {
+          "name": "坎",
+          "full_name": "坎为水",
+          "bits_bottom_up": "010010",
+          "upper": "坎",
+          "lower": "坎"
+        },
+        "moving_position": 1,
+        "mutual": {
+          "name": "颐",
+          "full_name": "山雷颐",
+          "bits_bottom_up": "100001",
+          "upper": "艮",
+          "lower": "震"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "对方生体"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "体生对方"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "比和"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

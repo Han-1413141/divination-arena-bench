@@ -1,0 +1,329 @@
+{
+  "case_id": "JE-37F35E1E",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2019/05/06(月) 02:19:20.40，预告揭晓时间为5月11日午夜至12日凌晨2时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "37eb4c5a97819adead1dae3a3d75172c1cd070d3908e3ac3998a0d8e31c10042",
+      "source_relative_path": "data/yizhan_recorded/JE-37F35E1E.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚刚付费下载了哪一首歌曲？",
+          "options": [
+            "め組のひと／ラッツ＆スター",
+            "ウイスキーがお好きでしょ／石川さゆり",
+            "紅／X JAPAN",
+            "CAN YOU CELEBRATE?／安室奈美恵",
+            "フライングゲット／AKB48",
+            "Lemon／米津玄師"
+          ]
+        }
+      ],
+      "original_form_sha256": "beb98109614b76d2a2a8be44b78de0af31f6514b6597b0791e1757fce6e8b472"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "774651427179f52233ecce5e7724f0bde8753bd704d8881ab45cf0eba5483388",
+      "source_relative_path": "data/yizhan_recorded/JE-37F35E1E.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚刚付费下载了哪一首歌曲？",
+          "options": [
+            "Lemon／米津玄師",
+            "紅／X JAPAN",
+            "CAN YOU CELEBRATE?／安室奈美恵",
+            "フライングゲット／AKB48",
+            "め組のひと／ラッツ＆スター",
+            "ウイスキーがお好きでしょ／石川さゆり"
+          ]
+        }
+      ],
+      "original_form_sha256": "556766ad6a572431c9764b689a1b98c8b3bee56bf95d80eed5373f598002b224"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "3280e3c94f93200ee84aeb91d04baed2ca53dda639c1e9c6b5c95e40418d0940",
+      "source_relative_path": "data/yizhan_recorded/JE-37F35E1E.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚刚付费下载了哪一首歌曲？",
+          "options": [
+            "紅／X JAPAN",
+            "CAN YOU CELEBRATE?／安室奈美恵",
+            "ウイスキーがお好きでしょ／石川さゆり",
+            "フライングゲット／AKB48",
+            "め組のひと／ラッツ＆スター",
+            "Lemon／米津玄師"
+          ]
+        }
+      ],
+      "original_form_sha256": "dc3dccc4e80168c26c7f44e0208dbe2c23f8eb4faf5e48525dafe3f40a0bbbd1"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "火雷噬嗑",
+        "changed_hex": null,
+        "moving_lines": [
+          1
+        ]
+      },
+      "calculated": {
+        "base_hex": "噬嗑",
+        "changed_hex": "晋",
+        "moving_lines": [
+          1
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "震",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "艮",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "离",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "坎",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "艮",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坤",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "坎",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "离",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "2": {
+            "visited": [
+              2,
+              8,
+              1,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "3": {
+            "visited": [
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "4": {
+            "visited": [
+              4,
+              1,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "6": {
+            "visited": [
+              6,
+              8,
+              1,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "7": {
+            "visited": [
+              7,
+              2,
+              8,
+              1,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "8": {
+            "visited": [
+              8,
+              1,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "9": {
+            "visited": [
+              9
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "100101",
+        "changed_bottom_to_top": "000101",
+        "moving_lines": [
+          1
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "21-35",
+        "base_hex": "噬嗑",
+        "changed_hex": "晋",
+        "king_wen": [
+          21,
+          35
+        ],
+        "chapter_row": 35,
+        "printed_target": "晉",
+        "reference_passage": "公悦嫗喜子孫俱在榮譽日登福禄來處",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_002-8b",
+        "leaf_end": "KR3g0029_WYG_002-8b",
+        "volume": 2
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "噬嗑",
+          "full_name": "火雷噬嗑",
+          "bits_bottom_up": "100101",
+          "upper": "离",
+          "lower": "震"
+        },
+        "changed": {
+          "name": "晋",
+          "full_name": "火地晋",
+          "bits_bottom_up": "000101",
+          "upper": "离",
+          "lower": "坤"
+        },
+        "moving_position": 1,
+        "mutual": {
+          "name": "蹇",
+          "full_name": "水山蹇",
+          "bits_bottom_up": "001010",
+          "upper": "坎",
+          "lower": "艮"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "对方生体"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "体生对方"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "体生对方"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": "weather-field03.1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "10d7f53dda7b0f3652fadb60ff73b43df0d54a6622b5a8544c552729a7504a6d"
+    },
+    {
+      "path": "SOURCES.json",
+      "sha256": "7ccf72e363eecab742320f12efcfd5bd815aeef684c1c652739573cd912fed06"
+    },
+    {
+      "path": "GROUPS.json",
+      "sha256": "08aed6f6fef4a8b04f334aebece4a10f2267bd404c17fe8f044f448a7f92530c"
+    },
+    {
+      "path": "paper.py",
+      "sha256": "021ed8106b1fc5a21e3d34ffc459dc55c2e977738e722c9551a2535a73a41544"
+    },
+    {
+      "path": "crosschecks.json",
+      "sha256": "62d91997a28ed60fc6d2d786b729e9ee016f29ad1f2988e5d3fcb6f9ef1be00b"
+    },
+    {
+      "path": "ghcnd_check.json",
+      "sha256": "7b435da50dc5622dff89cbfa0875894a3a7dced9b2975c4601122d62c4eab27e"
+    },
+    {
+      "path": "human_common.json",
+      "sha256": "3df7cc34f672d0d201bea1b825c5713ba2a73156e5e29167ee526da6d6704a93"
+    },
+    {
+      "path": "indian_panchang/questions.json",
+      "sha256": "af07042cce7a1e00c63f836c56919887193c039535dbadb18f534be5f97e154b"
+    },
+    {
+      "path": "indian_panchang/summary.json",
+      "sha256": "bf2ca6c463fabacffcb455c3ae38099cdc43a84718152ae492b69616aaddab1c"
+    },
+    {
+      "path": "east_asia/questions.json",
+      "sha256": "132151e107d3ed9b8075298d838bd27ad1e7b8213485500780dc1e4f3a03ca80"
+    }
+  ],
+  "public_cases_only": [
+    "paper.py",
+    "indian_panchang/questions.json",
+    "east_asia/questions.json"
+  ],
+  "source_attribution_files": [
+    "README.md",
+    "SOURCES.json"
+  ],
+  "intended_use": "研究档案，未进入正式百题。受试进程仅接收指定单题。"
+}

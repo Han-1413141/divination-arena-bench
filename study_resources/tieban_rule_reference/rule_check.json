@@ -1,0 +1,28 @@
+{
+  "uniform_jiazi_pair_domain": {
+    "year_month_pairs": 3600,
+    "distinct_base_numbers": 32,
+    "distinct_six_index_sequences": 256,
+    "distinct_section_numbers": 256
+  },
+  "calendar_compatible_pair_domain": {
+    "year_month_pairs": 720,
+    "distinct_base_numbers": 32,
+    "distinct_six_index_sequences": 256,
+    "distinct_section_numbers": 256
+  },
+  "public_sample_numeric_replay": {
+    "rows": 1000,
+    "gua": 1000,
+    "base": 1000,
+    "eight_candidates": 1000,
+    "kin_selector": 1000,
+    "six_number_rows": 1000,
+    "six_number_decisions": 6000,
+    "compatible_year_month": 208,
+    "compatible_day_hour": 185,
+    "both_constraints": 42,
+    "distinct_base_numbers_in_sample": 32,
+    "distinct_six_number_sequences_in_sample": 251
+  }
+}

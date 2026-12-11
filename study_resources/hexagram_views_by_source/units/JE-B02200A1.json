@@ -1,0 +1,328 @@
+{
+  "case_id": "JE-B02200A1",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/12/02(日) 11:13:13.73，预告揭晓时间为周三22时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "67f2a832d8ec148f9192952c346dba949a27f4e5dd7757ce2f72eb34b2d21381",
+      "source_relative_path": "data/yizhan_recorded/JE-B02200A1.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚看完哪一部动画电影？ 原答写水山、初爻，卦名使用假名。上下卦唯一对应水山蹇。",
+          "options": [
+            "じゃりン子チエ",
+            "君の名は。",
+            "かぐや姫の物語",
+            "王立宇宙軍 オネアミスの翼",
+            "時をかける少女",
+            "となりのトトロ"
+          ]
+        }
+      ],
+      "original_form_sha256": "d7d582eb1ca300b7c33bd90530cff5129ba50a591df7e12b40229ecd0db0500b"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "3495dcddf66ea7448db75f3c4dc11b43c88ea193b916851d68564fd1e220115d",
+      "source_relative_path": "data/yizhan_recorded/JE-B02200A1.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚看完哪一部动画电影？ 原答写水山、初爻，卦名使用假名。上下卦唯一对应水山蹇。",
+          "options": [
+            "君の名は。",
+            "じゃりン子チエ",
+            "王立宇宙軍 オネアミスの翼",
+            "となりのトトロ",
+            "かぐや姫の物語",
+            "時をかける少女"
+          ]
+        }
+      ],
+      "original_form_sha256": "49d907dd7c7fcf166a4f1e3d85c13502fa4d50839843af235cc291ddc0978b47"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "e15ad60244f61d6a51ee1778c2dd6ffc4b44732006980454988aa7fde494c405",
+      "source_relative_path": "data/yizhan_recorded/JE-B02200A1.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚看完哪一部动画电影？ 原答写水山、初爻，卦名使用假名。上下卦唯一对应水山蹇。",
+          "options": [
+            "時をかける少女",
+            "となりのトトロ",
+            "じゃりン子チエ",
+            "かぐや姫の物語",
+            "君の名は。",
+            "王立宇宙軍 オネアミスの翼"
+          ]
+        }
+      ],
+      "original_form_sha256": "70c53408a3909c5a30a1f398ec8600e75d2f1dc69e8561415f6fb0bbdb0a0636"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "水山蹇",
+        "changed_hex": null,
+        "moving_lines": [
+          1
+        ]
+      },
+      "calculated": {
+        "base_hex": "蹇",
+        "changed_hex": "既济",
+        "moving_lines": [
+          1
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "艮",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "坎",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "坎",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "离",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "坎",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "离",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "离",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "坎",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              8,
+              9
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              1,
+              8,
+              9
+            ],
+            "repeated": 1
+          },
+          "3": {
+            "visited": [
+              3,
+              1,
+              8,
+              9
+            ],
+            "repeated": 1
+          },
+          "4": {
+            "visited": [
+              4,
+              9,
+              1,
+              8
+            ],
+            "repeated": 9
+          },
+          "6": {
+            "visited": [
+              6,
+              1,
+              8,
+              9
+            ],
+            "repeated": 1
+          },
+          "7": {
+            "visited": [
+              7,
+              9,
+              1,
+              8
+            ],
+            "repeated": 9
+          },
+          "8": {
+            "visited": [
+              8,
+              9,
+              1
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              1,
+              8
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "001010",
+        "changed_bottom_to_top": "101010",
+        "moving_lines": [
+          1
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "39-63",
+        "base_hex": "蹇",
+        "changed_hex": "既济",
+        "king_wen": [
+          39,
+          63
+        ],
+        "chapter_row": 63,
+        "printed_target": "既濟",
+        "reference_passage": "道涉多阪牛馬蛇蟺車不利載請求不得",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_003-47b",
+        "leaf_end": "KR3g0029_WYG_003-47b",
+        "volume": 3
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "蹇",
+          "full_name": "水山蹇",
+          "bits_bottom_up": "001010",
+          "upper": "坎",
+          "lower": "艮"
+        },
+        "changed": {
+          "name": "既济",
+          "full_name": "水火既济",
+          "bits_bottom_up": "101010",
+          "upper": "坎",
+          "lower": "离"
+        },
+        "moving_position": 1,
+        "mutual": {
+          "name": "未济",
+          "full_name": "火水未济",
+          "bits_bottom_up": "010101",
+          "upper": "离",
+          "lower": "坎"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "对方克体"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "体克对方"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "比和"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "体克对方"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

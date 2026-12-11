@@ -1,0 +1,93 @@
+{
+  "paper": "pilot100-v1",
+  "partition_schema": [
+    "modern",
+    "classical",
+    "undated",
+    "reference"
+  ],
+  "event_release": "v1.8.0",
+  "items": 100,
+  "events": 91,
+  "total_by_method": {
+    "liuyao": {
+      "items": 89,
+      "events": 89
+    },
+    "qimen": {
+      "items": 11,
+      "events": 2
+    }
+  },
+  "events_with_multiple_items": 2,
+  "counts": {
+    "modern": {
+      "label_zh": "现代原案",
+      "items": 71,
+      "events": 62,
+      "by_method": {
+        "liuyao": {
+          "items": 60,
+          "events": 60
+        },
+        "qimen": {
+          "items": 11,
+          "events": 2
+        }
+      }
+    },
+    "classical": {
+      "label_zh": "古籍原案",
+      "items": 0,
+      "events": 0,
+      "by_method": {
+        "liuyao": {
+          "items": 0,
+          "events": 0
+        },
+        "qimen": {
+          "items": 0,
+          "events": 0
+        }
+      }
+    },
+    "undated": {
+      "label_zh": "原案年代未定",
+      "items": 29,
+      "events": 29,
+      "by_method": {
+        "liuyao": {
+          "items": 29,
+          "events": 29
+        },
+        "qimen": {
+          "items": 0,
+          "events": 0
+        }
+      }
+    },
+    "reference": {
+      "label_zh": "参考资料",
+      "items": 0,
+      "events": 0,
+      "by_method": {
+        "liuyao": {
+          "items": 0,
+          "events": 0
+        },
+        "qimen": {
+          "items": 0,
+          "events": 0
+        }
+      }
+    }
+  },
+  "projection_sha256": "cc05492c6126e32d20c08f9816b20b9a39b26fd362b36cf80da828a0fd1f9c31",
+  "source_fingerprints": {
+    "contest100_csv_rows": "5dd7b463fe2e7a65151684d76e576dd4c48d9429784a358bb1ebf62a1b6b980b",
+    "pilot100_json": "a3f671e0420e0f69cd5b177474f94ad5391d670b0eda7f7ef222723116771f30",
+    "matched_event_records_sorted_by_case": "6f681ef60b41bbd60a5b3eb801d62799d996ba5ebd8fee6f1aedba1d137e0117",
+    "event_classification_sha256": "a41777cea848052394913cedc2a7c6e0bb0111c50213fa00e64fa380b08c4711"
+  },
+  "count_as_new_github_items": 0
+}

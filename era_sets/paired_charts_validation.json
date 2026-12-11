@@ -1,0 +1,145 @@
+{
+  "era_event_index_sha256": "a41777cea848052394913cedc2a7c6e0bb0111c50213fa00e64fa380b08c4711",
+  "era_scope_index_sha256": "919f6eeee4f815df8963459eeb047c9ca84679788e0a19996763442ce39a7ebd",
+  "by_era": {
+    "modern": {
+      "era": "modern",
+      "source_events": 25,
+      "source_questions": 28,
+      "admissible_events": 25,
+      "admissible_questions": 28,
+      "admissible_method_questions": 82,
+      "by_method": {
+        "xiaochengtu": {
+          "events": 25,
+          "questions": 28
+        },
+        "yilin": {
+          "events": 25,
+          "questions": 28
+        },
+        "meihua_single": {
+          "events": 21,
+          "questions": 24
+        },
+        "meihua_time": {
+          "events": 1,
+          "questions": 1
+        },
+        "xiaoliuren": {
+          "events": 1,
+          "questions": 1
+        }
+      },
+      "catalog_only_sources": 0,
+      "new_independent_questions": 0,
+      "transferred_champion_scores": 0
+    },
+    "classical": {
+      "era": "classical",
+      "source_events": 0,
+      "source_questions": 0,
+      "admissible_events": 0,
+      "admissible_questions": 0,
+      "admissible_method_questions": 0,
+      "by_method": {
+        "xiaochengtu": {
+          "events": 0,
+          "questions": 0
+        },
+        "yilin": {
+          "events": 0,
+          "questions": 0
+        },
+        "meihua_single": {
+          "events": 0,
+          "questions": 0
+        },
+        "meihua_time": {
+          "events": 0,
+          "questions": 0
+        },
+        "xiaoliuren": {
+          "events": 0,
+          "questions": 0
+        }
+      },
+      "catalog_only_sources": 0,
+      "new_independent_questions": 0,
+      "transferred_champion_scores": 0
+    },
+    "undated": {
+      "era": "undated",
+      "source_events": 1,
+      "source_questions": 1,
+      "admissible_events": 0,
+      "admissible_questions": 0,
+      "admissible_method_questions": 0,
+      "by_method": {
+        "xiaochengtu": {
+          "events": 0,
+          "questions": 0
+        },
+        "yilin": {
+          "events": 0,
+          "questions": 0
+        },
+        "meihua_single": {
+          "events": 0,
+          "questions": 0
+        },
+        "meihua_time": {
+          "events": 0,
+          "questions": 0
+        },
+        "xiaoliuren": {
+          "events": 0,
+          "questions": 0
+        }
+      },
+      "catalog_only_sources": 1,
+      "new_independent_questions": 0,
+      "transferred_champion_scores": 0
+    },
+    "reference": {
+      "era": "reference",
+      "source_events": 0,
+      "source_questions": 0,
+      "admissible_events": 0,
+      "admissible_questions": 0,
+      "admissible_method_questions": 0,
+      "by_method": {
+        "xiaochengtu": {
+          "events": 0,
+          "questions": 0
+        },
+        "yilin": {
+          "events": 0,
+          "questions": 0
+        },
+        "meihua_single": {
+          "events": 0,
+          "questions": 0
+        },
+        "meihua_time": {
+          "events": 0,
+          "questions": 0
+        },
+        "xiaoliuren": {
+          "events": 0,
+          "questions": 0
+        }
+      },
+      "catalog_only_sources": 0,
+      "new_independent_questions": 0,
+      "transferred_champion_scores": 0
+    }
+  },
+  "eligible_source_questions": 28,
+  "eligible_method_questions": 82,
+  "frozen_case_forms_checked": 165,
+  "chart_queries_checked": 82,
+  "denied_calls_checked": 12,
+  "no_answer_cli": true,
+  "model_attempts": 0
+}

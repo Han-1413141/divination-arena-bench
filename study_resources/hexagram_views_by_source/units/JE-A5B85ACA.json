@@ -1,0 +1,322 @@
+{
+  "case_id": "JE-A5B85ACA",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/09/06(木) 02:04:21.44，预告揭晓时间为9月9日中午12时左右（第104至105楼补充）。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "5833a95cadc3af2108b8db5b29cce5f9ba1fe6968164429543b579072d4cbecb",
+      "source_relative_path": "data/yizhan_recorded/JE-A5B85ACA.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚刚付费下载的是哪一首歌曲？ 出题人说是临时起意购买。原题有五个选项。",
+          "options": [
+            "赤いスイートピー／松田聖子",
+            "川の流れのように／美空ひばり",
+            "夜空ノムコウ／SMAP",
+            "ぼくはくま／宇多田ヒカル",
+            "恋／星野源"
+          ]
+        }
+      ],
+      "original_form_sha256": "dd9f67585d411e60b434850945709885896777d55d16a1a0aa70b138c83f0642"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "ed8e9ec5e860612c06974a256638d283d279436bde76af500aece6f714f05ddc",
+      "source_relative_path": "data/yizhan_recorded/JE-A5B85ACA.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚刚付费下载的是哪一首歌曲？ 出题人说是临时起意购买。原题有五个选项。",
+          "options": [
+            "夜空ノムコウ／SMAP",
+            "恋／星野源",
+            "赤いスイートピー／松田聖子",
+            "川の流れのように／美空ひばり",
+            "ぼくはくま／宇多田ヒカル"
+          ]
+        }
+      ],
+      "original_form_sha256": "9d3494722a071066ff17633f9d82b149d26ce91b6823fdc987255042202f458d"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "0e0775a800fee587da698becf28b125d34da9d42a0ebf8ccd567285837c5aacd",
+      "source_relative_path": "data/yizhan_recorded/JE-A5B85ACA.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人刚刚付费下载的是哪一首歌曲？ 出题人说是临时起意购买。原题有五个选项。",
+          "options": [
+            "赤いスイートピー／松田聖子",
+            "恋／星野源",
+            "ぼくはくま／宇多田ヒカル",
+            "夜空ノムコウ／SMAP",
+            "川の流れのように／美空ひばり"
+          ]
+        }
+      ],
+      "original_form_sha256": "ca17bf2f22e32bed9426cb4ae17e4ef79893d60a5d32e994c543390388c8f1d9"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "雷火丰",
+        "changed_hex": null,
+        "moving_lines": [
+          3
+        ]
+      },
+      "calculated": {
+        "base_hex": "丰",
+        "changed_hex": "震",
+        "moving_lines": [
+          3
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "离",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "巽",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "震",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "兑",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "艮",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "震",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "坎",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "震",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              9,
+              3
+            ],
+            "repeated": 3
+          },
+          "2": {
+            "visited": [
+              2,
+              4,
+              7,
+              3
+            ],
+            "repeated": 3
+          },
+          "3": {
+            "visited": [
+              3
+            ],
+            "repeated": 3
+          },
+          "4": {
+            "visited": [
+              4,
+              7,
+              3
+            ],
+            "repeated": 3
+          },
+          "6": {
+            "visited": [
+              6,
+              8,
+              1,
+              9,
+              3
+            ],
+            "repeated": 3
+          },
+          "7": {
+            "visited": [
+              7,
+              3
+            ],
+            "repeated": 3
+          },
+          "8": {
+            "visited": [
+              8,
+              1,
+              9,
+              3
+            ],
+            "repeated": 3
+          },
+          "9": {
+            "visited": [
+              9,
+              3
+            ],
+            "repeated": 3
+          }
+        },
+        "base_bottom_to_top": "101100",
+        "changed_bottom_to_top": "100100",
+        "moving_lines": [
+          3
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "55-51",
+        "base_hex": "丰",
+        "changed_hex": "震",
+        "king_wen": [
+          55,
+          51
+        ],
+        "chapter_row": 52,
+        "printed_target": "震",
+        "reference_passage": "衞侯東遊惑於少姬亡我考妣久迷不來",
+        "original_notes": [
+          "乾之升/旅之師"
+        ],
+        "source_leaf": "KR3g0029_WYG_004-59b",
+        "leaf_end": "KR3g0029_WYG_004-59b",
+        "volume": 4
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "丰",
+          "full_name": "雷火丰",
+          "bits_bottom_up": "101100",
+          "upper": "震",
+          "lower": "离"
+        },
+        "changed": {
+          "name": "震",
+          "full_name": "震为雷",
+          "bits_bottom_up": "100100",
+          "upper": "震",
+          "lower": "震"
+        },
+        "moving_position": 3,
+        "mutual": {
+          "name": "大过",
+          "full_name": "泽风大过",
+          "bits_bottom_up": "011110",
+          "upper": "兑",
+          "lower": "巽"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "体生对方"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "比和"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "比和"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "case_id": "JE-0F628D1B",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_random",
+  "context": "出题时间为日本当地时间 2018/04/13(金) 21:13:32.49，预告揭晓时间为4月15日21时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "adc3b13bd0d5d247b1056a5a78d1efa677d830002bfe6e19cf4a2d50aa28c2b1",
+      "native_unit_sha256": "ef4549b90bc265d9d8ff635316bbcfc840939ddac31e3d96ef631fe85498d09d",
+      "source_relative_path": "data/yizhan_recorded/JE-0F628D1B.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人从《新明解・故事ことわざ辞典》中随机抽出哪一条谚语？ 原题另列第二项近义语“寄らば大樹の陰”，第三项近义语“腐っても鯛”。",
+          "options": [
+            "大遣いより小遣い",
+            "大所の犬となるとも小所の犬となるな",
+            "大鍋の底は撫でても三杯",
+            "大船に乗る",
+            "大船も小穴から沈む",
+            "大風呂敷を広げる"
+          ]
+        }
+      ],
+      "original_form_sha256": "9033578b48dc05f33f2740ecdc3bf95ee6b81285f2824dbcd4d654cfdd728505"
+    },
+    "A": {
+      "native_manifest_sha256": "48f550861dfe79b84a3c6731db945396472b797f0b9bd266c03c0b388d01baaf",
+      "native_unit_sha256": "6232110ffacc0eee706b31572ef8168adbc434c4e3f12ac0ae67d6fff85479ea",
+      "source_relative_path": "data/yizhan_recorded/JE-0F628D1B.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人从《新明解・故事ことわざ辞典》中随机抽出哪一条谚语？ 原题另列第二项近义语“寄らば大樹の陰”，第三项近义语“腐っても鯛”。",
+          "options": [
+            "大鍋の底は撫でても三杯",
+            "大船に乗る",
+            "大船も小穴から沈む",
+            "大遣いより小遣い",
+            "大所の犬となるとも小所の犬となるな",
+            "大風呂敷を広げる"
+          ]
+        }
+      ],
+      "original_form_sha256": "d4a8b3abea01e8daa520217b032f80a7c98ed7634420cc2df54a1a61a77a6cc4"
+    },
+    "B": {
+      "native_manifest_sha256": "39a1cfd84586f01255613259ca4c74632822c2254574671b2bad63ef02de01b2",
+      "native_unit_sha256": "96086051bcc6239f5f1e6ced3fa65fe781feaf0545074936013267866e76f603",
+      "source_relative_path": "data/yizhan_recorded/JE-0F628D1B.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人从《新明解・故事ことわざ辞典》中随机抽出哪一条谚语？ 原题另列第二项近义语“寄らば大樹の陰”，第三项近义语“腐っても鯛”。",
+          "options": [
+            "大風呂敷を広げる",
+            "大所の犬となるとも小所の犬となるな",
+            "大船も小穴から沈む",
+            "大鍋の底は撫でても三杯",
+            "大遣いより小遣い",
+            "大船に乗る"
+          ]
+        }
+      ],
+      "original_form_sha256": "0d3a0304245a25721ea682a69b338293daa4e3206274bf004e59b06c25fa01b2"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "泽风大过",
+        "changed_hex": null,
+        "moving_lines": [
+          3
+        ]
+      },
+      "calculated": {
+        "base_hex": "大过",
+        "changed_hex": "困",
+        "moving_lines": [
+          3
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "巽",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "乾",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "兑",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "乾",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "离",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坎",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "兑",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              4,
+              6,
+              9,
+              7
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              6,
+              9,
+              7,
+              1,
+              4
+            ],
+            "repeated": 6
+          },
+          "3": {
+            "visited": [
+              3,
+              7,
+              1,
+              4,
+              6,
+              9
+            ],
+            "repeated": 7
+          },
+          "4": {
+            "visited": [
+              4,
+              6,
+              9,
+              7,
+              1
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              9,
+              7,
+              1,
+              4
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              1,
+              4,
+              6,
+              9
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              4,
+              6,
+              9,
+              7,
+              1
+            ],
+            "repeated": 4
+          },
+          "9": {
+            "visited": [
+              9,
+              7,
+              1,
+              4,
+              6
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "011110",
+        "changed_bottom_to_top": "010110",
+        "moving_lines": [
+          3
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "28-47",
+        "base_hex": "大过",
+        "changed_hex": "困",
+        "king_wen": [
+          28,
+          47
+        ],
+        "chapter_row": 47,
+        "printed_target": "困",
+        "reference_passage": "大步上車南到喜家送我貂裘與福載來",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_002-47b",
+        "leaf_end": "KR3g0029_WYG_002-47b",
+        "volume": 2
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "大过",
+          "full_name": "泽风大过",
+          "bits_bottom_up": "011110",
+          "upper": "兑",
+          "lower": "巽"
+        },
+        "changed": {
+          "name": "困",
+          "full_name": "泽水困",
+          "bits_bottom_up": "010110",
+          "upper": "兑",
+          "lower": "坎"
+        },
+        "moving_position": 3,
+        "mutual": {
+          "name": "乾",
+          "full_name": "乾为天",
+          "bits_bottom_up": "111111",
+          "upper": "乾",
+          "lower": "乾"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体生对方"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

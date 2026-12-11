@@ -26,6 +26,19 @@ jobs:
         run: |
           python3 -X utf8 -B field_round3/verify.py
           python3 -X utf8 -B source_lookup.py --case EU-173 --raw > /dev/null
+      - name: Verify era routing, frozen papers, public dates and score isolation
+        run: |
+          python3 -X utf8 -B era_sets/check_release.py
+          python3 -X utf8 -B era_sets/evidence/native/verify.py
+          python3 -X utf8 -B era_sets/evidence/native/build.py
+          python3 -I -B era_sets/contest100/project.py verify
+          python3 -X utf8 -B era_sets/paired_charts.py --era modern counts
+          python3 -I -B era_sets/evidence/meigetsuki/verify.py --case archives/jinkou-and-historical/forms/LR-SF-063B19C7.json
+          python3 -X utf8 -B era_sets/evidence/archives/build.py --root .
+          python3 -X utf8 -B era_sets/deliver.py verify --era modern
+          python3 -X utf8 -B era_sets/deliver.py verify --era classical
+          python3 -X utf8 -B era_sets/scores/test_scores.py
+          python3 -X utf8 -B study_resources/hexagram_views_by_source/verify.py --repo .
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

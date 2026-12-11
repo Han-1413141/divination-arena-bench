@@ -1,0 +1,314 @@
+{
+  "case_id": "JE-9FB26FAC",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2019/06/01(土) 12:14:45.52，预告揭晓时间为6月3日21时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "fb3930ddd4c81215ee0d4bda57506444d217f5d2522ad7953e0e8870b8a1fd2a",
+      "source_relative_path": "data/yizhan_recorded/JE-9FB26FAC.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人最近重新读了哪一部漫画？",
+          "options": [
+            "ARMS／皆川亮二",
+            "うしおととら／藤田和日郎",
+            "静かなるドン／新田たつお",
+            "麻雀飛翔伝 哭きの竜／能條純一",
+            "六三四の剣／村上もとか",
+            "LIAR GAME／甲斐谷忍"
+          ]
+        }
+      ],
+      "original_form_sha256": "c221259db81449d705d495978bac20902176d99afde20f40fac0e9d9fd8eb269"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "5ff7bc5188c7a0f5ce0d52bee965d8ad52cfdcf534895e0154a1bd550aa8ed06",
+      "source_relative_path": "data/yizhan_recorded/JE-9FB26FAC.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人最近重新读了哪一部漫画？",
+          "options": [
+            "六三四の剣／村上もとか",
+            "うしおととら／藤田和日郎",
+            "麻雀飛翔伝 哭きの竜／能條純一",
+            "静かなるドン／新田たつお",
+            "ARMS／皆川亮二",
+            "LIAR GAME／甲斐谷忍"
+          ]
+        }
+      ],
+      "original_form_sha256": "9e29b427fce5d56311f58d815e7f791e918330b50e007c38bec3bf63d45ef01d"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "42c10bba00d8d4ca9a078c7479e798f5deddf6844d23855867d1ce219ebcedf5",
+      "source_relative_path": "data/yizhan_recorded/JE-9FB26FAC.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人最近重新读了哪一部漫画？",
+          "options": [
+            "LIAR GAME／甲斐谷忍",
+            "麻雀飛翔伝 哭きの竜／能條純一",
+            "静かなるドン／新田たつお",
+            "ARMS／皆川亮二",
+            "うしおととら／藤田和日郎",
+            "六三四の剣／村上もとか"
+          ]
+        }
+      ],
+      "original_form_sha256": "d9d40c68a513820e4bdbd388c7e96f13c335c61b091a0f535d930e16201a4498"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "坤为地",
+        "changed_hex": null,
+        "moving_lines": [
+          5
+        ]
+      },
+      "calculated": {
+        "base_hex": "坤",
+        "changed_hex": "比",
+        "moving_lines": [
+          5
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "坤",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "坤",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "坎",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "坤",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "坤",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坤",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "艮",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "坤",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              2
+            ],
+            "repeated": 2
+          },
+          "2": {
+            "visited": [
+              2
+            ],
+            "repeated": 2
+          },
+          "3": {
+            "visited": [
+              3,
+              1,
+              2
+            ],
+            "repeated": 2
+          },
+          "4": {
+            "visited": [
+              4,
+              2
+            ],
+            "repeated": 2
+          },
+          "6": {
+            "visited": [
+              6,
+              2
+            ],
+            "repeated": 2
+          },
+          "7": {
+            "visited": [
+              7,
+              2
+            ],
+            "repeated": 2
+          },
+          "8": {
+            "visited": [
+              8
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              2
+            ],
+            "repeated": 2
+          }
+        },
+        "base_bottom_to_top": "000000",
+        "changed_bottom_to_top": "000010",
+        "moving_lines": [
+          5
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "02-08",
+        "base_hex": "坤",
+        "changed_hex": "比",
+        "king_wen": [
+          2,
+          8
+        ],
+        "chapter_row": 8,
+        "printed_target": "比",
+        "reference_passage": "孔徳如玉出于幽谷飛上喬木鼓其羽翼輝光照國",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_001-6b",
+        "leaf_end": "KR3g0029_WYG_001-6b",
+        "volume": 1
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "坤",
+          "full_name": "坤为地",
+          "bits_bottom_up": "000000",
+          "upper": "坤",
+          "lower": "坤"
+        },
+        "changed": {
+          "name": "比",
+          "full_name": "水地比",
+          "bits_bottom_up": "000010",
+          "upper": "坎",
+          "lower": "坤"
+        },
+        "moving_position": 5,
+        "mutual": {
+          "name": "剥",
+          "full_name": "山地剥",
+          "bits_bottom_up": "000001",
+          "upper": "艮",
+          "lower": "坤"
+        },
+        "mutual_basis": "变卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "lower",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "upper",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "比和"
+          },
+          "body_mutual": {
+            "half": "lower",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "比和"
+          },
+          "use_mutual": {
+            "half": "upper",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "比和"
+          },
+          "changed_use": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体克对方"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

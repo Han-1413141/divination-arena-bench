@@ -1,5 +1,15 @@
 # 数据卡 · v1.8.0
 
+## 古籍盘与现代盘
+
+从原占发生的年代选择试卷。现代事件中使用古法排盘或查阅古籍时，仍按现代事件归卷。古籍实占按原书记载的事件归卷，原占字段、刊本及后人补排的部分各有出处。年代待定和规则资料有单独的查阅入口。
+
+四个原卷的 411 个原生事件组中，366 组为现代，45 组的原盘年代待定。另有《明月记》六壬射覆 1 道可从古籍卷出题。现代卷的 633 份主顺序题面涵盖原盘、同案换盘及分列的实际档案。同一事实可出现在不同术数中。
+
+[古籍卷与现代卷的离线命令](era_sets/) · [下载两个分卷](https://github.com/Han-1413141/divination-arena-bench/releases/tag/era-v1.0.0) · [题源和许可](docs/era/SOURCES_AND_RIGHTS.md) · [模型准确率](era_sets/scores/)
+
+## 各冻结版本
+
 [第三批原案及来源](docs/FIELD03_SOURCES.md)新增 33 个事件、36 道事实题，涵盖六爻赛事、欧洲牌占、法国卜问与日本射覆。[原始观测](field_round3/catalog/observations.jsonl) · [逐题出处与许可](field_round3/catalog/sources.jsonl) · [下载本批](https://github.com/Han-1413141/divination-arena-bench/releases/tag/field-v0.3.0)
 
 **[查看三版逐案题源和原始数据](raw_data/field_sources/)** · [386 份原始观测](raw_data/field_sources/cases.jsonl) · [赛事百题逐项出处](raw_data/field_sources/contest100.csv) · [早期 Astra 百题的资料和成绩](raw_data/field_sources/legacy_pilot/) · [下载组织者资料包](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-field-v0.2.0)

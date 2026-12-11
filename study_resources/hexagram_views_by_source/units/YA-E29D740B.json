@@ -1,0 +1,278 @@
+{
+  "case_id": "YA-E29D740B",
+  "original_method": "yizhan_recorded",
+  "group": "jp02",
+  "context": "一件贴身使用的物品已经用了五年多，近来出了问题，但还能勉强使用。出题者昨天（7 月 22 日）外出时决定将它换新。请选择换掉的物件。\n此份赛前答帖所用本卦为雷泽归妹，动第6爻。",
+  "instructions": "从列出的六项中选择一种，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "40c873ade4f047b68e1cff083a862c11ce5d9a0234893a0fbfc33d1303fc0af8",
+      "native_unit_sha256": "f297db1dfbc1a6dffa64460c4fc00c5b56ee376d260d13877d597fa5d1296f43",
+      "source_relative_path": "data/yizhan_recorded/YA-E29D740B.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "外出时换购的随身物品是哪一个？",
+          "options": [
+            "皮靴",
+            "眼镜",
+            "折扇",
+            "数码录音笔",
+            "阳伞",
+            "小刀"
+          ]
+        }
+      ],
+      "original_form_sha256": "1754e6946b5a562f61d0360d32c5da0cf1b0bb76ef003fd328b2320669af1acd"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "雷泽归妹",
+        "changed_hex": null,
+        "moving_lines": [
+          6
+        ]
+      },
+      "calculated": {
+        "base_hex": "归妹",
+        "changed_hex": "睽",
+        "moving_lines": [
+          6
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "兑",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "离",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "离",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "坎",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "离",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "兑",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "坎",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "震",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "2": {
+            "visited": [
+              2,
+              9,
+              3
+            ],
+            "repeated": 9
+          },
+          "3": {
+            "visited": [
+              3,
+              9
+            ],
+            "repeated": 3
+          },
+          "4": {
+            "visited": [
+              4,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "6": {
+            "visited": [
+              6,
+              9,
+              3
+            ],
+            "repeated": 9
+          },
+          "7": {
+            "visited": [
+              7
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "9": {
+            "visited": [
+              9,
+              3
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "110100",
+        "changed_bottom_to_top": "110101",
+        "moving_lines": [
+          6
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "54-38",
+        "base_hex": "归妹",
+        "changed_hex": "睽",
+        "king_wen": [
+          54,
+          38
+        ],
+        "chapter_row": 39,
+        "printed_target": "睽",
+        "reference_passage": "刲羊不當女執空筐兎跛鹿踦縁山墜墮讒佞亂作",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_004-53a",
+        "leaf_end": "KR3g0029_WYG_004-53a",
+        "volume": 4
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "归妹",
+          "full_name": "雷泽归妹",
+          "bits_bottom_up": "110100",
+          "upper": "震",
+          "lower": "兑"
+        },
+        "changed": {
+          "name": "睽",
+          "full_name": "火泽睽",
+          "bits_bottom_up": "110101",
+          "upper": "离",
+          "lower": "兑"
+        },
+        "moving_position": 6,
+        "mutual": {
+          "name": "既济",
+          "full_name": "水火既济",
+          "bits_bottom_up": "101010",
+          "upper": "坎",
+          "lower": "离"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "upper",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "body_mutual": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体生对方"
+          },
+          "changed_use": {
+            "half": "upper",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

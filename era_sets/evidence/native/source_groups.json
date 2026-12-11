@@ -1,0 +1,1952 @@
+{
+  "format_version": 1,
+  "unit": "release+event_group；旧百题另按case",
+  "current_groups": [
+    {
+      "source_group_id": "field-v0.1.0/horary|Astro-Ciel",
+      "release": "field-v0.1.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1,
+        "cast_date": 4
+      },
+      "methods": [
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "题主为当时的问题上传原轮盘，原图记录黄经。可定位当年的论坛问事；文中该日明确是发帖日，不能当作起盘日。",
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "field_editions/horary/source_index.json"
+      ],
+      "event_ids": [
+        "HX1C68A1B9A6",
+        "HX3CE5A44643",
+        "HX7764E3C111",
+        "HXC1073F6CAD",
+        "HXCE7EDC8234"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/horary|AstroPro",
+      "release": "field-v0.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "cast_date": 1
+      },
+      "methods": [
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "field_editions/horary/source_index.json"
+      ],
+      "event_ids": [
+        "HX4D45C9672D"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/horary|Revista Stellium",
+      "release": "field-v0.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "cast_date": 1
+      },
+      "methods": [
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "field_editions/horary/source_index.json"
+      ],
+      "event_ids": [
+        "HX9D4BE60302"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/italian-paired|Cuori & Fiori",
+      "release": "field-v0.1.0",
+      "event_groups": 4,
+      "by_era": {
+        "modern": 4
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 4
+      },
+      "methods": [
+        "corti_damore",
+        "facile_sibilla_regionale",
+        "french_cartomancy",
+        "petit_lenormand",
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "发题人或当轮答手在具体问事帖列出该次牌序，来历可定位到相应发盘帖。"
+      },
+      "source_records": [
+        "field_editions/italian-paired/sources.json"
+      ],
+      "event_ids": [
+        "CF-E01",
+        "CF-E02",
+        "CF-E03",
+        "CF-E04"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/italian-sibilla|CuoriFiori / Sibille & Corti d’amore 1",
+      "release": "field-v0.1.0",
+      "event_groups": 17,
+      "by_era": {
+        "modern": 17
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 17
+      },
+      "methods": [
+        "vera_sibilla"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "问事原帖列参加者自排的牌；后续由原题主或问事人反馈。年份出自原问。"
+      },
+      "source_records": [
+        "field_editions/italian-sibilla/source_catalog.json"
+      ],
+      "event_ids": [
+        "VS-0B30380AB9B5",
+        "VS-0E07563763B1",
+        "VS-34E8B99E1001",
+        "VS-3C32778C8926",
+        "VS-43E6CA4BACA3",
+        "VS-44D2A864B9AA",
+        "VS-50A216D41F44",
+        "VS-63A2A5D35228",
+        "VS-682D6901D058",
+        "VS-771F6C83368B",
+        "VS-7CDEABA9CAB7",
+        "VS-AEB700247223",
+        "VS-B51E2DD783A1",
+        "VS-CD564EA414B5",
+        "VS-CDC7A5DFFFAD",
+        "VS-CF280ABB882D",
+        "VS-E20F29700186"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/japan-zhucha|日本封内实物射覆",
+      "release": "field-v0.1.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 5
+      },
+      "methods": [
+        "runes",
+        "yizhan_recorded"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "主持人贴出本轮封物照片，参与者围绕相同物件给卦或符文。当期原问时间可定位该次问占。"
+      },
+      "source_records": [
+        "field_editions/japan-zhucha/records/events.json"
+      ],
+      "event_ids": [
+        "YO-35C0DF96",
+        "YO-61E5CA38",
+        "YO-953CD27A",
+        "YO-A48B763E",
+        "YO-E3B67105"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/japan-zhucha|煮茶论命六爻擂台",
+      "release": "field-v0.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "undated": 1
+      },
+      "by_evidence_level": {
+        "era_unresolved": 1
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "era_unresolved": "原赛于2001年复断旧事。第一盘仅署乙亥年，赛后为该盘说明旧断及应验；第二盘才有明确第一人称回述，不能据此给第一盘补上1995年。"
+      },
+      "source_records": [
+        "field_editions/japan-zhucha/records/events.json"
+      ],
+      "event_ids": [
+        "LC-B6D92C04"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/russian|Spasateli",
+      "release": "field-v0.1.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 5
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "主持人针对现场物件或旧照片开题。答手在揭晓前列出自己为此场所抽的牌，照片中事件可能更早。"
+      },
+      "source_records": [
+        "field_editions/russian/sources/rounds.json"
+      ],
+      "event_ids": [
+        "RF-3F024C6DDADA",
+        "RF-4D648C93E194",
+        "RF-D5FFABE64E4A",
+        "RF-E1D3CB99CBF6",
+        "RF-FB1A436E7D68"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.1.0/tianji|天机六爻联赛",
+      "release": "field-v0.1.0",
+      "event_groups": 4,
+      "by_era": {
+        "modern": 4
+      },
+      "by_evidence_level": {
+        "cast_date": 3,
+        "modern_event_context": 1
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。",
+        "modern_event_context": "当期原赛同题号的原问或配图明确涉及“住建局、经济适用房”；未用改写题面或比赛日期补原占年。"
+      },
+      "source_records": [
+        "field_editions/tianji/source_registry.json"
+      ],
+      "event_ids": [
+        "TIANJI-LEAGUE-5977531-2",
+        "TIANJI-LEAGUE-5982575-2",
+        "TIANJI-LEAGUE-5984567-3",
+        "TIANJI-LEAGUE-5992150-1"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/community|destiny.to",
+      "release": "field-v0.2.0",
+      "event_groups": 14,
+      "by_era": {
+        "modern": 14
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 14
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "原题主发出本人的问事及卦，随后由本人或紧密相关当事人反馈。时间为原问帖的可见记录，不能替代起卦钟点。"
+      },
+      "source_records": [
+        "community_cases/raw/researcher_sources.json"
+      ],
+      "event_ids": [
+        "00ce1078d1f55b90308c",
+        "0a2c64369d5ac564fd0d",
+        "310abc52bd68af5da762",
+        "3cc9bc97a6e0835d90d8",
+        "41e616615d3c2d3bad3a",
+        "43ba5edcded52587863f",
+        "4e1a8bf243c0ebfcb2c9",
+        "510edee80ede3b4ada0b",
+        "65959ce5ed8fd7c749c5",
+        "834dc90fb84547f941ca",
+        "a290ec7fdf7b93d9b852",
+        "c68f86d827b191a72016",
+        "d465213f0aaf082f9347",
+        "daa60ac06a82d897e1bb"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/community|www.eee-learning.com",
+      "release": "field-v0.2.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 2
+      },
+      "methods": [
+        "yizhan"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "原题主发出本人的问事及卦，随后由本人或紧密相关当事人反馈。时间为原问帖的可见记录，不能替代起卦钟点。"
+      },
+      "source_records": [
+        "community_cases/raw/researcher_sources.json"
+      ],
+      "event_ids": [
+        "6735460b6807f38acdd9",
+        "983e5e04311ef53393ca"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/community|www.onlineclarity.co.uk",
+      "release": "field-v0.2.0",
+      "event_groups": 12,
+      "by_era": {
+        "modern": 12
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 12
+      },
+      "methods": [
+        "yizhan"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "原题主发出本人的问事及卦，随后由本人或紧密相关当事人反馈。时间为原问帖的可见记录，不能替代起卦钟点。"
+      },
+      "source_records": [
+        "community_cases/raw/researcher_sources.json"
+      ],
+      "event_ids": [
+        "02956a82c3a25ff037ac",
+        "144237cdd44da6497874",
+        "304e42cd8874157597d9",
+        "3b90dd985adf11365160",
+        "4ccd34969cb4102c7e66",
+        "67c1d9f9060ebfc2a417",
+        "6d739c10e6f75a1af5a6",
+        "705fda74acb3a5d7a1c0",
+        "9f79e56ab2232006aaba",
+        "a3146d16315875b670da",
+        "f2b05af29b4d01ae0616",
+        "fa2e2d9b72041bde32c9"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/community|www.yuanhenglizhen.com",
+      "release": "field-v0.2.0",
+      "event_groups": 38,
+      "by_era": {
+        "modern": 38
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 38
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "原题主发出本人的问事及卦，随后由本人或紧密相关当事人反馈。时间为原问帖的可见记录，不能替代起卦钟点。"
+      },
+      "source_records": [
+        "community_cases/raw/researcher_sources.json"
+      ],
+      "event_ids": [
+        "02b19a2f94abe9afe7ab",
+        "055dd1a3c181564904f7",
+        "05dd67f0396561f78d83",
+        "0fe539c164c59cf42bce",
+        "14b1c7dc69fe828f8868",
+        "16691823adcfc3ef17a2",
+        "19a06f800a4be88f0c41",
+        "1c5772c354e8b3529cf7",
+        "1e765b3011c98acc4f00",
+        "2e70fa4060e0d3ec754a",
+        "2f7ded57ed38588b32b0",
+        "31bf4d16bdd4edaad696",
+        "32a5442fd17f6002bd20",
+        "359a65bb79c01c64bc63",
+        "35c5d4e9e49bdf4db34c",
+        "4b71b8b3eeaafddb2acf",
+        "528ba50998160243207a",
+        "61ef41df6c8874a45dd9",
+        "661781460673e00e6eb4",
+        "73b59a275f3d1f9c8ccc",
+        "7ddfe969730945071167",
+        "8aeb39a5fd30ea67f8fd",
+        "8c8b2a546f9cc247146c",
+        "98e21e58734ca906c3f6",
+        "b4e7038089a0a7d4a93c",
+        "b51ef7ce4701922fed72",
+        "b77f5278f880837f3128",
+        "b8dcf620d22d0ba514bc",
+        "ba33f509f1f66f8258ae",
+        "c0fb5fa0b976d0c105d4",
+        "c95656c4b645e199e2d8",
+        "c9cbde592c61e5810bc5",
+        "d51f1a9af174b029b7cf",
+        "d78f071384d0210b9dd5",
+        "eebd6debe4149456b1d9",
+        "f62503fb37f4a1b79b2a",
+        "fa70a40736ccd0d7e174",
+        "fc7ba27f8d8a965e0428"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/japan|5ch 易占论坛",
+      "release": "field-v0.2.0",
+      "event_groups": 8,
+      "by_era": {
+        "modern": 8
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 8
+      },
+      "methods": [
+        "yizhan_recorded"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "出题者发起对其掌握事实的竞猜，答手在当期揭晓前列出自己所用卦。"
+      },
+      "source_records": [
+        "field_followups/japan/records/events.json"
+      ],
+      "event_ids": [
+        "YA-157ACE29",
+        "YA-2D187B6F",
+        "YA-8310BFA5",
+        "YA-A670C41E",
+        "YA-C9DE0573",
+        "YA-CC318E74",
+        "YA-E29D740B",
+        "YA-F3D4821C"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/regional-cards|Cuori & Fiori",
+      "release": "field-v0.2.0",
+      "event_groups": 11,
+      "by_era": {
+        "modern": 11
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 11
+      },
+      "methods": [
+        "baraja_espanola",
+        "napoletane"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "发题人或当轮答手在具体问事帖列出该次牌序，来历可定位到相应发盘帖。"
+      },
+      "source_records": [
+        "field_followups/regional-cards/sources.json"
+      ],
+      "event_ids": [
+        "RG-E149",
+        "RG-E236",
+        "RG-E319",
+        "RG-E361",
+        "RG-E417",
+        "RG-E472",
+        "RG-E592",
+        "RG-E628",
+        "RG-E784",
+        "RG-E805",
+        "RG-E953"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.2.0/tianji|天机六爻联赛",
+      "release": "field-v0.2.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "cast_date": 5
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "field_followups/tianji/researcher/researcher_source_registry.json"
+      ],
+      "event_ids": [
+        "TF6A9B44579C7B",
+        "TF92B9CEE7799C",
+        "TF959523033466",
+        "TFA0DDCEC8F64E",
+        "TFB24369328B13"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.3.0/european-cards|Ezoforum.pl",
+      "release": "field-v0.3.0",
+      "event_groups": 6,
+      "by_era": {
+        "modern": 6
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 6
+      },
+      "methods": [
+        "kipper"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "回帖人应实际提问给出该次牌序，原帖与开盘回复均可定位。"
+      },
+      "source_records": [
+        "field_round3/european-cards/sources.json"
+      ],
+      "event_ids": [
+        "european-cards/EU-E173",
+        "european-cards/EU-E308",
+        "european-cards/EU-E461",
+        "european-cards/EU-E564",
+        "european-cards/EU-E725",
+        "european-cards/EU-E849"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.3.0/european-cards|СПАСАТЕЛИ（俄语论坛）",
+      "release": "field-v0.3.0",
+      "event_groups": 4,
+      "by_era": {
+        "modern": 4
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 4
+      },
+      "methods": [
+        "tsyganskiy_orakul_unspecified_edition"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "回帖人应实际提问给出该次牌序，原帖与开盘回复均可定位。"
+      },
+      "source_records": [
+        "field_round3/european-cards/sources.json"
+      ],
+      "event_ids": [
+        "european-cards/EU-E287",
+        "european-cards/EU-E396",
+        "european-cards/EU-E632",
+        "european-cards/EU-E954"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.3.0/horary|Astro-Ciel",
+      "release": "field-v0.3.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "cast_date": 5
+      },
+      "methods": [
+        "jyotish_prashna",
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "field_round3/horary/sources.json"
+      ],
+      "event_ids": [
+        "horary/HF18525A385",
+        "horary/HF7802347C7",
+        "horary/HF8515E3070",
+        "horary/HFCF0E2B53C",
+        "horary/HFDEC9C9C73"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.3.0/japan|5ch 易占论坛",
+      "release": "field-v0.3.0",
+      "event_groups": 16,
+      "by_era": {
+        "modern": 16
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 16
+      },
+      "methods": [
+        "yizhan_recorded"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "答手在本轮揭晓前发出自己的卦或词典占观察，答帖日期可证本次活动时代。"
+      },
+      "source_records": [
+        "field_round3/japan/source_rounds.json"
+      ],
+      "event_ids": [
+        "japan/JE-0D9510F1",
+        "japan/JE-0F628D1B",
+        "japan/JE-2E519626",
+        "japan/JE-37F35E1E",
+        "japan/JE-4548EF71",
+        "japan/JE-4D83071F",
+        "japan/JE-500EBDBC",
+        "japan/JE-7934D076",
+        "japan/JE-997990AB",
+        "japan/JE-9FB26FAC",
+        "japan/JE-A4827D01",
+        "japan/JE-A5B85ACA",
+        "japan/JE-B02200A1",
+        "japan/JE-B9AEBB43",
+        "japan/JE-C61B2C99",
+        "japan/JE-E0E4B400"
+      ]
+    },
+    {
+      "source_group_id": "field-v0.3.0/tianji|天机六爻联赛",
+      "release": "field-v0.3.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 1,
+        "undated": 1
+      },
+      "by_evidence_level": {
+        "cast_date": 1,
+        "era_unresolved": 1
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。",
+        "era_unresolved": "第三问原图遮住公历及分钟，仅见四柱。原赛问钱包及项链的去向，2020年是赛期，不能确定本例起卦年代。"
+      },
+      "source_records": [
+        "field_round3/tianji/researcher/source_registry.json"
+      ],
+      "event_ids": [
+        "tianji/TIANJI-LEAGUE-5981815-3",
+        "tianji/TIANJI-LEAGUE-5983453-3"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/.#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 65,
+      "by_era": {
+        "modern": 49,
+        "undated": 16
+      },
+      "by_evidence_level": {
+        "cast_date": 28,
+        "era_unresolved": 16,
+        "modern_event_context": 21
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "已核对原盘公历栏与原盘摘要；只列原占年。",
+        "era_unresolved": "赛方在现代发布案例并反馈。公开原盘没有可锁定的公历年，原赛同题也没有足以定年的事件细节。",
+        "modern_event_context": "当期原赛同题号的原问或配图明确涉及“U盘”；未用改写题面或比赛日期补原占年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "X018532E77F",
+        "X01F2F7181D",
+        "X030E68E789",
+        "X045C2B654D",
+        "X0F2AEC9D83",
+        "X0FAA560A0777",
+        "X10B13CEC7F7F",
+        "X16E55377F795",
+        "X17C76D0E81",
+        "X19FB6C24B6",
+        "X1B589AC87E",
+        "X243904B69F",
+        "X2E99AC569F",
+        "X3783020A1F72",
+        "X4443FD0B8297",
+        "X4604FA786C77",
+        "X4B0B3405EB",
+        "X50C06A1805",
+        "X586FF0E59D",
+        "X5881E1F8D7",
+        "X5B8F83F5E439",
+        "X622B2BCF540C",
+        "X6EB2D7A51F16",
+        "X78E56BCE4AED",
+        "X7C5D226D88",
+        "X83EF3EF260BA",
+        "X869FCB839D",
+        "X892B0F388566",
+        "X900FC2B914A2",
+        "X925AD16BAB",
+        "X977E0F38BBFF",
+        "X984E932728",
+        "X9FB364BDB2",
+        "XA7A1EADF36",
+        "XB3F536A6C8",
+        "XB71FECB17AA9",
+        "XBE7CB8C163",
+        "XC2D48D42F8",
+        "XC44DDE166B",
+        "XC8AC229ADE7E",
+        "XD340809581EB",
+        "XD4D1863242",
+        "XD96CC319E6EB",
+        "XDB27EAF5A4",
+        "XE0B39B7C659D",
+        "XECA91EA05C",
+        "XF195AAC6A6",
+        "XF3D6B71F537C",
+        "Y067A181B2E",
+        "Y13A8156307",
+        "Y186227E934",
+        "Y3F7F992407",
+        "Y4082B73C21",
+        "Y4A48FB1312",
+        "Y4A4FC75254",
+        "Y6D6523C845",
+        "Y789828BCCB",
+        "Y7B119C9810",
+        "Y7CC9DFD53C",
+        "Y8EB6E5C052",
+        "Y96478CF243",
+        "Y99EFEEE489",
+        "YAF17791B61",
+        "YB816883B4E",
+        "YE0F9E6DBB4"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/.#qimen",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "cast_date": 2
+      },
+      "methods": [
+        "qimen"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "LC10",
+        "LC12"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/lenormand-ranked#petit_lenormand",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "petit_lenormand"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "LNE5CA038C26"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/liuyao-24#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 24,
+      "by_era": {
+        "modern": 11,
+        "undated": 13
+      },
+      "by_evidence_level": {
+        "modern_event_context": 11,
+        "era_unresolved": 13
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "modern_event_context": "当期原赛同题号的原问或配图明确涉及“事业单位”；未用改写题面或比赛日期补原占年。",
+        "era_unresolved": "赛方在现代发布案例并反馈。公开原盘没有可锁定的公历年，原赛同题也没有足以定年的事件细节。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EX1060EFE87AF5",
+        "EX133F55AE7D16",
+        "EX1FF6D2A7A312",
+        "EX2CA5B54F7AD6",
+        "EX3910608B7591",
+        "EX45682FBDAE08",
+        "EX5CBAA7EA8366",
+        "EX69A3909ADAA6",
+        "EX705440AB332C",
+        "EX7194FC249E03",
+        "EX7CFAA6A05502",
+        "EX85B3F7841E9F",
+        "EX92D46C93F49C",
+        "EX9C4099F164DB",
+        "EXB6AA79103B0D",
+        "EXC6F943EE811C",
+        "EXD7F7ACA87526",
+        "EXDDCF669C794A",
+        "EXE1F375C31AE5",
+        "EXE4DB3AEEDCE5",
+        "EXE63343BCA922",
+        "EXE8BF2AC46304",
+        "EXF47E314326BB",
+        "EXFA2C6F5BB190"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/liuyao-additional#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 12,
+      "by_era": {
+        "modern": 10,
+        "undated": 2
+      },
+      "by_evidence_level": {
+        "cast_date": 10,
+        "era_unresolved": 2
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。",
+        "era_unresolved": "赛方在现代发布案例并反馈。公开原盘没有可锁定的公历年，原赛同题也没有足以定年的事件细节。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RX06D6ADF6D58D",
+        "RX297137514B66",
+        "RX2990AEED28A3",
+        "RX48CB7BA2D4D7",
+        "RX4C2685B3A990",
+        "RX5D3C3817438A",
+        "RX9D7E1F106FDD",
+        "RXAE27CF959C5F",
+        "RXAFA6171CD81B",
+        "RXDC3621A4C406",
+        "RXED0FD134E774",
+        "RXF83FF6987C47"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/liuyao-more#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 31,
+      "by_era": {
+        "modern": 22,
+        "undated": 9
+      },
+      "by_evidence_level": {
+        "cast_date": 13,
+        "modern_event_context": 9,
+        "era_unresolved": 9
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。",
+        "modern_event_context": "当期原赛同题号的原问或配图明确涉及“买车”；未用改写题面或比赛日期补原占年。",
+        "era_unresolved": "赛方在现代发布案例并反馈。公开原盘没有可锁定的公历年，原赛同题也没有足以定年的事件细节。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "NX13826606EAA3",
+        "NX233E5EEC6AE1",
+        "NX25B177B8D186",
+        "NX27F73EEBD036",
+        "NX2ADE328F6A7C",
+        "NX2B5250931F43",
+        "NX3FCFE37B5372",
+        "NX42412B36B4CB",
+        "NX622EA6332102",
+        "NX785FA5CF12A4",
+        "NX78DF67233D6F",
+        "NX8C1B26A3B5E4",
+        "NX8DCEEF920185",
+        "NXA2877AA2D45F",
+        "NXAD5F01ACD844",
+        "NXB0F8461DA94E",
+        "NXB267E2B80EB0",
+        "NXB423608F3105",
+        "NXB56634C7D960",
+        "NXBB85C24326D9",
+        "NXC46E19ADC62F",
+        "NXC98E49FB2439",
+        "NXCA15A923F623",
+        "NXD13FADA89906",
+        "NXD804CFCC7967",
+        "NXE88EB9038919",
+        "NXEC87A354B218",
+        "NXF48636306AA3",
+        "NXF64C1E6BF43E",
+        "NXF9DAF491B46E",
+        "NXFF793A847286"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/liuyao-ranked-23#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "undated": 1
+      },
+      "by_evidence_level": {
+        "era_unresolved": 1
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "era_unresolved": "赛方在现代发布案例并反馈。公开原盘没有可锁定的公历年，原赛同题也没有足以定年的事件细节。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RWCE2130AFE1E3"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/liuyao-ranked-recovered#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "cast_date": 2
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "已核对原盘公历栏与原盘摘要；只列原占年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RWC2D903D53D19",
+        "RWE8192C669537"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/editions/qimen-more#qimen",
+      "release": "v1.8.0",
+      "event_groups": 4,
+      "by_era": {
+        "modern": 4
+      },
+      "by_evidence_level": {
+        "cast_date": 4
+      },
+      "methods": [
+        "qimen"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "QM099B2A124296",
+        "QM6BE4C18CCC8E",
+        "QMDE542DF90041",
+        "QMF560CE0B5876"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-closest#tarot",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-6B113BDDFA"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-joint-winner#tarot",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 2
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-1E8CE76C5E",
+        "EV-A263F11DF9"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-ordinary-illustrated#tarot",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 2
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-4D1F0878DB",
+        "EV-882552420E"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-ordinary-text#oracle_cards",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "oracle_cards"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-AB30584563"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-ordinary-text#tarot",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-3ABADCCBB6"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-overall-winner#runes",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "runes"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-EA6646BBC5"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-overall-winner#tarot",
+      "release": "v1.8.0",
+      "event_groups": 7,
+      "by_era": {
+        "modern": 7
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 7
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-095642CA7F",
+        "EV-33F21E29FE",
+        "EV-5D675853A0",
+        "EV-5ED1BFC5D0",
+        "EV-CCCFD40460",
+        "EV-E0CB7CF5B0",
+        "EV-E5EA647C46"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/contest-round-prize#tarot",
+      "release": "v1.8.0",
+      "event_groups": 4,
+      "by_era": {
+        "modern": 4
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 4
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-121DCBE3B0",
+        "EV-229E64285E",
+        "EV-45EA2F1454",
+        "EV-FA5F908A96"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/daliuren-recorded#daliuren_recorded",
+      "release": "v1.8.0",
+      "event_groups": 9,
+      "by_era": {
+        "modern": 9
+      },
+      "by_evidence_level": {
+        "cast_date": 9
+      },
+      "methods": [
+        "daliuren_recorded"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "HR2105EFE9968",
+        "HR481E294ECE1",
+        "HR61F5489242F",
+        "HR8AACB7F12C4",
+        "HR90DBA6E1E63",
+        "HR9FBFCE43947",
+        "HRB2A145C4456",
+        "HRB43BCA07A3D",
+        "HRCD4D9B79E79"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/jp-shooting#yizhan_recorded",
+      "release": "v1.8.0",
+      "event_groups": 9,
+      "by_era": {
+        "modern": 9
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 9
+      },
+      "methods": [
+        "yizhan_recorded"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "主持人当次摆放实物、发题，答手在本期回帖报告所用卦。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "SF-0468F3B28119",
+        "SF-1B44684EE724",
+        "SF-2DE88683F598",
+        "SF-3BE3FECEF218",
+        "SF-6B288F83D34B",
+        "SF-7884ED149ACC",
+        "SF-A610C9EAE4F8",
+        "SF-B8D5E8B64D26",
+        "SF-F089A094D091"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/lenormand-common#petit_lenormand",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 2
+      },
+      "methods": [
+        "petit_lenormand"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "IX8491832750C3",
+        "IXE5D2FF2D9F3F"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/lenormand-early#petit_lenormand",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 2
+      },
+      "methods": [
+        "petit_lenormand"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "LN133E20647A",
+        "LN4084DA61CD"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/lenormand-late#petit_lenormand",
+      "release": "v1.8.0",
+      "event_groups": 12,
+      "by_era": {
+        "modern": 12
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 12
+      },
+      "methods": [
+        "petit_lenormand"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "LNC388E01A5E4",
+        "LNC6C7E151ECC",
+        "LNC7B74850B42",
+        "LNC9B950FC201",
+        "LNCA34EDDA615",
+        "LNCAB36AA0F3E",
+        "LNCC7211F6E92",
+        "LNCCB80042E13",
+        "LNCD229F88755",
+        "LNCE5273DDBE9",
+        "LNCE573C5AA0E",
+        "LNCFE8EB5E2AC"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/liuyao-first-question#liuyao",
+      "release": "v1.8.0",
+      "event_groups": 6,
+      "by_era": {
+        "modern": 4,
+        "undated": 2
+      },
+      "by_evidence_level": {
+        "cast_date": 2,
+        "modern_event_context": 2,
+        "era_unresolved": 2
+      },
+      "methods": [
+        "liuyao"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "已核对原盘公历栏与原盘摘要；只列原占年。",
+        "modern_event_context": "当期原赛同题号的原问或配图明确涉及“发票、购车”；未用改写题面或比赛日期补原占年。",
+        "era_unresolved": "赛方在现代发布案例并反馈。公开原盘没有可锁定的公历年，原赛同题也没有足以定年的事件细节。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "FQ7A555E6312BE",
+        "FQ89103136C8EE",
+        "FQ8DEDDEEDAE9F",
+        "FQ9F4A41E6DE4B",
+        "FQC3A7561D8860",
+        "FQFC1208D2C692"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/runes-followup#runes",
+      "release": "v1.8.0",
+      "event_groups": 6,
+      "by_era": {
+        "modern": 6
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 6
+      },
+      "methods": [
+        "runes"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RN-V18-EV-01",
+        "RN-V18-EV-02",
+        "RN-V18-EV-03",
+        "RN-V18-EV-04",
+        "RN-V18-EV-05",
+        "RN-V18-EV-06"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/runes-practice#runes",
+      "release": "v1.8.0",
+      "event_groups": 3,
+      "by_era": {
+        "modern": 3
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 3
+      },
+      "methods": [
+        "runes"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RN-04898E96D60E",
+        "RN-18E415210DED",
+        "RN-C21D512C2AC4"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/russian-physical-targets#petit_lenormand",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "petit_lenormand"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RV-2FFD7342C2FB"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/russian-physical-targets#tarot",
+      "release": "v1.8.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 5
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "RV-1BF0DD944562",
+        "RV-33498219C034",
+        "RV-7069E8083E09",
+        "RV-D8223F42FD66",
+        "RV-E1582D35B2D6"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/tarot-disc-round#tarot",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "IX18F1312D47CC"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/tarot-hidden-object#tarot",
+      "release": "v1.8.0",
+      "event_groups": 1,
+      "by_era": {
+        "modern": 1
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 1
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "当事人在家藏起现代消费品并发题，答手以自己的牌回答该场游戏。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "IX86478216521B"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/tarot-polish-shared-text#tarot",
+      "release": "v1.8.0",
+      "event_groups": 4,
+      "by_era": {
+        "modern": 4
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 4
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "发题人向同站读者给出当天生活事务或本人掌握的情况及当次练习牌组，随后亲自通报；实体抽牌的具体时间未见统一登记。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "SI-00366AFD2E16",
+        "SI-190236CD7686",
+        "SI-D7C5FB4CEFDF",
+        "SI-ED5110659456"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/tarot-reader-draw#tarot",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 2
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "赛事或论坛练习留有当轮题主发问与揭晓。参赛者为该目标公开提交牌或符文；共用牌组由赛方为当轮提供。照片、纪念品等目标的物龄与下牌年代分列。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "IXAC8520A0E760",
+        "IXF59738AC5B53"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/tarot-spanish-shared-icons#tarot",
+      "release": "v1.8.0",
+      "event_groups": 6,
+      "by_era": {
+        "modern": 6
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 6
+      },
+      "methods": [
+        "tarot"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "发题人向同站读者给出当天生活事务或本人掌握的情况及当次练习牌组，随后亲自通报；实体抽牌的具体时间未见统一登记。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "SI-0C2B96AC7C2D",
+        "SI-260917526093",
+        "SI-4F470685170E",
+        "SI-5CD5DF169886",
+        "SI-76F08A46BDB3",
+        "SI-A2268B31EBD6"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/west-african-geomancy#is.raml",
+      "release": "v1.8.0",
+      "event_groups": 6,
+      "by_era": {
+        "modern": 6
+      },
+      "by_evidence_level": {
+        "contemporary_participant": 6
+      },
+      "methods": [
+        "is.raml"
+      ],
+      "evidence_examples_by_level": {
+        "contemporary_participant": "问事人或在场家属向论坛读者给出所问事项及四母，原帖有当事人后续通报。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "EV-1257E60F3D",
+        "EV-8E75C322BC",
+        "EV-9E32D07358",
+        "EV-C87D6A52B4",
+        "EV-D065984EFF",
+        "EV-D855F90C22"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/western-horary#western_horary",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "cast_date": 2
+      },
+      "methods": [
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "AH47DC9E12",
+        "AH8A50D28C"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/western-horary-astroland-prospective#western_horary",
+      "release": "v1.8.0",
+      "event_groups": 2,
+      "by_era": {
+        "modern": 2
+      },
+      "by_evidence_level": {
+        "cast_date": 2
+      },
+      "methods": [
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "HW123CBEFEE",
+        "HW197D49688"
+      ]
+    },
+    {
+      "source_group_id": "v1.8.0/supplements/western-horary-astroland-retrospective#western_horary",
+      "release": "v1.8.0",
+      "event_groups": 5,
+      "by_era": {
+        "modern": 5
+      },
+      "by_evidence_level": {
+        "cast_date": 5
+      },
+      "methods": [
+        "western_horary"
+      ],
+      "evidence_examples_by_level": {
+        "cast_date": "原盘或原作者给出的问事民用时刻含公历年。"
+      },
+      "source_records": [
+        "raw_data/catalog/catalog.json"
+      ],
+      "event_ids": [
+        "HW0704174FB",
+        "HW4B5C59A0C",
+        "HW9EA4323DF",
+        "HWB1AFEA58E",
+        "HWCFDB78751"
+      ]
+    }
+  ],
+  "legacy_groups": [
+    {
+      "source_group_id": "legacy-v1.1.0/Arsene Lee 梅花登记实验",
+      "release": "legacy-v1.1.0",
+      "event_groups": 16,
+      "by_era": {
+        "modern": 16
+      },
+      "source": "Arsene Lee 梅花登记实验",
+      "era_evidence": "对应现代事件登记与逐项起卦数字，包含体育、市场和其他领域。公开提交及各项现实结果的时间可以核对；不据此给所有条目补上发盘时刻。",
+      "case_ids": [
+        "R003",
+        "R005",
+        "R009",
+        "R011",
+        "R013",
+        "R016",
+        "R017",
+        "R022",
+        "R042",
+        "R049",
+        "R058",
+        "R064",
+        "R067",
+        "R070",
+        "R073",
+        "R086"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/Online Clarity 英语论坛",
+      "release": "legacy-v1.1.0",
+      "event_groups": 16,
+      "by_era": {
+        "modern": 16
+      },
+      "source": "Online Clarity 英语论坛",
+      "era_evidence": "由英语论坛问事人就自身具体事务发卦，后续在论坛报告。",
+      "case_ids": [
+        "R012",
+        "R020",
+        "R021",
+        "R026",
+        "R035",
+        "R040",
+        "R043",
+        "R044",
+        "R051",
+        "R056",
+        "R068",
+        "R071",
+        "R085",
+        "R088",
+        "R090",
+        "R092"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/元亨利贞个人问事",
+      "release": "legacy-v1.1.0",
+      "event_groups": 18,
+      "by_era": {
+        "modern": 18
+      },
+      "source": "元亨利贞个人问事",
+      "era_evidence": "发帖人就自己的近期事情给卦，后来在原帖或同事件追记结果。",
+      "case_ids": [
+        "R002",
+        "R006",
+        "R018",
+        "R019",
+        "R024",
+        "R050",
+        "R052",
+        "R059",
+        "R060",
+        "R061",
+        "R063",
+        "R065",
+        "R072",
+        "R075",
+        "R081",
+        "R083",
+        "R089",
+        "R093"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/台湾 DestinyNet 个人及公共问事",
+      "release": "legacy-v1.1.0",
+      "event_groups": 16,
+      "by_era": {
+        "modern": 16
+      },
+      "source": "台湾 DestinyNet 个人及公共问事",
+      "era_evidence": "留有实际结果以前的在线卦盘，事件来自本人生活或有日期的现代公共记录。",
+      "case_ids": [
+        "R007",
+        "R015",
+        "R025",
+        "R030",
+        "R033",
+        "R046",
+        "R047",
+        "R057",
+        "R062",
+        "R074",
+        "R076",
+        "R077",
+        "R079",
+        "R080",
+        "R082",
+        "R084"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/史语所甲骨档案",
+      "release": "legacy-v1.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "reference": 1
+      },
+      "source": "史语所甲骨档案",
+      "era_evidence": "殷商妇好卜辞，安阳小屯YH127出土龟腹甲R041287。可核古代占卜原物，本题判刻辞与档案阅读。",
+      "case_ids": [
+        "K04"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/国博利簋",
+      "release": "legacy-v1.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "reference": 1
+      },
+      "source": "国博利簋",
+      "era_evidence": "西周早期利簋铭文核对征商的时日；龟卜叙述另见《史记》。器铭没有记录所引占龟原盘。",
+      "case_ids": [
+        "K05"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/增删卜易",
+      "release": "legacy-v1.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "reference": 1
+      },
+      "source": "增删卜易",
+      "era_evidence": "《增删卜易》八宫法，在给定卦上算世应；本题没有历史人物的原占。",
+      "case_ids": [
+        "K01"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/左传",
+      "release": "legacy-v1.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "reference": 1
+      },
+      "source": "左传",
+      "era_evidence": "《左传》襄公九年追叙穆姜入东宫时的旧筮。原文是传世叙述，本题判文本理解。",
+      "case_ids": [
+        "K03"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/春秋、汉书与天文历表",
+      "release": "legacy-v1.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "reference": 1
+      },
+      "source": "春秋、汉书与天文历表",
+      "era_evidence": "鲁桓公三年日食、《汉书》解释与现代天文目录交叉核查。测日食性质，没有原始断事盘。",
+      "case_ids": [
+        "K06"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/梅花易数",
+      "release": "legacy-v1.1.0",
+      "event_groups": 1,
+      "by_era": {
+        "reference": 1
+      },
+      "source": "梅花易数",
+      "era_evidence": "《梅花易数》年月日时起例，输入干支与时辰做规则计算；没有一宗具有可判结果的历史实占。",
+      "case_ids": [
+        "K02"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/跨站赛事占例",
+      "release": "legacy-v1.1.0",
+      "event_groups": 13,
+      "by_era": {
+        "modern": 13
+      },
+      "source": "跨站赛事占例",
+      "era_evidence": "现代赛事实际赛程可定年代。原占涉及当届赛事；各站的赛前和事后占例分别保留并有公开赛果可核。",
+      "case_ids": [
+        "R001",
+        "R004",
+        "R027",
+        "R028",
+        "R029",
+        "R032",
+        "R036",
+        "R039",
+        "R045",
+        "R053",
+        "R054",
+        "R055",
+        "R066"
+      ]
+    },
+    {
+      "source_group_id": "legacy-v1.1.0/道源命理实践者记录",
+      "release": "legacy-v1.1.0",
+      "event_groups": 15,
+      "by_era": {
+        "modern": 15
+      },
+      "source": "道源命理实践者记录",
+      "era_evidence": "一位现代实践者发表本人问事和回访或回顾；该批源文发表于2012–2026。发表年不作为起占年。",
+      "case_ids": [
+        "R008",
+        "R010",
+        "R014",
+        "R023",
+        "R031",
+        "R034",
+        "R037",
+        "R038",
+        "R041",
+        "R048",
+        "R069",
+        "R078",
+        "R087",
+        "R091",
+        "R094"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "baseline_sampling_groups": 378,
+  "baseline_registered_questions": 425,
+  "prior_ambiguous_question_pairs": 1,
+  "case_groups": 33,
+  "question_slots": 36,
+  "method_question_slots": 37,
+  "groups_questions_methodrows": {
+    "kipper": [
+      6,
+      6,
+      6
+    ],
+    "russian_oracle": [
+      4,
+      4,
+      4
+    ],
+    "french_horary": [
+      5,
+      5,
+      6
+    ],
+    "tianji": [
+      2,
+      2,
+      2
+    ],
+    "japan_daily": [
+      14,
+      16,
+      16
+    ],
+    "japan_random_draw": [
+      2,
+      3,
+      3
+    ]
+  },
+  "asker_state_groups": {
+    "asker_awaiting_possibly_already_decided": 1,
+    "asker_awaiting_feedback": 12,
+    "asker_already_knows": 2,
+    "organizer_knowledge_unestablished": 2,
+    "host_preselected_hidden": 16
+  },
+  "old_catalog_positions_first_scored_here": [
+    "TC0E7BBA1F89D3",
+    "TC0BE753FA4D19"
+  ],
+  "other_exact_source_matches": [],
+  "visible_previous_scored_case_matches": 0,
+  "conditional_cumulative_sampling_groups": 411,
+  "conditional_cumulative_registered_questions": 461,
+  "conditional_cumulative_question_target_range": [
+    460,
+    461
+  ],
+  "source_manifest_sha256": {
+    "european_cards_field03/release/sources.json": "429b867967cc2366e3001667648023fbb9920a19826a0f0a2cf10d2a9dcef3f7",
+    "european_cards_field03/release/manifest.json": "e3a8bec1d720e91fc761750f5e89424b1f9e489cb5df96df4e1e1a5e39b6cb87",
+    "horary_field03/sources.json": "66e4651a7e05bbea39bf98ae37467dcb8d94464fd661040660a2c5b9a4be89a8",
+    "horary_field03/editions.json": "c79e4e5bc66b3c47584e62e4960862d1b10e75e2bb6b9b148d9fba43dd1f464c",
+    "chinese_contests_field03/release/researcher/source_registry.json": "5523d6b1ea268e13c8acda856d9dea41eb6a691a6a16d1c9d570f33826faeade",
+    "chinese_contests_field03/release/researcher/overlap.json": "9185c4d31faa86f6d175cb7bb85a920df41adf4ea3685d8b00acbf5adb77fd94",
+    "jp_tournament_field03/source_rounds.json": "ff69a80f47855b5c16f8350d8986d1a8eb16f55aea43e1e00c8a0409bc3ee27f",
+    "jp_tournament_field03/raw_chart_facts.json": "7997ae82452a3ec84a777b7df856f69e265e7b974ee34c4c259ca56617b6f6d7",
+    "cross_release_field03/counts.json": "3643cef204ddba62c924a49da5129a8b1cb3e39009339ada487d46ff793ae303"
+  },
+  "model_requests": 0
+}

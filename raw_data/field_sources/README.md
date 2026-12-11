@@ -1,5 +1,7 @@
 # 从题号追溯来源和原始数据
 
+[按原案时代查来源](../../era_sets/evidence/native/events.jsonl)。本目录的观测保留原发布版式。当前分卷的逐案题面和查表见[古籍盘与现代盘](../../era_sets/)，可按现代、古籍、年代待定或参考资料检索。每个事件的多个方法视图继承同一时代。
+
 [按案号查来源（CSV）](case_index.csv)　·　[逐案原始观测（JSONL）](cases.jsonl)　·　[赛事百题出处](contest100.csv)　·　[早期 Astra 百题出处](legacy_pilot/)　·　[下载组织者资料包](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-field-v0.2.0)
 
 在 CSV 中搜索案号，再打开同一行的 `observation_file` 查看分卷原始数据，或按 `jsonl_line` 直接定位到 JSONL。每行还给出发布者、原站位置、公开到哪一级、权利说明及观测文件的 SHA-256。同案有不同参赛者的原盘时分别留行。

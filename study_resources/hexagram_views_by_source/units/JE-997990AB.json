@@ -1,0 +1,320 @@
+{
+  "case_id": "JE-997990AB",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/09/02(日) 17:13:35.08，预告揭晓时间为周二21时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "9e24e4b48ca72ddee0c20f62cd4a70deb4c04294eb4f43e541c93e82997222c1",
+      "source_relative_path": "data/yizhan_recorded/JE-997990AB.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人把一张银行提款卡藏在哪里？ 原帖有六个地点，印作①②③④⑤⑦。出题人确认是跳号；最后一项“车内”的原编号是⑦。",
+          "options": [
+            "家中阳台",
+            "办公室书桌内",
+            "家中厨房",
+            "家中玄关",
+            "家中天花板夹层",
+            "车内"
+          ]
+        }
+      ],
+      "original_form_sha256": "d36016e368f5e8fc41fc65537cde8c8a779455b8b74d10668123bdc57303319b"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "31934ee8b024912bc0f4a6fd8580700952d4e6ad057259355f3765d4f13534b5",
+      "source_relative_path": "data/yizhan_recorded/JE-997990AB.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人把一张银行提款卡藏在哪里？ 原帖有六个地点，印作①②③④⑤⑦。出题人确认是跳号；最后一项“车内”的原编号是⑦。",
+          "options": [
+            "车内",
+            "家中厨房",
+            "家中天花板夹层",
+            "家中阳台",
+            "家中玄关",
+            "办公室书桌内"
+          ]
+        }
+      ],
+      "original_form_sha256": "f2405a2afb6e516042234726adc928f839377245ec5abee8b0357f92877046fc"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "04b3d875ac492b7c0d9c9d86f63f2c51b9b23e61d57c8b443cd84b25c72e74fd",
+      "source_relative_path": "data/yizhan_recorded/JE-997990AB.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人把一张银行提款卡藏在哪里？ 原帖有六个地点，印作①②③④⑤⑦。出题人确认是跳号；最后一项“车内”的原编号是⑦。",
+          "options": [
+            "家中阳台",
+            "家中玄关",
+            "家中厨房",
+            "车内",
+            "办公室书桌内",
+            "家中天花板夹层"
+          ]
+        }
+      ],
+      "original_form_sha256": "643245e7704b2a8d2655c0d1cccbbc4f09d2cc761776aeccafb7608a0db233eb"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "乾为天",
+        "changed_hex": null,
+        "moving_lines": [
+          3
+        ]
+      },
+      "calculated": {
+        "base_hex": "乾",
+        "changed_hex": "履",
+        "moving_lines": [
+          3
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "乾",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "乾",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "乾",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "乾",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "离",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "兑",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "乾",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "2": {
+            "visited": [
+              2,
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "3": {
+            "visited": [
+              3,
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "4": {
+            "visited": [
+              4,
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "6": {
+            "visited": [
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              4,
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "9": {
+            "visited": [
+              9,
+              6
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "111111",
+        "changed_bottom_to_top": "110111",
+        "moving_lines": [
+          3
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "01-10",
+        "base_hex": "乾",
+        "changed_hex": "履",
+        "king_wen": [
+          1,
+          10
+        ],
+        "chapter_row": 10,
+        "printed_target": "履",
+        "reference_passage": "空拳握手委地更起富饒豐衍快樂無已",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_001-1b",
+        "leaf_end": "KR3g0029_WYG_001-1b",
+        "volume": 1
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "乾",
+          "full_name": "乾为天",
+          "bits_bottom_up": "111111",
+          "upper": "乾",
+          "lower": "乾"
+        },
+        "changed": {
+          "name": "履",
+          "full_name": "天泽履",
+          "bits_bottom_up": "110111",
+          "upper": "乾",
+          "lower": "兑"
+        },
+        "moving_position": 3,
+        "mutual": {
+          "name": "家人",
+          "full_name": "风火家人",
+          "bits_bottom_up": "101011",
+          "upper": "巽",
+          "lower": "离"
+        },
+        "mutual_basis": "变卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

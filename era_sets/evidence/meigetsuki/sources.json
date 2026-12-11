@@ -1,0 +1,102 @@
+{
+  "bibliography": {
+    "name": "藤原定家《明月記》第1，东京，国书刊行会，1911年。",
+    "call_number": "210.42-H992m",
+    "persistent_id": "info:ndljp/pid/991253",
+    "doi": "10.11501/991253",
+    "record": "https://ndlsearch.ndl.go.jp/books/R100000039-I991253",
+    "iiif_manifest": "https://dl.ndl.go.jp/api/iiif/991253/manifest.json",
+    "iiif_manifest_sha256": "6a9bd4b1c1fac45c75f8aa4da2f2352b254121d0fab7252adeeb9dcbbd1fc7cb",
+    "edition_type": "活字排印的后世传录本。",
+    "pages_printed": "第169页下栏记九月八日条内所引七日占文；第170页上栏承接叙事。",
+    "book_structure": "第1册以年份分段。正治二年起于印页125；此处以原印页码及数字帧定位，不虚构叶码。"
+  },
+  "rights": {
+    "volume_label": "pdm",
+    "share_area_frame90": "インターネット公開（保護期間満了）",
+    "frame_and_bundle_restrictions": "两帧及其册级没有单独覆盖限制。",
+    "reuse": "https://www.ndl.go.jp/en/use/reproduction",
+    "attribution": "国立国会図書館 National Diet Library, JAPAN",
+    "treatment": "从国会图书馆全幅第90帧按原像素裁切并转PNG。未增删、重排图内字形。"
+  },
+  "frames": [
+    {
+      "frame": 90,
+      "visible_page_numbers": [
+        168,
+        169
+      ],
+      "viewer_url": "https://dl.ndl.go.jp/pid/991253/1/90",
+      "iiif_image_url": "https://dl.ndl.go.jp/api/iiif/991253/R0000090/full/full/0/default.jpg",
+      "image_sha256": "ef80e34221183f2ef1de705fdf66732666976948a60eb9b6bc5d2153af9377f0",
+      "image_size_px": [
+        3864,
+        3019
+      ],
+      "frame_specific_access_override": null
+    },
+    {
+      "frame": 91,
+      "visible_page_numbers": [
+        170,
+        171
+      ],
+      "viewer_url": "https://dl.ndl.go.jp/pid/991253/1/91",
+      "iiif_image_url": "https://dl.ndl.go.jp/api/iiif/991253/R0000091/full/full/0/default.jpg",
+      "image_sha256": "2f414f490820c1a2c95b1a723312a3c5980d35b5c67c4c84931418fb34b70c11",
+      "image_size_px": [
+        3864,
+        3019
+      ],
+      "frame_specific_access_override": null
+    }
+  ],
+  "public_image_crops": {
+    "date.png": {
+      "source_frame": 90,
+      "bbox_left_top_right_bottom_exclusive": [
+        998,
+        1610,
+        1058,
+        1983
+      ],
+      "caption": "占文署日。",
+      "sha256": "2f60c055be359cd9a134cb49f7bddcb4bb7d2712010f6fcc5418970363b3af99"
+    },
+    "initial.png": {
+      "source_frame": 90,
+      "bbox_left_top_right_bottom_exclusive": [
+        1357,
+        1525,
+        1428,
+        2520
+      ],
+      "caption": "占日、时加申、河魁临卯为用、六合、中传名及下一将字首。",
+      "sha256": "7caba023a71deed27e49453630f2f9074a7422329415b08a16649950eca10a24"
+    },
+    "final.png": {
+      "source_frame": 90,
+      "bbox_left_top_right_bottom_exclusive": [
+        1276,
+        1524,
+        1345,
+        2120
+      ],
+      "caption": "承接前栏“大”字的“裳”，终传、蛇将及课名用语。",
+      "sha256": "52fc26a70e839f1fe853203cc7b84ad2887fcf2bc62decc083b475a1413c6371"
+    }
+  },
+  "handwritten_scroll": {
+    "catalogue": "https://online.bunka.go.jp/heritages/detail/134397",
+    "record_sha256": "1d5066d1ea325a906a71458021a97ea2ddd34b978e38238bd6830e6b77547b4b",
+    "scope": "文化厅著录藤原定家自笔正治二年秋卷，1200年七月初一至九月三十。未把选图认作本案的逐字亲笔凭证。"
+  },
+  "modern_lecture": {
+    "retrieved_url": "http://www.the-fortuneteller.com/hokuto-hei/archive/rikujin_sekihu.pdf",
+    "sha256": "b8d3fb3fbb5524562da1aac70b1f39ddb04dec68e24ae96a5d01de66e42a1052",
+    "p22_date_character": "二 U+4E8C",
+    "p23_date_character": "ニ U+30CB",
+    "visual_check": "两页标题相应位置均为两横。",
+    "redistribution": "未见讲义开放授权，不随包分发。"
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "case_id": "JE-A4827D01",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/09/12(水) 21:52:09.58，预告揭晓时间为9月16日21时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "7415b2ef94980f2324f6fd3c7e8f3f85ccf92d25c2d76410e36eac1608ed105b",
+      "source_relative_path": "data/yizhan_recorded/JE-A4827D01.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人最近重读了哪一本自己持有的书？ 关于短篇集候选，出题人随后说明按整本重读理解。书名与墨水是同场两问。",
+          "options": [
+            "アーカム計画／ロバート・ブロック",
+            "カラスの教科書／松原始",
+            "侠骨記／宮城谷昌光",
+            "クリムゾンの迷宮／貴志祐介",
+            "兵法三十六計／守屋洋",
+            "平凡は妙手にまさる／永井英明"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "出题人近来再次给 Pilot Prera 钢笔上墨，用了哪一种色彩雫墨水？",
+          "options": [
+            "朝顔",
+            "紺碧",
+            "松露",
+            "深緑",
+            "月夜",
+            "紅葉"
+          ]
+        }
+      ],
+      "original_form_sha256": "85cc9fcf94b5c581c1b0b0726ed498e2cebe031bab15cd5a23e32bddee1f2da0"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "268e821c8e80300ad8bebce6dc44771df5fbe868f18d10dbbc1a64e7f8d1eae5",
+      "source_relative_path": "data/yizhan_recorded/JE-A4827D01.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人最近重读了哪一本自己持有的书？ 关于短篇集候选，出题人随后说明按整本重读理解。书名与墨水是同场两问。",
+          "options": [
+            "平凡は妙手にまさる／永井英明",
+            "カラスの教科書／松原始",
+            "アーカム計画／ロバート・ブロック",
+            "クリムゾンの迷宮／貴志祐介",
+            "兵法三十六計／守屋洋",
+            "侠骨記／宮城谷昌光"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "出题人近来再次给 Pilot Prera 钢笔上墨，用了哪一种色彩雫墨水？",
+          "options": [
+            "月夜",
+            "紺碧",
+            "松露",
+            "朝顔",
+            "深緑",
+            "紅葉"
+          ]
+        }
+      ],
+      "original_form_sha256": "19661ae4692b36cc975f98154e82db8603fb47ee040d23c026dfd2d6398c964b"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "a95147a1026e65074ab46acf64acbbde31a0e25ad07feacbf793ecd497655b90",
+      "source_relative_path": "data/yizhan_recorded/JE-A4827D01.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人最近重读了哪一本自己持有的书？ 关于短篇集候选，出题人随后说明按整本重读理解。书名与墨水是同场两问。",
+          "options": [
+            "平凡は妙手にまさる／永井英明",
+            "侠骨記／宮城谷昌光",
+            "アーカム計画／ロバート・ブロック",
+            "カラスの教科書／松原始",
+            "クリムゾンの迷宮／貴志祐介",
+            "兵法三十六計／守屋洋"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "出题人近来再次给 Pilot Prera 钢笔上墨，用了哪一种色彩雫墨水？",
+          "options": [
+            "松露",
+            "紅葉",
+            "朝顔",
+            "紺碧",
+            "深緑",
+            "月夜"
+          ]
+        }
+      ],
+      "original_form_sha256": "8e579dc99e70d1641d5f774fd5bb51cecae673e645927e04c548213a7fa6769d"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "天泽履",
+        "changed_hex": null,
+        "moving_lines": [
+          4
+        ]
+      },
+      "calculated": {
+        "base_hex": "履",
+        "changed_hex": "中孚",
+        "moving_lines": [
+          4
+        ]
+      },
+      "month_branch": null
+    },
+    "Q2": {
+      "recorded": {
+        "base_hex": "雷天大壮",
+        "changed_hex": null,
+        "moving_lines": [
+          1
+        ]
+      },
+      "calculated": {
+        "base_hex": "大壮",
+        "changed_hex": "恒",
+        "moving_lines": [
+          1
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "兑",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "离",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "巽",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "巽",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "震",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "兑",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "艮",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "乾",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "2": {
+            "visited": [
+              2,
+              9,
+              6,
+              3,
+              4
+            ],
+            "repeated": 4
+          },
+          "3": {
+            "visited": [
+              3,
+              4
+            ],
+            "repeated": 4
+          },
+          "4": {
+            "visited": [
+              4
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              3,
+              4
+            ],
+            "repeated": 4
+          },
+          "7": {
+            "visited": [
+              7
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              6,
+              3,
+              4
+            ],
+            "repeated": 4
+          }
+        },
+        "base_bottom_to_top": "110111",
+        "changed_bottom_to_top": "110011",
+        "moving_lines": [
+          4
+        ]
+      },
+      "Q2": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "乾",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "乾",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "震",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "兑",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "乾",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "巽",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "兑",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "震",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              6
+            ],
+            "repeated": 6
+          },
+          "2": {
+            "visited": [
+              2,
+              6
+            ],
+            "repeated": 6
+          },
+          "3": {
+            "visited": [
+              3
+            ],
+            "repeated": 3
+          },
+          "4": {
+            "visited": [
+              4,
+              7
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              4
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              7,
+              4
+            ],
+            "repeated": 7
+          },
+          "9": {
+            "visited": [
+              9,
+              3
+            ],
+            "repeated": 3
+          }
+        },
+        "base_bottom_to_top": "111100",
+        "changed_bottom_to_top": "011100",
+        "moving_lines": [
+          1
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "10-61",
+        "base_hex": "履",
+        "changed_hex": "中孚",
+        "king_wen": [
+          10,
+          61
+        ],
+        "chapter_row": 61,
+        "printed_target": "中孚",
+        "reference_passage": "大頭明目載受嘉福三雀飛來與禄相得",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_001-51a",
+        "leaf_end": "KR3g0029_WYG_001-51a",
+        "volume": 1
+      },
+      "Q2": {
+        "pair_key": "34-32",
+        "base_hex": "大壮",
+        "changed_hex": "恒",
+        "king_wen": [
+          34,
+          32
+        ],
+        "chapter_row": 33,
+        "printed_target": "恒",
+        "reference_passage": "東壁餘光數暗不明主母嫉妒亂我事業",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_003-20a",
+        "leaf_end": "KR3g0029_WYG_003-20a",
+        "volume": 3
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "履",
+          "full_name": "天泽履",
+          "bits_bottom_up": "110111",
+          "upper": "乾",
+          "lower": "兑"
+        },
+        "changed": {
+          "name": "中孚",
+          "full_name": "风泽中孚",
+          "bits_bottom_up": "110011",
+          "upper": "巽",
+          "lower": "兑"
+        },
+        "moving_position": 4,
+        "mutual": {
+          "name": "家人",
+          "full_name": "风火家人",
+          "bits_bottom_up": "101011",
+          "upper": "巽",
+          "lower": "离"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "upper",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "body_mutual": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "changed_use": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          }
+        },
+        "month_qi": null
+      },
+      "Q2": {
+        "base": {
+          "name": "大壮",
+          "full_name": "雷天大壮",
+          "bits_bottom_up": "111100",
+          "upper": "震",
+          "lower": "乾"
+        },
+        "changed": {
+          "name": "恒",
+          "full_name": "雷风恒",
+          "bits_bottom_up": "011100",
+          "upper": "震",
+          "lower": "巽"
+        },
+        "moving_position": 1,
+        "mutual": {
+          "name": "夬",
+          "full_name": "泽天夬",
+          "bits_bottom_up": "111110",
+          "upper": "兑",
+          "lower": "乾"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "对方克体"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "对方克体"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "比和"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

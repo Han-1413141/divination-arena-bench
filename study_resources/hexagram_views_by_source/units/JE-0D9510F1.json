@@ -1,0 +1,322 @@
+{
+  "case_id": "JE-0D9510F1",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/10/28(日) 21:48:21.68，预告揭晓时间为周三22时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "b074c055da864675395bf56904b690b6b6983502b61007deb5ffbe37680d41e7",
+      "source_relative_path": "data/yizhan_recorded/JE-0D9510F1.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人此时的电脑桌面壁纸是哪一幅日本画？",
+          "options": [
+            "松林図（右隻）／長谷川等伯",
+            "雷神風神／俵屋宗達",
+            "紅白梅図／尾形光琳",
+            "神奈川沖浪裏／葛飾北斎",
+            "洛中洛外図／狩野永徳",
+            "慧可断臂図／雪舟"
+          ]
+        }
+      ],
+      "original_form_sha256": "b5043406ab9703dbfede3e4329c02b670f36fea26daef786ab3987b9e68deecf"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "b90e2e33acbeb153cbf4e3526bcbc57458a9185c1820a3f209fa221aef310848",
+      "source_relative_path": "data/yizhan_recorded/JE-0D9510F1.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人此时的电脑桌面壁纸是哪一幅日本画？",
+          "options": [
+            "紅白梅図／尾形光琳",
+            "洛中洛外図／狩野永徳",
+            "慧可断臂図／雪舟",
+            "雷神風神／俵屋宗達",
+            "松林図（右隻）／長谷川等伯",
+            "神奈川沖浪裏／葛飾北斎"
+          ]
+        }
+      ],
+      "original_form_sha256": "336a7d35ae71ab46efac9233db3401d6e88f096075c6c34682b154c49c4836fd"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "2adda97387073496b8a3f800771137a227bfd13fb7245e0eacc5a2aa45f70b60",
+      "source_relative_path": "data/yizhan_recorded/JE-0D9510F1.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人此时的电脑桌面壁纸是哪一幅日本画？",
+          "options": [
+            "雷神風神／俵屋宗達",
+            "松林図（右隻）／長谷川等伯",
+            "神奈川沖浪裏／葛飾北斎",
+            "紅白梅図／尾形光琳",
+            "慧可断臂図／雪舟",
+            "洛中洛外図／狩野永徳"
+          ]
+        }
+      ],
+      "original_form_sha256": "ca7eeb53151db755475394c5de1664ed5951158a7460cc30bedc11f7f259faed"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "山天大畜",
+        "changed_hex": null,
+        "moving_lines": [
+          2
+        ]
+      },
+      "calculated": {
+        "base_hex": "大畜",
+        "changed_hex": "贲",
+        "moving_lines": [
+          2
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "乾",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "兑",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "艮",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "震",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "坎",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "离",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "震",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "艮",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              6
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              7,
+              9,
+              8,
+              3
+            ],
+            "repeated": 8
+          },
+          "3": {
+            "visited": [
+              3,
+              8
+            ],
+            "repeated": 3
+          },
+          "4": {
+            "visited": [
+              4,
+              3,
+              8
+            ],
+            "repeated": 3
+          },
+          "6": {
+            "visited": [
+              6,
+              1
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              9,
+              8,
+              3
+            ],
+            "repeated": 8
+          },
+          "8": {
+            "visited": [
+              8,
+              3
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              8,
+              3
+            ],
+            "repeated": 8
+          }
+        },
+        "base_bottom_to_top": "111001",
+        "changed_bottom_to_top": "101001",
+        "moving_lines": [
+          2
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "26-22",
+        "base_hex": "大畜",
+        "changed_hex": "贲",
+        "king_wen": [
+          26,
+          22
+        ],
+        "chapter_row": 23,
+        "printed_target": "賁",
+        "reference_passage": "常徳自如不逢禍殃福禄自來",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_002-34b",
+        "leaf_end": "KR3g0029_WYG_002-34b",
+        "volume": 2
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "大畜",
+          "full_name": "山天大畜",
+          "bits_bottom_up": "111001",
+          "upper": "艮",
+          "lower": "乾"
+        },
+        "changed": {
+          "name": "贲",
+          "full_name": "山火贲",
+          "bits_bottom_up": "101001",
+          "upper": "艮",
+          "lower": "离"
+        },
+        "moving_position": 2,
+        "mutual": {
+          "name": "归妹",
+          "full_name": "雷泽归妹",
+          "bits_bottom_up": "110100",
+          "upper": "震",
+          "lower": "兑"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "体生对方"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "体生对方"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方生体"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

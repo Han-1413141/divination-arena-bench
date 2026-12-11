@@ -24,3 +24,7 @@ supplements/west-african-geomancy/**/*.json -text whitespace=trailing-space,spac
 community_cases/** -text
 field_followups/** -text
 field_round3/** whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+
+era_sets/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+study_resources/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+docs/field03-evidence/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab

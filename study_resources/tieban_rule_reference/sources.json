@@ -1,0 +1,118 @@
+{
+  "date_checked": "2026-12-11",
+  "algorithm_template": "nineteen_lut_v1",
+  "commit": "a557e1e1e3a9ec790f9e0893c0608a7ed163be9e",
+  "original_project": {
+    "url": "https://github.com/hairen-org/TransformerShenShu",
+    "github_api_status": 404,
+    "release_api_status": 404
+  },
+  "retrieved_repository": {
+    "url": "https://github.com/luluxinxin-love/TransformerShenShu",
+    "listed_as_github_fork": false,
+    "release_api_count": 0,
+    "provenance": "副本 README 的下载、星标链接指向原账号，原组织与副本关系未获双方证明。"
+  },
+  "primary_evidence": {
+    "README.md": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/README.md",
+      "bytes": 33990,
+      "sha256": "cf005140f6dc42456e6aa961c12724f13dba8bd1b3e5fb705b6e2b9ff1e7bd40",
+      "git_blob_sha1": "ec447b502d3348711fef4e5e64af1e57ea0d2cf9"
+    },
+    "LICENSE": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/LICENSE",
+      "bytes": 1088,
+      "sha256": "8634fd53c4790bed726fc919d1ea617dad50b031770b5900912567348757e19a",
+      "git_blob_sha1": "b96149596a2baad04b34f46bb1e7c0b6a4ca688c"
+    },
+    "docs/DATA.md": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/docs/DATA.md",
+      "bytes": 1679,
+      "sha256": "3a2c2fc5ef29c5f9cc967c6778f06ae94481357393366f2ef3e9a68eaddafb36",
+      "git_blob_sha1": "264e9c9ae2ed24337c86d5ef45ba36711fd37e6f"
+    },
+    "artifacts/Shenshu-42M-v1/train_summary.json": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/artifacts/Shenshu-42M-v1/train_summary.json",
+      "bytes": 364,
+      "sha256": "9add539b3dac2834bffddfe6e449e77a0426331a58d912c9fa36797c0d829dc6",
+      "git_blob_sha1": "ff8e472995cb59f80a232a48c325740ea169f4eb"
+    },
+    "artifacts/Shenshu-42M-v1/history.csv": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/artifacts/Shenshu-42M-v1/history.csv",
+      "bytes": 21725,
+      "sha256": "76b98bb65a1f96220ebffacdf3332db99e376baf15fc30b1fb870585eb6fedd3",
+      "git_blob_sha1": "5af266bd8cdf16c75ae51274817cd60eb9fa59f2"
+    },
+    "configs/shenshu_42m_v1.yaml": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/configs/shenshu_42m_v1.yaml",
+      "bytes": 901,
+      "sha256": "256285f8ea8d187fc4a016112eea3afdda439aeb5e537c8d7ac77bf91f6f4c6b",
+      "git_blob_sha1": "bc73b4918e302ec9ae7b28f05b4541d7c9c3f043"
+    },
+    "artifacts/Shenshu-42M-v1/novel_input_comparison.json": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/artifacts/Shenshu-42M-v1/novel_input_comparison.json",
+      "bytes": 2768,
+      "sha256": "291db6e3bb57f81368a753cf6021d5881e6f2b1009ffd1dc1bdef36c548339c5",
+      "git_blob_sha1": "f6b06aea03356ab0637ee7fa1d101c158266816f"
+    },
+    "src/transformer_shenshu/train/train.py": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/src/transformer_shenshu/train/train.py",
+      "bytes": 11947,
+      "sha256": "05251301dab33a020493b1d9331dad31e84911a55e7e905867da2101c0070d4f",
+      "git_blob_sha1": "4c9ade64c787fa903ad14983f10aa18a4d4fec12"
+    },
+    "src/transformer_shenshu/model/model.py": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/src/transformer_shenshu/model/model.py",
+      "bytes": 11458,
+      "sha256": "58de8d16816d3692eff151691cf2721a936ac7cdb7fd7ff5691667b6f93cc8b6",
+      "git_blob_sha1": "7d26bba0c2a8a8a07a696d0d69650d78ca536766"
+    },
+    "src/transformer_shenshu/cli/interactive.py": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/src/transformer_shenshu/cli/interactive.py",
+      "bytes": 16877,
+      "sha256": "7049422dc6ebea7b4c97841730b9bc2d6c615846316f98adb52d831d84f4b28d",
+      "git_blob_sha1": "265af1fb14a1aacb601620f2866065cf136d5163"
+    },
+    "src/transformer_shenshu/weights.py": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/src/transformer_shenshu/weights.py",
+      "bytes": 4278,
+      "sha256": "71e02137d318478f820ceb39f7b18bc246d604ba537973800b273da7b35cea80",
+      "git_blob_sha1": "400b05550da7149dea4c907b69bb77fe0c40bb74"
+    },
+    "data/processed/shenshu_42m_v1_sample/sample.jsonl": {
+      "source_url": "https://github.com/luluxinxin-love/TransformerShenShu/blob/a557e1e1e3a9ec790f9e0893c0608a7ed163be9e/data/processed/shenshu_42m_v1_sample/sample.jsonl",
+      "bytes": 828551,
+      "sha256": "2e81715f9b698604ae78b2ff571eaa48494ccc08af0c4eb032e63c056ba6e397",
+      "git_blob_sha1": "721d1857b82ea6e12890cebd136dfc79692aba99"
+    }
+  },
+  "upstream_labels": {
+    "training_pool_rows_reported": 42000000,
+    "validation_rows_reported": 500000,
+    "sections_per_row": 6,
+    "nominal_validation_scored_decisions": 3000000,
+    "full_validation_mean_reported": 0.9987483369598389,
+    "checkpoint_parameters_reported": 21096520,
+    "model_retested_here": false,
+    "real_person_validation_rows": 0
+  },
+  "local_prior": {
+    "case_id": "iw2-4c91",
+    "source_id": "HELUO-HIST-CASE",
+    "input_url": "https://thayungkhiem.vn/en/bai-viet/bruce-lee-through-six-classical-lenses",
+    "upstream_input_sha256": "b853faf74908795dd17cca3f1f7d5addf026cf0dffcf28d031acd0c9b5c79836",
+    "internal_artifact": "sources/github_publication/iron_wave2/public/inputs.json",
+    "local_evidence_cutoff": "2026-12-11",
+    "has_real_observed_pillars": true,
+    "verified_kin_fields": 0,
+    "can_transfer": "八刻候选，只作工程演示。",
+    "formal_real_cases": 0,
+    "formal_real_items": 0,
+    "official_champion_accuracy": null,
+    "model_accuracy": null,
+    "availability_basis": "旧版匿名输入文件在本机的已有归档时间；本次重用属事后开发。"
+  },
+  "formal_model_calls": 0,
+  "redistribution": "本目录仅提供独立程序、事实型元数据和统计汇总。不提供第三方条文、样本命书、全量语料或权重。"
+}

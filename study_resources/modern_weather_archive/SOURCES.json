@@ -1,0 +1,97 @@
+{
+  "india": {
+    "title": "Indigenous Rain Forecasting in Andhra Pradesh",
+    "authors": [
+      "K. Ravi Shankar",
+      "Pochaiah Maraty",
+      "V.R.K. Murthy",
+      "Y.S. Ramakrishna"
+    ],
+    "publisher": "Central Research Institute for Dryland Agriculture (ICAR)",
+    "year": 2008,
+    "isbn": "978-81-904360-5-2",
+    "pdf": "https://www.icar-crida.res.in/assets/img/Books/2008-09/Ranifed%20book%20final.pdf",
+    "sha256": "1ca9d3f7d034212c319ec7645ede14efa4a2f7eb3faae02b52e0ee7f66eec321",
+    "page_numbering": "以 PDF 物理页（从 1 起）计数。51–55 研究范围与编目方法，65–74 附录。",
+    "licence": "书中有出版机构和推荐引用；本次未查到授权复制整书、附录表或历书原文的开放许可证。这里只有项目改写的问项、日期和重新计算的历法输入。"
+  },
+  "chinese_forum_pages": {
+    "2600": "https://yuanhenglizhen.com/thread-2600-1-1.html",
+    "10729": "https://yuanhenglizhen.com/thread-10729-1-1.html",
+    "22586": "https://yuanhenglizhen.com/thread-22586-1-1.html",
+    "27517": "https://yuanhenglizhen.com/thread-27517-1-1.html",
+    "29075": "https://yuanhenglizhen.com/thread-29075-1-1.html"
+  },
+  "chinese_registered_category": "https://yuanhenglizhen.com/forum.php?fid=24&filter=typeid&mod=forumdisplay&orderby=replies&typeid=14",
+  "japanese_association": "https://www.ekigaku-shinkou-kyoukai.jp/right-on-the-money/",
+  "station_data": {
+    "beijing_daily": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=CHM00054511&startDate=2022-06-20&endDate=2022-06-22&dataTypes=PRCP%2CTMAX%2CTMIN&units=metric&format=json&includeAttributes=true&includeStationName=true",
+    "tokyo_monthly": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47662&year=2023&month=&day=&view=",
+    "tokyo_normal": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662&year=&month=&day=&view=",
+    "gsod_doc": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/doc/readme.txt"
+  },
+  "readers_by_source_id": {
+    "CN-WX-01": "reader-01",
+    "CN-WX-02": "reader-02",
+    "CN-WX-03": "reader-03",
+    "CN-BJ-20220621": "reader-04"
+  },
+  "attempted_alternatives": [
+    {
+      "site": "专业六爻论坛",
+      "urls": [
+        "https://6yao.com/archiver/tid-509098.html",
+        "https://bbs.6yao.com/thread-307028-1-1.html"
+      ],
+      "decision": "公开访客均得到版块权限提示；未使用登录信息，没有采入。"
+    },
+    {
+      "site": "元亨利贞六壬天时栏目",
+      "denominator": 3,
+      "decision": "太阳系假说与天气无关。四月十九日问雨的原盘依赖登录，且反馈截至当天下午。完整的第三案仅列题主反馈。"
+    },
+    {
+      "site": "日本東占房",
+      "urls": [
+        "https://www.kitihoui.com/簡単易占い/",
+        "https://www.kitihoui.com/簡単易占い②/"
+      ],
+      "decision": "示范用的星期、日期用代称；不录为实际天气。"
+    },
+    {
+      "site": "沧州六爻研修班",
+      "url": "https://blog.sina.com.cn/s/blog_df98d3cf0102xka2.html",
+      "known": "2017年11月6日为11月7日沧州市天气摇卦，两位学员。一个水火既济变坎。",
+      "decision": "12月回顾。直接访问只返回博客通用页，公开检索索引留有部分内容；所试 NOAA Cangzhou 记录为空。未列为题。"
+    },
+    {
+      "site": "ESS占術アカデミー",
+      "index": "https://www.koj-tokyo.com/ft/senrei.html",
+      "urls": [
+        "https://seishinenomoto.hatenadiary.jp/entry/2014/07/09/175700",
+        "https://seishinenomoto.hatenadiary.jp/entry/2015/09/01/174850",
+        "https://seishinenomoto.hatenadiary.jp/entry/2018/07/12/170955",
+        "https://seishinenomoto.hatenadiary.jp/entry/2021/07/14/165527"
+      ],
+      "decision": "原日文课堂帖子确有前置断语。2014足球课7月9日先发7月12日客观天气预测，完整天山遯变乾；未指明球场，不能用学校地址代指球场。事后文只说当日晴，未给全时段详况，不评“雨后转晴”的完整断语。2015烟花、2018划船、2021通勤均为事件后连同解答刊出且目标地点或精确时段不足，保留索引。"
+    },
+    {
+      "site": "日本天候课与个人博客",
+      "urls": [
+        "https://daikokuten03.com/keniten-3",
+        "https://jugaku.hatenablog.jp/entry/50964945"
+      ],
+      "decision": "日期、地点、连续全盘或事前文本不能同时核实，不列入。"
+    },
+    {
+      "site": "书本抄例和教程",
+      "decision": "古籍引文、王虎应等出版物的转载与自行举例没有新鲜的事前原帖或新增站点观测，没有计数。"
+    }
+  ],
+  "reuse_terms": {
+    "forum_and_japanese_sources": "未取得帖子全文及图片再分发许可。仅发布自行改写的问题和传统排盘事实，作者账号、原文、答案及站点原件隔离在本地。",
+    "NCEI_GSOD": "GSOD 产品说明对非美国地点的原资料或衍生数据再提供有限制。公包不附逐日数据、比较明细或下载快照，提供来源和研究汇总。",
+    "JMA": "不随题分发气象厅原始网页。列官方出处供独立查验。",
+    "benchmark_leakage": "所有源公开或曾公开。可检索、可能进过训练语料；没有宣称零污染。关闭联网并登记逐题命中原文疑似污染。"
+  }
+}

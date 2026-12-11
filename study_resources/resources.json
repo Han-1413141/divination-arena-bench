@@ -1,0 +1,54 @@
+{
+  "schema": "divination.study-resources/1",
+  "research_only": true,
+  "groups": [
+    {
+      "path": "hexagram_views_by_source",
+      "source_era": "inherited_per_event",
+      "kind": "按原案换盘",
+      "basis": "由原案年代索引逐项继承。天机的赛期与此前实际占事的年代分列。",
+      "event_count_increment": 0,
+      "source_events": 26,
+      "source_questions": 29,
+      "method_questions": 84,
+      "model_accuracy": null
+    },
+    {
+      "path": "modern_weather_archive/indian_panchang",
+      "source_era": "modern",
+      "kind": "事后研究档案及分站改编",
+      "basis": "1994–2003年连续历期，原研究2008年出版。原历书逐条盘与全文未取得。",
+      "period_clusters": 130,
+      "station_periods": 390,
+      "core_event_count_increment": 0,
+      "model_accuracy": null
+    },
+    {
+      "path": "modern_weather_archive/east_asia",
+      "source_era": "modern",
+      "kind": "论坛问事、单站改编和课堂选登，各自分层",
+      "basis": "每案据现代公布的原盘、题主时间记录和当地反馈。东京六盘共用一个事件。",
+      "public_presentations": 10,
+      "core_event_count_increment": 0,
+      "model_accuracy": null
+    },
+    {
+      "path": "tieban_rule_reference",
+      "source_era": "reference",
+      "kind": "软件规则参照及现代人物事后示例",
+      "basis": "现代软件版本及一份20世纪出生人物的人生回顾。没有足以定刻的事前六亲材料。",
+      "formal_questions": 0,
+      "model_accuracy": null,
+      "human_champion_accuracy": null
+    },
+    {
+      "path": "../raw_data/field_sources/reference_texts",
+      "source_era": "reference",
+      "kind": "查盘用古籍底本",
+      "basis": "古代作品的现代电子校录，按实际使用的固定修订取得。卷数和卦数均不进入古籍实占题量。",
+      "whole_wikitext_revisions": 64,
+      "yilin_volumes": 4,
+      "formal_questions": 0
+    }
+  ]
+}

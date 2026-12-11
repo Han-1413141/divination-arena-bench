@@ -1,0 +1,313 @@
+{
+  "case_id": "JE-2E519626",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/09/29(土) 13:02:46.20，预告揭晓时间为10月2日21时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "2d5cae1c6f822e3b1546fdbb46ead30c5f9de9876c46277eb0e874b47ddd63b6",
+      "source_relative_path": "data/yizhan_recorded/JE-2E519626.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人这次重新开始玩哪款自有的 PS2 游戏？ 这是第二次重开游戏的事件，前一次已中止。游戏名按出题时的拼法保留。",
+          "options": [
+            "ICO",
+            "かまいたちの夜２",
+            "九龍妖魔學園 re:charge（再装填）",
+            "SIREN",
+            "絶体絶命都市２",
+            "BUSIN ０"
+          ]
+        }
+      ],
+      "original_form_sha256": "353647b4c42c4661ed2398d49ef22dd88e3114781bbad842390539174d971944"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "a6b13d428885604dc8c8de45bdd0fd0c34752aeedb8e4a7fccb9fb3a5ba989c8",
+      "source_relative_path": "data/yizhan_recorded/JE-2E519626.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人这次重新开始玩哪款自有的 PS2 游戏？ 这是第二次重开游戏的事件，前一次已中止。游戏名按出题时的拼法保留。",
+          "options": [
+            "SIREN",
+            "絶体絶命都市２",
+            "九龍妖魔學園 re:charge（再装填）",
+            "ICO",
+            "かまいたちの夜２",
+            "BUSIN ０"
+          ]
+        }
+      ],
+      "original_form_sha256": "3857abc484fcf28ea302a4fd07427cc972567a5cc7e6c3ce7cfd42b12cac515f"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "ed5608ac83c2363b16945539db9633a9d6367edee03d22f46e4635578d8c70b6",
+      "source_relative_path": "data/yizhan_recorded/JE-2E519626.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人这次重新开始玩哪款自有的 PS2 游戏？ 这是第二次重开游戏的事件，前一次已中止。游戏名按出题时的拼法保留。",
+          "options": [
+            "BUSIN ０",
+            "SIREN",
+            "かまいたちの夜２",
+            "絶体絶命都市２",
+            "九龍妖魔學園 re:charge（再装填）",
+            "ICO"
+          ]
+        }
+      ],
+      "original_form_sha256": "db8cb13a0b00ef734b8973b74de90b2f3e833324c0b4bf52b42e4b1d8c59c24e"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "天水讼",
+        "changed_hex": null,
+        "moving_lines": [
+          3
+        ]
+      },
+      "calculated": {
+        "base_hex": "讼",
+        "changed_hex": "姤",
+        "moving_lines": [
+          3
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "坎",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "离",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "乾",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "巽",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "乾",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "巽",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "乾",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "乾",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              9,
+              6
+            ],
+            "repeated": 6
+          },
+          "3": {
+            "visited": [
+              3,
+              6
+            ],
+            "repeated": 6
+          },
+          "4": {
+            "visited": [
+              4
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              4
+            ],
+            "repeated": 4
+          },
+          "8": {
+            "visited": [
+              8,
+              6
+            ],
+            "repeated": 6
+          },
+          "9": {
+            "visited": [
+              9,
+              6
+            ],
+            "repeated": 6
+          }
+        },
+        "base_bottom_to_top": "010111",
+        "changed_bottom_to_top": "011111",
+        "moving_lines": [
+          3
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "06-44",
+        "base_hex": "讼",
+        "changed_hex": "姤",
+        "king_wen": [
+          6,
+          44
+        ],
+        "chapter_row": 44,
+        "printed_target": "姤",
+        "reference_passage": "麟鳯所遊安樂無憂",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_001-29a",
+        "leaf_end": "KR3g0029_WYG_001-29a",
+        "volume": 1
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "讼",
+          "full_name": "天水讼",
+          "bits_bottom_up": "010111",
+          "upper": "乾",
+          "lower": "坎"
+        },
+        "changed": {
+          "name": "姤",
+          "full_name": "天风姤",
+          "bits_bottom_up": "011111",
+          "upper": "乾",
+          "lower": "巽"
+        },
+        "moving_position": 3,
+        "mutual": {
+          "name": "家人",
+          "full_name": "风火家人",
+          "bits_bottom_up": "101011",
+          "upper": "巽",
+          "lower": "离"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体生对方"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

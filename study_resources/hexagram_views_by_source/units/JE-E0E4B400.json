@@ -1,0 +1,256 @@
+{
+  "case_id": "JE-E0E4B400",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2019/03/10(日) 13:41:51.30，预告揭晓时间为周二19时截止、21时左右公布。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "48b80fc6f2273b60d0b91b42af26751d40dc9a60d8d465e262d7c1f6e576feb7",
+      "source_relative_path": "data/yizhan_recorded/JE-E0E4B400.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人当前把哪一幅西方绘画设为电脑桌面壁纸？",
+          "options": [
+            "戴蓝头巾的少女／维米尔",
+            "格尔尼卡／毕加索",
+            "舞台上的舞女明星／德加",
+            "呐喊（1893）／蒙克",
+            "巴别塔／勃鲁盖尔",
+            "最后的晚餐／达·芬奇"
+          ]
+        }
+      ],
+      "original_form_sha256": "3ba2f3f1f72a015e2010b8111cbe4f861d5d580fa1e4634f8efd8817124109bf"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "89d1059979f8b74190966b3779e5099058c956464771cb6e364fbb8d66b03fb3",
+      "source_relative_path": "data/yizhan_recorded/JE-E0E4B400.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人当前把哪一幅西方绘画设为电脑桌面壁纸？",
+          "options": [
+            "最后的晚餐／达·芬奇",
+            "舞台上的舞女明星／德加",
+            "戴蓝头巾的少女／维米尔",
+            "格尔尼卡／毕加索",
+            "呐喊（1893）／蒙克",
+            "巴别塔／勃鲁盖尔"
+          ]
+        }
+      ],
+      "original_form_sha256": "a8fc8d1aa7f4f984d679ccbda54b2017613b78596fb004b1ead52331b61f9fa7"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "928a28e6275ddd72597405d73ee44ccc1b4df9a61ec9e6b636dafb8ad88f9a00",
+      "source_relative_path": "data/yizhan_recorded/JE-E0E4B400.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人当前把哪一幅西方绘画设为电脑桌面壁纸？",
+          "options": [
+            "呐喊（1893）／蒙克",
+            "戴蓝头巾的少女／维米尔",
+            "巴别塔／勃鲁盖尔",
+            "舞台上的舞女明星／德加",
+            "格尔尼卡／毕加索",
+            "最后的晚餐／达·芬奇"
+          ]
+        }
+      ],
+      "original_form_sha256": "8dbe148ccc7ffd83d21a3febbe2e47cf039cdfac3f06262c7acc0b793c380988"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "泽地萃",
+        "changed_hex": "天雷无妄",
+        "moving_lines": null
+      },
+      "calculated": {
+        "base_hex": "萃",
+        "changed_hex": "无妄",
+        "moving_lines": [
+          1,
+          6
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "坤",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "艮",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "乾",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "巽",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "艮",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "震",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "兑",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              2,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "2": {
+            "visited": [
+              2,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "3": {
+            "visited": [
+              3,
+              6,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "4": {
+            "visited": [
+              4
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "7": {
+            "visited": [
+              7,
+              3,
+              6,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "8": {
+            "visited": [
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "9": {
+            "visited": [
+              9,
+              7,
+              3,
+              6,
+              8,
+              4
+            ],
+            "repeated": 4
+          }
+        },
+        "base_bottom_to_top": "000110",
+        "changed_bottom_to_top": "100111",
+        "moving_lines": [
+          1,
+          6
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "45-25",
+        "base_hex": "萃",
+        "changed_hex": "无妄",
+        "king_wen": [
+          45,
+          25
+        ],
+        "chapter_row": 26,
+        "printed_target": "无妄",
+        "reference_passage": "乗風上天為時服軒周旋萬里無有患難",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_004-7b",
+        "leaf_end": "KR3g0029_WYG_004-7b",
+        "volume": 4
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": []
+  }
+}

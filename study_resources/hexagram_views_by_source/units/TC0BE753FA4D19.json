@@ -1,0 +1,234 @@
+{
+  "case_id": "TC0BE753FA4D19",
+  "original_method": "liuyao",
+  "group": "tianji03",
+  "context": "一名女性发现钱包和项链不见了。",
+  "instructions": null,
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "5c520016caf6aef341e8cb3d6ca3869c47c1593b01ce8aeaacc7fa08acd0f825",
+      "native_unit_sha256": "441b79a5d4b77f1f93af53e6251b6e0a94d4a62dc53cd3da323fcf4ebc4a98c6",
+      "source_relative_path": "data/liuyao/TC0BE753FA4D19.json",
+      "questions": [
+        {
+          "id": "TC0BE753FA4D19Q",
+          "kind": "open",
+          "stem": "失主后来找回了这些物品吗？如果找回，请判断物品原来是由别人拿动，还是由失主自己遗落。",
+          "asked_unit": "每栏给出一个结论。若判断未找回，后续条件栏填写“不适用”。",
+          "answer_fields": [
+            "能否找回",
+            "物品离开原位的原因"
+          ]
+        }
+      ],
+      "original_form_sha256": "e9e1638980905a8e854e1065ad9793e4148e4770bd9afaa90894b84fd9f6f79b"
+    }
+  },
+  "inputs": {
+    "TC0BE753FA4D19Q": {
+      "recorded": {
+        "base_hex": "大过",
+        "changed_hex": "否",
+        "moving_lines": [
+          2,
+          3,
+          6
+        ]
+      },
+      "calculated": {
+        "base_hex": "大过",
+        "changed_hex": "否",
+        "moving_lines": [
+          2,
+          3,
+          6
+        ]
+      },
+      "month_branch": "酉",
+      "recorded_calendar": {
+        "four_pillars": [
+          "庚子",
+          "乙酉",
+          "癸未",
+          "戊午"
+        ],
+        "civil_local_as_printed": null,
+        "lunar_date_as_printed": null
+      }
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "TC0BE753FA4D19Q": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "巽",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "乾",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "乾",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "乾",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "艮",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坤",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "兑",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              4,
+              6,
+              8
+            ],
+            "repeated": 4
+          },
+          "2": {
+            "visited": [
+              2,
+              6,
+              8,
+              4
+            ],
+            "repeated": 6
+          },
+          "3": {
+            "visited": [
+              3,
+              6,
+              8,
+              4
+            ],
+            "repeated": 6
+          },
+          "4": {
+            "visited": [
+              4,
+              6,
+              8
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              8,
+              4
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              2,
+              6,
+              8,
+              4
+            ],
+            "repeated": 6
+          },
+          "8": {
+            "visited": [
+              8,
+              4,
+              6
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              7,
+              2,
+              6,
+              8,
+              4
+            ],
+            "repeated": 6
+          }
+        },
+        "base_bottom_to_top": "011110",
+        "changed_bottom_to_top": "000111",
+        "moving_lines": [
+          2,
+          3,
+          6
+        ]
+      }
+    },
+    "yilin": {
+      "TC0BE753FA4D19Q": {
+        "pair_key": "28-12",
+        "base_hex": "大过",
+        "changed_hex": "否",
+        "king_wen": [
+          28,
+          12
+        ],
+        "chapter_row": 13,
+        "printed_target": "否",
+        "reference_passage": "無道之君鬼哭其門命與下國絶不得食",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_002-44b",
+        "leaf_end": "KR3g0029_WYG_002-44b",
+        "volume": 2
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": []
+  }
+}

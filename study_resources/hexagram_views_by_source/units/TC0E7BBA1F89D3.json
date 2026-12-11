@@ -1,0 +1,392 @@
+{
+  "case_id": "TC0E7BBA1F89D3",
+  "original_method": "liuyao",
+  "group": "tianji03",
+  "context": "一只包不见了。问事人想知道能否找回这只包。",
+  "instructions": null,
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "5c520016caf6aef341e8cb3d6ca3869c47c1593b01ce8aeaacc7fa08acd0f825",
+      "native_unit_sha256": "b9263c95783ddf1bfbea0a761287fdff1d920958eaa26faba3ea6d3655c07647",
+      "source_relative_path": "data/liuyao/TC0E7BBA1F89D3.json",
+      "questions": [
+        {
+          "id": "TC0E7BBA1F89D3Q",
+          "kind": "open",
+          "stem": "包后来找到了吗？如果能找到，请给出找回的日子、具体地点和包中所装的物品。",
+          "asked_unit": "每栏给出一个结论。若判断未找回，后续条件栏填写“不适用”。",
+          "answer_fields": [
+            "能否找回",
+            "找回日",
+            "具体地点",
+            "内装物品"
+          ]
+        }
+      ],
+      "original_form_sha256": "f5b36c3a0c0f95478769f3341f9f1a54277845b0e53e5dd5ffe34290e5011cd0"
+    }
+  },
+  "inputs": {
+    "TC0E7BBA1F89D3Q": {
+      "recorded": {
+        "base_hex": "颐",
+        "changed_hex": "家人",
+        "moving_lines": [
+          3,
+          5
+        ]
+      },
+      "calculated": {
+        "base_hex": "颐",
+        "changed_hex": "家人",
+        "moving_lines": [
+          3,
+          5
+        ]
+      },
+      "month_branch": "申",
+      "recorded_calendar": {
+        "four_pillars": [
+          "庚子",
+          "甲申",
+          "甲申",
+          "己巳"
+        ],
+        "civil_local_as_printed": "2020-08-09T09:06",
+        "lunar_date_as_printed": "六月二十"
+      }
+    }
+  },
+  "time_inputs": {
+    "year_branch": "子",
+    "lunar_month": 6,
+    "lunar_day": 20,
+    "hour_branch": "巳",
+    "leap": false
+  },
+  "calendar_lookup": {
+    "2020-08-09": "甲申",
+    "2020-08-10": "乙酉",
+    "2020-08-11": "丙戌",
+    "2020-08-12": "丁亥",
+    "2020-08-13": "戊子",
+    "2020-08-14": "己丑",
+    "2020-08-15": "庚寅",
+    "2020-08-16": "辛卯",
+    "2020-08-17": "壬辰",
+    "2020-08-18": "癸巳",
+    "2020-08-19": "甲午",
+    "2020-08-20": "乙未",
+    "2020-08-21": "丙申",
+    "2020-08-22": "丁酉",
+    "2020-08-23": "戊戌",
+    "2020-08-24": "己亥",
+    "2020-08-25": "庚子",
+    "2020-08-26": "辛丑",
+    "2020-08-27": "壬寅",
+    "2020-08-28": "癸卯",
+    "2020-08-29": "甲辰",
+    "2020-08-30": "乙巳",
+    "2020-08-31": "丙午",
+    "2020-09-01": "丁未",
+    "2020-09-02": "戊申",
+    "2020-09-03": "己酉",
+    "2020-09-04": "庚戌",
+    "2020-09-05": "辛亥",
+    "2020-09-06": "壬子",
+    "2020-09-07": "癸丑",
+    "2020-09-08": "甲寅",
+    "2020-09-09": "乙卯",
+    "2020-09-10": "丙辰",
+    "2020-09-11": "丁巳",
+    "2020-09-12": "戊午",
+    "2020-09-13": "己未",
+    "2020-09-14": "庚申",
+    "2020-09-15": "辛酉",
+    "2020-09-16": "壬戌",
+    "2020-09-17": "癸亥",
+    "2020-09-18": "甲子",
+    "2020-09-19": "乙丑",
+    "2020-09-20": "丙寅",
+    "2020-09-21": "丁卯",
+    "2020-09-22": "戊辰",
+    "2020-09-23": "己巳",
+    "2020-09-24": "庚午",
+    "2020-09-25": "辛未",
+    "2020-09-26": "壬申",
+    "2020-09-27": "癸酉",
+    "2020-09-28": "甲戌",
+    "2020-09-29": "乙亥",
+    "2020-09-30": "丙子",
+    "2020-10-01": "丁丑",
+    "2020-10-02": "戊寅",
+    "2020-10-03": "己卯",
+    "2020-10-04": "庚辰",
+    "2020-10-05": "辛巳",
+    "2020-10-06": "壬午",
+    "2020-10-07": "癸未"
+  },
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "TC0E7BBA1F89D3Q": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "震",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "坤",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "巽",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "坤",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "坎",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "离",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "离",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "艮",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "repeated": 2
+          },
+          "2": {
+            "visited": [
+              2
+            ],
+            "repeated": 2
+          },
+          "3": {
+            "visited": [
+              3,
+              4,
+              2
+            ],
+            "repeated": 2
+          },
+          "4": {
+            "visited": [
+              4,
+              2
+            ],
+            "repeated": 2
+          },
+          "6": {
+            "visited": [
+              6,
+              1,
+              3,
+              4,
+              2
+            ],
+            "repeated": 2
+          },
+          "7": {
+            "visited": [
+              7,
+              9,
+              8
+            ],
+            "repeated": 9
+          },
+          "8": {
+            "visited": [
+              8,
+              9
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9,
+              8
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "100001",
+        "changed_bottom_to_top": "101011",
+        "moving_lines": [
+          3,
+          5
+        ]
+      }
+    },
+    "yilin": {
+      "TC0E7BBA1F89D3Q": {
+        "pair_key": "27-37",
+        "base_hex": "颐",
+        "changed_hex": "家人",
+        "king_wen": [
+          27,
+          37
+        ],
+        "chapter_row": 37,
+        "printed_target": "家人",
+        "reference_passage": "載車乗馬南逢君子與我嘉福離憂无咎",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_002-41b",
+        "leaf_end": "KR3g0029_WYG_002-41b",
+        "volume": 2
+      }
+    },
+    "meihua_time": {
+      "TC0E7BBA1F89D3Q": {
+        "upper_sum": 27,
+        "lower_sum": 33,
+        "moving_line": 3,
+        "structural_chart": {
+          "base": {
+            "name": "大有",
+            "full_name": "火天大有",
+            "bits_bottom_up": "111101",
+            "upper": "离",
+            "lower": "乾"
+          },
+          "changed": {
+            "name": "睽",
+            "full_name": "火泽睽",
+            "bits_bottom_up": "110101",
+            "upper": "离",
+            "lower": "兑"
+          },
+          "moving_position": 3,
+          "mutual": {
+            "name": "夬",
+            "full_name": "泽天夬",
+            "bits_bottom_up": "111110",
+            "upper": "兑",
+            "lower": "乾"
+          },
+          "mutual_basis": "本卦",
+          "mutual_lower_positions": [
+            2,
+            3,
+            4
+          ],
+          "mutual_upper_positions": [
+            3,
+            4,
+            5
+          ],
+          "roles": {
+            "body": {
+              "half": "upper",
+              "trigram": "离",
+              "element": "火",
+              "relation_to_body": "比和"
+            },
+            "use": {
+              "half": "lower",
+              "trigram": "乾",
+              "element": "金",
+              "relation_to_body": "体克对方"
+            },
+            "body_mutual": {
+              "half": "upper",
+              "trigram": "兑",
+              "element": "金",
+              "relation_to_body": "体克对方"
+            },
+            "use_mutual": {
+              "half": "lower",
+              "trigram": "乾",
+              "element": "金",
+              "relation_to_body": "体克对方"
+            },
+            "changed_use": {
+              "half": "lower",
+              "trigram": "兑",
+              "element": "金",
+              "relation_to_body": "体克对方"
+            }
+          },
+          "month_qi": {
+            "month_branch": "申",
+            "group": "秋",
+            "vigorous": [
+              "乾",
+              "兑"
+            ],
+            "weak": [
+              "震",
+              "巽"
+            ]
+          }
+        }
+      }
+    },
+    "xiaoliuren": {
+      "TC0E7BBA1F89D3Q": {
+        "hour_branch": "巳",
+        "palaces": [
+          "大安",
+          "留连",
+          "速喜",
+          "赤口",
+          "小吉",
+          "空亡"
+        ],
+        "month_palace": "空亡",
+        "day_palace": "大安",
+        "hour_palace": "空亡"
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": []
+  }
+}

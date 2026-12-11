@@ -1,0 +1,282 @@
+{
+  "case_id": "YA-CC318E74",
+  "original_method": "yizhan_recorded",
+  "group": "jp02",
+  "context": "家里最近坏了两件电器，已知其中一件是带冲洗功能的坐便器。另一件是哪种设备？\n此份赛前答帖所用本卦为火山旅，动第6爻。",
+  "instructions": "从列出的六项中选择一种，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "40c873ade4f047b68e1cff083a862c11ce5d9a0234893a0fbfc33d1303fc0af8",
+      "native_unit_sha256": "fd7fa6960bab7e7158d841629a53ca4e0f05cd38c8caff3f91ce11e4db04ab6c",
+      "source_relative_path": "data/yizhan_recorded/YA-CC318E74.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "第二件坏掉的设备是哪一个？",
+          "options": [
+            "洗衣机",
+            "微波炉",
+            "耳机",
+            "空调",
+            "电视机",
+            "入口处的监控摄像头"
+          ]
+        }
+      ],
+      "original_form_sha256": "ebf90a5c7f4c2df6852fabdc01e7332ee144a4d44645c84ecca4abddf73fb722"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "火山旅",
+        "changed_hex": null,
+        "moving_lines": [
+          6
+        ]
+      },
+      "calculated": {
+        "base_hex": "旅",
+        "changed_hex": "小过",
+        "moving_lines": [
+          6
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "艮",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "巽",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "震",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "兑",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "巽",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "艮",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "兑",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "离",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              8,
+              7
+            ],
+            "repeated": 8
+          },
+          "2": {
+            "visited": [
+              2,
+              4,
+              7,
+              8
+            ],
+            "repeated": 7
+          },
+          "3": {
+            "visited": [
+              3
+            ],
+            "repeated": 3
+          },
+          "4": {
+            "visited": [
+              4,
+              7,
+              8
+            ],
+            "repeated": 7
+          },
+          "6": {
+            "visited": [
+              6,
+              4,
+              7,
+              8
+            ],
+            "repeated": 7
+          },
+          "7": {
+            "visited": [
+              7,
+              8
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              7
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "001101",
+        "changed_bottom_to_top": "001100",
+        "moving_lines": [
+          6
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "56-62",
+        "base_hex": "旅",
+        "changed_hex": "小过",
+        "king_wen": [
+          56,
+          62
+        ],
+        "chapter_row": 62,
+        "printed_target": "小過",
+        "reference_passage": "依宵夜遊與君相遭除煩解惑使我無憂",
+        "original_notes": [
+          "無或/作先",
+          "歸妹之/大有"
+        ],
+        "source_leaf": "KR3g0029_WYG_004-66a",
+        "leaf_end": "KR3g0029_WYG_004-66a",
+        "volume": 4
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "旅",
+          "full_name": "火山旅",
+          "bits_bottom_up": "001101",
+          "upper": "离",
+          "lower": "艮"
+        },
+        "changed": {
+          "name": "小过",
+          "full_name": "雷山小过",
+          "bits_bottom_up": "001100",
+          "upper": "震",
+          "lower": "艮"
+        },
+        "moving_position": 6,
+        "mutual": {
+          "name": "大过",
+          "full_name": "泽风大过",
+          "bits_bottom_up": "011110",
+          "upper": "兑",
+          "lower": "巽"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "lower",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "upper",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方生体"
+          },
+          "body_mutual": {
+            "half": "lower",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "upper",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "体生对方"
+          },
+          "changed_use": {
+            "half": "upper",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "对方克体"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

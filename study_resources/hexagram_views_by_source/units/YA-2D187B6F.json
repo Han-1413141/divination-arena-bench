@@ -1,0 +1,283 @@
+{
+  "case_id": "YA-2D187B6F",
+  "original_method": "yizhan_recorded",
+  "group": "jp02",
+  "context": "出题者在不久前见过一只蜘蛛，请按原列的六个日本通名判断。原题没有给标本照片或各物种的形态说明。\n此份赛前答帖所用本卦为天地否，动第2爻。",
+  "instructions": "从列出的六项中选择一种，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "40c873ade4f047b68e1cff083a862c11ce5d9a0234893a0fbfc33d1303fc0af8",
+      "native_unit_sha256": "40b046ce1489f5a90263e05185e9f192c51f618bfb26e0caa674d9099ca60feb",
+      "source_relative_path": "data/yizhan_recorded/YA-2D187B6F.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "最近见到的蜘蛛是哪一个？",
+          "options": [
+            "アカイロトリノフンダマシ",
+            "イエオニグモ",
+            "イオウイロハシリグモ",
+            "オウギグモ",
+            "コガネグモ",
+            "コハナグモ"
+          ]
+        }
+      ],
+      "original_form_sha256": "29da17b116e7e29444431aa96b00d621fe91c0f40971cefb36408e2f0920e7b0"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "天地否",
+        "changed_hex": null,
+        "moving_lines": [
+          2
+        ]
+      },
+      "calculated": {
+        "base_hex": "否",
+        "changed_hex": "讼",
+        "moving_lines": [
+          2
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "坤",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "艮",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "乾",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "巽",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "离",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坎",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "乾",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              2,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "2": {
+            "visited": [
+              2,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "3": {
+            "visited": [
+              3,
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "4": {
+            "visited": [
+              4
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              9
+            ],
+            "repeated": 6
+          },
+          "7": {
+            "visited": [
+              7,
+              1,
+              2,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "8": {
+            "visited": [
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "9": {
+            "visited": [
+              9,
+              6
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "000111",
+        "changed_bottom_to_top": "010111",
+        "moving_lines": [
+          2
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "12-06",
+        "base_hex": "否",
+        "changed_hex": "讼",
+        "king_wen": [
+          12,
+          6
+        ],
+        "chapter_row": 7,
+        "printed_target": "訟",
+        "reference_passage": "珪璧琮璋執贄見王百里寗戚應聘齊秦",
+        "original_notes": [
+          "需之/井"
+        ],
+        "source_leaf": "KR3g0029_WYG_001-56b",
+        "leaf_end": "KR3g0029_WYG_001-56b",
+        "volume": 1
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "否",
+          "full_name": "天地否",
+          "bits_bottom_up": "000111",
+          "upper": "乾",
+          "lower": "坤"
+        },
+        "changed": {
+          "name": "讼",
+          "full_name": "天水讼",
+          "bits_bottom_up": "010111",
+          "upper": "乾",
+          "lower": "坎"
+        },
+        "moving_position": 2,
+        "mutual": {
+          "name": "渐",
+          "full_name": "风山渐",
+          "bits_bottom_up": "001011",
+          "upper": "巽",
+          "lower": "艮"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "乾",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "对方生体"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "对方生体"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体生对方"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

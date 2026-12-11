@@ -1,0 +1,208 @@
+{
+  "era_class": "modern",
+  "edition_id": "v1.1.0 / 原主卷现代断事子集",
+  "model_id": "gpt-6.2-astra",
+  "reasoning_effort": "max",
+  "public_report": "https://github.com/Han-1413141/divination-arena-bench/blob/e53a9bc160305f1d66cd50e32d85382d0a5dbec7/raw_data/field_sources/legacy_pilot/README.md",
+  "formal_aggregate_file": "reports/v1.1.0/astra-direct/分组统计.csv",
+  "formal_aggregate_sha256": "bc390f5d8b4f4a3335850df546f8b8bd8a6c20c50433a07a43d1cf97ca0169e3",
+  "total": {
+    "name": "现代断事",
+    "planned": 94,
+    "correct": 52,
+    "incorrect": 39,
+    "abstained": 3,
+    "invalid": 0,
+    "technical_failure": 0,
+    "not_dispatched": 0,
+    "returned": 94,
+    "valid": 91,
+    "accuracy_fixed": [
+      52,
+      94
+    ],
+    "valid_coverage": [
+      91,
+      94
+    ],
+    "received_coverage": [
+      94,
+      94
+    ]
+  },
+  "by_method": [
+    {
+      "name": "纳甲六爻",
+      "planned": 62,
+      "correct": 33,
+      "incorrect": 28,
+      "abstained": 1,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 62,
+      "valid": 61,
+      "accuracy_fixed": [
+        33,
+        62
+      ],
+      "valid_coverage": [
+        61,
+        62
+      ],
+      "received_coverage": [
+        62,
+        62
+      ]
+    },
+    {
+      "name": "易占",
+      "planned": 16,
+      "correct": 8,
+      "incorrect": 7,
+      "abstained": 1,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 16,
+      "valid": 15,
+      "accuracy_fixed": [
+        8,
+        16
+      ],
+      "valid_coverage": [
+        15,
+        16
+      ],
+      "received_coverage": [
+        16,
+        16
+      ]
+    },
+    {
+      "name": "梅花易数",
+      "planned": 16,
+      "correct": 11,
+      "incorrect": 4,
+      "abstained": 1,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 16,
+      "valid": 15,
+      "accuracy_fixed": [
+        11,
+        16
+      ],
+      "valid_coverage": [
+        15,
+        16
+      ],
+      "received_coverage": [
+        16,
+        16
+      ]
+    }
+  ],
+  "by_evidence_and_time": [
+    {
+      "name": "独立结果档案 · 有事前发布依据",
+      "planned": 27,
+      "correct": 18,
+      "incorrect": 8,
+      "abstained": 1,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 27,
+      "valid": 26,
+      "accuracy_fixed": [
+        18,
+        27
+      ],
+      "valid_coverage": [
+        26,
+        27
+      ],
+      "received_coverage": [
+        27,
+        27
+      ]
+    },
+    {
+      "name": "当事人反馈 · 有事前发布依据",
+      "planned": 45,
+      "correct": 22,
+      "incorrect": 21,
+      "abstained": 2,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 45,
+      "valid": 43,
+      "accuracy_fixed": [
+        22,
+        45
+      ],
+      "valid_coverage": [
+        43,
+        45
+      ],
+      "received_coverage": [
+        45,
+        45
+      ]
+    },
+    {
+      "name": "独立结果档案 · 现存版本事前发布未确证",
+      "planned": 6,
+      "correct": 5,
+      "incorrect": 1,
+      "abstained": 0,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 6,
+      "valid": 6,
+      "accuracy_fixed": [
+        5,
+        6
+      ],
+      "valid_coverage": [
+        6,
+        6
+      ],
+      "received_coverage": [
+        6,
+        6
+      ]
+    },
+    {
+      "name": "事后回顾 · 现存版本事前发布未确证",
+      "planned": 16,
+      "correct": 7,
+      "incorrect": 9,
+      "abstained": 0,
+      "invalid": 0,
+      "technical_failure": 0,
+      "not_dispatched": 0,
+      "returned": 16,
+      "valid": 16,
+      "accuracy_fixed": [
+        7,
+        16
+      ],
+      "valid_coverage": [
+        16,
+        16
+      ],
+      "received_coverage": [
+        16,
+        16
+      ]
+    }
+  ],
+  "method_by_evidence_cross_tab": null,
+  "method_by_evidence_reason": "原已发布聚合表没有术数与证据层交叉表，未调用私有逐题分数反推。",
+  "qualifications": "旧卷含少数广为传播的体育事件和事后回顾，现代子集可作历史基线。其余六道混合诊断不列入。"
+}

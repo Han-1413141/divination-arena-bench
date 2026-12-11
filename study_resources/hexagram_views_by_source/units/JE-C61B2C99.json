@@ -1,0 +1,325 @@
+{
+  "case_id": "JE-C61B2C99",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/08/26(日) 08:40:47.80，预告揭晓时间为8月28日21时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "a4b4b6049a506da38962f8efde90990c60518b93edf6049d4e2e3062094e77d0",
+      "source_relative_path": "data/yizhan_recorded/JE-C61B2C99.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人前一天重新开始玩的是哪一款已经拥有的 PS2 游戏？",
+          "options": [
+            "機動戦士ガンダム ギレンの野望 アクシズの脅威Ｖ",
+            "サイレントヒル２ 最期の詩バージョン",
+            "三國志８ with PK",
+            "ＦＦ10",
+            "女神転生３マニアクス（クロニクルエディション）",
+            "桃太郎電鉄16"
+          ]
+        }
+      ],
+      "original_form_sha256": "dfd08b4c1cd334212dc196973b39cfa8921a26912f4494917b4cc8640515f5ed"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "e4b62b891d1c3d50e8114b12057aef19a89263f443ce7f378653ede0471f6e6c",
+      "source_relative_path": "data/yizhan_recorded/JE-C61B2C99.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人前一天重新开始玩的是哪一款已经拥有的 PS2 游戏？",
+          "options": [
+            "ＦＦ10",
+            "三國志８ with PK",
+            "桃太郎電鉄16",
+            "機動戦士ガンダム ギレンの野望 アクシズの脅威Ｖ",
+            "サイレントヒル２ 最期の詩バージョン",
+            "女神転生３マニアクス（クロニクルエディション）"
+          ]
+        }
+      ],
+      "original_form_sha256": "45eef931d6334b0fe6b032be80875cb38b4d5dbb199d41ae0f99d5506bb3ff86"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "4bb5ab49148cf47079ae00361aba1d17e17590dfcfc7a28430d7cfeac4a08ad5",
+      "source_relative_path": "data/yizhan_recorded/JE-C61B2C99.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人前一天重新开始玩的是哪一款已经拥有的 PS2 游戏？",
+          "options": [
+            "ＦＦ10",
+            "女神転生３マニアクス（クロニクルエディション）",
+            "サイレントヒル２ 最期の詩バージョン",
+            "機動戦士ガンダム ギレンの野望 アクシズの脅威Ｖ",
+            "桃太郎電鉄16",
+            "三國志８ with PK"
+          ]
+        }
+      ],
+      "original_form_sha256": "b46d6c333ed7d90579e01749ce449367efbd30816fb7731fa11b8eb51e82116f"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "火地晋",
+        "changed_hex": null,
+        "moving_lines": [
+          1
+        ]
+      },
+      "calculated": {
+        "base_hex": "晋",
+        "changed_hex": "噬嗑",
+        "moving_lines": [
+          1
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "坤",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "艮",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "离",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "坎",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "艮",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "震",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "坎",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "离",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              2,
+              8
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              8,
+              1
+            ],
+            "repeated": 2
+          },
+          "3": {
+            "visited": [
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "4": {
+            "visited": [
+              4,
+              1,
+              2,
+              8
+            ],
+            "repeated": 1
+          },
+          "6": {
+            "visited": [
+              6,
+              8,
+              1,
+              2
+            ],
+            "repeated": 8
+          },
+          "7": {
+            "visited": [
+              7,
+              3,
+              9
+            ],
+            "repeated": 9
+          },
+          "8": {
+            "visited": [
+              8,
+              1,
+              2
+            ],
+            "repeated": 8
+          },
+          "9": {
+            "visited": [
+              9
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "000101",
+        "changed_bottom_to_top": "100101",
+        "moving_lines": [
+          1
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "35-21",
+        "base_hex": "晋",
+        "changed_hex": "噬嗑",
+        "king_wen": [
+          35,
+          21
+        ],
+        "chapter_row": 22,
+        "printed_target": "噬嗑",
+        "reference_passage": "大尾小頭重不可摇上弱下強陰制其雌",
+        "original_notes": [
+          "咸之/坎同",
+          "雌作/雄"
+        ],
+        "source_leaf": "KR3g0029_WYG_003-24a",
+        "leaf_end": "KR3g0029_WYG_003-24a",
+        "volume": 3
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "晋",
+          "full_name": "火地晋",
+          "bits_bottom_up": "000101",
+          "upper": "离",
+          "lower": "坤"
+        },
+        "changed": {
+          "name": "噬嗑",
+          "full_name": "火雷噬嗑",
+          "bits_bottom_up": "100101",
+          "upper": "离",
+          "lower": "震"
+        },
+        "moving_position": 1,
+        "mutual": {
+          "name": "蹇",
+          "full_name": "水山蹇",
+          "bits_bottom_up": "001010",
+          "upper": "坎",
+          "lower": "艮"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "体生对方"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "对方克体"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "艮",
+            "element": "土",
+            "relation_to_body": "体生对方"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "震",
+            "element": "木",
+            "relation_to_body": "对方生体"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

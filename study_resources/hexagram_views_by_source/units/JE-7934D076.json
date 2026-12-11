@@ -1,0 +1,319 @@
+{
+  "case_id": "JE-7934D076",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/09/20(木) 22:45:45.98，预告揭晓时间为周日18时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "c90989fa514cdf4c53780df353782bc840a85d8101c92288140f1f2dce1f5c83",
+      "source_relative_path": "data/yizhan_recorded/JE-7934D076.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人正在看一部曾经卖座的电影 DVD，已看到中途。这部电影是什么？",
+          "options": [
+            "スターウォーズ（1977）",
+            "ハンニバル",
+            "バック・トゥ・ザ・フューチャー",
+            "俺たちに明日はない",
+            "アラビアのロレンス",
+            "エクソシスト"
+          ]
+        }
+      ],
+      "original_form_sha256": "4bf50140bbe81272f256d0e45dc78af6616433e9903bf787177c3d3c43cfc434"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "48ee923ba7bb8f727a86cd384fb611ea9b9f6a8a671625cb06a4e4d904a7b2f4",
+      "source_relative_path": "data/yizhan_recorded/JE-7934D076.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人正在看一部曾经卖座的电影 DVD，已看到中途。这部电影是什么？",
+          "options": [
+            "エクソシスト",
+            "ハンニバル",
+            "俺たちに明日はない",
+            "アラビアのロレンス",
+            "バック・トゥ・ザ・フューチャー",
+            "スターウォーズ（1977）"
+          ]
+        }
+      ],
+      "original_form_sha256": "7badc5a9421be807d7155049ff8b00629939b942d578bbb5323056515c74d86a"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "79afdb3c36d0dbd827593f0ec75f47eb8a405a8fed4e0c2559c0806797085d43",
+      "source_relative_path": "data/yizhan_recorded/JE-7934D076.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人正在看一部曾经卖座的电影 DVD，已看到中途。这部电影是什么？",
+          "options": [
+            "俺たちに明日はない",
+            "スターウォーズ（1977）",
+            "アラビアのロレンス",
+            "ハンニバル",
+            "バック・トゥ・ザ・フューチャー",
+            "エクソシスト"
+          ]
+        }
+      ],
+      "original_form_sha256": "5733712a3fd9f51dd72ffd3218f0c3f2b9497008ba073e9fb315d283c6ab7095"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "泽水困",
+        "changed_hex": null,
+        "moving_lines": [
+          2
+        ]
+      },
+      "calculated": {
+        "base_hex": "困",
+        "changed_hex": "萃",
+        "moving_lines": [
+          2
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "坎",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "离",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "兑",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "巽",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "艮",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "坤",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "兑",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1
+            ],
+            "repeated": 1
+          },
+          "2": {
+            "visited": [
+              2,
+              9,
+              7
+            ],
+            "repeated": 2
+          },
+          "3": {
+            "visited": [
+              3,
+              7,
+              2,
+              9
+            ],
+            "repeated": 7
+          },
+          "4": {
+            "visited": [
+              4
+            ],
+            "repeated": 4
+          },
+          "6": {
+            "visited": [
+              6,
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "7": {
+            "visited": [
+              7,
+              2,
+              9
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              4
+            ],
+            "repeated": 4
+          },
+          "9": {
+            "visited": [
+              9,
+              7,
+              2
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "010110",
+        "changed_bottom_to_top": "000110",
+        "moving_lines": [
+          2
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "47-45",
+        "base_hex": "困",
+        "changed_hex": "萃",
+        "king_wen": [
+          47,
+          45
+        ],
+        "chapter_row": 46,
+        "printed_target": "萃",
+        "reference_passage": "被髮獸心難與比隣來如飄風去似絶絃為狼所殘",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_004-18b",
+        "leaf_end": "KR3g0029_WYG_004-18b",
+        "volume": 4
+      }
+    },
+    "meihua_single": {
+      "Q1": {
+        "base": {
+          "name": "困",
+          "full_name": "泽水困",
+          "bits_bottom_up": "010110",
+          "upper": "兑",
+          "lower": "坎"
+        },
+        "changed": {
+          "name": "萃",
+          "full_name": "泽地萃",
+          "bits_bottom_up": "000110",
+          "upper": "兑",
+          "lower": "坤"
+        },
+        "moving_position": 2,
+        "mutual": {
+          "name": "家人",
+          "full_name": "风火家人",
+          "bits_bottom_up": "101011",
+          "upper": "巽",
+          "lower": "离"
+        },
+        "mutual_basis": "本卦",
+        "mutual_lower_positions": [
+          2,
+          3,
+          4
+        ],
+        "mutual_upper_positions": [
+          3,
+          4,
+          5
+        ],
+        "roles": {
+          "body": {
+            "half": "upper",
+            "trigram": "兑",
+            "element": "金",
+            "relation_to_body": "比和"
+          },
+          "use": {
+            "half": "lower",
+            "trigram": "坎",
+            "element": "水",
+            "relation_to_body": "体生对方"
+          },
+          "body_mutual": {
+            "half": "upper",
+            "trigram": "巽",
+            "element": "木",
+            "relation_to_body": "体克对方"
+          },
+          "use_mutual": {
+            "half": "lower",
+            "trigram": "离",
+            "element": "火",
+            "relation_to_body": "对方克体"
+          },
+          "changed_use": {
+            "half": "lower",
+            "trigram": "坤",
+            "element": "土",
+            "relation_to_body": "对方生体"
+          }
+        },
+        "month_qi": null
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": [],
+    "meihua_single": []
+  }
+}

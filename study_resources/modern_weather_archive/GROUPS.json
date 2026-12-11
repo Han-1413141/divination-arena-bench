@@ -1,0 +1,63 @@
+{
+  "india": {
+    "event": "year + original printed mansion window, shared across three station questions",
+    "stronger_split": "calendar year as block; same four almanac series recur in every year",
+    "station_sites": 3,
+    "years": [
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003
+    ],
+    "source_series": 4,
+    "dates_per_year": 13
+  },
+  "east_asia": {
+    "CN-WX-01": {
+      "method": "六爻",
+      "local_cast_day": "2022-08-19",
+      "author_group": "CN-owner-01",
+      "reader_group": "CN-reader-01"
+    },
+    "CN-WX-02": {
+      "method": "六爻",
+      "local_cast_day": "2023-01-11",
+      "author_group": "CN-owner-02",
+      "reader_group": "CN-reader-02"
+    },
+    "CN-WX-03": {
+      "method": "大六壬",
+      "local_cast_day": "2023-03-26",
+      "author_group": "CN-owner-03",
+      "reader_group": "CN-reader-03"
+    },
+    "CN-BJ-20220621": {
+      "method": "金口诀",
+      "local_reader_day": "2022-06-19",
+      "author_group": "CN-owner-04",
+      "reader_group": "CN-reader-04",
+      "cross_role": "本帖较早六壬读者与 CN-WX-03 首答为同一人；该人的北京原盘不完整，未作为本题评分的金口诀读者。"
+    },
+    "JP-TOKYO-2023-JA": {
+      "method": "六变中筮",
+      "author_display_groups": [
+        "O",
+        "K",
+        "K",
+        "K",
+        "S",
+        "N"
+      ],
+      "person_dedup": "作者仅用首字母刊出，不能把三个 K 核定为三个不同人。",
+      "date_group": "东京2023年7至8月；原占日期未单列",
+      "selected_rows": 6,
+      "clusters": 1
+    }
+  }
+}

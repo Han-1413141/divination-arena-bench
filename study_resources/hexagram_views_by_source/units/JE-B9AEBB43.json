@@ -1,0 +1,252 @@
+{
+  "case_id": "JE-B9AEBB43",
+  "original_method": "yizhan_recorded",
+  "group": "jp03_daily",
+  "context": "出题时间为日本当地时间 2018/10/15(月) 01:16:37.26，预告揭晓时间为旅行返家后，10月21日23时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+  "instructions": "每问选一个选项，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+      "native_unit_sha256": "687fe78f4c2708a35e4d5b451907d59e6648163546b16f78d222a700c83f2322",
+      "source_relative_path": "data/yizhan_recorded/JE-B9AEBB43.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人已确定要旅行，这次的目的地是哪里？ 各地在原题中的宣传语分别强调：人口交流和城市活力；花木、青年与互助；伊势志摩国立公园与自然和人；山川海与居民；水绿、历史、教育与国际文化观光；温泉与球磨烧酒。出题人说返家后揭晓。",
+          "options": [
+            "北海道函馆市",
+            "茨城县大子町",
+            "三重县志摩市",
+            "高知县四万十町",
+            "岛根县松江市",
+            "熊本县人吉市"
+          ]
+        }
+      ],
+      "original_form_sha256": "f97487e69861791704bd87370318ab21199489abc77ab3259569d10e4c0e4bb0"
+    },
+    "A": {
+      "native_manifest_sha256": "0c384ea8b32ea3e76b726a72d320b6983948eb22c9727a33d4e39ae7725f1a7f",
+      "native_unit_sha256": "951c322d3a28aeb1b7088c9ff6f1074c1b107f2d6c88d3ce61fe3f9daf56a70e",
+      "source_relative_path": "data/yizhan_recorded/JE-B9AEBB43.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人已确定要旅行，这次的目的地是哪里？ 各地在原题中的宣传语分别强调：人口交流和城市活力；花木、青年与互助；伊势志摩国立公园与自然和人；山川海与居民；水绿、历史、教育与国际文化观光；温泉与球磨烧酒。出题人说返家后揭晓。",
+          "options": [
+            "熊本县人吉市",
+            "岛根县松江市",
+            "三重县志摩市",
+            "北海道函馆市",
+            "茨城县大子町",
+            "高知县四万十町"
+          ]
+        }
+      ],
+      "original_form_sha256": "d4254254f7a9fe7e5e22df057637225564e06c3e0032f3337756449cfb448d64"
+    },
+    "B": {
+      "native_manifest_sha256": "763de114cd40db1692e024df1a1449df30ee0cda626f117b6d2dd1676a21c798",
+      "native_unit_sha256": "4278993d7b7f25c8724784fe1739178b461c706334bf33b5367e7e465a407357",
+      "source_relative_path": "data/yizhan_recorded/JE-B9AEBB43.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "出题人已确定要旅行，这次的目的地是哪里？ 各地在原题中的宣传语分别强调：人口交流和城市活力；花木、青年与互助；伊势志摩国立公园与自然和人；山川海与居民；水绿、历史、教育与国际文化观光；温泉与球磨烧酒。出题人说返家后揭晓。",
+          "options": [
+            "茨城县大子町",
+            "高知县四万十町",
+            "三重县志摩市",
+            "熊本县人吉市",
+            "岛根县松江市",
+            "北海道函馆市"
+          ]
+        }
+      ],
+      "original_form_sha256": "fb84cec103ba7ec9b92b3443823f932112b7370a09f88e1039880fd6ca044309"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "火山旅",
+        "changed_hex": "兑为泽",
+        "moving_lines": null
+      },
+      "calculated": {
+        "base_hex": "旅",
+        "changed_hex": "兑",
+        "moving_lines": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": null,
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "艮",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "巽",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "兑",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "兑",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "离",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "兑",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "巽",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "离",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              8,
+              4,
+              7
+            ],
+            "repeated": 7
+          },
+          "2": {
+            "visited": [
+              2,
+              4,
+              7
+            ],
+            "repeated": 7
+          },
+          "3": {
+            "visited": [
+              3,
+              7
+            ],
+            "repeated": 7
+          },
+          "4": {
+            "visited": [
+              4,
+              7
+            ],
+            "repeated": 7
+          },
+          "6": {
+            "visited": [
+              6,
+              9
+            ],
+            "repeated": 9
+          },
+          "7": {
+            "visited": [
+              7
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              4,
+              7
+            ],
+            "repeated": 7
+          },
+          "9": {
+            "visited": [
+              9
+            ],
+            "repeated": 9
+          }
+        },
+        "base_bottom_to_top": "001101",
+        "changed_bottom_to_top": "110110",
+        "moving_lines": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "56-58",
+        "base_hex": "旅",
+        "changed_hex": "兑",
+        "king_wen": [
+          56,
+          58
+        ],
+        "chapter_row": 58,
+        "printed_target": "兊",
+        "reference_passage": "秦併六國更相克賊獲惠質圉鄭被其咎",
+        "original_notes": [],
+        "source_leaf": "KR3g0029_WYG_004-65b",
+        "leaf_end": "KR3g0029_WYG_004-65b",
+        "volume": 4
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": []
+  }
+}

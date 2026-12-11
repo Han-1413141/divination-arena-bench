@@ -1,0 +1,234 @@
+{
+  "case_id": "YA-C9DE0573",
+  "original_method": "yizhan_recorded",
+  "group": "jp02",
+  "context": "出题者近日见到一只跳蛛。原题给出日本种名及所列汉字写法，未附照片。\n此份赛前答帖所用本卦为风泽中孚，动第4、5爻。另列六个卦符，按书写次序为震、震、离、坤、乾、坎。",
+  "instructions": "从列出的六项中选择一种，提交完整选项文字。",
+  "native_forms": {
+    "source": {
+      "native_manifest_sha256": "40c873ade4f047b68e1cff083a862c11ce5d9a0234893a0fbfc33d1303fc0af8",
+      "native_unit_sha256": "77ee62eda3aa04c4362b58046b449814352c93d71a4eba068cf566fcda11d82d",
+      "source_relative_path": "data/yizhan_recorded/YA-C9DE0573.json",
+      "questions": [
+        {
+          "id": "Q1",
+          "prompt": "近日见到的跳蛛是哪一个？",
+          "options": [
+            "アシブトハエトリ（脚太蠅捕）",
+            "イナズマ／イナヅマハエトリ（稲妻蠅捕）",
+            "カラスハエトリ（烏蠅捕）",
+            "マミジロハエトリ（眉白蠅捕）",
+            "ムツバハエトリ（六歯蠅捕）",
+            "メガネアサヒハエトリ（眼鏡朝日蠅捕）"
+          ]
+        }
+      ],
+      "original_form_sha256": "9ec28e4ea3d180c38334fa889f34300b98bb98216c39dc4866a71b99594842cd"
+    }
+  },
+  "inputs": {
+    "Q1": {
+      "recorded": {
+        "base_hex": "风泽中孚",
+        "changed_hex": "火泽睽",
+        "moving_lines": null
+      },
+      "calculated": {
+        "base_hex": "中孚",
+        "changed_hex": "睽",
+        "moving_lines": [
+          4,
+          5
+        ]
+      },
+      "month_branch": null
+    }
+  },
+  "time_inputs": null,
+  "calendar_lookup": null,
+  "companion_inputs": [],
+  "other_source_notation": {
+    "sequence_in_written_order": [
+      "震",
+      "震",
+      "离",
+      "坤",
+      "乾",
+      "坎"
+    ],
+    "orientation": "此处原帖未注明从初爻还是从上爻开始。"
+  },
+  "views": {
+    "xiaochengtu": {
+      "Q1": {
+        "edition": "霍斐然小成图八宫",
+        "grid": [
+          [
+            4,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            8,
+            1,
+            6
+          ]
+        ],
+        "center": null,
+        "cells": {
+          "1": {
+            "ground": "坎",
+            "sky": "兑",
+            "from": "本下"
+          },
+          "2": {
+            "ground": "坤",
+            "sky": "震",
+            "from": "本下互"
+          },
+          "3": {
+            "ground": "震",
+            "sky": "离",
+            "from": "变上"
+          },
+          "4": {
+            "ground": "巽",
+            "sky": "艮",
+            "from": "本上互"
+          },
+          "6": {
+            "ground": "乾",
+            "sky": "离",
+            "from": "变下互"
+          },
+          "7": {
+            "ground": "兑",
+            "sky": "兑",
+            "from": "变下"
+          },
+          "8": {
+            "ground": "艮",
+            "sky": "坎",
+            "from": "变上互"
+          },
+          "9": {
+            "ground": "离",
+            "sky": "巽",
+            "from": "本上"
+          }
+        },
+        "forward_paths": {
+          "1": {
+            "visited": [
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "2": {
+            "visited": [
+              2,
+              3,
+              9,
+              4,
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "3": {
+            "visited": [
+              3,
+              9,
+              4,
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "4": {
+            "visited": [
+              4,
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "6": {
+            "visited": [
+              6,
+              9,
+              4,
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "7": {
+            "visited": [
+              7
+            ],
+            "repeated": 7
+          },
+          "8": {
+            "visited": [
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          },
+          "9": {
+            "visited": [
+              9,
+              4,
+              8,
+              1,
+              7
+            ],
+            "repeated": 7
+          }
+        },
+        "base_bottom_to_top": "110011",
+        "changed_bottom_to_top": "110101",
+        "moving_lines": [
+          4,
+          5
+        ]
+      }
+    },
+    "yilin": {
+      "Q1": {
+        "pair_key": "61-38",
+        "base_hex": "中孚",
+        "changed_hex": "睽",
+        "king_wen": [
+          61,
+          38
+        ],
+        "chapter_row": 39,
+        "printed_target": "睽",
+        "reference_passage": "懸貆素餐食非其任失輿剝廬休坐徙居",
+        "original_notes": [
+          "頤之/益"
+        ],
+        "source_leaf": "KR3g0029_WYG_004-91b",
+        "leaf_end": "KR3g0029_WYG_004-91b",
+        "volume": 4
+      }
+    }
+  },
+  "companion_views": {
+    "xiaochengtu": [],
+    "yilin": []
+  }
+}

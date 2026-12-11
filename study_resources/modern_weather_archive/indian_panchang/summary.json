@@ -1,0 +1,74 @@
+{
+  "edition": "ICAR rainfall archive, independent station-window adaptation",
+  "reference": "2008, ISBN 978-81-904360-5-2, Appendix I–II",
+  "first_year": 1994,
+  "last_year": 2003,
+  "periods_per_year": 13,
+  "regional_forecast_period_clusters": 130,
+  "station_windows": 390,
+  "original_annual_almanac_editions": 40,
+  "qualitative_forecasts_possible": 520,
+  "all_three_station_decoding_consensus_size": {
+    "0": 5,
+    "1": 510,
+    "2": 5
+  },
+  "raw_author_predictions_published": false,
+  "human_reconstruction_holds_out_target_station": true,
+  "human_baseline_source": "calculated from study tables, not a tournament score",
+  "by_editor": {
+    "Sri Nemani Vari Gantala Panchang": {
+      "station_windows": 390,
+      "scored": 381,
+      "correct": 118,
+      "ambiguous_or_inconsistent": 9,
+      "accuracy_pct": 30.97
+    },
+    "Mukteswara Siddhanti Panchang": {
+      "station_windows": 390,
+      "scored": 374,
+      "correct": 96,
+      "ambiguous_or_inconsistent": 16,
+      "accuracy_pct": 25.67
+    },
+    "Pidaparthi Vari Panchang": {
+      "station_windows": 390,
+      "scored": 384,
+      "correct": 112,
+      "ambiguous_or_inconsistent": 6,
+      "accuracy_pct": 29.17
+    },
+    "Vissapragada Vari Panchang": {
+      "station_windows": 390,
+      "scored": 385,
+      "correct": 127,
+      "ambiguous_or_inconsistent": 5,
+      "accuracy_pct": 32.99
+    }
+  },
+  "class_counts_by_station": {
+    "Ananthapur": {
+      "小雨量": 35,
+      "无雨": 26,
+      "中等雨量": 26,
+      "大雨量": 43
+    },
+    "Hayathnagar (Ranga Reddy district)": {
+      "小雨量": 33,
+      "大雨量": 38,
+      "中等雨量": 42,
+      "无雨": 17
+    },
+    "Visakhapatnam": {
+      "无雨": 13,
+      "中等雨量": 21,
+      "大雨量": 74,
+      "小雨量": 22
+    }
+  },
+  "printed_station_measurements": 390,
+  "complete_contemporaneous_original_charts": 0,
+  "formal_contest_champions": 0,
+  "model_requests": 0,
+  "question_sha256": "9931dbd18812a74a8bcd4ec0598547cfe9e32412a723e4e456cf558040c94d2c"
+}
