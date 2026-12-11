@@ -1,0 +1,121 @@
+{
+  "dimension": {
+    "rows": 3,
+    "columns": 4
+  },
+  "coordinates": [
+    {
+      "label": "A1",
+      "row_symbol": "A",
+      "column_number": 1,
+      "logical_xy_zero_based": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "A2",
+      "row_symbol": "A",
+      "column_number": 2,
+      "logical_xy_zero_based": [
+        1,
+        0
+      ]
+    },
+    {
+      "label": "A3",
+      "row_symbol": "A",
+      "column_number": 3,
+      "logical_xy_zero_based": [
+        2,
+        0
+      ]
+    },
+    {
+      "label": "A4",
+      "row_symbol": "A",
+      "column_number": 4,
+      "logical_xy_zero_based": [
+        3,
+        0
+      ]
+    },
+    {
+      "label": "B1",
+      "row_symbol": "B",
+      "column_number": 1,
+      "logical_xy_zero_based": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "B2",
+      "row_symbol": "B",
+      "column_number": 2,
+      "logical_xy_zero_based": [
+        1,
+        1
+      ]
+    },
+    {
+      "label": "B3",
+      "row_symbol": "B",
+      "column_number": 3,
+      "logical_xy_zero_based": [
+        2,
+        1
+      ]
+    },
+    {
+      "label": "B4",
+      "row_symbol": "B",
+      "column_number": 4,
+      "logical_xy_zero_based": [
+        3,
+        1
+      ]
+    },
+    {
+      "label": "C1",
+      "row_symbol": "C",
+      "column_number": 1,
+      "logical_xy_zero_based": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "C2",
+      "row_symbol": "C",
+      "column_number": 2,
+      "logical_xy_zero_based": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "C3",
+      "row_symbol": "C",
+      "column_number": 3,
+      "logical_xy_zero_based": [
+        2,
+        2
+      ]
+    },
+    {
+      "label": "C4",
+      "row_symbol": "C",
+      "column_number": 4,
+      "logical_xy_zero_based": [
+        3,
+        2
+      ]
+    }
+  ],
+  "geometry": "横坐标为选项列序号，纵坐标为选项行序号。此处不给像素边界、比例尺、投影、经纬度或地貌。",
+  "scope_by_case": {
+    "MD-01": "发布地图本体上核到了顶行 A、中行 B、底行 C，数字自左向右递增。",
+    "MD-02": "官方公布的选格使用相同的12个格号。本表坐标表示选项的逻辑位置，第二幅航拍图的纵向标签还没有用原始字节逐格核验。"
+  }
+}

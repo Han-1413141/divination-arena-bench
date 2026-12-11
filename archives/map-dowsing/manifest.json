@@ -1,0 +1,96 @@
+{
+  "edition": "map-dowsing-v17-archive-1",
+  "subset_status": "archive_optional_inputs_missing",
+  "model_dispatch_allowed": false,
+  "event_count": 1,
+  "distinct_target_count": 2,
+  "case_count_ready_for_same_map_comparison": 0,
+  "cases": [
+    {
+      "case_id": "MD-01",
+      "method": "map_dowsing",
+      "shared_event_cluster": "MD-C01",
+      "context_zh": "有人新发现一处岩面刻纹，正准备向遗产记录机构登记。",
+      "question_zh": "请结合此目标的实物照片和所附航拍格图，选出实物所在的一格。只提交一个格号。",
+      "question_en": "Use the target photograph and the gridded aerial photograph for this case. Which cell contains the target? Submit one cell label.",
+      "context_en": "A newly discovered example of rock art is being submitted to the heritage record.",
+      "options_in_grid_order": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "required_assets": [
+        {
+          "role": "target_photo",
+          "gallery_size_px": [
+            700,
+            583
+          ]
+        },
+        {
+          "role": "gridded_aerial_map",
+          "gallery_size_px": [
+            800,
+            409
+          ]
+        }
+      ],
+      "provided_image_count": 0,
+      "ready_for_comparable_test": false,
+      "available_condition": "grid_only_reference",
+      "historical_method": "同一目标的两组看同一实物照和同一格图。探测组使用自选工具，猜测组自选猜测方法。"
+    },
+    {
+      "case_id": "MD-02",
+      "method": "map_dowsing",
+      "shared_event_cluster": "MD-C01",
+      "context_zh": "一处古迹附近有一块可见石英条纹的巨石。",
+      "question_zh": "请结合此目标的实物照片和所附航拍格图，选出实物所在的一格。只提交一个格号。",
+      "question_en": "Use the target photograph and the gridded aerial photograph for this case. Which cell contains the target? Submit one cell label.",
+      "context_en": "A quartz-striped boulder lies near an ancient site.",
+      "options_in_grid_order": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "required_assets": [
+        {
+          "role": "target_photo",
+          "gallery_size_px": [
+            750,
+            563
+          ]
+        },
+        {
+          "role": "gridded_aerial_map",
+          "gallery_size_px": [
+            800,
+            413
+          ]
+        }
+      ],
+      "provided_image_count": 0,
+      "ready_for_comparable_test": false,
+      "available_condition": "grid_only_reference",
+      "historical_method": "同一目标的两组看同一实物照和同一格图。探测组使用自选工具，猜测组自选猜测方法。"
+    }
+  ]
+}
