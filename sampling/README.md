@@ -1,6 +1,6 @@
 # 多术数离线出卷器
 
-本工具可读取 v1.3.0 至 v1.7.0。两份顶层公开目录须属于同一版本。各版公开文件与复现命令见[使用说明](PUBLICATION.md)。
+本工具可读取 v1.3.0 至 v1.8.0。两份顶层公开目录须属于同一版本。各版公开文件与复现命令见[使用说明](PUBLICATION.md)。
 
 在 v1.3 的公开材料上已经抽出一份跨九种术数的百题示例。先排除已发行固定百题的全部 91 案，再从其余 110 个题包、107 个事件组、137 个计分项中选取。示例卷的 **100 个计分项来自 81 个题包、81 个事件组、74 个不可拆的抽样组**。这次只生成研究方清单和校验文件，没有发布新样本、发送模型请求或读取答案。
 
@@ -79,7 +79,7 @@ python -B sampling/verify_prashna.py --root .
 
 六个西非原案合计七个计分项，可用两种地占派生盘分别作答；旧版两案及 Astroland 七案各有一张印度卜问盘。另十二案可在独立档案中按同样方式作答。每一份卷中同一案号最多选一个术数，沿用原来源组。两种地占方法合计十四个方法机会，仅涉及七个原事实。派生卷没有原赛该术法的人类成绩；不可转记原赛榜首或原答分数。
 
-以下命令从本版仓库根目录运行。同一案若要用不同方法对照，分别出卷，最终按原案和相同题号配对。
+以下 v1.7 示例从 v1.7 仓库根目录运行。同一案若要用不同方法对照，分别出卷，最终按原案和相同题号配对。
 
 ~~~sh
 python -B sampling/sampler.py capacity --root . --include-view geomancy --include-view prashna --methods western_15 islamic_16 jyotish_prashna
@@ -111,3 +111,18 @@ python -B sampling/sampler.py sample --root . --include-view prashna --views der
 python -B sampling/sampler.py sample --root . --include-view prashna --views derived --methods jyotish_prashna --evidence derived_horary_retrospective_same_event --total 5 --seed indic-v17 --out indic-withheld.json
 python -B sampling/horary_archive.py verify --paper sampling/v17_horary_archive_example.json
 ~~~
+
+## v1.8 卢恩回访卷
+
+这一卷有七份事前记录，包含八个可验证的回答，涉及六组关联事件。旅行预订与面试后获聘有不同的原盘和事实，但同一人正等面试结果再安排旅行，两问留在同一个事件组。一次求职联系中两家公司的回电各计一项，进入同一份题包。
+
+六张盘来自同一位读者，涵盖七项回答。另一张盘由题主自己解读，涵盖一项。按供盘者抽卷能抽到的非零题量为 1、7 或 8 项。指定已经用过的卷或案号时，查询范围会跨越证据层、事件和已知用户角色；同一档案中的多个参与者可以把这些组间接连通。题量以程序返回的实际容量为准。
+
+~~~sh
+python -B sampling/sampler.py capacity --root . --methods runes --evidence ordinary_rune_followup_directional
+python -B sampling/sampler.py sample --root . --methods runes --evidence ordinary_rune_followup_directional --total 8 --seed rune-followup-v18 --out sampling/v18_runes_followup.json
+python -B sampling/sampler.py verify --root . --paper sampling/v18_runes_followup.json
+python -B sampling/sampler.py verify --root ../divination-arena-bench-v1.7 --paper sampling/v17_profile_example.json
+~~~
+
+每个事实沿用原题冻结的选项顺序。完整的题包摘要和匿名来源组见[本次八项卷](v18_runes_followup.json)，排除旧案例后的可用项数及旧卷重放结果见[核验记录](v18_validation.json)。模型答对数和原论坛读者答对数须分别计算。

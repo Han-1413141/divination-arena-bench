@@ -29,7 +29,7 @@ def read_public_file(base, relative, expected=None):
 def add_prashna(bank):
     """保留原题号、事件和题主组，只向原案登记一种可选盘面。"""
     root = Path(bank["root"])
-    need(bank["version"] in {"1.4.0", "1.5.0", "1.6.0", "1.7.0"}, "印度卜问附卷适用 v1.4.0 至 v1.7.0")
+    need(bank["version"] in {"1.4.0", "1.5.0", "1.6.0", "1.7.0", "1.8.0"}, "印度卜问附卷适用 v1.4.0 至 v1.8.0")
     _, manifest, sha = read_public_file(root, SUPPLEMENT)
     need(manifest["method"] == METHOD, "变体清单的方法标识不符")
     pairs = manifest["pairs"]

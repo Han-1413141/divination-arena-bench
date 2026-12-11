@@ -287,11 +287,16 @@ def audit(bank, paper):
     if contract["sampler_sha256"] != digest(Path(__file__)) or contract["reader_sha256"] != digest(
         HERE / "public_bank.py"
     ):
-        archive_names = {"1.3.0": "frozen_v13", "1.4.0": "frozen_v14", "1.5.0": "frozen_v15", "1.6.0": "frozen_v16"}
+        archive_names = {"1.3.0": "frozen_v13", "1.4.0": "frozen_v14", "1.5.0": "frozen_v15", "1.6.0": "frozen_v16", "1.7.0": "frozen_v17"}
         need(contract["bank_version"] in archive_names, "没有与该卷承诺匹配的程序版本")
         need(contract["bank_version"] == bank["version"], "复现旧卷须提供当次公开版本的 --root")
         archive = HERE / archive_names[contract["bank_version"]]
-        script = "prashna_sampler.py" if "prashna_pairs/manifest.json" in contract["public_metadata_sha256"] else "sampler.py"
+        # v1.7 的通用入口可从契约自动加载地占和印度卜问。更早的印度盘示例使用专门入口。
+        old_prashna = (
+            contract["bank_version"] in {"1.4.0", "1.5.0", "1.6.0"}
+            and "prashna_pairs/manifest.json" in contract["public_metadata_sha256"]
+        )
+        script = "prashna_sampler.py" if old_prashna else "sampler.py"
         need(
             (archive / "sampler.py").is_file()
             and (archive / "public_bank.py").is_file()

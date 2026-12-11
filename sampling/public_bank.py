@@ -52,8 +52,8 @@ def register(root, *, extra_views=()):
         original["version"] == supplemental["version"],
         "editions.json 和 supplements.json 版本不一致",
     )
-    supported_versions = {"1.3.0", "1.4.0", "1.5.0", "1.6.0", "1.7.0"}
-    need(original["version"] in supported_versions, "仅接受 v1.3.0 至 v1.7.0 的已登记目录")
+    supported_versions = {"1.3.0", "1.4.0", "1.5.0", "1.6.0", "1.7.0", "1.8.0"}
+    need(original["version"] in supported_versions, "仅接受 v1.3.0 至 v1.8.0 的已登记目录")
     eventmap = metadata("forms/supplement_clusters.json")
     sourceblocks = {}
     current_minor = int(original["version"].split(".")[1])
@@ -135,8 +135,13 @@ def register(root, *, extra_views=()):
         for cid in ids:
             cases[cid]["source_blocks"].append(block)
 
-    if original["version"] == "1.7.0":
-        roles = metadata("forms/v17_horary_source_roles.json")
+    role_files = []
+    if current_minor >= 7:
+        role_files.append("forms/v17_horary_source_roles.json")
+    if current_minor >= 8:
+        role_files.append("forms/v18_rune_roles.json")
+    for role_file in role_files:
+        roles = metadata(role_file)
         for holder, members in roles["cross_stratum_exclusion_blocks"].items():
             need(
                 members and len(members) == len(set(members)) and set(members) <= cases.keys(),

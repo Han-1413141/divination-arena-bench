@@ -73,6 +73,11 @@ jobs:
           ref: cf37d5a24550623b41c18bd4f0495b41f54d57ed
           path: historical-releases/v16
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 7d99066b711bcdc3ed6c3e2f6d154b55739d7126
+          path: historical-releases/v17
+          persist-credentials: false
       - name: Reproduce current and frozen clustered papers
         run: |
           python3 -m pip install -r sampling/requirements.txt
@@ -80,7 +85,7 @@ jobs:
           python3 -B -m horary_prashna_v17 check
           python3 -B sampling/horary_archive.py verify --paper sampling/v17_horary_archive_example.json
           python3 -B sampling/build_geomancy_views.py --check
-          python3 -B sampling/verify_v17_views.py --v13 historical-releases/v13 --v14 historical-releases/v14 --v15 historical-releases/v15 --v16 historical-releases/v16 --out sampling/v17_views_validation.json
+          python3 -B sampling/verify_v18.py --v13 historical-releases/v13 --v14 historical-releases/v14 --v15 historical-releases/v15 --v16 historical-releases/v16 --v17 historical-releases/v17 --out sampling/v18_validation.json
       - name: Verify all paired charts, question IDs and source hashes
         run: python3 -B paired.py verify
       - name: Verify shared calendrical features

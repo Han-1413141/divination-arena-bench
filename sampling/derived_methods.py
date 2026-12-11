@@ -138,7 +138,7 @@ def extend(bank, names):
         from prashna_sampler import add_prashna
 
         add_prashna(bank)
-        if bank["version"] == "1.7.0":
+        if bank["version"] in {"1.7.0", "1.8.0"}:
             register_forum_prashna(bank)
     if names:
         bank["commitments"]["@reader/derived_methods.py"] = digest(Path(__file__))
