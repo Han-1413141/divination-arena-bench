@@ -1,0 +1,61 @@
+{
+  "edition": "field07-ptt-two-source-frozen",
+  "cases": [
+    {
+      "case_id": "F07-PTT-1725380942",
+      "source": "https://www.ptt.cc/bbs/kualab/M.1725380942.A.126.html",
+      "source_hash": "b1e92896af2601ecbfa832703fe4b2788dd2283104640c96abba34511d467941",
+      "question": "问事者面试后会获该岗位录取吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "draft_packets/daliuren/F07-PTT-1725380942.json",
+          "sha256": "cf61b05848f10a012fe0d2da712c6b46e41ae2e97ab0f3c032677812d3a4b621"
+        },
+        "qimen_time": {
+          "path": "draft_packets/qimen_time/F07-PTT-1725380942.json",
+          "sha256": "c9ff2a68aff8a34027dd6faa4593411e09f0736a6727547d002f9eb4051fe02b"
+        },
+        "xiaoliuren": {
+          "path": "draft_packets/xiaoliuren/F07-PTT-1725380942.json",
+          "sha256": "6f7bd99eec6b6714d5dea0db6f5a54d1154bd9bf4b1336e3428a6e42248c898c"
+        },
+        "meihua_time": {
+          "path": "draft_packets/meihua_time/F07-PTT-1725380942.json",
+          "sha256": "25cb97f2434be34719e1dbcf6bc4e0b9e83385c0717b0f461c8cf3daa8b0c8d7"
+        }
+      }
+    },
+    {
+      "case_id": "F07-PTT-1316232197",
+      "source": "https://www.ptt.cc/bbs/kualab/M.1316232197.A.4A8.html",
+      "source_hash": "2317a7ea3ca5e423ef298f2b71997c4768b71ef1137892fbd9a68e60c67c67f8",
+      "question": "问事者会在所问的公务员考试上榜吗？",
+      "options": [
+        "是",
+        "否"
+      ],
+      "packets": {
+        "daliuren": {
+          "path": "draft_packets/daliuren/F07-PTT-1316232197.json",
+          "sha256": "28feda173723561875e8b85651c292e9ff943669e9ddf6867d3e7c6eb8607398"
+        },
+        "qimen_time": {
+          "path": "draft_packets/qimen_time/F07-PTT-1316232197.json",
+          "sha256": "ce9c838fafda9856a14258dcea08dfd8074d3ca7da4f071d3b85edfe18212c90"
+        },
+        "xiaoliuren": {
+          "path": "draft_packets/xiaoliuren/F07-PTT-1316232197.json",
+          "sha256": "53a886ff26eaa95fba45b90c64cc24d49c419ad352f6000cd38613d001aa8cd7"
+        },
+        "meihua_time": {
+          "path": "draft_packets/meihua_time/F07-PTT-1316232197.json",
+          "sha256": "3009515dea48e750c6a4a5e8097718934603d3b0c77b80f1fdcd60ac8757fb4a"
+        }
+      }
+    }
+  ]
+}

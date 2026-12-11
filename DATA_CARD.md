@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+[现代实占第七批](field_round7/)新增 23 个现代案例，覆盖六爻、签占、小雷诺曼、西洋卜问和印度 KP 编号卜问。新卷按原案证据分层。[同案时刻比较](study_resources/modern_time_comparison/)可离线出卷，四法共用 83 案，五法共用 40 案。
+
 [现代实占第六批](field_round6/)新增 16 个真实事件。八道西洋卜问盘、五道塔罗、一道 Kipper、两道大六壬。[单动爻梅花现代百题](study_resources/modern_meihua_100/)另可用真实原卦测试 100 个已登记事件。[五种时刻换盘](study_resources/modern_time_charts/)新增 126 份盘。
 
 [第五批现代社区牌占](field_round5/)新增 5 个实际问事，其中塔罗 3 道、小雷诺曼 2 道，并保留事前公开牌序和事后反馈的原站出处。[既往赛事冠军准确率复核](docs/modern100/HUMAN_REFERENCE.md)

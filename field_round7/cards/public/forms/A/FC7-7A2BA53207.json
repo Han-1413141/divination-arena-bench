@@ -1,0 +1,42 @@
+{
+  "case_id": "FC7-7A2BA53207",
+  "chart": [
+    {
+      "label_zh": "蛇",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Snake",
+      "study_aid": "弯绕、复杂、变通"
+    },
+    {
+      "label_zh": "云",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Clouds",
+      "study_aid": "不明朗、疑虑、变化"
+    },
+    {
+      "label_zh": "书",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Book",
+      "study_aid": "知识、消息、尚未知的事"
+    }
+  ],
+  "context": "一位社区参与者分享当天对生活琐事的三张抽牌。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "包裹在送货途中丢失",
+      "有人上门给电器安装新插座",
+      "维修人员上门处理管道"
+    ],
+    "prompt": "发牌者在更新里说哪一件事发生了？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

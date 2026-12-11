@@ -1,0 +1,42 @@
+{
+  "case_id": "FC7-D712B009B8",
+  "chart": [
+    {
+      "label_zh": "鸟",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Birds",
+      "study_aid": "交谈、沟通、忙碌"
+    },
+    {
+      "label_zh": "岔路",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Crossroads",
+      "study_aid": "分歧、选择、不同方向"
+    },
+    {
+      "label_zh": "四叶草",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Clover",
+      "study_aid": "机会、短暂的轻松"
+    }
+  ],
+  "context": "一位社区参与者分享当天的日常三张牌。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "整天独立整理纸质库存",
+      "多次短通话并安排员工活动",
+      "到外地参加员工活动"
+    ],
+    "prompt": "题主回顾说在工作中主要经历了哪种具体情况？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

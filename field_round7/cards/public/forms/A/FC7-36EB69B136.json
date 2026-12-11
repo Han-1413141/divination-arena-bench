@@ -1,0 +1,42 @@
+{
+  "case_id": "FC7-36EB69B136",
+  "chart": [
+    {
+      "label_zh": "狐狸",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Fox",
+      "study_aid": "机警、策略、自保"
+    },
+    {
+      "label_zh": "钥匙",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Key",
+      "study_aid": "解法、重要线索、确定"
+    },
+    {
+      "label_zh": "鱼",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Fish",
+      "study_aid": "资源、资金、流动"
+    }
+  ],
+  "context": "一位发帖者抽了三张牌，问当天需要留意什么，并提到自己一向很关注工作。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "更换了工作地点",
+      "正式收到升职通知",
+      "处理一件法律事务"
+    ],
+    "prompt": "这位发帖者在当日回顾里确认实际处理了什么事？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

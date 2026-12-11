@@ -52,6 +52,14 @@ jobs:
           for f in methods.csv question_registry.csv catalog_entries.csv paired_core_views.csv summary.json; do
             cmp "docs/modern100/$f" "$RUNNER_TEMP/modern100-count/$f"
           done
+      - name: Verify modern field v0.7 and matched time-based inference
+        run: |
+          python3 -X utf8 -B field_round7/exam.py verify
+          python3 -X utf8 -B field_round7/oracles/bench.py verify
+          python3 -X utf8 -B field_round7/taiwan_time/paper.py verify
+          python3 -X utf8 -B field_round7/taiwan_time/verify.py
+          python3 -X utf8 -B -m unittest discover -s field_round7 -p 'test_score.py'
+          python3 -X utf8 -B study_resources/modern_time_comparison/exam.py verify
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

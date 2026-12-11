@@ -1,0 +1,57 @@
+{
+  "case_id": "FC7-605D88254D",
+  "chart": [
+    {
+      "label_zh": "骑士",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Rider",
+      "study_aid": "消息、出发、来访"
+    },
+    {
+      "label_zh": "鸟",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Birds",
+      "study_aid": "交谈、沟通、忙碌"
+    },
+    {
+      "label_zh": "月亮",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Moon",
+      "study_aid": "情绪、声誉、感受"
+    },
+    {
+      "label_zh": "女士",
+      "orientation": "not_reported",
+      "position": 4,
+      "position_question": null,
+      "source_name": "Woman",
+      "study_aid": "女性或牌阵指定的当事人"
+    },
+    {
+      "label_zh": "岔路",
+      "orientation": "not_reported",
+      "position": 5,
+      "position_question": null,
+      "source_name": "Crossroads",
+      "study_aid": "分歧、选择、不同方向"
+    }
+  ],
+  "context": "一位看房者已经拿到钥匙查看一套希望租住的公寓，看完后将继续与对方沟通。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "获选",
+      "未获选"
+    ],
+    "prompt": "看房后，这位申请者是否获选租住公寓？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

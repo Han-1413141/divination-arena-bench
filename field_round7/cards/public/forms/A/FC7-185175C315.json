@@ -1,0 +1,42 @@
+{
+  "case_id": "FC7-185175C315",
+  "chart": [
+    {
+      "label_zh": "棺木",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Coffin",
+      "study_aid": "结束、停顿、终止"
+    },
+    {
+      "label_zh": "云",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Clouds",
+      "study_aid": "不明朗、疑虑、变化"
+    },
+    {
+      "label_zh": "山",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Mountain",
+      "study_aid": "障碍、耽搁、距离"
+    }
+  ],
+  "context": "一位发帖者分享了当天的小雷诺曼抽牌。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "比预定时间更早到达",
+      "原本的出行改成了线上会议",
+      "途中遇到交通耽搁"
+    ],
+    "prompt": "发帖者随后反馈当天出行遇到什么情况？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

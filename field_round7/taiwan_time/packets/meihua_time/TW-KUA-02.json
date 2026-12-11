@@ -1,0 +1,172 @@
+{
+  "case_id": "TW-KUA-02",
+  "method": "meihua_time",
+  "question": "求问者参加了某岗位面试。后来获得这个特定岗位的录取通知了吗？",
+  "options": [
+    "获录取",
+    "未获录取"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "比",
+        "full_name": "水地比",
+        "upper": "坎",
+        "lower": "坤",
+        "bits_bottom_up": "000010",
+        "upper_element": "水",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "剥",
+        "full_name": "山地剥",
+        "upper": "艮",
+        "lower": "坤",
+        "bits_bottom_up": "000001",
+        "upper_element": "土",
+        "lower_element": "土"
+      },
+      "changed": {
+        "name": "观",
+        "full_name": "风地观",
+        "upper": "巽",
+        "lower": "坤",
+        "bits_bottom_up": "000011",
+        "upper_element": "木",
+        "lower_element": "土"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 6,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "有孚，比之，无咎。有孚盈缶，終來有它，吉。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "比之自內，貞吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "比之匪人。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "外比之，貞吉。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "顯比。王用三敺，失前禽，邑人不誡，吉。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "比之无首，凶。"
+      }
+    ],
+    "relations": {
+      "body": "坤",
+      "body_half": "下",
+      "body_element": "土",
+      "use": "坎",
+      "use_half": "上",
+      "use_element": "水",
+      "changed_use": "巽",
+      "changed_use_element": "木",
+      "base_relation": "体克用",
+      "changed_relation": "变用克体",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "癸丑",
+      "hour_branch": "酉",
+      "season_for_lookup": "夏",
+      "seasonal_prosperous": [
+        "离"
+      ],
+      "seasonal_weak": [
+        "乾",
+        "兑"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "甲寅"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "乙卯"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丙辰"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丁巳"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "戊午"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "己未"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "庚申"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "乙丑"
+        }
+      ]
+    }
+  }
+}

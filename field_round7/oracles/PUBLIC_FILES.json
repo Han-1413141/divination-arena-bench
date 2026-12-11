@@ -1,0 +1,41 @@
+{
+  "manifest_included": true,
+  "destination": "field_round7/oracles",
+  "files": [
+    {
+      "sha256": "416192da537560abfd4502bbf896030b741f7cb2f9ed6a88263b5020891604e0",
+      "source": "exam.json",
+      "destination": "exam.json"
+    },
+    {
+      "sha256": "0deed6918622ba03d52f785875ab58a95e224f8d4be572edf132415806dd811e",
+      "source": "exam_swapped.json",
+      "destination": "exam_swapped.json"
+    },
+    {
+      "sha256": "681fd7c1a49627464fb935f1533200079061a5516ea0b45b06a0fd6f69f5c069",
+      "source": "commitment.json",
+      "destination": "commitment.json"
+    },
+    {
+      "sha256": "53be4ed8222e4a43808f76a434c99fea1a846b67d88ee3afe4b1dc6da33952a8",
+      "source": "README.md",
+      "destination": "README.md"
+    },
+    {
+      "sha256": "0ba70c6b3fcd4c3c2e194874c79a02702c714a8781b572c932d46c83c32e7f33",
+      "source": "lot_lookup.json",
+      "destination": "lot_lookup.json"
+    },
+    {
+      "sha256": "90cb6225d328ae3f7ef2c92955a29e1fe010824986aabaa82ca71fc01192b6f5",
+      "source": "LOT_SOURCES.md",
+      "destination": "LOT_SOURCES.md"
+    },
+    {
+      "sha256": "a8f6f354bc30e798864065072d6ba0ad9d070f23dd30737aa46b7d69d8560d23",
+      "source": "bench.py",
+      "destination": "bench.py"
+    }
+  ]
+}

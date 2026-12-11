@@ -1,0 +1,75 @@
+{
+  "n": 9,
+  "cases": {
+    "H07B104": {
+      "max_original_rounded_asc_sun_moon": 0.266588100000007,
+      "max_planets_vs_swiss": 0.0014205288157427276,
+      "max_regiomontanus_cusps_vs_swiss": 1.8635950908674204e-05,
+      "asc_vs_swiss": 1.0846919224150042e-05
+    },
+    "H07E376": {
+      "max_original_rounded_asc_sun_moon": 0.8489118999999903,
+      "max_planets_vs_swiss": 0.000477053812488748,
+      "max_regiomontanus_cusps_vs_swiss": 6.59726166531982e-05,
+      "asc_vs_swiss": 3.9493619510722056e-05
+    },
+    "H07AD08": {
+      "max_original_rounded_asc_sun_moon": 0.9217792999999972,
+      "max_planets_vs_swiss": 0.0015895295553889355,
+      "max_regiomontanus_cusps_vs_swiss": 6.404606494925247e-06,
+      "asc_vs_swiss": 3.1859252658250625e-06
+    },
+    "H073C98": {
+      "max_original_rounded_asc_sun_moon": 0.504891200000003,
+      "max_planets_vs_swiss": 0.0010050752576375999,
+      "max_regiomontanus_cusps_vs_swiss": 2.815335022887666e-05,
+      "asc_vs_swiss": 1.8009490247550275e-05
+    },
+    "H077AF2": {
+      "max_original_rounded_asc_sun_moon": 0.7151064999999903,
+      "max_planets_vs_swiss": 0.0008203644589457326,
+      "max_regiomontanus_cusps_vs_swiss": 2.342161076285265e-05,
+      "asc_vs_swiss": 1.4848217148255571e-05
+    },
+    "H07FE38": {
+      "max_original_rounded_asc_sun_moon": 0.5431262000000174,
+      "max_planets_vs_swiss": 0.00031577444306662983,
+      "max_regiomontanus_cusps_vs_swiss": 7.34017166337253e-06,
+      "asc_vs_swiss": 6.778423369269149e-07
+    },
+    "H078D77": {
+      "max_original_rounded_asc_sun_moon": 0.9602783999999929,
+      "max_planets_vs_swiss": 0.0004049834240049677,
+      "max_regiomontanus_cusps_vs_swiss": 6.313858705198072e-06,
+      "asc_vs_swiss": 1.7872401372187596e-06
+    },
+    "P07A9E2": {
+      "max_planets_vs_astronomy": 0.0008662999999842214,
+      "max_planets_vs_swiss": 0.0005368903297835459,
+      "max_other_cusps_vs_swiss_anchored_asc": 0.0019126787958612113,
+      "planet_residuals_swiss": {
+        "Sun": 0.00014235298877451896,
+        "Moon": 0.0005368903297835459,
+        "Mercury": 0.00012908170668879393,
+        "Venus": 0.00023912299329253983,
+        "Mars": 0.00016282007555901146,
+        "Jupiter": 3.5036145561662124e-05,
+        "Saturn": 0.00018522846457358355
+      }
+    },
+    "P079B2D": {
+      "max_planets_vs_astronomy": 0.001171188888861252,
+      "max_planets_vs_swiss": 0.0011704079278160862,
+      "max_other_cusps_vs_swiss_anchored_asc": 0.0003516252671147413,
+      "planet_residuals_swiss": {
+        "Sun": 9.273696855416347e-05,
+        "Moon": 0.0011704079278160862,
+        "Mercury": 0.0002981986646659607,
+        "Venus": 7.700136262656088e-05,
+        "Mars": 0.00020822353184257736,
+        "Jupiter": 3.1979929531189555e-05,
+        "Saturn": 0.00010809109176079801
+      }
+    }
+  }
+}

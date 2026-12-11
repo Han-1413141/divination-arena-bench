@@ -1,0 +1,173 @@
+{
+  "case_id": "TW-KUA-03",
+  "method": "meihua_time",
+  "question": "求问者离职后正在寻找新工作。到 2016 年 6 月底前，会否在 5 月或 6 月获得新工作的录用通知（口头通知也计）？",
+  "options": [
+    "在 5 月或 6 月获录用通知",
+    "在 5 月和 6 月均未获录用通知"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "同人",
+        "full_name": "天火同人",
+        "upper": "乾",
+        "lower": "离",
+        "bits_bottom_up": "101111",
+        "upper_element": "金",
+        "lower_element": "火"
+      },
+      "mutual": {
+        "name": "姤",
+        "full_name": "天风姤",
+        "upper": "乾",
+        "lower": "巽",
+        "bits_bottom_up": "011111",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "changed": {
+        "name": "无妄",
+        "full_name": "天雷无妄",
+        "upper": "乾",
+        "lower": "震",
+        "bits_bottom_up": "100111",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 3,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "同人于門，無咎。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "同人于宗，吝。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "伏戎于莽，升其高陵，三歲不興。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "乘其庸，弗克攻，吉。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "同人，先號啕而後笑。大師克相遇。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "同人于郊，無悔。"
+      }
+    ],
+    "relations": {
+      "body": "乾",
+      "body_half": "上",
+      "body_element": "金",
+      "use": "离",
+      "use_half": "下",
+      "use_element": "火",
+      "changed_use": "震",
+      "changed_use_element": "木",
+      "base_relation": "用克体",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "甲戌",
+      "hour_branch": "丑",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "乙亥"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "丙子"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "丁丑"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "戊寅"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "己卯"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "庚辰"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "辛巳"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "壬午"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "癸未"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "甲申"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "乙酉"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "丙戌"
+        }
+      ]
+    }
+  }
+}

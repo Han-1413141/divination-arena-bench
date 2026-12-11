@@ -1,0 +1,172 @@
+{
+  "case_id": "TW-KUA-01",
+  "method": "meihua_time",
+  "question": "求问者已完成某岗位面试。后来收到该岗位的录取通知了吗？",
+  "options": [
+    "获录取",
+    "未获录取"
+  ],
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "履",
+        "full_name": "天泽履",
+        "upper": "乾",
+        "lower": "兑",
+        "bits_bottom_up": "110111",
+        "upper_element": "金",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "家人",
+        "full_name": "风火家人",
+        "upper": "巽",
+        "lower": "离",
+        "bits_bottom_up": "101011",
+        "upper_element": "木",
+        "lower_element": "火"
+      },
+      "changed": {
+        "name": "无妄",
+        "full_name": "天雷无妄",
+        "upper": "乾",
+        "lower": "震",
+        "bits_bottom_up": "100111",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 2,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "素履，往无咎。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "履道坦坦，幽人貞吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "六三",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "眇能視，跛能履，履虎尾，咥人，凶。武人為于大君。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "履虎尾，愬愬終吉。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "夬履，貞厲。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "視履考詳，其旋元吉。"
+      }
+    ],
+    "relations": {
+      "body": "乾",
+      "body_half": "上",
+      "body_element": "金",
+      "use": "兑",
+      "use_half": "下",
+      "use_element": "金",
+      "changed_use": "震",
+      "changed_use_element": "木",
+      "base_relation": "体与用比和",
+      "changed_relation": "体克变用",
+      "mutual_upper_relation": "体克上互",
+      "mutual_lower_relation": "下互克体"
+    },
+    "calendar": {
+      "day_ganzhi": "庚申",
+      "hour_branch": "申",
+      "season_for_lookup": "夏",
+      "seasonal_prosperous": [
+        "离"
+      ],
+      "seasonal_weak": [
+        "乾",
+        "兑"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "辛酉"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "壬戌"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "癸亥"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "甲子"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "乙丑"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "丙寅"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "庚午"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "辛未"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "壬申"
+        }
+      ]
+    }
+  }
+}

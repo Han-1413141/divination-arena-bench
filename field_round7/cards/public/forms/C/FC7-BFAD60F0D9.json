@@ -1,0 +1,42 @@
+{
+  "case_id": "FC7-BFAD60F0D9",
+  "chart": [
+    {
+      "label_zh": "船",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Ship",
+      "study_aid": "旅行、距离、进程"
+    },
+    {
+      "label_zh": "树",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Tree",
+      "study_aid": "成长、身体、长期情况"
+    },
+    {
+      "label_zh": "孩子",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Child",
+      "study_aid": "开端、小事、年轻人"
+    }
+  ],
+  "context": "一位社区参与者贴出三张小雷诺曼日牌。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "家人染了头发",
+      "家人领养了宠物",
+      "家人购买了旅行箱"
+    ],
+    "prompt": "发帖者回顾时提到了家人做过哪件事？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}
