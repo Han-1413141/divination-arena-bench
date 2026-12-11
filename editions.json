@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "editions": [
     {
       "name": "赛事主卷",
@@ -42,18 +42,25 @@
       "cases": 1,
       "scored_targets": 1,
       "manifest_sha256": "57cc35fa89af9397fd6ea51cf8d0477d62d8b17cdbc305e025dc80bf6b20c9d1"
+    },
+    {
+      "name": "天机六爻，整道原赛问题",
+      "root": "editions/liuyao-ranked-recovered",
+      "cases": 2,
+      "scored_targets": 2,
+      "manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf"
     }
   ],
   "totals": {
-    "cases": 139,
-    "questions": 162,
-    "printed": 163
+    "cases": 141,
+    "questions": 164,
+    "printed": 165
   },
   "by_method": {
     "liuyao": {
-      "cases": 132,
-      "questions": 132,
-      "printed": 132
+      "cases": 134,
+      "questions": 134,
+      "printed": 134
     },
     "qimen": {
       "cases": 6,

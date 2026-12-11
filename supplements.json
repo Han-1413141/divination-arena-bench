@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "editions": [
     {
       "name": "小雷诺曼共用原牌",
@@ -171,6 +171,15 @@
       "scored_targets": 6,
       "manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
       "scorebook_commitment": "8f625b66b3481de8e3ffdab30049fbd7e23f350ffddefbbf735bac339bbb2c21"
+    },
+    {
+      "name": "俄语现场实物，原图线索改写",
+      "root": "supplements/russian-physical-targets",
+      "cases": 6,
+      "scored_targets": 8,
+      "manifest_sha256": "1020b323126b63f9bbbcecefabb2d6c609f872d3a78cc46ef828739b18821d01",
+      "scorebook_commitment": "ca0dc862d3413d1a1c85e36f9abf0e7f61ee71409c49d1965dabe17f32d927a1",
+      "level": "recorded_physical_target_image_rewritten"
     }
   ]
 }

@@ -1,0 +1,392 @@
+{
+  "case_id": "RWC2D903D53D19",
+  "method": "xiaochengtu",
+  "form": {
+    "case": "RWC2D903D53D19",
+    "context": "当事人打算向单位请假出门。\n原盘年、月、日、时干支依次为己亥、乙亥、丙寅、癸巳。",
+    "questions": [
+      {
+        "id": "RWC2D903D53D19Q",
+        "kind": "open",
+        "stem": "假请到了吗？原定的出行成行了吗？如果遇到问题，原因是什么？",
+        "asked_unit": "请逐项作答，每项只给一个结论。按这些字段填写：请假结果、出行结果、原因。",
+        "answer_fields": [
+          "请假结果",
+          "出行结果",
+          "原因"
+        ]
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "乙亥",
+    "month_branch": "亥",
+    "day_ganzhi": "丙寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "癸巳",
+    "hour_branch": "巳",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 2,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 3,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 4,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 5,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 6,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 7,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 8,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 9,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 10,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 11,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 12,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "己亥",
+        "乙亥",
+        "丙寅",
+        "癸巳"
+      ],
+      "lunar_month_day_as_printed": "十月廿九",
+      "xun_empty_as_printed": [
+        "戌",
+        "亥"
+      ],
+      "auxiliary_markers_as_printed": {
+        "驿马": [
+          "申"
+        ],
+        "咸池": [
+          "卯"
+        ],
+        "贵人": [
+          "亥",
+          "酉"
+        ]
+      }
+    }
+  },
+  "casting": {
+    "original_method": "纳甲六爻",
+    "original_cast_method_as_printed": null,
+    "original_cast_method_status": "原盘明载排盘结果，未注明起卦方式",
+    "original_coin_or_yarrow_trials": "原盘未列逐掷正反或逐变策数",
+    "target_method": "xiaochengtu",
+    "calculation": "按六爻成卦安置八宫，推各宫归路。",
+    "input_basis": "原占既成卦",
+    "line_order": "自初爻至上爻",
+    "base_hex": "大有",
+    "target_hex": "睽",
+    "moving_positions": [
+      3
+    ],
+    "values": [
+      7,
+      7,
+      9,
+      7,
+      8,
+      7
+    ],
+    "values_basis": "六个爻值由原载阴阳及动静还原。"
+  },
+  "chart": {
+    "edition": "霍斐然小成图八宫",
+    "grid": [
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        8,
+        1,
+        6
+      ]
+    ],
+    "center": null,
+    "cells": {
+      "1": {
+        "ground": "坎",
+        "sky": "乾",
+        "from": "本下"
+      },
+      "2": {
+        "ground": "坤",
+        "sky": "乾",
+        "from": "本下互"
+      },
+      "3": {
+        "ground": "震",
+        "sky": "离",
+        "from": "变上"
+      },
+      "4": {
+        "ground": "巽",
+        "sky": "兑",
+        "from": "本上互"
+      },
+      "6": {
+        "ground": "乾",
+        "sky": "离",
+        "from": "变下互"
+      },
+      "7": {
+        "ground": "兑",
+        "sky": "兑",
+        "from": "变下"
+      },
+      "8": {
+        "ground": "艮",
+        "sky": "坎",
+        "from": "变上互"
+      },
+      "9": {
+        "ground": "离",
+        "sky": "离",
+        "from": "本上"
+      }
+    },
+    "forward_paths": {
+      "1": {
+        "visited": [
+          1,
+          6,
+          9
+        ],
+        "repeated": 9
+      },
+      "2": {
+        "visited": [
+          2,
+          6,
+          9
+        ],
+        "repeated": 9
+      },
+      "3": {
+        "visited": [
+          3,
+          9
+        ],
+        "repeated": 9
+      },
+      "4": {
+        "visited": [
+          4,
+          7
+        ],
+        "repeated": 7
+      },
+      "6": {
+        "visited": [
+          6,
+          9
+        ],
+        "repeated": 9
+      },
+      "7": {
+        "visited": [
+          7
+        ],
+        "repeated": 7
+      },
+      "8": {
+        "visited": [
+          8,
+          1,
+          6,
+          9
+        ],
+        "repeated": 9
+      },
+      "9": {
+        "visited": [
+          9
+        ],
+        "repeated": 9
+      }
+    },
+    "base_bottom_to_top": "111101",
+    "changed_bottom_to_top": "110101",
+    "moving_lines": [
+      3
+    ]
+  },
+  "rule_version": {
+    "plugin_version": "1.0.0",
+    "rule": "霍斐然小成图八宫法，中宫留空。"
+  }
+}

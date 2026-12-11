@@ -1,0 +1,52 @@
+{
+  "case_id": "RV-7D7F840377CA",
+  "method": "tarot",
+  "form": {
+    "context": "题主选了一张照片，遮住其中的主体，列出六个可能的内容。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "照片中被遮住的主体是哪一项？",
+        "options": [
+          "胡夫金字塔",
+          "猫",
+          "钱",
+          "人群示威",
+          "烤鸡",
+          "兰花"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "甜蜜黄昏塔罗",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "星币六",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "隐士",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "高塔",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "牌底",
+            "card": "月亮",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

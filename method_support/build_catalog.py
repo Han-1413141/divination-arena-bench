@@ -28,6 +28,7 @@ SCOPE = {
     "paired": "已公开赛事原案的同案重排，不增加独立事件或目标方法的冠军答卷。",
     "supplement": "按附卷登记的人类条件处理，同一目标或同一轮的多个题包按原簇划分。",
     "jp_views": "日本实物射覆的同一批九案四套盘。普通参赛者使用易占；其余方法由原卦推导。",
+    "geomancy_pairs": "以六个西非原案的四母排另外两种地占图；原答不移用于派生条件。",
     "prashna_pairs": "以西洋卜问赛原始起问时地重排印度卜问，保留原问与相同事实项。",
 }
 EXCLUDED_STANDALONE = {
@@ -171,7 +172,7 @@ def build_base(root):
             "source_section": row["source_section"], "sources": deduplicate(refs, "url"),
         })
     return {
-        "schema": "divination.method-support/1.0", "version": "1.5", "classification_sources": CLASSIFICATION,
+        "schema": "divination.method-support/1.0", "version": "1.6", "classification_sources": CLASSIFICATION,
         "classification_crosswalk": taxonomy["source_class_crosswalk"], "prior_taxonomy_sha256": sha(taxonomy_file),
         "source_scope": SCOPE, "interfaces": cards, "entries": entries,
     }
@@ -241,7 +242,9 @@ def compile_facts():
         grouped = defaultdict(list)
         for r in read(RELEASE / location)["cases"]:
             grouped[r["method"]].append(r)
-        if evidence and set(grouped) != {evidence["method"]}:
+        registered = evidence["method"] if evidence else []
+        allowed = {registered} if isinstance(registered, str) else set(registered)
+        if evidence and set(grouped) != allowed:
             raise ValueError(f"{location} 分卷方法与登记的盘面条件不符")
         for key, rows in grouped.items():
             group = {
@@ -256,7 +259,7 @@ def compile_facts():
                     raise ValueError(f"{location} 人答与原卷摘要不符")
                 group["historical_responses"] = {
                     "source": historic_path, "formal_first_place_items": comparison["formal_first_place_items"],
-                    "observations": comparison["observations"],
+                    "observations": [o for o in comparison["observations"] if o.get("method", key) == key],
                 }
             sets[PUBLISHED_TO_ENTRY[key]].append(group)
     jp = read(RELEASE / files[3])
@@ -276,7 +279,16 @@ def compile_facts():
         "cases": len(pairs), "scored_slots": sum(len(row["qids"]) for row in pairs), "human": None,
         "human_condition": "由原赛问事时地按印度卜问规则重排，无印度卜问读者同盘作答。",
     })
-    return sets, {f: sha(RELEASE / f) for f in files + [prashna, "results/human_reference.json", historic_path]}
+    geomancy = "geomancy_pairs/manifest.json"
+    profiles = read(RELEASE / geomancy)["profiles"]
+    for code, tradition in (("western_15", "eu.geomancy"), ("islamic_16", "is.raml")):
+        profile = profiles[code]
+        sets[tradition].append({
+            "layer": "geomancy_pairs", "method": code, "manifest": geomancy,
+            "cases": len(profile["cases"]), "scored_slots": profile["score_items"], "human": None,
+            "human_condition": "同一原始四母和事实。未核得原读者在该派生版本下的同期原答。",
+        })
+    return sets, {f: sha(RELEASE / f) for f in files + [prashna, geomancy, "results/human_reference.json", historic_path]}
 
 def build_public_registry():
     locator = RELEASE / "chart_plugins/public_registry.json"
@@ -372,7 +384,8 @@ def build_public_registry():
     return public
 
 def refresh(base):
-    base["version"] = "1.5"
+    base["version"] = "1.6"
+    base["source_scope"] = SCOPE.copy()
     facts, stamps = compile_facts()
     public = build_public_registry()
     new = regional_rows()
@@ -424,7 +437,7 @@ def refresh(base):
         for group in entry["scored_sets"]:
             route = {
                 "method": group["method"], "layer": group["layer"],
-                "entry_point": "jp_views/query.py" if group["layer"] == "jp_views" else "assist.py",
+                "entry_point": {"jp_views": "jp_views/query.py", "geomancy_pairs": "geomancy_pairs/run.py"}.get(group["layer"], "assist.py"),
                 "ability": "仅查公开单案的预排盘及已提供资料",
             }
             if "event_evidence" in group:
@@ -529,7 +542,7 @@ def make_directory(catalog):
               "| 题卷层次 | 有题目录条目 | 分卷方法条件 | 各条件的计分项合计 |",
               "|---|---:|---:|---:|"]
     names = {"original": "原赛事冠军层", "paired": "原案跨术法重排", "supplement": "分级赛事附卷",
-             "jp_views": "日本射覆同案四盘", "prashna_pairs": "西洋与印度卜问同案"}
+             "jp_views": "日本射覆同案四盘", "prashna_pairs": "西洋与印度卜问同案", "geomancy_pairs": "西非原四母的两种派生地占盘"}
     for layer, display in names.items():
         c = coverage["layer_counts"][layer]
         lines.append(f"| {display} | {coverage['entries_by_scored_layer'][layer]} | {c['method_conditions']} | {c['scored_slots_across_methods']} |")

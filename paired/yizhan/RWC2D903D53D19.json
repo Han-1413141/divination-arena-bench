@@ -1,0 +1,690 @@
+{
+  "case_id": "RWC2D903D53D19",
+  "method": "yizhan",
+  "form": {
+    "case": "RWC2D903D53D19",
+    "context": "当事人打算向单位请假出门。\n原盘年、月、日、时干支依次为己亥、乙亥、丙寅、癸巳。",
+    "questions": [
+      {
+        "id": "RWC2D903D53D19Q",
+        "kind": "open",
+        "stem": "假请到了吗？原定的出行成行了吗？如果遇到问题，原因是什么？",
+        "asked_unit": "请逐项作答，每项只给一个结论。按这些字段填写：请假结果、出行结果、原因。",
+        "answer_fields": [
+          "请假结果",
+          "出行结果",
+          "原因"
+        ]
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "乙亥",
+    "month_branch": "亥",
+    "day_ganzhi": "丙寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "癸巳",
+    "hour_branch": "巳",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 2,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 3,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 4,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 5,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 6,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 7,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 8,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 9,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 10,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 11,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 12,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "己亥",
+        "乙亥",
+        "丙寅",
+        "癸巳"
+      ],
+      "lunar_month_day_as_printed": "十月廿九",
+      "xun_empty_as_printed": [
+        "戌",
+        "亥"
+      ],
+      "auxiliary_markers_as_printed": {
+        "驿马": [
+          "申"
+        ],
+        "咸池": [
+          "卯"
+        ],
+        "贵人": [
+          "亥",
+          "酉"
+        ]
+      }
+    }
+  },
+  "casting": {
+    "original_method": "纳甲六爻",
+    "original_cast_method_as_printed": null,
+    "original_cast_method_status": "原盘明载排盘结果，未注明起卦方式",
+    "original_coin_or_yarrow_trials": "原盘未列逐掷正反或逐变策数",
+    "target_method": "yizhan",
+    "calculation": "按各爻阴阳和动静排出本、互、变、错、综，并查经辞。",
+    "input_basis": "原占既成卦",
+    "line_order": "自初爻至上爻",
+    "base_hex": "大有",
+    "target_hex": "睽",
+    "moving_positions": [
+      3
+    ],
+    "values": [
+      7,
+      7,
+      9,
+      7,
+      8,
+      7
+    ],
+    "values_basis": "六个爻值由原载阴阳及动静还原。"
+  },
+  "chart": {
+    "version": "yizhan-1.0.0",
+    "method": "yizhan",
+    "input": {
+      "base_hex": "大有",
+      "changed_hex": "睽",
+      "moving_lines": [
+        3
+      ]
+    },
+    "base": {
+      "name": "大有",
+      "full_name": "火天大有",
+      "king_wen": 14,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111101"
+    },
+    "nuclear": {
+      "name": "夬",
+      "full_name": "泽天夬",
+      "king_wen": 43,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111110"
+    },
+    "changed": {
+      "name": "睽",
+      "full_name": "火泽睽",
+      "king_wen": 38,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110101"
+    },
+    "complement": {
+      "name": "比",
+      "full_name": "水地比",
+      "king_wen": 8,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000010"
+    },
+    "reversed": {
+      "name": "同人",
+      "full_name": "天火同人",
+      "king_wen": 13,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101111"
+    },
+    "moving_positions": [
+      3
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "无交害，匪咎，艱則无咎。",
+        "changed_text": "悔亡，喪馬勿逐，自復；見惡人无咎。"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "大轝以載，有攸往，无咎。",
+        "changed_text": "遇主于巷，无咎。"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": true,
+        "usual_6_to_9_value": 9,
+        "changed_polarity": "阴",
+        "base_text": "公用亨于天子，小人弗克。",
+        "changed_text": "見輿曳，其牛𧤊，其人天且劓，无初有終。"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "匪其尫，无咎。",
+        "changed_text": "睽孤，遇元夫，交孚，厲无咎。"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "usual_6_to_9_value": 8,
+        "changed_polarity": "阴",
+        "base_text": "厥孚交如，威如；吉。",
+        "changed_text": "悔亡，厥宗噬膚，往何咎。"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "自天佑之，吉无不利。",
+        "changed_text": "睽孤， 見豕負涂，載鬼一車， 先張之弧，後說之弧，匪寇婚媾，往遇雨則吉。"
+      }
+    ],
+    "relations": {
+      "base": [
+        {
+          "position": 1,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 5,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 2,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 3,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "position": 1,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 5,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 6,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 2,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 3,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        }
+      ]
+    },
+    "texts": {
+      "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+      "base_judgment": "元亨。",
+      "changed_judgment": "小事吉。",
+      "base_lines": [
+        "无交害，匪咎，艱則无咎。",
+        "大轝以載，有攸往，无咎。",
+        "公用亨于天子，小人弗克。",
+        "匪其尫，无咎。",
+        "厥孚交如，威如；吉。",
+        "自天佑之，吉无不利。"
+      ],
+      "changed_lines": [
+        "悔亡，喪馬勿逐，自復；見惡人无咎。",
+        "遇主于巷，无咎。",
+        "見輿曳，其牛𧤊，其人天且劓，无初有終。",
+        "睽孤，遇元夫，交孚，厲无咎。",
+        "悔亡，厥宗噬膚，往何咎。",
+        "睽孤， 見豕負涂，載鬼一車， 先張之弧，後說之弧，匪寇婚媾，往遇雨則吉。"
+      ],
+      "all_moving_special": null
+    }
+  },
+  "rule_version": {
+    "plugin_version": "yi-qimen/1.0",
+    "rule": "《周易》今本，六九变爻，附本卦、之卦及逐爻经辞。"
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》对应篇章贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.texts",
+      "chart.lines 中的经辞"
+    ],
+    "changes": "提取卦辞、爻辞，按爻序排列，去除标记并保留原繁体，页面并列异体取首读。",
+    "sources": [
+      {
+        "title": "周易/大有",
+        "revid": 10645712,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10645712",
+        "sha256_wikitext": "3c4fdab8bfd0a57bfe53c483c5ad32a308d58094167a8dbb52b16c8c4c26ef0c"
+      },
+      {
+        "title": "周易/睽",
+        "revid": 10646622,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10646622",
+        "sha256_wikitext": "e992371a0dc8ee58aba5f44f8ede6205712dbdad25edb7c030a1dcf12f067706"
+      }
+    ]
+  }
+}

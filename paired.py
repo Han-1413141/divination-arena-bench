@@ -42,7 +42,8 @@ class Paired:
 def verify():
     idx=bench.read(ROOT/"paired/index.json");events=set();counts={}
     originals={}
-    for ed in bench.read(ROOT/"editions.json")["editions"]:
+    registered = bench.read(ROOT/"editions.json")["editions"] + bench.read(ROOT/"supplements.json")["editions"]
+    for ed in registered:
         edition=bench.Edition(ROOT/ed["root"])
         for case,row in edition.index.items():
             originals[case]=(row,edition.unit(case)["form"]["questions"])

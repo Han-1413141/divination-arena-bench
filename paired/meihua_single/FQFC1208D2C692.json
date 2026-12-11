@@ -1,0 +1,342 @@
+{
+  "case_id": "FQFC1208D2C692",
+  "method": "meihua_single",
+  "form": {
+    "case": "FQFC1208D2C692",
+    "context": "当事人正借调到另一单位工作。\n原盘年、月、日、时干支依次为庚子、己卯、丁卯、丁未。",
+    "questions": [
+      {
+        "id": "FQFC1208D2C692Q",
+        "kind": "binary",
+        "stem": "这次问卦之后，当事人的工作安排发生变动了吗？",
+        "asked_unit": "本卷只问赛事原题的首个是非事项。请选择“是”或“否”，只给出一项明确结论。"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "庚子",
+    "year_branch": "子",
+    "month_ganzhi": "己卯",
+    "month_branch": "卯",
+    "day_ganzhi": "丁卯",
+    "day_branch": "卯",
+    "hour_ganzhi": "丁未",
+    "hour_branch": "未",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 7,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "己卯"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 2,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 3,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 4,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 5,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 6,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 7,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 8,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_months": 9,
+        "branch": "子",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_months": 10,
+        "branch": "丑",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_months": 11,
+        "branch": "寅",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_months": 12,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 2,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 3,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 4,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 5,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 6,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 7,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 8,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 9,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 10,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 11,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 12,
+        "branch": "子",
+        "ganzhi": "壬子"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "庚子",
+        "己卯",
+        "丁卯",
+        "丁未"
+      ],
+      "lunar_month_day_as_printed": null,
+      "xun_empty_as_printed": [
+        "戌",
+        "亥"
+      ],
+      "auxiliary_markers_as_printed": {
+        "驿马": [
+          "巳"
+        ],
+        "咸池": [
+          "子"
+        ],
+        "贵人": [
+          "亥",
+          "酉"
+        ]
+      }
+    }
+  },
+  "casting": {
+    "original_method": "纳甲六爻",
+    "original_cast_method_as_printed": null,
+    "original_cast_method_status": "原盘明载排盘结果，未注明起卦方式",
+    "original_coin_or_yarrow_trials": "原盘未列逐掷正反或逐变策数",
+    "target_method": "meihua_single",
+    "calculation": "用唯一动爻分体用，计算互卦、变卦和五行关系。",
+    "input_basis": "原占既成卦",
+    "line_order": "自初爻至上爻",
+    "base_hex": "损",
+    "target_hex": "临",
+    "moving_positions": [
+      6
+    ],
+    "values": [
+      7,
+      7,
+      8,
+      8,
+      8,
+      9
+    ],
+    "values_basis": "六个爻值由原载阴阳及动静还原。"
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "损",
+      "full_name": "山泽损",
+      "bits_bottom_up": "110001",
+      "upper": "艮",
+      "lower": "兑"
+    },
+    "changed": {
+      "name": "临",
+      "full_name": "地泽临",
+      "bits_bottom_up": "110000",
+      "upper": "坤",
+      "lower": "兑"
+    },
+    "moving_position": 6,
+    "mutual": {
+      "name": "复",
+      "full_name": "地雷复",
+      "bits_bottom_up": "100000",
+      "upper": "坤",
+      "lower": "震"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "艮",
+        "element": "土",
+        "relation_to_body": "对方生体"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "体克对方"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "坤",
+        "element": "土",
+        "relation_to_body": "对方生体"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "坤",
+        "element": "土",
+        "relation_to_body": "对方生体"
+      }
+    },
+    "month_qi": {
+      "month_branch": "卯",
+      "group": "春",
+      "vigorous": [
+        "震",
+        "巽"
+      ],
+      "weak": [
+        "坤",
+        "艮"
+      ],
+      "source": "原盘月建，《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。辰戌丑未单列。"
+    },
+    "scope": "据同一原占已成六爻卦与唯一动位，列体、用、体互、用互、变用及生克。未采用梅花原生起卦。"
+  },
+  "rule_version": "《梅花易数》单动爻体用互变法，沿用原赛既成卦。",
+  "rule_sources": [
+    "https://zh.wikisource.org/w/index.php?oldid=13881655",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "RV-7073C10F5CE8",
+  "method": "oracle_cards",
+  "form": {
+    "context": "题主给出手部图片，询问手掌中放着什么。原图未收录。现有一名读牌者当时写下的三张神谕卡，按原先顺序排列。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "图中的人手中放着什么？",
+        "options": [
+          "瓜子",
+          "小刺猬",
+          "耳环",
+          "小珠子",
+          "蝴蝶"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "满月神谕卡（Оракул Полной Луны），版次未载。",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "狐狸",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "第2张",
+            "card": "熊",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "第3张",
+            "card": "邪眼",
+            "orientation_as_reported": "未标注"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

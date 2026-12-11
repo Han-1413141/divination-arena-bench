@@ -1,9 +1,9 @@
 {
-  "edition": "1.5.0",
-  "original_event_count": 139,
-  "original_scored_facts": 162,
-  "new_original_events_since_v1": 36,
-  "new_scored_facts_since_v1": 50,
+  "edition": "1.6.0",
+  "original_event_count": 141,
+  "original_scored_facts": 164,
+  "new_original_events_since_v1": 38,
+  "new_scored_facts_since_v1": 52,
   "reference_for_new_contests": {
     "qimen-more": {
       "qimen": {
@@ -25,35 +25,47 @@
         "questions": 1,
         "champion_correct": 1
       }
+    },
+    "liuyao-ranked-recovered": {
+      "liuyao": {
+        "events": 2,
+        "questions": 2,
+        "champion_correct": 0
+      }
     }
   },
-  "number_of_existing_events_represented_by_derived_charts": 132,
+  "number_of_existing_events_represented_by_derived_charts": 140,
   "derived_method_opportunities": {
-    "yizhan": 132,
-    "xiaochengtu": 132,
-    "yilin": 132,
-    "meihua_single": 56,
-    "daliuren": 51,
-    "xiaoliuren": 52,
-    "meihua_time": 52,
-    "qimen_time": 51,
-    "taiyi": 60
+    "yizhan": 140,
+    "xiaochengtu": 140,
+    "yilin": 140,
+    "meihua_single": 60,
+    "daliuren": 55,
+    "xiaoliuren": 56,
+    "meihua_time": 56,
+    "qimen_time": 55,
+    "taiyi": 64
   },
-  "total_derived_method_opportunities": 718,
+  "total_derived_method_opportunities": 766,
   "published_pilot100_sha256": "9ead1c688b00d1fdbc05c30f56485568c3ad285f555866b8875d7b99d9f6b136",
   "pilot100_changed": false,
-  "ten_gods_source_events": 138,
+  "ten_gods_source_events": 146,
   "model_scores_transferred": false,
   "human_champion_scores_transferred": false,
-  "supplementary_case_packets": 84,
-  "supplementary_scored_slots": 99,
-  "supplementary_event_clusters": 81,
-  "supplementary_editions": 19,
+  "supplementary_case_packets": 90,
+  "supplementary_scored_slots": 107,
+  "supplementary_event_clusters": 87,
+  "supplementary_editions": 20,
   "new_v13_recorded_cases": 11,
   "new_v13_scored_slots": 11,
   "new_v13_champion_comparable_slots": 0,
   "new_v13_model_calls": 0,
-  "all_case_packets": 223,
-  "all_scored_slots": 261,
-  "all_event_clusters": 220
+  "all_case_packets": 231,
+  "all_scored_slots": 271,
+  "all_event_clusters": 228,
+  "geomancy_paired_method_opportunities": {
+    "western_15": 7,
+    "islamic_16": 7
+  },
+  "geomancy_paired_source_events": 6
 }

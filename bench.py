@@ -148,8 +148,10 @@ class Edition:
         # Do not include identifiers linking to evidence, other cases, score slots, or any private material.
         source=doc.get("form") or doc
         form={k:source[k] for k in ("context","instructions","questions","rationale") if k in source}
-        if self.manifest.get("edition") == "liuyao-ranked-first-question-1.0.0":
+        if self.manifest.get("edition") in {"liuyao-ranked-first-question-1.0.0", "liuyao-ranked-recovered-1.0.0"}:
             form["source_chart_observations"] = source["source_chart_observations"]
+        if self.manifest.get("edition") in {"russian-v16-physical-targets", "russian-v16-missing-object-image", "russian-v15-image-identification"}:
+            form["input_condition"] = source["input_condition"]
         return {"case_id":case,"method":doc["method"],"form":form,"chart":doc["chart"]}
 
 
@@ -165,6 +167,9 @@ def lookup(doc,section,value=None):
         chart=chart[0]["chart"]
     if section=="all" and value is None:return chart
     check(isinstance(chart,dict), "此盘仅支持 all 查询")
+    if section == "question_draw" and "by_question" in chart:
+        check(value in chart["by_question"], "本题没有该问的原牌")
+        return chart["by_question"][value]
     if doc["method"] == "daliuren_recorded":
         from method_support.event_family import RECORDED_LIUREN, explain_unit
         if section == "index" or section in RECORDED_LIUREN:

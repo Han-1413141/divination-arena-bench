@@ -1,0 +1,328 @@
+{
+  "case_id": "RWC2D903D53D19",
+  "method": "yilin",
+  "form": {
+    "case": "RWC2D903D53D19",
+    "context": "当事人打算向单位请假出门。\n原盘年、月、日、时干支依次为己亥、乙亥、丙寅、癸巳。",
+    "questions": [
+      {
+        "id": "RWC2D903D53D19Q",
+        "kind": "open",
+        "stem": "假请到了吗？原定的出行成行了吗？如果遇到问题，原因是什么？",
+        "asked_unit": "请逐项作答，每项只给一个结论。按这些字段填写：请假结果、出行结果、原因。",
+        "answer_fields": [
+          "请假结果",
+          "出行结果",
+          "原因"
+        ]
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "乙亥",
+    "month_branch": "亥",
+    "day_ganzhi": "丙寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "癸巳",
+    "hour_branch": "巳",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 2,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 3,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 4,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 5,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 6,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 7,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 8,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 9,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 10,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 11,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 12,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "己亥",
+        "乙亥",
+        "丙寅",
+        "癸巳"
+      ],
+      "lunar_month_day_as_printed": "十月廿九",
+      "xun_empty_as_printed": [
+        "戌",
+        "亥"
+      ],
+      "auxiliary_markers_as_printed": {
+        "驿马": [
+          "申"
+        ],
+        "咸池": [
+          "卯"
+        ],
+        "贵人": [
+          "亥",
+          "酉"
+        ]
+      }
+    }
+  },
+  "casting": {
+    "original_method": "纳甲六爻",
+    "original_cast_method_as_printed": null,
+    "original_cast_method_status": "原盘明载排盘结果，未注明起卦方式",
+    "original_coin_or_yarrow_trials": "原盘未列逐掷正反或逐变策数",
+    "target_method": "yilin",
+    "calculation": "载入本卦、之卦所定位的固定版林辞。",
+    "input_basis": "原占既成卦",
+    "line_order": "自初爻至上爻",
+    "base_hex": "大有",
+    "target_hex": "睽",
+    "moving_positions": [
+      3
+    ],
+    "values": [
+      7,
+      7,
+      9,
+      7,
+      8,
+      7
+    ],
+    "values_basis": "六个爻值由原载阴阳及动静还原。"
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "大有",
+      "king_wen": 14,
+      "full_name": "火天大有",
+      "upper_trigram": "离",
+      "lower_trigram": "乾",
+      "lines_bottom_up": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "target": {
+      "name": "睽",
+      "king_wen": 38,
+      "full_name": "火泽睽",
+      "upper_trigram": "离",
+      "lower_trigram": "兑",
+      "lines_bottom_up": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      3
+    ],
+    "source_chapter": 14,
+    "chapter_row": 38,
+    "hexagram_pair_numbers": [
+      14,
+      38
+    ],
+    "source_leaf": "KR3g0029_WYG_001-69a",
+    "printed_target": "睽",
+    "header_note": null,
+    "reference_passage": "四亂不安東西為恨身止無功不出國域乃得完全頼其生福",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_001.txt#L1238-L1239",
+    "source_volume_sha256": "4c8ac7793a733323f1e43d6de2bfe744b2cd08cb7906955179e4c2e40aca3153"
+  },
+  "rule_version": "《焦氏易林》文渊阁四库本，依本卦选篇、之卦选栏，静卦取同卦栏。"
+}

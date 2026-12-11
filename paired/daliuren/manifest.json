@@ -1,6 +1,6 @@
 {
   "method": "daliuren",
-  "release": "1.1.0",
+  "release": "1.6.0",
   "cases": [
     {
       "event_id": "XB3F536A6C8",
@@ -612,6 +612,54 @@
       ],
       "sha256": "8a825d90cb33f279c2ed5a4ef80268a2827613c7c2a56b279567df357b2c04ba",
       "path": "paired/daliuren/NXF64C1E6BF43E.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ7A555E6312BE",
+      "method": "daliuren",
+      "source_method": "liuyao",
+      "source_sha256": "008ddef395077f0873ab72f352aa69fd97c97a63b02cc111818cae61d1cbcd45",
+      "qids": [
+        "FQ7A555E6312BEQ"
+      ],
+      "sha256": "29b64bcc24a17ddfb85dc664854237106a5bd514a8629b44968b5fe7bdf28260",
+      "path": "paired/daliuren/FQ7A555E6312BE.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ8DEDDEEDAE9F",
+      "method": "daliuren",
+      "source_method": "liuyao",
+      "source_sha256": "c3d0a770ebe68b8b3be751da67933bb9421ba389f6b4eb6edbdc7b5c37f577d4",
+      "qids": [
+        "FQ8DEDDEEDAE9FQ"
+      ],
+      "sha256": "b5750c085e4b158810a6567ca091aea70b313e210e25bd8db803a2859039af3b",
+      "path": "paired/daliuren/FQ8DEDDEEDAE9F.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "method": "daliuren",
+      "source_method": "liuyao",
+      "source_sha256": "0d63a75d90369327dcaf1fe8aa78d33b754020596ae33398a350b1b238745148",
+      "qids": [
+        "RWC2D903D53D19Q"
+      ],
+      "sha256": "955aa2ad664953f57fa4245490e5e30336379a894b000694aa513bcfda82125d",
+      "path": "paired/daliuren/RWC2D903D53D19.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWE8192C669537",
+      "method": "daliuren",
+      "source_method": "liuyao",
+      "source_sha256": "fd6fb49e5363a15a9499624fc9dd16ceb2119f53df8adb2b069361a9c5fa3ad2",
+      "qids": [
+        "RWE8192C669537Q"
+      ],
+      "sha256": "e225b22e04860e1ec602fd596c9e32a3947e6d6d655376d35d3aecd4f2f4b2f5",
+      "path": "paired/daliuren/RWE8192C669537.json",
       "question_count": 1
     }
   ]

@@ -1,6 +1,6 @@
 {
   "method": "meihua_single",
-  "release": "1.1.0",
+  "release": "1.6.0",
   "cases": [
     {
       "event_id": "X01F2F7181D",
@@ -672,6 +672,54 @@
       ],
       "sha256": "684e11fe99a84ee250e9051849cd0f0636c5be0bdb07a27812721fb9ad937150",
       "path": "paired/meihua_single/NXF9DAF491B46E.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQC3A7561D8860",
+      "method": "meihua_single",
+      "source_method": "liuyao",
+      "source_sha256": "4791cec981ed6712e3c493e5c88b610ac5972a6e13320468ed1d32d8f095a33d",
+      "qids": [
+        "FQC3A7561D8860Q"
+      ],
+      "sha256": "1bc6fbec5d0a4f7404a4d840b7030fb9ba98da9f56ea514c6195696ad248569a",
+      "path": "paired/meihua_single/FQC3A7561D8860.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQFC1208D2C692",
+      "method": "meihua_single",
+      "source_method": "liuyao",
+      "source_sha256": "8089dc0d52d21d8bd9a5765e001529aede9b341013c3ec987c60e754bf5025e1",
+      "qids": [
+        "FQFC1208D2C692Q"
+      ],
+      "sha256": "6a33c91a473266e30d5abeef3d31f7b3ed066412de4983b78868e5b55f718e72",
+      "path": "paired/meihua_single/FQFC1208D2C692.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "method": "meihua_single",
+      "source_method": "liuyao",
+      "source_sha256": "0d63a75d90369327dcaf1fe8aa78d33b754020596ae33398a350b1b238745148",
+      "qids": [
+        "RWC2D903D53D19Q"
+      ],
+      "sha256": "1e0cf58445eebfb5a1ae98daa72135e51fc9f05ab295ef733a857a0ab7fa07d3",
+      "path": "paired/meihua_single/RWC2D903D53D19.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWE8192C669537",
+      "method": "meihua_single",
+      "source_method": "liuyao",
+      "source_sha256": "fd6fb49e5363a15a9499624fc9dd16ceb2119f53df8adb2b069361a9c5fa3ad2",
+      "qids": [
+        "RWE8192C669537Q"
+      ],
+      "sha256": "b9dc8a71318467d6a9dadf3734549277a5e8d22e1b9c4042465d308b36ee0b42",
+      "path": "paired/meihua_single/RWE8192C669537.json",
       "question_count": 1
     }
   ]

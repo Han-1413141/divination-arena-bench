@@ -1,0 +1,62 @@
+{
+  "case_id": "RV-2934D8EF3164",
+  "method": "tarot",
+  "form": {
+    "context": "一场图片竞猜列出了六类内容。一名参赛者按原顺序给每个候选各抽一张牌。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "题主选用的图片内容属于哪一项？",
+        "options": [
+          "医生",
+          "彩虹",
+          "装在信封里的信",
+          "鹰",
+          "玫瑰园",
+          "珠宝店柜台"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "塔罗（参赛者简称“仙灵”，版本未载）",
+        "cards_in_source_order": [
+          {
+            "position": "医生",
+            "card": "权杖六",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "彩虹",
+            "card": "圣杯四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "装在信封里的信",
+            "card": "宝剑八",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "鹰",
+            "card": "权杖七",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "玫瑰园",
+            "card": "宝剑六",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "珠宝店柜台",
+            "card": "宝剑二",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

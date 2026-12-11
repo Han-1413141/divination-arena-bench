@@ -1,0 +1,343 @@
+{
+  "unit": "同一站点帖子展示的相同数字用户资料ID。匿名组不公布数字ID、账号或逐题原址。账号相同只说明同一论坛账号，不证明是一名自然人。",
+  "roles": {
+    "opener": "主持或发题账号",
+    "draw_provider": "模型所见原盘的提供账号（可以是题主或一名作答者）",
+    "respondent": "原档可定位的揭晓前答手。旧卷未收完整名册。本表是已核重合的下界。"
+  },
+  "scope": "历史库仅含同站俄语活动的42份卷。旧版取主持人和原盘提供者，以及早、后期雷诺曼留存的答手和旧比赛有定位的参照答手。新组取16案的主持、供盘与有记录作答账号。不跨站猜测重名者，也不由空表推定不同人。",
+  "cases_by_role": {
+    "old": {
+      "opener": {
+        "cases_with_anchors": 42,
+        "cases_with_at_least_one_verified_profile": 42
+      },
+      "draw_provider": {
+        "cases_with_anchors": 42,
+        "cases_with_at_least_one_verified_profile": 42
+      },
+      "respondent": {
+        "cases_with_anchors": 42,
+        "cases_with_at_least_one_verified_profile": 42
+      }
+    },
+    "new": {
+      "opener": {
+        "cases_with_anchors": 16,
+        "cases_with_at_least_one_verified_profile": 16
+      },
+      "draw_provider": {
+        "cases_with_anchors": 16,
+        "cases_with_at_least_one_verified_profile": 16
+      },
+      "respondent": {
+        "cases_with_anchors": 16,
+        "cases_with_at_least_one_verified_profile": 16
+      }
+    }
+  },
+  "cross_version_groups": {
+    "U001": {
+      "new": {
+        "respondent": [
+          "RV-B9DD6CC8D9B6"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-095642CA7F",
+          "EV-A263F11DF9"
+        ],
+        "respondent": [
+          "EV-095642CA7F",
+          "EV-A263F11DF9",
+          "LN133E20647A",
+          "LN372246CC79",
+          "LN4084DA61CD"
+        ]
+      }
+    },
+    "U002": {
+      "new": {
+        "respondent": [
+          "RV-1BF0DD944562",
+          "RV-2FFD7342C2FB",
+          "RV-33498219C034",
+          "RV-7069E8083E09",
+          "RV-7073C10F5CE8",
+          "RV-859EE4AA3D72",
+          "RV-A02BD789E0C8",
+          "RV-D8223F42FD66",
+          "RV-E1582D35B2D6"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-121DCBE3B0"
+        ],
+        "respondent": [
+          "EV-121DCBE3B0"
+        ]
+      }
+    },
+    "U003": {
+      "new": {
+        "respondent": [
+          "RV-1BF0DD944562"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-229E64285E"
+        ],
+        "respondent": [
+          "EV-229E64285E"
+        ]
+      }
+    },
+    "U004": {
+      "new": {
+        "opener": [
+          "RV-14E540C8D727",
+          "RV-2934D8EF3164",
+          "RV-5C9D43C836A7",
+          "RV-7D7F840377CA"
+        ],
+        "respondent": [
+          "RV-B9DD6CC8D9B6"
+        ]
+      },
+      "old": {
+        "opener": [
+          "EV-229E64285E"
+        ]
+      }
+    },
+    "U005": {
+      "new": {
+        "respondent": [
+          "RV-7D7F840377CA"
+        ]
+      },
+      "old": {
+        "opener": [
+          "EV-3ABADCCBB6"
+        ]
+      }
+    },
+    "U006": {
+      "new": {
+        "respondent": [
+          "RV-14E540C8D727",
+          "RV-1BF0DD944562",
+          "RV-5C9D43C836A7",
+          "RV-7D7F840377CA",
+          "RV-E1582D35B2D6"
+        ]
+      },
+      "old": {
+        "opener": [
+          "EV-45EA2F1454",
+          "EV-FA5F908A96"
+        ],
+        "draw_provider": [
+          "EV-5ED1BFC5D0"
+        ],
+        "respondent": [
+          "EV-5ED1BFC5D0"
+        ]
+      }
+    },
+    "U007": {
+      "new": {
+        "opener": [
+          "RV-1BF0DD944562",
+          "RV-D8223F42FD66"
+        ],
+        "respondent": [
+          "RV-5C9D43C836A7",
+          "RV-D486A2F1F9AB",
+          "RV-E1582D35B2D6"
+        ],
+        "draw_provider": [
+          "RV-E1582D35B2D6"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-4D1F0878DB"
+        ],
+        "respondent": [
+          "EV-4D1F0878DB"
+        ]
+      }
+    },
+    "U008": {
+      "new": {
+        "respondent": [
+          "RV-14E540C8D727",
+          "RV-1DFDA16D90D5",
+          "RV-2FFD7342C2FB",
+          "RV-7073C10F5CE8",
+          "RV-7D7F840377CA",
+          "RV-859EE4AA3D72",
+          "RV-A02BD789E0C8",
+          "RV-D486A2F1F9AB"
+        ],
+        "draw_provider": [
+          "RV-859EE4AA3D72",
+          "RV-D486A2F1F9AB"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-882552420E"
+        ],
+        "respondent": [
+          "EV-882552420E"
+        ]
+      }
+    },
+    "U009": {
+      "new": {
+        "respondent": [
+          "RV-1DFDA16D90D5"
+        ],
+        "opener": [
+          "RV-33498219C034",
+          "RV-7069E8083E09",
+          "RV-7073C10F5CE8",
+          "RV-A02BD789E0C8",
+          "RV-D486A2F1F9AB"
+        ]
+      },
+      "old": {
+        "opener": [
+          "EV-882552420E",
+          "IXAC8520A0E760",
+          "IXF59738AC5B53"
+        ]
+      }
+    },
+    "U010": {
+      "new": {
+        "respondent": [
+          "RV-B9DD6CC8D9B6"
+        ]
+      },
+      "old": {
+        "opener": [
+          "EV-AB30584563"
+        ]
+      }
+    },
+    "U011": {
+      "new": {
+        "respondent": [
+          "RV-33498219C034",
+          "RV-7069E8083E09"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-E5EA647C46"
+        ],
+        "respondent": [
+          "EV-E5EA647C46"
+        ]
+      }
+    },
+    "U012": {
+      "new": {
+        "respondent": [
+          "RV-14E540C8D727",
+          "RV-1BF0DD944562",
+          "RV-2934D8EF3164",
+          "RV-33498219C034",
+          "RV-5C9D43C836A7",
+          "RV-7069E8083E09",
+          "RV-7D7F840377CA",
+          "RV-A02BD789E0C8",
+          "RV-B9DD6CC8D9B6",
+          "RV-D8223F42FD66",
+          "RV-E1582D35B2D6"
+        ],
+        "draw_provider": [
+          "RV-B9DD6CC8D9B6"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "EV-FA5F908A96"
+        ],
+        "respondent": [
+          "EV-FA5F908A96"
+        ]
+      }
+    },
+    "U013": {
+      "new": {
+        "respondent": [
+          "RV-1BF0DD944562"
+        ]
+      },
+      "old": {
+        "draw_provider": [
+          "IX18F1312D47CC",
+          "IXF59738AC5B53"
+        ],
+        "respondent": [
+          "IX18F1312D47CC",
+          "IXF59738AC5B53"
+        ]
+      }
+    },
+    "U014": {
+      "new": {
+        "respondent": [
+          "RV-14E540C8D727",
+          "RV-7D7F840377CA"
+        ]
+      },
+      "old": {
+        "respondent": [
+          "LN133E20647A",
+          "LN20CE317ACF",
+          "LN372246CC79",
+          "LN86B85DAD49",
+          "LNAEB59FDE67"
+        ]
+      }
+    },
+    "U015": {
+      "new": {
+        "respondent": [
+          "RV-5C9D43C836A7"
+        ]
+      },
+      "old": {
+        "respondent": [
+          "LN136E7884A9",
+          "LN86B85DAD49",
+          "LN8BF2E1B4E6",
+          "LNF81EA92366"
+        ]
+      }
+    },
+    "U016": {
+      "new": {
+        "respondent": [
+          "RV-5C9D43C836A7"
+        ]
+      },
+      "old": {
+        "respondent": [
+          "LN8BF2E1B4E6"
+        ]
+      }
+    }
+  },
+  "verified_groups": 16,
+  "unresolved_anchor_count": 0,
+  "unresolved_cases": []
+}

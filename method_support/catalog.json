@@ -1,6 +1,6 @@
 {
   "schema": "divination.method-support/1.0",
-  "version": "1.5",
+  "version": "1.6",
   "classification_sources": [
     {
       "title": "《汉书·艺文志》术数略",
@@ -160,7 +160,9 @@
     "original": "有原赛事实和冠军原答的已登记独立赛事组；准确率按其原题条件。",
     "paired": "已公开赛事原案的同案重排，不增加独立事件或目标方法的冠军答卷。",
     "supplement": "按附卷登记的人类条件处理，同一目标或同一轮的多个题包按原簇划分。",
-    "jp_views": "日本实物射覆的同一批九案四套盘。普通参赛者使用易占；其余方法由原卦推导。"
+    "jp_views": "日本实物射覆的同一批九案四套盘。普通参赛者使用易占；其余方法由原卦推导。",
+    "geomancy_pairs": "以六个西非原案的四母排另外两种地占图；原答不移用于派生条件。",
+    "prashna_pairs": "以西洋卜问赛原始起问时地重排印度卜问，保留原问与相同事实项。"
   },
   "interfaces": {
     "liuyao": {
@@ -3216,8 +3218,8 @@
           "layer": "paired",
           "method": "taiyi",
           "manifest": "paired/taiyi/manifest.json",
-          "cases": 60,
-          "scored_slots": 60,
+          "cases": 64,
+          "scored_slots": 64,
           "human": null
         }
       ],
@@ -3335,8 +3337,8 @@
           "layer": "paired",
           "method": "qimen_time",
           "manifest": "paired/qimen_time/manifest.json",
-          "cases": 51,
-          "scored_slots": 51,
+          "cases": 55,
+          "scored_slots": 55,
           "human": null
         }
       ],
@@ -3431,8 +3433,8 @@
           "layer": "paired",
           "method": "daliuren",
           "manifest": "paired/daliuren/manifest.json",
-          "cases": 51,
-          "scored_slots": 51,
+          "cases": 55,
+          "scored_slots": 55,
           "human": null
         },
         {
@@ -3638,8 +3640,8 @@
           "layer": "paired",
           "method": "xiaoliuren",
           "manifest": "paired/xiaoliuren/manifest.json",
-          "cases": 52,
-          "scored_slots": 52,
+          "cases": 56,
+          "scored_slots": 56,
           "human": null
         }
       ],
@@ -3760,8 +3762,8 @@
           "layer": "paired",
           "method": "yizhan",
           "manifest": "paired/yizhan/manifest.json",
-          "cases": 132,
-          "scored_slots": 132,
+          "cases": 140,
+          "scored_slots": 140,
           "human": null
         },
         {
@@ -3973,14 +3975,14 @@
           "layer": "original",
           "method": "liuyao",
           "manifest": "editions.json",
-          "cases": 132,
-          "scored_slots": 132,
+          "cases": 134,
+          "scored_slots": 134,
           "human": {
-            "cases": 132,
-            "questions": 132,
+            "cases": 134,
+            "questions": 134,
             "champion_correct": 90,
-            "champion_covered": 132,
-            "champion_accuracy": 0.6818181818181818
+            "champion_covered": 134,
+            "champion_accuracy": 0.6716417910447762
           }
         },
         {
@@ -4158,16 +4160,16 @@
           "layer": "paired",
           "method": "meihua_single",
           "manifest": "paired/meihua_single/manifest.json",
-          "cases": 56,
-          "scored_slots": 56,
+          "cases": 60,
+          "scored_slots": 60,
           "human": null
         },
         {
           "layer": "paired",
           "method": "meihua_time",
           "manifest": "paired/meihua_time/manifest.json",
-          "cases": 52,
-          "scored_slots": 52,
+          "cases": 56,
+          "scored_slots": 56,
           "human": null
         },
         {
@@ -4267,8 +4269,8 @@
           "layer": "paired",
           "method": "yilin",
           "manifest": "paired/yilin/manifest.json",
-          "cases": 132,
-          "scored_slots": 132,
+          "cases": 140,
+          "scored_slots": 140,
           "human": null
         },
         {
@@ -4496,8 +4498,8 @@
           "layer": "paired",
           "method": "xiaochengtu",
           "manifest": "paired/xiaochengtu/manifest.json",
-          "cases": 132,
-          "scored_slots": 132,
+          "cases": 140,
+          "scored_slots": 140,
           "human": null
         },
         {
@@ -11793,6 +11795,15 @@
               }
             ]
           }
+        },
+        {
+          "layer": "geomancy_pairs",
+          "method": "islamic_16",
+          "manifest": "geomancy_pairs/manifest.json",
+          "cases": 6,
+          "scored_slots": 7,
+          "human": null,
+          "human_condition": "同一原始四母和事实。未核得原读者在该派生版本下的同期原答。"
         }
       ],
       "case_view_routes": [
@@ -11803,6 +11814,12 @@
           "ability": "仅查公开单案的预排盘及已提供资料",
           "manifest": "supplements/west-african-geomancy/manifest.json",
           "reading_program": "method_support/west_african_geomancy.py"
+        },
+        {
+          "method": "islamic_16",
+          "layer": "geomancy_pairs",
+          "entry_point": "geomancy_pairs/run.py",
+          "ability": "仅查公开单案的预排盘及已提供资料"
         }
       ],
       "support_level": "public_interface"
@@ -12664,6 +12681,33 @@
           "scored_slots": 6,
           "human_condition": "ordinary_first_reader_shared_icons_transcribed",
           "human": null
+        },
+        {
+          "layer": "supplement",
+          "method": "tarot",
+          "manifest": "supplements/russian-physical-targets/manifest.json",
+          "case_packets": 5,
+          "scored_slots": 6,
+          "human_condition": "recorded_physical_target_image_rewritten",
+          "human": null,
+          "event_evidence": {
+            "source_family": "俄语 «Спасатели» 论坛现场实物练习",
+            "chart_condition": "历史读者见原图。六案的中文题以文字给出可核现场条件和已记录牌序。缺关键图片的手工藏物题另存诊断档案。",
+            "human_reference_scope": "原供盘者、全体参与者与明确作答分别统计，未核得正式第一名。",
+            "reading_program": "reference_cards/recorded_forum.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "selected_reader_who_supplied_cards_original_image",
+                "correct": 1,
+                "total": 6,
+                "method": "tarot"
+              }
+            ]
+          }
         }
       ],
       "case_view_routes": [
@@ -12732,6 +12776,14 @@
           "layer": "supplement",
           "entry_point": "assist.py",
           "ability": "仅查公开单案的预排盘及已提供资料"
+        },
+        {
+          "method": "tarot",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/russian-physical-targets/manifest.json",
+          "reading_program": "reference_cards/recorded_forum.py"
         }
       ],
       "support_level": "public_interface"
@@ -12930,6 +12982,33 @@
           "scored_slots": 2,
           "human_condition": "ordinary_readers_common_spread",
           "human": null
+        },
+        {
+          "layer": "supplement",
+          "method": "petit_lenormand",
+          "manifest": "supplements/russian-physical-targets/manifest.json",
+          "case_packets": 1,
+          "scored_slots": 2,
+          "human_condition": "recorded_physical_target_image_rewritten",
+          "human": null,
+          "event_evidence": {
+            "source_family": "俄语 «Спасатели» 论坛现场实物练习",
+            "chart_condition": "历史读者见原图。六案的中文题以文字给出可核现场条件和已记录牌序。缺关键图片的手工藏物题另存诊断档案。",
+            "human_reference_scope": "原供盘者、全体参与者与明确作答分别统计，未核得正式第一名。",
+            "reading_program": "reference_cards/recorded_forum.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "selected_reader_who_supplied_cards_original_image",
+                "correct": 0,
+                "total": 2,
+                "method": "petit_lenormand"
+              }
+            ]
+          }
         }
       ],
       "case_view_routes": [
@@ -12956,6 +13035,14 @@
           "layer": "supplement",
           "entry_point": "assist.py",
           "ability": "仅查公开单案的预排盘及已提供资料"
+        },
+        {
+          "method": "petit_lenormand",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/russian-physical-targets/manifest.json",
+          "reading_program": "reference_cards/recorded_forum.py"
         }
       ],
       "support_level": "public_interface"
@@ -13161,8 +13248,25 @@
           "scope": "四母起十五图盾盘，保留各图点数和名称。"
         }
       ],
-      "scored_sets": [],
-      "case_view_routes": [],
+      "scored_sets": [
+        {
+          "layer": "geomancy_pairs",
+          "method": "western_15",
+          "manifest": "geomancy_pairs/manifest.json",
+          "cases": 6,
+          "scored_slots": 7,
+          "human": null,
+          "human_condition": "同一原始四母和事实。未核得原读者在该派生版本下的同期原答。"
+        }
+      ],
+      "case_view_routes": [
+        {
+          "method": "western_15",
+          "layer": "geomancy_pairs",
+          "entry_point": "geomancy_pairs/run.py",
+          "ability": "仅查公开单案的预排盘及已提供资料"
+        }
+      ],
       "support_level": "public_interface"
     },
     {
@@ -20838,13 +20942,14 @@
     }
   },
   "edition_index_sha256": {
-    "editions.json": "20a9e5ec513f4aa401bbfb14359a56d6f1d74f5e3a828e63572c18656344e613",
-    "paired/index.json": "c37ae64ed64419ba53d1bb34b591df49a4e7af3a58ff105fdf0f0908893e4201",
-    "supplements.json": "35f86381efdc26f842a3cbff94fedb6711a5691bc800fce0e5216df250877a47",
+    "editions.json": "0ec58bab129ba47e8b0e1740e1836419ffd91e1993520b42cc5665d566692403",
+    "paired/index.json": "ce1b1e0d1d5c0000084ac51391064995617c176a28e02e02fb583c2c50f0f0c2",
+    "supplements.json": "588c6554a46000f6d8e2c603bb6d7bc28fe478e1e8d6066187671f9e1cc149ce",
     "jp_views/manifest.json": "9e252932a32d9f9bafc72643ec6c230f51c045bafe40977e0a805ab40a93c3b2",
     "prashna_pairs/manifest.json": "4f112ddd61c43ea4f261de9c51416e8c118b842c79e2d48f186252df623ed463",
-    "results/human_reference.json": "af9e4db55211d48ffb67bda94058d93c0e606110b1c91a224465cb86a613398c",
-    "results/international_human_reference.json": "59f42a58f7b196501b6f0d4d5bd0e38988f7ede1ba53c8fc521a437facc54adc"
+    "geomancy_pairs/manifest.json": "1d9fa7098c8aa5b81101a91f76ab84c36c8f0fa95e1ace5e9bac89c4b9447981",
+    "results/human_reference.json": "febd630d578c78b157ba74287d595a448230d663a9b0ecbc17393de5ae244699",
+    "results/international_human_reference.json": "2bb271f65f01e1492efd8280705e049dde1d8b23b08465d456a6c086306d0005"
   },
   "coverage": {
     "taxonomy_entries": 209,
@@ -20872,12 +20977,13 @@
       "external_project": 3,
       "published_cases": 1
     },
-    "entries_with_any_scored_set": 16,
+    "entries_with_any_scored_set": 17,
     "entries_by_scored_layer": {
       "original": 3,
       "paired": 8,
       "supplement": 9,
       "jp_views": 4,
+      "geomancy_pairs": 2,
       "prashna_pairs": 1
     },
     "entries_with_public_interface": 129,
@@ -20886,19 +20992,23 @@
     "layer_counts": {
       "original": {
         "method_conditions": 3,
-        "scored_slots_across_methods": 162
+        "scored_slots_across_methods": 164
       },
       "paired": {
         "method_conditions": 9,
-        "scored_slots_across_methods": 718
+        "scored_slots_across_methods": 766
       },
       "supplement": {
-        "method_conditions": 21,
-        "scored_slots_across_methods": 99
+        "method_conditions": 23,
+        "scored_slots_across_methods": 107
       },
       "jp_views": {
         "method_conditions": 4,
         "scored_slots_across_methods": 36
+      },
+      "geomancy_pairs": {
+        "method_conditions": 2,
+        "scored_slots_across_methods": 14
       },
       "prashna_pairs": {
         "method_conditions": 1,

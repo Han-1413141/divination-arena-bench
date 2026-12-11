@@ -1,0 +1,59 @@
+{
+  "case_id": "RV-7069E8083E09",
+  "method": "tarot",
+  "form": {
+    "context": "题主把一枚胸针放进三只杯子中的一只。三只同款黑杯在深色带纹台面上并排放置，杯身都有浅色花饰。从面对杯子的人看来，依次为左、中、右。第一位答手用两副牌，各记录三张，没有逐张注明对应哪只杯。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "从左到右数，胸针在哪只杯子里？",
+        "options": [
+          "第一只（左）",
+          "第二只（中）",
+          "第三只（右）"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "莱德–韦特塔罗及光明启示塔罗（Tarot Illuminati）",
+        "cards_in_source_order": [
+          {
+            "position": "韦特牌组第1张",
+            "card": "星币国王",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "韦特牌组第2张",
+            "card": "宝剑王后",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "韦特牌组第3张",
+            "card": "魔术师",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "光明启示塔罗第1张",
+            "card": "星星",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "光明启示塔罗第2张",
+            "card": "星币国王",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "光明启示塔罗第3张",
+            "card": "命运之轮",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

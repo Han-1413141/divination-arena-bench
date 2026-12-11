@@ -1,0 +1,68 @@
+{
+  "case_id": "RV-2FFD7342C2FB",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "袋子里放着一样物品。题主请人判断其形状属于圆润还是带棱角，并说明它由两种材料组成。一名答手为形状和材质分别记下三张牌。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "这件物品的整体外形属于哪一类？",
+        "options": [
+          "圆润",
+          "有棱角"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "这件物品由哪两种材料构成？请写全两种材料。"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "小雷诺曼（原答未记具体版本）",
+        "cards_in_source_order": [
+          {
+            "position": "形状第1张",
+            "card": "骑士",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "形状第2张",
+            "card": "十字架",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "形状第3张",
+            "card": "棺材",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      },
+      "Q2": {
+        "deck": "小雷诺曼（原答未记具体版本）",
+        "cards_in_source_order": [
+          {
+            "position": "材质第1张",
+            "card": "星星",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "材质第2张",
+            "card": "鞭子",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "材质第3张",
+            "card": "锚",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

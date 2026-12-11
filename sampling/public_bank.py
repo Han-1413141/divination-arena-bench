@@ -52,8 +52,8 @@ def register(root):
         original["version"] == supplemental["version"],
         "editions.json 和 supplements.json 版本不一致",
     )
-    supported_versions = {"1.3.0", "1.4.0", "1.5.0"}
-    need(original["version"] in supported_versions, "仅接受 v1.3.0、v1.4.0 和 v1.5.0 公开目录")
+    supported_versions = {"1.3.0", "1.4.0", "1.5.0", "1.6.0"}
+    need(original["version"] in supported_versions, "仅接受 v1.3.0 至 v1.6.0 的已登记目录")
     eventmap = metadata("forms/supplement_clusters.json")
     sourceblocks = {}
     current_minor = int(original["version"].split(".")[1])

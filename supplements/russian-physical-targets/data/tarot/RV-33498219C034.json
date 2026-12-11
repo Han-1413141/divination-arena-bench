@@ -1,0 +1,79 @@
+{
+  "case_id": "RV-33498219C034",
+  "method": "tarot",
+  "form": {
+    "context": "题主把一件带黄道十二星座符号的饰品放在三只并排的圆盒之一。三只盒盖为银色，左盒盖上是多种浆果，中盒盖上是樱桃，右盒盖上是红苹果和切面。答手把四张有名的牌写成三组，中间的组合还记了标记“Бланка”，未写明它的牌面。原答没有把牌逐一分配给两问。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "饰品放在哪只圆盒里？",
+        "options": [
+          "第一只（混合浆果图案）",
+          "第二只（樱桃图案）",
+          "第三只（苹果图案）"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "饰品上是什么星座的符号？填写一个黄道十二星座名。"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "埃斯特塔罗（原答另注“佛罗伦萨”）",
+        "cards_in_source_order": [
+          {
+            "position": "原记首项",
+            "card": "宝剑王后",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "原记中间组合，第1张",
+            "card": "审判",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "原记中间组合，此牌与标记“Бланка”相连，标记图面未载",
+            "card": "力量",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "原记末项",
+            "card": "权杖六",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      },
+      "Q2": {
+        "deck": "埃斯特塔罗（原答另注“佛罗伦萨”）",
+        "cards_in_source_order": [
+          {
+            "position": "原记首项",
+            "card": "宝剑王后",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "原记中间组合，第1张",
+            "card": "审判",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "原记中间组合，此牌与标记“Бланка”相连，标记图面未载",
+            "card": "力量",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "原记末项",
+            "card": "权杖六",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

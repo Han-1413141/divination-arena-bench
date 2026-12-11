@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "reference_scope": "每行只比较来源、题意和条件对应的答卷。不同分母不相加。",
   "by_edition": {
     "editions/lenormand-ranked": {
@@ -1095,6 +1095,66 @@
       },
       "input_relation": "原冠军作答原复合题；本卷只给出原题首个明确的是非事项。计分要求明确承诺一项结论，表示倾向、并列对立结果或不作答都记零。",
       "outcome_evidence": "主办方汇录问事人反馈，无独立物证或机构凭证。"
+    },
+    "supplements/russian-physical-targets": {
+      "manifest_sha256": "1020b323126b63f9bbbcecefabb2d6c609f872d3a78cc46ef828739b18821d01",
+      "formal_first_place_items": 0,
+      "observations": [
+        {
+          "reference": "selected_reader_who_supplied_cards_original_image",
+          "correct": 0,
+          "total": 2,
+          "method": "petit_lenormand"
+        },
+        {
+          "reference": "selected_reader_who_supplied_cards_original_image",
+          "correct": 1,
+          "total": 6,
+          "method": "tarot"
+        }
+      ],
+      "all_readers_original_clues": {
+        "correct": 9,
+        "total": 76,
+        "determinate_total": 45,
+        "ambiguous_or_unspecified": 31
+      },
+      "denominator_by_case": {
+        "RV-1BF0DD944562": {
+          "Q1": 1
+        },
+        "RV-2FFD7342C2FB": {
+          "Q1": 1,
+          "Q2": 1
+        },
+        "RV-33498219C034": {
+          "Q1": 1,
+          "Q2": 1
+        },
+        "RV-7069E8083E09": {
+          "Q1": 1
+        },
+        "RV-D8223F42FD66": {
+          "Q1": 1
+        },
+        "RV-E1582D35B2D6": {
+          "Q1": 1
+        }
+      },
+      "input_relation": "历史读者可见原图；当前问卷给出匿名中文题文及一份事前牌序。每位读者可以有不同抽牌；同轮奖杯不等于唯一正确答案。",
+      "all_readers_by_method": {
+        "tarot": {
+          "total": 60,
+          "determinate_total": 34,
+          "correct": 5
+        },
+        "petit_lenormand": {
+          "total": 16,
+          "determinate_total": 11,
+          "correct": 4
+        }
+      },
+      "all_readers_by_method_unit": "按入卷供盘者采用的术数分组。其他读者的方法可能不同；统计单位为答手×问项。"
     }
   }
 }

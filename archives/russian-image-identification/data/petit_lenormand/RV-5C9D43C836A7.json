@@ -1,0 +1,57 @@
+{
+  "case_id": "RV-5C9D43C836A7",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "题主选定图片，给出六个候选。一名参赛者将牌记为两组，中间以等号相连。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "题主的图片所示为何？",
+        "options": [
+          "纸质俄罗斯刑法典",
+          "鸽子",
+          "修女",
+          "空间站",
+          "风车",
+          "王冠"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "小雷诺曼（版本未载）",
+        "cards_in_source_order": [
+          {
+            "position": "等号前第1张",
+            "card": "塔",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "等号前第2张",
+            "card": "鹳",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "等号前第3张",
+            "card": "岔路",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "等号后第1张",
+            "card": "孩子",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "等号后第2张",
+            "card": "树",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

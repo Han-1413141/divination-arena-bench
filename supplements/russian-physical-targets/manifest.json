@@ -1,0 +1,74 @@
+{
+  "edition": "russian-v16-physical-targets",
+  "cases": [
+    {
+      "id": "RV-1BF0DD944562",
+      "method": "tarot",
+      "path": "data/tarot/RV-1BF0DD944562.json",
+      "sha256": "1876650d79a7e601c428d505553e29d76c53b19852bb00ff6d862b1579c62710",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-2FFD7342C2FB",
+      "method": "petit_lenormand",
+      "path": "data/petit_lenormand/RV-2FFD7342C2FB.json",
+      "sha256": "ad7c511e311f4b7e8185c25363cc1b9d63a311a149c9787cc3ca95495a77823e",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2
+    },
+    {
+      "id": "RV-33498219C034",
+      "method": "tarot",
+      "path": "data/tarot/RV-33498219C034.json",
+      "sha256": "3b84ca50c32daeee6b38cfcec8954f56b4298df6fc2e8f50dea794d9d401c713",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2
+    },
+    {
+      "id": "RV-7069E8083E09",
+      "method": "tarot",
+      "path": "data/tarot/RV-7069E8083E09.json",
+      "sha256": "613b03927aad28e26f3e90abe35f21ac704d82c28b539baffdc3be133925ca78",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-D8223F42FD66",
+      "method": "tarot",
+      "path": "data/tarot/RV-D8223F42FD66.json",
+      "sha256": "fef96e83472265cb6d41fc2b7708a3862d2cac8b433c166b3eee7249040acdf3",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-E1582D35B2D6",
+      "method": "tarot",
+      "path": "data/tarot/RV-E1582D35B2D6.json",
+      "sha256": "886ece9995c206493100e8e0342a0d9bb65da62ab3d68058d40f218641425e1e",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    }
+  ],
+  "case_count": 6,
+  "question_count": 8,
+  "printed_question_count": 8,
+  "methods": {
+    "tarot": 6,
+    "petit_lenormand": 2
+  }
+}

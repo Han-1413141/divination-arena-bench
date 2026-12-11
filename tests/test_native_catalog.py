@@ -21,7 +21,7 @@ class HistoricalEventCatalogTest(unittest.TestCase):
         groups = {(s["method"], s["layer"]): s for s in row["scored_sets"]}
         recorded = groups["daliuren_recorded", "supplement"]
         paired = groups["daliuren", "paired"]
-        self.assertEqual((paired["cases"], paired["scored_slots"]), (51, 51))
+        self.assertEqual((paired["cases"], paired["scored_slots"]), (55, 55))
         self.assertEqual((recorded["case_packets"], recorded["scored_slots"]), (9, 9))
         self.assertEqual(recorded["manifest"], "supplements/daliuren-recorded/manifest.json")
         self.assertEqual(paired["manifest"], "paired/daliuren/manifest.json")
@@ -41,7 +41,7 @@ class HistoricalEventCatalogTest(unittest.TestCase):
         self.assertEqual(view["manifest"], group["manifest"])
 
     def test_registry_and_edition_counts_match(self):
-        self.assertEqual(self.catalog["version"], "1.5")
+        self.assertEqual(self.catalog["version"], "1.6")
         self.assertEqual(len(self.catalog["entries"]), 209)
         for term in ("daliuren_recorded", "western_horary"):
             entry = method_intake.resolve(term, self.catalog)

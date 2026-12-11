@@ -30,9 +30,9 @@ def compare_hex(result, source, keys, label):
     compare(projected(result,keys),projected(source,keys),label)
 
 def all_native(root):
-    catalog=read_json(root/"editions.json")
+    publications = read_json(root/"editions.json")["editions"] + read_json(root/"supplements.json")["editions"]
     events={}
-    for edition in catalog["editions"]:
+    for edition in publications:
         home=root/edition["root"]
         for row in read_json(home/"manifest.json",edition["manifest_sha256"])["cases"]:
             if row["method"]!="liuyao": continue

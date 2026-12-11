@@ -1,6 +1,6 @@
 {
   "method": "qimen_time",
-  "release": "1.1.0",
+  "release": "1.6.0",
   "cases": [
     {
       "event_id": "XB3F536A6C8",
@@ -612,6 +612,54 @@
       ],
       "sha256": "7e96629e397dcee7c0181d079d967ae92bd9a61a9e3f7326515ab4faa081a16c",
       "path": "paired/qimen_time/NXF64C1E6BF43E.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ7A555E6312BE",
+      "method": "qimen_time",
+      "source_method": "liuyao",
+      "source_sha256": "008ddef395077f0873ab72f352aa69fd97c97a63b02cc111818cae61d1cbcd45",
+      "qids": [
+        "FQ7A555E6312BEQ"
+      ],
+      "sha256": "97e7f2fb634cbd97ad113d58e1fdc4546ec62e9bfd25494db0ee9234c0f1027a",
+      "path": "paired/qimen_time/FQ7A555E6312BE.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ8DEDDEEDAE9F",
+      "method": "qimen_time",
+      "source_method": "liuyao",
+      "source_sha256": "c3d0a770ebe68b8b3be751da67933bb9421ba389f6b4eb6edbdc7b5c37f577d4",
+      "qids": [
+        "FQ8DEDDEEDAE9FQ"
+      ],
+      "sha256": "da549a85db6a50d5e0db42806d6ba9225a8ff19f527d75bcafe86beb133fb3f2",
+      "path": "paired/qimen_time/FQ8DEDDEEDAE9F.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "method": "qimen_time",
+      "source_method": "liuyao",
+      "source_sha256": "0d63a75d90369327dcaf1fe8aa78d33b754020596ae33398a350b1b238745148",
+      "qids": [
+        "RWC2D903D53D19Q"
+      ],
+      "sha256": "8c8cf817c67263ca31c9314d4c6e1e5a221c525aab9fba12bbe51ac160a0b7ab",
+      "path": "paired/qimen_time/RWC2D903D53D19.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWE8192C669537",
+      "method": "qimen_time",
+      "source_method": "liuyao",
+      "source_sha256": "fd6fb49e5363a15a9499624fc9dd16ceb2119f53df8adb2b069361a9c5fa3ad2",
+      "qids": [
+        "RWE8192C669537Q"
+      ],
+      "sha256": "63ddbaa9d62afd017c40ff78b39b68fd4055bde950812527aa34a92e181aee75",
+      "path": "paired/qimen_time/RWE8192C669537.json",
       "question_count": 1
     }
   ]

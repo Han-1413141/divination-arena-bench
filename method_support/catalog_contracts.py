@@ -62,6 +62,13 @@ PUBLISHED_TO_ENTRY = {
 # These notes describe the input and the human comparison of the released
 # historical rounds. Actual packet and question counts come from their manifests.
 NATIVE_EVENT_SUPPLEMENTS = {
+    "supplements/russian-physical-targets": {
+        "method": ["tarot", "petit_lenormand"],
+        "source_family": "俄语 «Спасатели» 论坛现场实物练习",
+        "chart_condition": "历史读者见原图。六案的中文题以文字给出可核现场条件和已记录牌序。缺关键图片的手工藏物题另存诊断档案。",
+        "human_reference_scope": "原供盘者、全体参与者与明确作答分别统计，未核得正式第一名。",
+        "reading_program": "reference_cards/recorded_forum.py",
+    },
     "supplements/liuyao-first-question": {
         "method": "liuyao",
         "source_family": "天机公开赛六届，主办方汇录问事人的结果",

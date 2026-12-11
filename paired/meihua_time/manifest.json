@@ -1,6 +1,6 @@
 {
   "method": "meihua_time",
-  "release": "1.1.0",
+  "release": "1.6.0",
   "cases": [
     {
       "event_id": "XB3F536A6C8",
@@ -624,6 +624,54 @@
       ],
       "sha256": "c51e8ac8233a062ebc804478c5d62ec61ca89ec399453f038ff842cd2346c1d3",
       "path": "paired/meihua_time/NXF64C1E6BF43E.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ7A555E6312BE",
+      "method": "meihua_time",
+      "source_method": "liuyao",
+      "source_sha256": "008ddef395077f0873ab72f352aa69fd97c97a63b02cc111818cae61d1cbcd45",
+      "qids": [
+        "FQ7A555E6312BEQ"
+      ],
+      "sha256": "6d07cb381998bd274043833d49bf6dc75ab3ea540693e7024de788842336de77",
+      "path": "paired/meihua_time/FQ7A555E6312BE.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ8DEDDEEDAE9F",
+      "method": "meihua_time",
+      "source_method": "liuyao",
+      "source_sha256": "c3d0a770ebe68b8b3be751da67933bb9421ba389f6b4eb6edbdc7b5c37f577d4",
+      "qids": [
+        "FQ8DEDDEEDAE9FQ"
+      ],
+      "sha256": "242026a933f7af1565a8fa7239df4a9c897c1aa75c9614268f7df655fc6dfbb4",
+      "path": "paired/meihua_time/FQ8DEDDEEDAE9F.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "method": "meihua_time",
+      "source_method": "liuyao",
+      "source_sha256": "0d63a75d90369327dcaf1fe8aa78d33b754020596ae33398a350b1b238745148",
+      "qids": [
+        "RWC2D903D53D19Q"
+      ],
+      "sha256": "30670538f64bbbe2898ae05f9ce966d4111d1cbeeb8655ad7cd54b741e81b0ae",
+      "path": "paired/meihua_time/RWC2D903D53D19.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWE8192C669537",
+      "method": "meihua_time",
+      "source_method": "liuyao",
+      "source_sha256": "fd6fb49e5363a15a9499624fc9dd16ceb2119f53df8adb2b069361a9c5fa3ad2",
+      "qids": [
+        "RWE8192C669537Q"
+      ],
+      "sha256": "e54c514d271a772df5161ac5f5b8e25c05628b9264048ece8105f9fba2624565",
+      "path": "paired/meihua_time/RWE8192C669537.json",
       "question_count": 1
     }
   ]

@@ -77,6 +77,9 @@ def case_material(case, method):
         return unit, explain_unit(unit)
 
     if method in ("tarot", "petit_lenormand", "oracle_cards"):
+        from reference_cards import recorded_forum
+        if edition.manifest["edition"] in recorded_forum.EDITIONS:
+            return unit, recorded_forum.explain_unit(unit)
         from reference_cards import explain_unit
         return unit, explain_unit(unit)
 

@@ -1,0 +1,323 @@
+{
+  "case_id": "FQFC1208D2C692",
+  "method": "yilin",
+  "form": {
+    "case": "FQFC1208D2C692",
+    "context": "当事人正借调到另一单位工作。\n原盘年、月、日、时干支依次为庚子、己卯、丁卯、丁未。",
+    "questions": [
+      {
+        "id": "FQFC1208D2C692Q",
+        "kind": "binary",
+        "stem": "这次问卦之后，当事人的工作安排发生变动了吗？",
+        "asked_unit": "本卷只问赛事原题的首个是非事项。请选择“是”或“否”，只给出一项明确结论。"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "庚子",
+    "year_branch": "子",
+    "month_ganzhi": "己卯",
+    "month_branch": "卯",
+    "day_ganzhi": "丁卯",
+    "day_branch": "卯",
+    "hour_ganzhi": "丁未",
+    "hour_branch": "未",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 7,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "己卯"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 2,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 3,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 4,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 5,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 6,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 7,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 8,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_months": 9,
+        "branch": "子",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_months": 10,
+        "branch": "丑",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_months": 11,
+        "branch": "寅",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_months": 12,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 2,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 3,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 4,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 5,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 6,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 7,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 8,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 9,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 10,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 11,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 12,
+        "branch": "子",
+        "ganzhi": "壬子"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "庚子",
+        "己卯",
+        "丁卯",
+        "丁未"
+      ],
+      "lunar_month_day_as_printed": null,
+      "xun_empty_as_printed": [
+        "戌",
+        "亥"
+      ],
+      "auxiliary_markers_as_printed": {
+        "驿马": [
+          "巳"
+        ],
+        "咸池": [
+          "子"
+        ],
+        "贵人": [
+          "亥",
+          "酉"
+        ]
+      }
+    }
+  },
+  "casting": {
+    "original_method": "纳甲六爻",
+    "original_cast_method_as_printed": null,
+    "original_cast_method_status": "原盘明载排盘结果，未注明起卦方式",
+    "original_coin_or_yarrow_trials": "原盘未列逐掷正反或逐变策数",
+    "target_method": "yilin",
+    "calculation": "载入本卦、之卦所定位的固定版林辞。",
+    "input_basis": "原占既成卦",
+    "line_order": "自初爻至上爻",
+    "base_hex": "损",
+    "target_hex": "临",
+    "moving_positions": [
+      6
+    ],
+    "values": [
+      7,
+      7,
+      8,
+      8,
+      8,
+      9
+    ],
+    "values_basis": "六个爻值由原载阴阳及动静还原。"
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "损",
+      "king_wen": 41,
+      "full_name": "山泽损",
+      "upper_trigram": "艮",
+      "lower_trigram": "兑",
+      "lines_bottom_up": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "target": {
+      "name": "临",
+      "king_wen": 19,
+      "full_name": "地泽临",
+      "upper_trigram": "坤",
+      "lower_trigram": "兑",
+      "lines_bottom_up": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      6
+    ],
+    "source_chapter": 41,
+    "chapter_row": 20,
+    "hexagram_pair_numbers": [
+      41,
+      19
+    ],
+    "source_leaf": "KR3g0029_WYG_003-54a",
+    "printed_target": "臨",
+    "header_note": null,
+    "reference_passage": "元吉无咎安寧不殆",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_003.txt#L967-L967",
+    "source_volume_sha256": "244eb0068ab386509554cc16d94a05a41ff32027c2be454b60973988992e7863"
+  },
+  "rule_version": "《焦氏易林》文渊阁四库本，依本卦选篇、之卦选栏，静卦取同卦栏。"
+}

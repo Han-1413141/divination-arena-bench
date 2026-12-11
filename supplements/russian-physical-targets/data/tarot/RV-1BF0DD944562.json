@@ -1,0 +1,44 @@
+{
+  "case_id": "RV-1BF0DD944562",
+  "method": "tarot",
+  "form": {
+    "context": "题主在兔子造型物件的小篮子里临时放了一样东西。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "兔子的小篮子里放的是什么？写出一种物品。"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "幽灵塔罗（Таро Призраков）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "圣杯三",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "宝剑骑士",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "宝剑三",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "牌底",
+            "card": "愚人",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

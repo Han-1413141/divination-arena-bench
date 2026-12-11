@@ -1,0 +1,271 @@
+{
+  "records": [
+    {
+      "event_id": "FQ7A555E6312BE",
+      "original_event_unit": "首问",
+      "source_cast_method": "在线摇卦",
+      "base": "益",
+      "changed": "益",
+      "moving_positions": [],
+      "source_four_pillars": [
+        "庚子",
+        "庚辰",
+        "壬午",
+        "己酉"
+      ],
+      "printed_lunar_month_day": "三月十七",
+      "original_civil_time_printed": true,
+      "time_precision": "minute_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "daliuren",
+        "qimen_time",
+        "xiaoliuren",
+        "meihua_time",
+        "taiyi"
+      ],
+      "omissions": {
+        "meihua_single": "zero_moving_lines"
+      }
+    },
+    {
+      "event_id": "FQ89103136C8EE",
+      "original_event_unit": "首问",
+      "source_cast_method": null,
+      "base": "萃",
+      "changed": "萃",
+      "moving_positions": [],
+      "source_four_pillars": [
+        "庚子",
+        "壬午",
+        "壬寅",
+        "丙午"
+      ],
+      "printed_lunar_month_day": null,
+      "original_civil_time_printed": false,
+      "time_precision": "four_pillars_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin"
+      ],
+      "omissions": {
+        "daliuren": "requires_clock_or_solar_term",
+        "qimen_time": "requires_clock_or_solar_term",
+        "xiaoliuren": "requires_lunar_date",
+        "meihua_time": "requires_lunar_date",
+        "taiyi": "requires_solstice_side",
+        "meihua_single": "zero_moving_lines"
+      }
+    },
+    {
+      "event_id": "FQ8DEDDEEDAE9F",
+      "original_event_unit": "首问",
+      "source_cast_method": "在线摇卦",
+      "base": "小畜",
+      "changed": "小畜",
+      "moving_positions": [],
+      "source_four_pillars": [
+        "己亥",
+        "己巳",
+        "癸酉",
+        "庚申"
+      ],
+      "printed_lunar_month_day": "五月初三",
+      "original_civil_time_printed": true,
+      "time_precision": "minute_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "daliuren",
+        "qimen_time",
+        "xiaoliuren",
+        "meihua_time"
+      ],
+      "omissions": {
+        "taiyi": "taiyi_text_disagreement",
+        "meihua_single": "zero_moving_lines"
+      }
+    },
+    {
+      "event_id": "FQ9F4A41E6DE4B",
+      "original_event_unit": "首问",
+      "source_cast_method": null,
+      "base": "井",
+      "changed": "小畜",
+      "moving_positions": [
+        1,
+        6
+      ],
+      "source_four_pillars": [
+        "辛丑",
+        "癸巳",
+        "丁丑",
+        "庚戌"
+      ],
+      "printed_lunar_month_day": null,
+      "original_civil_time_printed": false,
+      "time_precision": "four_pillars_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "taiyi"
+      ],
+      "omissions": {
+        "daliuren": "requires_clock_or_solar_term",
+        "qimen_time": "requires_clock_or_solar_term",
+        "xiaoliuren": "requires_lunar_date",
+        "meihua_time": "requires_lunar_date",
+        "meihua_single": "multiple_moving_lines"
+      }
+    },
+    {
+      "event_id": "FQC3A7561D8860",
+      "original_event_unit": "首问",
+      "source_cast_method": null,
+      "base": "丰",
+      "changed": "震",
+      "moving_positions": [
+        3
+      ],
+      "source_four_pillars": [
+        "己亥",
+        "丙子",
+        "戊戌",
+        "庚申"
+      ],
+      "printed_lunar_month_day": null,
+      "original_civil_time_printed": false,
+      "time_precision": "four_pillars_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "meihua_single"
+      ],
+      "omissions": {
+        "daliuren": "requires_clock_or_solar_term",
+        "qimen_time": "requires_clock_or_solar_term",
+        "xiaoliuren": "requires_lunar_date",
+        "meihua_time": "requires_lunar_date",
+        "taiyi": "requires_solstice_side"
+      }
+    },
+    {
+      "event_id": "FQFC1208D2C692",
+      "original_event_unit": "首问",
+      "source_cast_method": null,
+      "base": "损",
+      "changed": "临",
+      "moving_positions": [
+        6
+      ],
+      "source_four_pillars": [
+        "庚子",
+        "己卯",
+        "丁卯",
+        "丁未"
+      ],
+      "printed_lunar_month_day": null,
+      "original_civil_time_printed": false,
+      "time_precision": "four_pillars_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "meihua_single",
+        "taiyi"
+      ],
+      "omissions": {
+        "daliuren": "requires_clock_or_solar_term",
+        "qimen_time": "requires_clock_or_solar_term",
+        "xiaoliuren": "requires_lunar_date",
+        "meihua_time": "requires_lunar_date"
+      }
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "original_event_unit": "整问",
+      "source_cast_method": null,
+      "base": "大有",
+      "changed": "睽",
+      "moving_positions": [
+        3
+      ],
+      "source_four_pillars": [
+        "己亥",
+        "乙亥",
+        "丙寅",
+        "癸巳"
+      ],
+      "printed_lunar_month_day": "十月廿九",
+      "original_civil_time_printed": true,
+      "time_precision": "minute_as_printed",
+      "source_date_table_rows": 0,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "meihua_single",
+        "daliuren",
+        "qimen_time",
+        "xiaoliuren",
+        "meihua_time",
+        "taiyi"
+      ],
+      "omissions": {}
+    },
+    {
+      "event_id": "RWE8192C669537",
+      "original_event_unit": "整问",
+      "source_cast_method": null,
+      "base": "蹇",
+      "changed": "谦",
+      "moving_positions": [
+        5
+      ],
+      "source_four_pillars": [
+        "戊戌",
+        "辛酉",
+        "辛亥",
+        "己亥"
+      ],
+      "printed_lunar_month_day": "八月初七",
+      "original_civil_time_printed": true,
+      "time_precision": "minute_as_printed",
+      "source_date_table_rows": 60,
+      "derived": [
+        "yizhan",
+        "xiaochengtu",
+        "yilin",
+        "meihua_single",
+        "daliuren",
+        "qimen_time",
+        "xiaoliuren",
+        "meihua_time"
+      ],
+      "omissions": {
+        "taiyi": "taiyi_text_disagreement"
+      }
+    }
+  ],
+  "reason_codes": {
+    "requires_clock_or_solar_term": "只有四柱或农历月日，缺少可核的中气换将或拆补所需的实际节气。",
+    "requires_lunar_date": "原件缺农历月日，匿名题面只有四柱。",
+    "requires_lunar_year_branch": "缺少能独立确定的农历年支。",
+    "requires_solstice_side": "仅有子月或午月，无法确定冬至或夏至前后。",
+    "taiyi_text_disagreement": "可定时局，但《太乙秘书》十个核心字段存在异文或缺载。",
+    "zero_moving_lines": "静卦没有可据以分体用的唯一动爻。",
+    "multiple_moving_lines": "动爻多于一个，没有可据以分体用的唯一动爻。"
+  }
+}

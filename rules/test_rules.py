@@ -67,9 +67,9 @@ class PublicRulesTests(unittest.TestCase):
     def test_published_release(self):
         report=verify()
         native=report["counts"]["native_liuyao"]
-        self.assertEqual(native,132)
+        self.assertEqual(native,140)
         self.assertEqual(report["counts"]["original_lines_checked"],6*native)
-        self.assertEqual(report["counts"]["meihua_single"],56)
+        self.assertEqual(report["counts"]["meihua_single"],60)
         for method in ("yizhan","xiaochengtu","yilin"):
             self.assertEqual(report["counts"][method],native)
 

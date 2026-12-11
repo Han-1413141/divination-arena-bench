@@ -1,0 +1,103 @@
+{
+  "edition": "russian-v15-image-identification",
+  "cases": [
+    {
+      "id": "RV-14E540C8D727",
+      "method": "tarot",
+      "path": "data/tarot/RV-14E540C8D727.json",
+      "sha256": "1f82bbbf4047d5ad1bb4db45b18b12edac7f9a2a6271324c6ee83fa2eac5895c",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-1DFDA16D90D5",
+      "method": "tarot",
+      "path": "data/tarot/RV-1DFDA16D90D5.json",
+      "sha256": "0b2130cba7bd7e429d00027d3fd9cfc886daddb3dbd81fa3049cfb45e8df6ab5",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-2934D8EF3164",
+      "method": "tarot",
+      "path": "data/tarot/RV-2934D8EF3164.json",
+      "sha256": "059288b5a952630b355311591e471455773d80002f06e7c6a9c47df26314fcc5",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-5C9D43C836A7",
+      "method": "petit_lenormand",
+      "path": "data/petit_lenormand/RV-5C9D43C836A7.json",
+      "sha256": "dbabe1b67bd713b465e2de84965c6a3f1eb8528b30bfff47e172b2023849e44a",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-7073C10F5CE8",
+      "method": "oracle_cards",
+      "path": "data/oracle_cards/RV-7073C10F5CE8.json",
+      "sha256": "bc0215925d7500d410ae3766683bd4d800c1e9af59f1fb4a5ce099c8b6755cae",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-7D7F840377CA",
+      "method": "tarot",
+      "path": "data/tarot/RV-7D7F840377CA.json",
+      "sha256": "16eae943a2255bc521436c401db06d8f5fbc44e78e7423eb1059492a96d20209",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-859EE4AA3D72",
+      "method": "tarot",
+      "path": "data/tarot/RV-859EE4AA3D72.json",
+      "sha256": "e0db913b03a3508dcae490ff5d222d1aa8b08ba4197172bc5632df0821543a56",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-A02BD789E0C8",
+      "method": "petit_lenormand",
+      "path": "data/petit_lenormand/RV-A02BD789E0C8.json",
+      "sha256": "3ba0e7020fd2f5b56c5bc76aec6943a88ce7e5924a4838bc58a8c489ca56fed4",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RV-D486A2F1F9AB",
+      "method": "tarot",
+      "path": "data/tarot/RV-D486A2F1F9AB.json",
+      "sha256": "ce409e323040ad41d973bbf3765bd7b0ce7c024f40638eb12f46d65c88b493b9",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    }
+  ],
+  "case_count": 9,
+  "question_count": 9,
+  "printed_question_count": 9,
+  "methods": {
+    "oracle_cards": 1,
+    "petit_lenormand": 2,
+    "tarot": 6
+  }
+}

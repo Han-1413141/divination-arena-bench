@@ -1,0 +1,56 @@
+{
+  "case_id": "RV-A02BD789E0C8",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "主持人给出一张道路的图片，请读牌者从五项中辨认所问位置的情形。原图未收录。一名参赛者为每项各抽一张牌，牌位仍对应相应的候选项。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "图片中，道路上所问的位置有什么？",
+        "options": [
+          "自行车",
+          "小熊",
+          "人",
+          "一堆石头",
+          "什么也没有"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "小雷诺曼。原答称 Ленорман，未注明版次。",
+        "cards_in_source_order": [
+          {
+            "position": "自行车",
+            "card": "鱼",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "小熊",
+            "card": "鹳",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "人",
+            "card": "房屋",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "一堆石头",
+            "card": "十字架",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "什么也没有",
+            "card": "老鼠",
+            "orientation_as_reported": "未标注"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

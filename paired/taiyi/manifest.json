@@ -1,6 +1,6 @@
 {
   "method": "taiyi",
-  "release": "1.1.0",
+  "release": "1.6.0",
   "cases": [
     {
       "event_id": "X018532E77F",
@@ -720,6 +720,54 @@
       ],
       "sha256": "09321017041bd3338607ad55f701a09773e7cf73a9099346809c9b8596b06349",
       "path": "paired/taiyi/NXF64C1E6BF43E.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ7A555E6312BE",
+      "method": "taiyi",
+      "source_method": "liuyao",
+      "source_sha256": "008ddef395077f0873ab72f352aa69fd97c97a63b02cc111818cae61d1cbcd45",
+      "qids": [
+        "FQ7A555E6312BEQ"
+      ],
+      "sha256": "2187193574156ec133a58ff87114d2ed5f78fdfeecd56323f61e62a69f267ce4",
+      "path": "paired/taiyi/FQ7A555E6312BE.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQ9F4A41E6DE4B",
+      "method": "taiyi",
+      "source_method": "liuyao",
+      "source_sha256": "430f09499172e6c57368cab581139bf68c1da1ef9a0c431476da5a73b18dfbda",
+      "qids": [
+        "FQ9F4A41E6DE4BQ"
+      ],
+      "sha256": "4681cf64bd0af55b455e15b80f83189a7651cf82618b69e126af715d428a5a24",
+      "path": "paired/taiyi/FQ9F4A41E6DE4B.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "FQFC1208D2C692",
+      "method": "taiyi",
+      "source_method": "liuyao",
+      "source_sha256": "8089dc0d52d21d8bd9a5765e001529aede9b341013c3ec987c60e754bf5025e1",
+      "qids": [
+        "FQFC1208D2C692Q"
+      ],
+      "sha256": "ebd042438dfcf5edc1ccc4ef9ff863940e7f7760766d38b5b38617c448b7b400",
+      "path": "paired/taiyi/FQFC1208D2C692.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "method": "taiyi",
+      "source_method": "liuyao",
+      "source_sha256": "0d63a75d90369327dcaf1fe8aa78d33b754020596ae33398a350b1b238745148",
+      "qids": [
+        "RWC2D903D53D19Q"
+      ],
+      "sha256": "814f43d5f88330e0689709a4ea025cb9cda722551738b1eb661b04a180096aa5",
+      "path": "paired/taiyi/RWC2D903D53D19.json",
       "question_count": 1
     }
   ]

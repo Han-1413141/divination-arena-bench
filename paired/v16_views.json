@@ -1,0 +1,390 @@
+{
+  "version": "ranked-liuyao-paired-1.0.0",
+  "source_editions": {
+    "liuyao-ranked-first-question-1.0.0": {
+      "manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+      "root": "supplements/liuyao-first-question"
+    },
+    "liuyao-ranked-recovered-1.0.0": {
+      "manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf",
+      "root": "editions/liuyao-ranked-recovered"
+    }
+  },
+  "unique_events": 8,
+  "unique_original_questions": 8,
+  "method_views": {
+    "yizhan": 8,
+    "xiaochengtu": 8,
+    "yilin": 8,
+    "daliuren": 4,
+    "qimen_time": 4,
+    "xiaoliuren": 4,
+    "meihua_time": 4,
+    "taiyi": 4,
+    "meihua_single": 4
+  },
+  "answer_binding": "按原卷、事件和原题号复用隔离判分。不同方法单列准确率。",
+  "champion_binding": "六爻冠军作答仅计入原卷；九种迁移方法没有对应的原赛冠军作答。",
+  "pairs": [
+    {
+      "event_id": "FQ7A555E6312BE",
+      "question_ids": [
+        "FQ7A555E6312BEQ"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-first-question-1.0.0",
+        "source_manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+        "source_path": "supplements/liuyao-first-question/data/liuyao/FQ7A555E6312BE.json",
+        "source_payload_sha256": "008ddef395077f0873ab72f352aa69fd97c97a63b02cc111818cae61d1cbcd45",
+        "source_chart_sha256": "9958dc2e1050d152253fd40a8c0c8a4a327e27002bd7fe80ec9cfe9ce700e424"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/FQ7A555E6312BE.json",
+          "payload_sha256": "a88b14838b0ce4eb8175fe73020817eda471ec7b3b9f90d70863698f64595845",
+          "chart_sha256": "8d5032e54fe4d159f0396afd25605534cce1899c5cd02f962e666902652f7f52"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/FQ7A555E6312BE.json",
+          "payload_sha256": "55fae2ddf313dd984cc22763579ad68efc537bf9c74baeab4024ce968583415a",
+          "chart_sha256": "66ab404672734b4e152941432adfc2e011bdda37a129df32fbbccb7f22fd452d"
+        },
+        "yilin": {
+          "path": "yilin/FQ7A555E6312BE.json",
+          "payload_sha256": "40ace37ccda2ef399a758ae4634726b151ab70193ba3975ccd8aae686d369770",
+          "chart_sha256": "30868743f3851a8863ce1ab849d8282363a82fceb1bd207353de8e3cb15554ae"
+        },
+        "daliuren": {
+          "path": "daliuren/FQ7A555E6312BE.json",
+          "payload_sha256": "29b64bcc24a17ddfb85dc664854237106a5bd514a8629b44968b5fe7bdf28260",
+          "chart_sha256": "f2f569b151ab082ef20d75c195a7a785d4ded4871b2b8284cde414f375299571"
+        },
+        "qimen_time": {
+          "path": "qimen_time/FQ7A555E6312BE.json",
+          "payload_sha256": "97e7f2fb634cbd97ad113d58e1fdc4546ec62e9bfd25494db0ee9234c0f1027a",
+          "chart_sha256": "b537c12eefe8e792e40468f7740f92ca0afd1c7209e352722fecfd19efcf1bd7"
+        },
+        "xiaoliuren": {
+          "path": "xiaoliuren/FQ7A555E6312BE.json",
+          "payload_sha256": "1562081a6e4bbb5ba227177c2e2cf0db0ed16721b8624f3f5c1599bb68bd0c1b",
+          "chart_sha256": "3fefacdeeee9e08370b98990799b90ffbbbe9a7c59cc1cf05d5048e4162d3bd3"
+        },
+        "meihua_time": {
+          "path": "meihua_time/FQ7A555E6312BE.json",
+          "payload_sha256": "6d07cb381998bd274043833d49bf6dc75ab3ea540693e7024de788842336de77",
+          "chart_sha256": "4086e9d44ce7488988adfcc8ccda76d54b4b6ac33542bb405d5830e31a7d0ea5"
+        },
+        "taiyi": {
+          "path": "taiyi/FQ7A555E6312BE.json",
+          "payload_sha256": "2187193574156ec133a58ff87114d2ed5f78fdfeecd56323f61e62a69f267ce4",
+          "chart_sha256": "9553e3243b006e8bd03e4cbe6667f39b33003680bdd6daaa92f25169e3fac0a5"
+        }
+      }
+    },
+    {
+      "event_id": "FQ89103136C8EE",
+      "question_ids": [
+        "FQ89103136C8EEQ"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-first-question-1.0.0",
+        "source_manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+        "source_path": "supplements/liuyao-first-question/data/liuyao/FQ89103136C8EE.json",
+        "source_payload_sha256": "f95a3800cd6ec81a252d49259f53d87b29f544f4ef1233f61b5e9225dcf84dec",
+        "source_chart_sha256": "2ae7e4fecf50db91c097a7317830d918bd1237233d642ae47b3a9e16a443d292"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/FQ89103136C8EE.json",
+          "payload_sha256": "bab283b209100127fba9ed25d6f8d1b0299dba37d08fe62b62e5399be5d6ebcc",
+          "chart_sha256": "c282277d1230209c8c96f8167447d1798d8edb8968525e2ba6e6194a7ab88bd9"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/FQ89103136C8EE.json",
+          "payload_sha256": "1e0b252162df328ff813ee2e813f9051c58b05b5a6ac9581e84600abbe73d70c",
+          "chart_sha256": "e6163538f59cbace52f89b9c85c8dc26708fcfd0e821ffd9859f8794e2c0b9ea"
+        },
+        "yilin": {
+          "path": "yilin/FQ89103136C8EE.json",
+          "payload_sha256": "6ef8e2f537d750ada8b2db67a33e47de1d426406683bdcd6b3e804e32eb67a12",
+          "chart_sha256": "786fd159d9fa960be985df9ba7a322a444cb2759b2d5e55bc78c26e58ac1b8ed"
+        }
+      }
+    },
+    {
+      "event_id": "FQ8DEDDEEDAE9F",
+      "question_ids": [
+        "FQ8DEDDEEDAE9FQ"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-first-question-1.0.0",
+        "source_manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+        "source_path": "supplements/liuyao-first-question/data/liuyao/FQ8DEDDEEDAE9F.json",
+        "source_payload_sha256": "c3d0a770ebe68b8b3be751da67933bb9421ba389f6b4eb6edbdc7b5c37f577d4",
+        "source_chart_sha256": "2bc7294bfecee73e14c65d4d790b65b4509070b17c846728e462775f7ab4b722"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "ad3f417c8392307a41d3166630b24d8c8189486fe0a7a03e73c4714504de6d5d",
+          "chart_sha256": "1b2c7f993a9e83c5008547324a157fc5843676dce6f8e0a1b73f3058b58ba617"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "1b6163b17c5c559459b0f69fb5065b7266155b0dc5df3d47653b8b91008619e0",
+          "chart_sha256": "9a31405c10593176feff924bed7ceef967128ae5c011934924704147410da37f"
+        },
+        "yilin": {
+          "path": "yilin/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "9b462df9c56a2cb7bd4f52574c8b92463eba17fd259af752193ec1654c846160",
+          "chart_sha256": "44b57d512f6c79cf20eb204475de5c22d62ffa4472fe3725924b728d3f15050b"
+        },
+        "daliuren": {
+          "path": "daliuren/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "b5750c085e4b158810a6567ca091aea70b313e210e25bd8db803a2859039af3b",
+          "chart_sha256": "e6aa12fabb5bbad8c53724cadadcea107610b8852247965bf6e40ed83050981b"
+        },
+        "qimen_time": {
+          "path": "qimen_time/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "da549a85db6a50d5e0db42806d6ba9225a8ff19f527d75bcafe86beb133fb3f2",
+          "chart_sha256": "1cb6418965c8dc718f447078fbfcfe8b62394ed434f332223f1358103a07097b"
+        },
+        "xiaoliuren": {
+          "path": "xiaoliuren/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "8aff7d4ef898959da9b25c87d2cc935ea8a90e93d3facf7896b78c9c3c7dc133",
+          "chart_sha256": "85048ba71b06f42aa0a6659d3574c437793e9e8ea13d2e68ca473a09b7fd9680"
+        },
+        "meihua_time": {
+          "path": "meihua_time/FQ8DEDDEEDAE9F.json",
+          "payload_sha256": "242026a933f7af1565a8fa7239df4a9c897c1aa75c9614268f7df655fc6dfbb4",
+          "chart_sha256": "99b2069a1f7921ee2cae58adb90a254945135a781bd8a8057a80722d6e5e3706"
+        }
+      }
+    },
+    {
+      "event_id": "FQ9F4A41E6DE4B",
+      "question_ids": [
+        "FQ9F4A41E6DE4BQ"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-first-question-1.0.0",
+        "source_manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+        "source_path": "supplements/liuyao-first-question/data/liuyao/FQ9F4A41E6DE4B.json",
+        "source_payload_sha256": "430f09499172e6c57368cab581139bf68c1da1ef9a0c431476da5a73b18dfbda",
+        "source_chart_sha256": "e9d53557f656c6d67e46cf309c5fbc0dbb2b864545338a6029aa44265fe6900d"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/FQ9F4A41E6DE4B.json",
+          "payload_sha256": "854fbad454b3b2cfc0d4c25d6b2ffd32e748421422f900c1b8c1e2a6a0c3601f",
+          "chart_sha256": "a38894ec58f99dda72fcf6f9286412fd27e867a3d746e712cea4ba31e413a3e5"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/FQ9F4A41E6DE4B.json",
+          "payload_sha256": "c53ccb128a51b5027abc2bfb1a08f660142224ac82efd17eeae09218f2d385d5",
+          "chart_sha256": "504f3fae095ecb3896279352ba19462238b8d85b20cb761b47acc9af1915eea7"
+        },
+        "yilin": {
+          "path": "yilin/FQ9F4A41E6DE4B.json",
+          "payload_sha256": "29fa336f317160e9407322ec8a16fe5fe25d1f7e48c352140fb3f0bdb75df904",
+          "chart_sha256": "4aa9a3c45185048c3151910bbdc8b9f2bad11d6a4fe5d06369599306984fd5fa"
+        },
+        "taiyi": {
+          "path": "taiyi/FQ9F4A41E6DE4B.json",
+          "payload_sha256": "4681cf64bd0af55b455e15b80f83189a7651cf82618b69e126af715d428a5a24",
+          "chart_sha256": "37f5aa35026c9522608f6d51f89aac811a171bc46089ba26ae04ce98049007b1"
+        }
+      }
+    },
+    {
+      "event_id": "FQC3A7561D8860",
+      "question_ids": [
+        "FQC3A7561D8860Q"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-first-question-1.0.0",
+        "source_manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+        "source_path": "supplements/liuyao-first-question/data/liuyao/FQC3A7561D8860.json",
+        "source_payload_sha256": "4791cec981ed6712e3c493e5c88b610ac5972a6e13320468ed1d32d8f095a33d",
+        "source_chart_sha256": "aadf53a3009a77c92231c06bb6204e1a8aa7b12c44ba9865fc8c2a46190b89a1"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/FQC3A7561D8860.json",
+          "payload_sha256": "86116277ed81d8e5756e9aea9ad1e8fe3779c52b8f266ef01059fa0187950c9e",
+          "chart_sha256": "c3dc1acb51265571e35ad73734042863899b538f50b2a555da949dcdd246903a"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/FQC3A7561D8860.json",
+          "payload_sha256": "7211c112eb3a721a5159069b59f27b2894c17ee54c298d6b1a3facb4fecd47b5",
+          "chart_sha256": "50c843c050d6217bb5565b8ec1d6a25aed17d9f7a931813ad5674a6ebbe20ad8"
+        },
+        "yilin": {
+          "path": "yilin/FQC3A7561D8860.json",
+          "payload_sha256": "912168290a6297055cd1d082d43fdeb9b44f421bcf1a564b219a99a43c99006f",
+          "chart_sha256": "19f16ec93d245dd7e4302709a95ccb10df44c9daccafbd578aabf2bc580e92a3"
+        },
+        "meihua_single": {
+          "path": "meihua_single/FQC3A7561D8860.json",
+          "payload_sha256": "1bc6fbec5d0a4f7404a4d840b7030fb9ba98da9f56ea514c6195696ad248569a",
+          "chart_sha256": "4459a123d3e2d61531a7ce4f0d8ed280cc6c7b93b6aab70a6a9c81b4949dde6e"
+        }
+      }
+    },
+    {
+      "event_id": "FQFC1208D2C692",
+      "question_ids": [
+        "FQFC1208D2C692Q"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-first-question-1.0.0",
+        "source_manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+        "source_path": "supplements/liuyao-first-question/data/liuyao/FQFC1208D2C692.json",
+        "source_payload_sha256": "8089dc0d52d21d8bd9a5765e001529aede9b341013c3ec987c60e754bf5025e1",
+        "source_chart_sha256": "c1c9e6a1d792ed333603d74f8f2aa181a06f8f9041d29d76f67d613b8130b61b"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/FQFC1208D2C692.json",
+          "payload_sha256": "7d00e2d5cf813bdd9f8a784aa3c68d1bcecd26d3ca60d1cc4662defe59ed9a01",
+          "chart_sha256": "79ae3cf00d7b0d7a9aabdfa83e56770b080bfbffa3ed36adcebd659aaf91f356"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/FQFC1208D2C692.json",
+          "payload_sha256": "7f1e5e3340a6a3ca216765346a07b616d86710dea91c9ba6bd743699837e884e",
+          "chart_sha256": "28135d9330e635657e13ff0ec5447ca788af85b34480d124765bf2204fe35c1a"
+        },
+        "yilin": {
+          "path": "yilin/FQFC1208D2C692.json",
+          "payload_sha256": "1c0a620fc954c0336d5c01668736433afddaf23f0a9b0f84011b5da047bf09e9",
+          "chart_sha256": "9bcc1b42cb2c5dc8d18316c4548f4948da77fdb9830d7146beaeed8491ce841e"
+        },
+        "meihua_single": {
+          "path": "meihua_single/FQFC1208D2C692.json",
+          "payload_sha256": "6a33c91a473266e30d5abeef3d31f7b3ed066412de4983b78868e5b55f718e72",
+          "chart_sha256": "5001218241e6f0d28ea2566778454064af2cda7e736bcd6c694d691598c5e63d"
+        },
+        "taiyi": {
+          "path": "taiyi/FQFC1208D2C692.json",
+          "payload_sha256": "ebd042438dfcf5edc1ccc4ef9ff863940e7f7760766d38b5b38617c448b7b400",
+          "chart_sha256": "279cb53a162e42358e62390c68dcf83867d2c3aeb58a989626598f9eaea45a68"
+        }
+      }
+    },
+    {
+      "event_id": "RWC2D903D53D19",
+      "question_ids": [
+        "RWC2D903D53D19Q"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-recovered-1.0.0",
+        "source_manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf",
+        "source_path": "editions/liuyao-ranked-recovered/data/liuyao/RWC2D903D53D19.json",
+        "source_payload_sha256": "0d63a75d90369327dcaf1fe8aa78d33b754020596ae33398a350b1b238745148",
+        "source_chart_sha256": "6ce115435aa133bdafa0fc3979a1e641034f891e5a9f7904ea8f5a829a47a4d8"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/RWC2D903D53D19.json",
+          "payload_sha256": "d7408a28c62fe7ee922aa73e951c75ccd0b8df4601036bb0c1ccda6496bbde83",
+          "chart_sha256": "10a84ec2c7580e2768c4119e2ac2bb8abc32f7544c9a6c5994e8d040388efe1c"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/RWC2D903D53D19.json",
+          "payload_sha256": "0c58792d17e518570d9d08b89a8122c89c51439c03775d86c7689124b8e3185b",
+          "chart_sha256": "32e866e4102b31abe6e4e53ec65a7a0568b3886e6b07846094d4467782c7be44"
+        },
+        "yilin": {
+          "path": "yilin/RWC2D903D53D19.json",
+          "payload_sha256": "435e36c35673e78727e1106426ea4a41ead860a28bb834b1217b4db74528bb79",
+          "chart_sha256": "5f2ac5b4018e973855669284d810d5955bbecf06292af6712ab6e65e607f1253"
+        },
+        "meihua_single": {
+          "path": "meihua_single/RWC2D903D53D19.json",
+          "payload_sha256": "1e0cf58445eebfb5a1ae98daa72135e51fc9f05ab295ef733a857a0ab7fa07d3",
+          "chart_sha256": "5fe234255a32f7bfb59be506751f9cff0f0711d598eb416a264cd257e4cea643"
+        },
+        "daliuren": {
+          "path": "daliuren/RWC2D903D53D19.json",
+          "payload_sha256": "955aa2ad664953f57fa4245490e5e30336379a894b000694aa513bcfda82125d",
+          "chart_sha256": "95ead7015d09260f39cf69e47f64bb6cc2cbefa071f75c5f2c4e25689f2f1338"
+        },
+        "qimen_time": {
+          "path": "qimen_time/RWC2D903D53D19.json",
+          "payload_sha256": "8c8cf817c67263ca31c9314d4c6e1e5a221c525aab9fba12bbe51ac160a0b7ab",
+          "chart_sha256": "3bf96f1763337d0689449ba105f1e418a2646abc5893de01e7b0ef70e365d37e"
+        },
+        "xiaoliuren": {
+          "path": "xiaoliuren/RWC2D903D53D19.json",
+          "payload_sha256": "279b346962c448de0e041f4b8c8d13ca53383224f244b018e141aee923433427",
+          "chart_sha256": "acf19505ca3d3232f9fa961cc7917a955250928dcd9818dccb479ff54d3f3042"
+        },
+        "meihua_time": {
+          "path": "meihua_time/RWC2D903D53D19.json",
+          "payload_sha256": "30670538f64bbbe2898ae05f9ce966d4111d1cbeeb8655ad7cd54b741e81b0ae",
+          "chart_sha256": "89b6796aa5806b20fa36b886cc73a8419a7ad6dba05a2d8069761244142597dc"
+        },
+        "taiyi": {
+          "path": "taiyi/RWC2D903D53D19.json",
+          "payload_sha256": "814f43d5f88330e0689709a4ea025cb9cda722551738b1eb661b04a180096aa5",
+          "chart_sha256": "a9a224972cdd1e47d40df746d64c32172b5700adf5c09bb37566c74cfdfda4b6"
+        }
+      }
+    },
+    {
+      "event_id": "RWE8192C669537",
+      "question_ids": [
+        "RWE8192C669537Q"
+      ],
+      "source": {
+        "source_edition": "liuyao-ranked-recovered-1.0.0",
+        "source_manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf",
+        "source_path": "editions/liuyao-ranked-recovered/data/liuyao/RWE8192C669537.json",
+        "source_payload_sha256": "fd6fb49e5363a15a9499624fc9dd16ceb2119f53df8adb2b069361a9c5fa3ad2",
+        "source_chart_sha256": "040469d426297a961570e28be38ef9755cd6f11f4029b9d83b4c1b80e4f3f389"
+      },
+      "derived": {
+        "yizhan": {
+          "path": "yizhan/RWE8192C669537.json",
+          "payload_sha256": "96555869e35d26294880d613046c30ef8e07e490f3009d2a716bb87e57000fe0",
+          "chart_sha256": "be9166041ffdf0f7835d0c5eda0c115c4f4527cb4f7433a6084f0880d9ff2985"
+        },
+        "xiaochengtu": {
+          "path": "xiaochengtu/RWE8192C669537.json",
+          "payload_sha256": "4f2446efd93f89cbd64b4fefeb48e7649a00693c9a7d3475cf9e75897f536a82",
+          "chart_sha256": "3ed5fb18a7c6342f60722e7fa9a92608d5bad267cba83addd21b398d7d4bdfb7"
+        },
+        "yilin": {
+          "path": "yilin/RWE8192C669537.json",
+          "payload_sha256": "fa7ef36e981a476c9bc233d842b4d46c6fe3ddf4f86ef6863550f45ee6ab7890",
+          "chart_sha256": "57cbcc6b363784fdffce0327b1b20f41a69aac53cb4802b45e6a8dcf6966da6c"
+        },
+        "meihua_single": {
+          "path": "meihua_single/RWE8192C669537.json",
+          "payload_sha256": "b9dc8a71318467d6a9dadf3734549277a5e8d22e1b9c4042465d308b36ee0b42",
+          "chart_sha256": "66614b23b7685fb9efc48000817e664aea4bd7c48b4651d1e59f48e09b3c2ac3"
+        },
+        "daliuren": {
+          "path": "daliuren/RWE8192C669537.json",
+          "payload_sha256": "e225b22e04860e1ec602fd596c9e32a3947e6d6d655376d35d3aecd4f2f4b2f5",
+          "chart_sha256": "fcd66cb2abb6201306b093f6ca693b1c13f9054550c0065ce4761718ab13f85c"
+        },
+        "qimen_time": {
+          "path": "qimen_time/RWE8192C669537.json",
+          "payload_sha256": "63ddbaa9d62afd017c40ff78b39b68fd4055bde950812527aa34a92e181aee75",
+          "chart_sha256": "c0dc628303febec82cc12e6cb01de38864de1f9fbede1553ddbc7d4a0141385a"
+        },
+        "xiaoliuren": {
+          "path": "xiaoliuren/RWE8192C669537.json",
+          "payload_sha256": "e04ef516e9b20678fa128faae1e5f4f8baba2c77866dc990e4504aebb52e1312",
+          "chart_sha256": "87eca140212c7101239ffe4514fcfa8a64c693878e7289cb01b93223899497a9"
+        },
+        "meihua_time": {
+          "path": "meihua_time/RWE8192C669537.json",
+          "payload_sha256": "e54c514d271a772df5161ac5f5b8e25c05628b9264048ece8105f9fba2624565",
+          "chart_sha256": "2dfd4c07d3ee24ee170a91a0262e7c3a6e57549e6d9424032f67ecf153ef0890"
+        }
+      }
+    }
+  ]
+}

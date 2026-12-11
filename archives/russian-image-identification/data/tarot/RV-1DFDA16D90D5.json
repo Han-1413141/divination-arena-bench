@@ -1,0 +1,46 @@
+{
+  "case_id": "RV-1DFDA16D90D5",
+  "method": "tarot",
+  "form": {
+    "context": "题主给出图片及五个候选对象。原图未收录。这名读牌者列出三张实抽牌，另报综合牌为教皇（квинт ЖРЕЦ）。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "原图所示的是哪一项？",
+        "options": [
+          "柠檬树",
+          "神庙",
+          "宇航员",
+          "一篮小狗",
+          "夜店里的 DJ"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "新艺术风格塔罗（原答 Арт Нуво），具体版本未载。",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "隐士",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "第2张",
+            "card": "正义",
+            "orientation_as_reported": "未标注"
+          },
+          {
+            "position": "第3张",
+            "card": "世界",
+            "orientation_as_reported": "未标注"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "case_id": "RV-14E540C8D727",
+  "method": "tarot",
+  "form": {
+    "context": "题主准备一张照片，给出六个可能的主体。一位参赛者给每个候选各抽了一张牌，牌的位置对应候选内容。",
+    "input_condition": "历史原题展示配图。本卷只给出可核图意、题目文字和一位读者当时记录的牌；请直接据此判断。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "这张照片的主体属于哪一项？",
+        "options": [
+          "坐过山车的人",
+          "老年男子",
+          "山间河流",
+          "指纹",
+          "风车",
+          "猫头鹰"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "年轮塔罗（Wheel of the Year）",
+        "cards_in_source_order": [
+          {
+            "position": "坐过山车的人",
+            "card": "教皇",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "老年男子",
+            "card": "权杖三",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "山间河流",
+            "card": "宝剑四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "指纹",
+            "card": "倒吊人",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "风车",
+            "card": "权杖四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "猫头鹰",
+            "card": "星币四",
+            "orientation_as_reported": "未注明"
+          }
+        ],
+        "input_note": "取自同一人在揭晓前公开记录的牌。顺序按原答。"
+      }
+    }
+  }
+}
