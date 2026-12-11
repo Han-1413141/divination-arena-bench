@@ -1,0 +1,39 @@
+{
+  "schema": "divination.option-order.v1",
+  "primary_manifest_sha256": "b872f240fede54d61e18b5da2cdac1d094575e2e9510d277d6cd7f48d690035d",
+  "primary_cases": 100,
+  "alternate_cases": 2,
+  "alternate_papers": 8,
+  "cases": [
+    {
+      "case_id": "X17511F4041",
+      "order_by_question": {
+        "X17511F4041Q": [
+          1,
+          0
+        ]
+      },
+      "alternate_paper_sha256": {
+        "liuyao": "96d20bb55eed9b942e4e31773aa01c9135493ce82e4e3037beac742efe62e376",
+        "yizhan": "234dee4b56c44cc36cad7ee099275f6891d529d1281143b776fc2ed67873864a",
+        "xiaochengtu": "ca0a3952380185ff3f16887414aba6f0a55cab93995ae6635e7691ebf74d2cfa",
+        "yilin": "b2500fdb2b4ab75a4693d0dfcb44e30d25dba6c12cb0cb13cd0f0394b77a7883"
+      }
+    },
+    {
+      "case_id": "XF111385353",
+      "order_by_question": {
+        "XF111385353Q": [
+          1,
+          0
+        ]
+      },
+      "alternate_paper_sha256": {
+        "liuyao": "94592d7ad79a5c58694bc92abf712d89bc8cea3cc2ff8f686afbd60e80059e7b",
+        "yizhan": "47d9e74e317d694f28fdd83c6e1940192784f017c151571db2bdafea11dfa2b1",
+        "xiaochengtu": "6d6296d1559a4b9c1a5021fc424e2d5faa91f9d19d5c4f1dba8d65a346d762fb",
+        "yilin": "a4551a59d195b4304c77251693bac3bd73d5018a2699dd193b604b7b3a6418bb"
+      }
+    }
+  ]
+}

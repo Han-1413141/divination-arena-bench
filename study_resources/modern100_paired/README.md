@@ -29,3 +29,14 @@ python -X utf8 -B exam.py paper --method liuyao --case X17511F4041
 ```
 
 方法参数使用 `liuyao`、`yizhan`、`xiaochengtu`、`yilin`。出卷只返回指定案号和指定方法的题干与盘。本卷是标准化后的同案条件，通常与历史赛卷排版、盘面呈现不同；此前的模型答卷和冠军成绩仍使用其原卷身份。
+
+## 选项换序
+
+百题中两道社区题各有两个选项，另外 98 道沿用原赛开放式断事格式。两道选择题的 [换序清单](option_order.json) 固定交换选项位置，四种术数共享同一组排列。程序只改选项位置，逐份绑定主卷及改序后题面的摘要。换序另外报告，每个仍是原来那一个事件。开放题沿用原题的内容评分。
+
+```powershell
+python -X utf8 -B option_order.py verify
+python -X utf8 -B option_order.py paper --case X17511F4041 --method yilin
+```
+
+组织者可用 `choice-content` 指明案号、题号、卷序及从 1 开始的显示位置，取得应交给原评分规则的选项内容。

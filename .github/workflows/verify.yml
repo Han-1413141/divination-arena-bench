@@ -43,6 +43,7 @@ jobs:
         run: |
           python3 -X utf8 -B field_round4/cases.py verify
           python3 -X utf8 -B study_resources/modern100_paired/exam.py verify
+          python3 -X utf8 -B study_resources/modern100_paired/option_order.py verify
           python3 -X utf8 -B docs/modern100/build.py . --out "$RUNNER_TEMP/modern100-count"
           for f in methods.csv question_registry.csv catalog_entries.csv paired_core_views.csv summary.json; do
             cmp "docs/modern100/$f" "$RUNNER_TEMP/modern100-count/$f"
