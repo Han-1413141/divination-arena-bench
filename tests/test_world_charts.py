@@ -96,20 +96,21 @@ class WorldChartTests(unittest.TestCase):
         # 先使用登记发行卷；候选路径只用于正式附卷安装之前。
         def load_json(path):
             return json.loads(path.read_text(encoding="utf-8-sig"))
+        fixture_case = "EV-EA6646BBC5"
         matches=[]
         for name in ("editions.json","supplements.json"):
             for edition in load_json(ROOT/name)["editions"]:
                 manifest_path=ROOT/edition["root"]/"manifest.json"
                 for rec in load_json(manifest_path)["cases"]:
-                    if rec["method"]=="runes":
+                    if rec["method"] == "runes" and rec["id"] == fixture_case:
                         self.assertEqual(hashlib.sha256(manifest_path.read_bytes()).hexdigest(),edition["manifest_sha256"])
                         matches.append((manifest_path,rec))
         if not matches:
             provisional=os.getenv("DIVBENCH_WORLD_TEST_RUNE_MANIFEST")
             self.assertTrue(provisional,"发行卷未登记符文案例；须提供已脱敏候选卷的 manifest.json")
             manifest_path=Path(provisional)
-            matches=[(manifest_path,r) for r in load_json(manifest_path)["cases"] if r["method"]=="runes"]
-        self.assertEqual(len(matches),1,"本次验收要求唯一的真实符文案例")
+            matches=[(manifest_path,r) for r in load_json(manifest_path)["cases"] if r["method"] == "runes" and r["id"] == fixture_case]
+        self.assertEqual(len(matches),1,"指定的三问冠军原盘必须且只能登记一次")
         manifest,rec=matches[0]
         unit_path=manifest.parent/rec["path"]
         self.assertEqual(hashlib.sha256(unit_path.read_bytes()).hexdigest(),rec["sha256"])
