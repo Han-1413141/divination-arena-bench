@@ -19,7 +19,7 @@ def bounds(hits, total, subset):
 
 
 def build(workspace, public):
-    reg = HERE.parent / "modern100_counts/question_registry.csv"
+    reg = public / "docs/modern100/question_registry.csv"
     with reg.open(encoding="utf-8-sig", newline="") as stream:
         rows = list(csv.DictReader(stream))
     relevant = [r for r in rows if r["method"] == "liuyao" and r["comparison"] == "strict"]
