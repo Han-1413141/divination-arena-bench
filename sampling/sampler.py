@@ -63,11 +63,18 @@ def plan_pool(bank, methods, evidence, exclude, views):
     need(evidence <= all_levels, "未知证据层 " + str(sorted(evidence - all_levels)))
     valid_ids = set(cases) | {x["event"] for x in cases.values()}
     need(exclude <= valid_ids, "未识别的排除案号 " + str(sorted(exclude - valid_ids)))
+    # 既发试卷的同发帖人可跨证据层。排除时取完整连通组，层内抽卷仍按本层完整来源组。
+    # 一个发帖人可能代述多个事件，因此这些匿名关系不合并为同一事实。
+    exclusion_group_members = set()
+    if exclude:
+        for group in connected(cases, include_holders=True):
+            if any(cid in exclude or cases[cid]["event"] in exclude for cid in group):
+                exclusion_group_members.update(group)
     groups = []
     dropped_by_exclusion = []
     dropped_by_filter = []
     for group in connected(cases):
-        if any(c in exclude or cases[c]["event"] in exclude for c in group):
+        if exclusion_group_members.intersection(group):
             dropped_by_exclusion += group
             continue
         eligible = {
@@ -277,16 +284,12 @@ def audit(bank, paper):
     claimed = saved.pop("paper_sha256")
     need(object_hash(saved) == claimed, "卷摘要改变")
     contract = paper["contract"]
-    need(
-        contract["public_metadata_sha256"] == bank["commitments"]
-        and contract["bank_version"] == bank["version"],
-        "上游公开分卷已变化",
-    )
     if contract["sampler_sha256"] != digest(Path(__file__)) or contract["reader_sha256"] != digest(
         HERE / "public_bank.py"
     ):
-        archive_names = {"1.3.0": "frozen_v13", "1.4.0": "frozen_v14", "1.5.0": "frozen_v15"}
+        archive_names = {"1.3.0": "frozen_v13", "1.4.0": "frozen_v14", "1.5.0": "frozen_v15", "1.6.0": "frozen_v16"}
         need(contract["bank_version"] in archive_names, "没有与该卷承诺匹配的程序版本")
+        need(contract["bank_version"] == bank["version"], "复现旧卷须提供当次公开版本的 --root")
         archive = HERE / archive_names[contract["bank_version"]]
         script = "prashna_sampler.py" if "prashna_pairs/manifest.json" in contract["public_metadata_sha256"] else "sampler.py"
         need(
@@ -319,6 +322,11 @@ def audit(bank, paper):
             )
             need(result.returncode == 0, "旧卷复现失败 " + result.stderr.strip())
             return json.loads(result.stdout)
+    need(
+        contract["public_metadata_sha256"] == bank["commitments"]
+        and contract["bank_version"] == bank["version"],
+        "上游公开分卷已变化",
+    )
     regenerated = select(
         bank,
         contract["total"],
@@ -339,7 +347,9 @@ def main():
     p.add_argument("--root", type=Path, default=DEFAULT_REPO)
     p.add_argument("--methods", nargs="+", default=[])
     p.add_argument("--evidence", nargs="+", default=[])
-    p.add_argument("--views", choices=["original", "derived", "both"], default="original")
+    p.add_argument("--views", choices=["original", "derived", "both"])
+    p.add_argument("--include-view", action="append", choices=["geomancy", "prashna"], default=[],
+                   help="显式纳入一组同案变体，可重复。默认只抽原盘。")
     p.add_argument("--exclude", type=Path, action="append", default=[])
     p.add_argument("--total", type=int)
     p.add_argument("--quota", action="append", default=[], help="术数=计分项数，可重复")
@@ -347,11 +357,20 @@ def main():
     p.add_argument("--out", type=Path)
     p.add_argument("--paper", type=Path)
     args = p.parse_args()
-    bank = register(args.root)
     if args.action == "verify":
         need(args.paper is not None, "请给 --paper")
-        result = audit(bank, data(args.paper))
+        paper = data(args.paper)
+        if paper["contract"]["sampler_sha256"] == digest(Path(__file__)):
+            from derived_methods import requested_by_paper
+            bank = register(args.root, extra_views=requested_by_paper(paper))
+        else:
+            # 旧卷由与其摘要匹配的生成器按原目录重放，不能先加入新视图导致旧承诺改变。
+            bank = register(args.root)
+        result = audit(bank, paper)
     else:
+        args.views = args.views or ("both" if args.include_view else "original")
+        need(not (args.include_view and args.views == "original"), "原盘卷请省略 --include-view")
+        bank = register(args.root, extra_views=args.include_view)
         excl = excluded_ids(args.exclude)
         if args.action == "capacity":
             _, result = plan_pool(bank, set(args.methods), set(args.evidence), excl, args.views)

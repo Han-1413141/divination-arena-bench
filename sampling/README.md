@@ -1,6 +1,6 @@
 # 多术数离线出卷器
 
-本工具可读取 v1.3.0 至 v1.6.0。两份顶层公开目录须属于同一版本。各版公开文件与复现命令见[使用说明](PUBLICATION.md)。
+本工具可读取 v1.3.0 至 v1.7.0。两份顶层公开目录须属于同一版本。各版公开文件与复现命令见[使用说明](PUBLICATION.md)。
 
 在 v1.3 的公开材料上已经抽出一份跨九种术数的百题示例。先排除已发行固定百题的全部 91 案，再从其余 110 个题包、107 个事件组、137 个计分项中选取。示例卷的 **100 个计分项来自 81 个题包、81 个事件组、74 个不可拆的抽样组**。这次只生成研究方清单和校验文件，没有发布新样本、发送模型请求或读取答案。
 
@@ -72,3 +72,42 @@ python -B sampling/verify_prashna.py --root .
 ~~~
 
 新增变体的公开清单和出卷扩展代码 SHA 只写入启用变体的试卷承诺。每张印度盘还核对具体原西洋盘的数据路径、原文件 SHA、匿名事件编号和完整原题摘要。用于选取印度盘的来源层为 `derived_same_event`，不继承原赛人类参考身份。旧原题示例继续按冻结时使用的文件复现。
+
+## v1.7 常用出卷入口
+
+`sampler.py` 默认继续使用原赛盘。要抽取同案派生盘，可显式给 `--include-view geomancy` 或 `--include-view prashna`，两项可以同时使用。地占方法 ID 沿用 `geomancy_pairs/run.py` 的 `western_15`、`islamic_16`，印度卜问为 `jyotish_prashna`。若同时允许原盘与派生盘，请用 `--views both`；若只取派生盘，请用 `--views derived`。
+
+六个西非原案合计七个计分项，可用两种地占派生盘分别作答；旧版两案及 Astroland 七案各有一张印度卜问盘。另十二案可在独立档案中按同样方式作答。每一份卷中同一案号最多选一个术数，沿用原来源组。两种地占方法合计十四个方法机会，仅涉及七个原事实。派生卷没有原赛该术法的人类成绩；不可转记原赛榜首或原答分数。
+
+以下命令从本版仓库根目录运行。同一案若要用不同方法对照，分别出卷，最终按原案和相同题号配对。
+
+~~~sh
+python -B sampling/sampler.py capacity --root . --include-view geomancy --include-view prashna --methods western_15 islamic_16 jyotish_prashna
+python -B sampling/sampler.py sample --root . --include-view geomancy --include-view prashna --views derived --methods western_15 islamic_16 jyotish_prashna --evidence derived_same_event --quota western_15=3 --quota islamic_16=4 --quota jyotish_prashna=2 --total 9 --seed native-views-1.7 --out sampling/v17_profile_example.json
+python -B sampling/sampler.py verify --root . --paper sampling/v17_profile_example.json
+python -B sampling/sampler.py verify --root ../divination-arena-bench-v1.6 --paper sampling/v16_loading_example.json
+python -B sampling/build_geomancy_views.py --check
+~~~
+
+[真实案例验收](v17_views_validation.json)含两种地占的标准与换序题面、按内容解析选项的核对、印度卜问的同盘辅助，以及 1.3 至 1.6 五份冻结试卷的复现。地占抽卷的默认输入保留标准顺序；换序使用单独命令与承诺，不并入主卷。旧试卷核验须指定对应发布版的公开目录。选用单案辅助时用 `assist.py paper` 或 `lookup`，示例见 [查盘说明](../docs/V17_DERIVED_VIEWS.md)。
+
+### 分开抽取 Astroland 两个证据层
+
+用下列命令可分别生成两份西洋卜问试卷。事前问卜为两案两项，同一发帖人一组。事后封题练习为五案五项，来自三个发帖人组。两层共享的一位发帖人负责四个不同事件。训练集、验证集或已发送的试卷需要按发帖人隔开时，传入 `--exclude 已发卷.json`，程序会沿两层共同的发帖人关系排除全部相关案号。不能将两套试卷的来源视为彼此独立。
+
+~~~sh
+python -B sampling/sampler.py sample --root . --methods western_horary --evidence ordinary_horary_prospective_migrated_forum --total 2 --seed horary-v17 --out prospective.json
+python -B sampling/sampler.py sample --root . --methods western_horary --evidence ordinary_horary_retrospective_withheld_outcome --total 5 --seed horary-v17 --out withheld.json
+python -B sampling/sampler.py capacity --root . --methods western_horary --evidence ordinary_horary_retrospective_withheld_outcome --exclude prospective.json
+~~~
+
+以两案事前卷为排除清单时，事后卷余三案可抽。[来源角色登记](../forms/v17_horary_source_roles.json) 区分了发帖人和真正问事者。
+
+
+七宗 Astroland 的印度卜问派生盘按事前问卜和事后封题分别抽取。独立的十二宗事后案例已有固定档案卷，默认题库不会抽到这些案例。
+
+~~~sh
+python -B sampling/sampler.py sample --root . --include-view prashna --views derived --methods jyotish_prashna --evidence derived_horary_prospective_same_event --total 2 --seed indic-v17 --out indic-prospective.json
+python -B sampling/sampler.py sample --root . --include-view prashna --views derived --methods jyotish_prashna --evidence derived_horary_retrospective_same_event --total 5 --seed indic-v17 --out indic-withheld.json
+python -B sampling/horary_archive.py verify --paper sampling/v17_horary_archive_example.json
+~~~

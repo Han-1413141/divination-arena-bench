@@ -1,0 +1,221 @@
+{
+  "case_id": "EV-D065984EFF",
+  "profile": "western_15",
+  "tradition": "西方地占十五图盾盘",
+  "form": {
+    "context": "求问者准备到约 180 公里外的一个地方办事，这趟行程也涉及一件私事。他请读者根据下面这张盘判断行程。同一天，他此前也贴过一张出行盘，在那段对话中说将行程推迟一天，还提到与曾经同住的人关系不睦。原帖未说明这两次问盘是否指同一趟出行。本题使用后来贴出的这张盘。",
+    "instructions": "依据已排好的盘，只选一项。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "求问者这趟行程会一路顺利，还是会在途中遇到阻碍？",
+        "options": [
+          "一路顺利",
+          "途中遇到阻碍"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "mothers_top_down": [
+      "2211",
+      "2212",
+      "1112",
+      "1122"
+    ],
+    "construction": "母序依次为一至四。四女分别从各母的顶行至底行横读。两图同位点数相加，奇数归一、偶数归二。",
+    "figures": [
+      {
+        "position": 1,
+        "role": "母图",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 2,
+        "role": "母图",
+        "dot_rows": "2212",
+        "name": "Albus",
+        "parents": [],
+        "chinese_name": "白",
+        "meaning": "白色。书中将它列为水星的有利表现。",
+        "attribution": "水星"
+      },
+      {
+        "position": 3,
+        "role": "母图",
+        "dot_rows": "1112",
+        "name": "Cauda Draconis",
+        "parents": [],
+        "chinese_name": "龙尾",
+        "meaning": "龙尾。书中指示按相同宫位，与龙首作相反判断。",
+        "attribution": "月球降交点"
+      },
+      {
+        "position": 4,
+        "role": "母图",
+        "dot_rows": "1122",
+        "name": "Fortuna Minor",
+        "parents": [],
+        "chinese_name": "小吉运",
+        "meaning": "较小的好运。同属太阳，书中配给夜间或力量较弱的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 5,
+        "role": "子图",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 6,
+        "role": "子图",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 7,
+        "role": "子图",
+        "dot_rows": "1112",
+        "name": "Cauda Draconis",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "龙尾",
+        "meaning": "龙尾。书中指示按相同宫位，与龙首作相反判断。",
+        "attribution": "月球降交点"
+      },
+      {
+        "position": 8,
+        "role": "子图",
+        "dot_rows": "1222",
+        "name": "Laetitia",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "喜悦",
+        "meaning": "高兴、欣慰。书中列为木星的另一吉象，力量较小。",
+        "attribution": "木星"
+      },
+      {
+        "position": 9,
+        "role": "侄图",
+        "dot_rows": "2221",
+        "name": "Tristitia",
+        "parents": [
+          1,
+          2
+        ],
+        "chinese_name": "悲哀",
+        "meaning": "忧愁、悲伤。属土星，其判断与牢狱有所区别。",
+        "attribution": "土星"
+      },
+      {
+        "position": 10,
+        "role": "侄图",
+        "dot_rows": "2212",
+        "name": "Albus",
+        "parents": [
+          3,
+          4
+        ],
+        "chinese_name": "白",
+        "meaning": "白色。书中将它列为水星的有利表现。",
+        "attribution": "水星"
+      },
+      {
+        "position": 11,
+        "role": "侄图",
+        "dot_rows": "2222",
+        "name": "Populus",
+        "parents": [
+          5,
+          6
+        ],
+        "chinese_name": "人群",
+        "meaning": "众人、群体。书中把人群配给满月后渐亏的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 12,
+        "role": "侄图",
+        "dot_rows": "2112",
+        "name": "Conjunctio",
+        "parents": [
+          7,
+          8
+        ],
+        "chinese_name": "结合",
+        "meaning": "结合、相逢。书中把它和白象一同配给水星，认为结合较为有利。",
+        "attribution": "水星"
+      },
+      {
+        "position": 13,
+        "role": "右证人",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [
+          9,
+          10
+        ],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 14,
+        "role": "左证人",
+        "dot_rows": "2112",
+        "name": "Conjunctio",
+        "parents": [
+          11,
+          12
+        ],
+        "chinese_name": "结合",
+        "meaning": "结合、相逢。书中把它和白象一同配给水星，认为结合较为有利。",
+        "attribution": "水星"
+      },
+      {
+        "position": 15,
+        "role": "判官",
+        "dot_rows": "2121",
+        "name": "Acquisitio",
+        "parents": [
+          13,
+          14
+        ],
+        "chinese_name": "获得",
+        "meaning": "所得、收益。与喜悦同属木星，是这一对中力量较强的吉象。",
+        "attribution": "木星"
+      }
+    ]
+  }
+}

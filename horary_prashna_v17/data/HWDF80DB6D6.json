@@ -1,0 +1,918 @@
+{
+  "case_id": "HWDF80DB6D6",
+  "method": "jyotish_prashna",
+  "form": {
+    "context": "申请人具备两所学校的申请条件，需要决定把正式文件交给哪一所。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "最终选择鲍曼技术大学还是莫斯科物理技术学院？"
+      }
+    ]
+  },
+  "chart": {
+    "basis": {
+      "mode": "computed_from_time_place",
+      "time_role": "question",
+      "calendar": "Gregorian",
+      "local_datetime": "2008-06-09T23:44:00+04:00",
+      "utc": "2008-06-09T19:44:00+00:00",
+      "latitude": 56.3333,
+      "longitude": 36.7333,
+      "site_timezone": null,
+      "engine": "Astronomy Engine 2.1.19",
+      "zodiac": "sidereal",
+      "ayanamsa": "Lahiri (IAE 1985, projected zero)",
+      "ayanamsa_epoch_jd_tt": 2435553.5,
+      "ayanamsa_epoch_true_deg": 23.2501828,
+      "ayanamsa_deg_including_nutation": 23.977755,
+      "precession": "Astronomy Engine P03 / IAU 2000B；历元真黄道零点沿固定 J2000 方向投影到日期真黄道",
+      "house_system": "whole_sign",
+      "node_type": "mean north/South opposite",
+      "sunrise_convention": "海拔0米、标准大气、日轮上缘；地点当日无日出时星期留空",
+      "source_timezone": "Europe/Moscow",
+      "source_location": "克林",
+      "location_precision": "原文城市，取市中心近似",
+      "time_definition": "按原问发生时地计算。赛后发帖时间、后人读帖时间、现场仪式及另一占者何时受理均未用作起盘输入。"
+    },
+    "grahas": {
+      "Sun": {
+        "longitude_deg": 55.3497243,
+        "rashi": "Vrishabha",
+        "rashi_in_deg": 25.3497243,
+        "house": 6,
+        "nakshatra": "Mrigashira",
+        "pada": 1,
+        "nakshatra_lord": "Mars",
+        "navamsa_rashi": "Simha",
+        "navamsa_house": 12,
+        "daily_speed_deg": 0.9561613,
+        "latitude_deg": 2.06e-05,
+        "retrograde": false
+      },
+      "Moon": {
+        "longitude_deg": 135.7506213,
+        "rashi": "Simha",
+        "rashi_in_deg": 15.7506213,
+        "house": 9,
+        "nakshatra": "PurvaPhalguni",
+        "pada": 1,
+        "nakshatra_lord": "Venus",
+        "navamsa_rashi": "Simha",
+        "navamsa_house": 12,
+        "daily_speed_deg": 13.0286787,
+        "latitude_deg": -1.6733321,
+        "retrograde": false
+      },
+      "Mercury": {
+        "longitude_deg": 52.0641096,
+        "rashi": "Vrishabha",
+        "rashi_in_deg": 22.0641096,
+        "house": 6,
+        "nakshatra": "Rohini",
+        "pada": 4,
+        "nakshatra_lord": "Moon",
+        "navamsa_rashi": "Karka",
+        "navamsa_house": 11,
+        "daily_speed_deg": -0.5364416,
+        "latitude_deg": -3.3776569,
+        "retrograde": true
+      },
+      "Venus": {
+        "longitude_deg": 55.5244856,
+        "rashi": "Vrishabha",
+        "rashi_in_deg": 25.5244856,
+        "house": 6,
+        "nakshatra": "Mrigashira",
+        "pada": 1,
+        "nakshatra_lord": "Mars",
+        "navamsa_rashi": "Simha",
+        "navamsa_house": 12,
+        "daily_speed_deg": 1.2286254,
+        "latitude_deg": 0.0738219,
+        "retrograde": false
+      },
+      "Mars": {
+        "longitude_deg": 113.241844,
+        "rashi": "Karka",
+        "rashi_in_deg": 23.241844,
+        "house": 8,
+        "nakshatra": "Ashlesha",
+        "pada": 2,
+        "nakshatra_lord": "Mercury",
+        "navamsa_rashi": "Makara",
+        "navamsa_house": 5,
+        "daily_speed_deg": 0.5741824,
+        "latitude_deg": 1.3740097,
+        "retrograde": false
+      },
+      "Jupiter": {
+        "longitude_deg": 266.9009029,
+        "rashi": "Dhanu",
+        "rashi_in_deg": 26.9009029,
+        "house": 1,
+        "nakshatra": "UttaraAshadha",
+        "pada": 1,
+        "nakshatra_lord": "Sun",
+        "navamsa_rashi": "Dhanu",
+        "navamsa_house": 4,
+        "daily_speed_deg": -0.0910439,
+        "latitude_deg": -0.1228893,
+        "retrograde": true
+      },
+      "Saturn": {
+        "longitude_deg": 128.9168294,
+        "rashi": "Simha",
+        "rashi_in_deg": 8.9168294,
+        "house": 9,
+        "nakshatra": "Magha",
+        "pada": 3,
+        "nakshatra_lord": "Ketu",
+        "navamsa_rashi": "Mithuna",
+        "navamsa_house": 10,
+        "daily_speed_deg": 0.0622517,
+        "latitude_deg": 1.7161614,
+        "retrograde": false
+      },
+      "Rahu": {
+        "longitude_deg": 297.8490246,
+        "rashi": "Makara",
+        "rashi_in_deg": 27.8490246,
+        "house": 2,
+        "nakshatra": "Dhanishtha",
+        "pada": 2,
+        "nakshatra_lord": "Mars",
+        "navamsa_rashi": "Kanya",
+        "navamsa_house": 1,
+        "daily_speed_deg": -0.052992,
+        "latitude_deg": 0.0,
+        "retrograde": true
+      },
+      "Ketu": {
+        "longitude_deg": 117.8490246,
+        "rashi": "Karka",
+        "rashi_in_deg": 27.8490246,
+        "house": 8,
+        "nakshatra": "Ashlesha",
+        "pada": 4,
+        "nakshatra_lord": "Mercury",
+        "navamsa_rashi": "Meena",
+        "navamsa_house": 7,
+        "daily_speed_deg": -0.052992,
+        "latitude_deg": 0.0,
+        "retrograde": true
+      }
+    },
+    "lagna": {
+      "longitude_deg": 256.7588257,
+      "rashi": "Dhanu",
+      "rashi_in_deg": 16.7588257,
+      "house": 1,
+      "nakshatra": "PurvaAshadha",
+      "pada": 2,
+      "nakshatra_lord": "Venus",
+      "navamsa_rashi": "Kanya",
+      "navamsa_house": 1
+    },
+    "missing_grahas": [],
+    "D1_house_signs": [
+      "Dhanu",
+      "Makara",
+      "Kumbha",
+      "Meena",
+      "Mesha",
+      "Vrishabha",
+      "Mithuna",
+      "Karka",
+      "Simha",
+      "Kanya",
+      "Tula",
+      "Vrishchika"
+    ],
+    "D9_house_signs": [
+      "Kanya",
+      "Tula",
+      "Vrishchika",
+      "Dhanu",
+      "Makara",
+      "Kumbha",
+      "Meena",
+      "Mesha",
+      "Vrishabha",
+      "Mithuna",
+      "Karka",
+      "Simha"
+    ],
+    "panchanga": {
+      "vara": "Soma",
+      "sunrise_local": "2008-06-09T04:45:53+04:00",
+      "nakshatra": "PurvaPhalguni",
+      "paksha": "Shukla",
+      "tithi_number": 7,
+      "tithi": "Saptami",
+      "yoga": "Vajra",
+      "karana": "Vanija"
+    },
+    "prashna": {
+      "house_lords": [
+        {
+          "house": 1,
+          "rashi": "Dhanu",
+          "lord": "Jupiter",
+          "lord_house": 1,
+          "lord_rashi": "Dhanu",
+          "lord_retrograde": true
+        },
+        {
+          "house": 2,
+          "rashi": "Makara",
+          "lord": "Saturn",
+          "lord_house": 9,
+          "lord_rashi": "Simha",
+          "lord_retrograde": false
+        },
+        {
+          "house": 3,
+          "rashi": "Kumbha",
+          "lord": "Saturn",
+          "lord_house": 9,
+          "lord_rashi": "Simha",
+          "lord_retrograde": false
+        },
+        {
+          "house": 4,
+          "rashi": "Meena",
+          "lord": "Jupiter",
+          "lord_house": 1,
+          "lord_rashi": "Dhanu",
+          "lord_retrograde": true
+        },
+        {
+          "house": 5,
+          "rashi": "Mesha",
+          "lord": "Mars",
+          "lord_house": 8,
+          "lord_rashi": "Karka",
+          "lord_retrograde": false
+        },
+        {
+          "house": 6,
+          "rashi": "Vrishabha",
+          "lord": "Venus",
+          "lord_house": 6,
+          "lord_rashi": "Vrishabha",
+          "lord_retrograde": false
+        },
+        {
+          "house": 7,
+          "rashi": "Mithuna",
+          "lord": "Mercury",
+          "lord_house": 6,
+          "lord_rashi": "Vrishabha",
+          "lord_retrograde": true
+        },
+        {
+          "house": 8,
+          "rashi": "Karka",
+          "lord": "Moon",
+          "lord_house": 9,
+          "lord_rashi": "Simha",
+          "lord_retrograde": false
+        },
+        {
+          "house": 9,
+          "rashi": "Simha",
+          "lord": "Sun",
+          "lord_house": 6,
+          "lord_rashi": "Vrishabha",
+          "lord_retrograde": false
+        },
+        {
+          "house": 10,
+          "rashi": "Kanya",
+          "lord": "Mercury",
+          "lord_house": 6,
+          "lord_rashi": "Vrishabha",
+          "lord_retrograde": true
+        },
+        {
+          "house": 11,
+          "rashi": "Tula",
+          "lord": "Venus",
+          "lord_house": 6,
+          "lord_rashi": "Vrishabha",
+          "lord_retrograde": false
+        },
+        {
+          "house": 12,
+          "rashi": "Vrishchika",
+          "lord": "Mars",
+          "lord_house": 8,
+          "lord_rashi": "Karka",
+          "lord_retrograde": false
+        }
+      ],
+      "lagna_lord": "Jupiter",
+      "moon_house": 9
+    },
+    "site_time_sensitivity": {
+      "grid_order": [
+        "latitude",
+        "longitude",
+        "time"
+      ],
+      "grid_multipliers": [
+        -1,
+        0,
+        1
+      ],
+      "latitude_step_deg": 0.18,
+      "longitude_step_deg": 0.32,
+      "time_step_seconds": 30,
+      "scenario_count": 27,
+      "interpretation": "灵敏度格点。市中心取值用统一近邻范围，原载经纬度另用半角分比较；范围不是当事人实际位置误差。钟点未载秒取前后30秒，已载非零秒取前后0.5秒。",
+      "signed_delta_from_central_lagna_deg": [
+        -0.8530389,
+        0.8582013
+      ],
+      "d1_lagna_signs": [
+        "Dhanu"
+      ],
+      "d9_lagna_signs": [
+        "Kanya",
+        "Simha"
+      ],
+      "configurations": [
+        {
+          "configuration": {
+            "d1_lagna": "Dhanu",
+            "d9_lagna": "Kanya",
+            "lagna_nakshatra": "PurvaAshadha",
+            "lagna_pada": 2,
+            "D1_house_signs": [
+              "Dhanu",
+              "Makara",
+              "Kumbha",
+              "Meena",
+              "Mesha",
+              "Vrishabha",
+              "Mithuna",
+              "Karka",
+              "Simha",
+              "Kanya",
+              "Tula",
+              "Vrishchika"
+            ],
+            "D9_house_signs": [
+              "Kanya",
+              "Tula",
+              "Vrishchika",
+              "Dhanu",
+              "Makara",
+              "Kumbha",
+              "Meena",
+              "Mesha",
+              "Vrishabha",
+              "Mithuna",
+              "Karka",
+              "Simha"
+            ],
+            "house_lords": [
+              {
+                "house": 1,
+                "rashi": "Dhanu",
+                "lord": "Jupiter",
+                "lord_house": 1,
+                "lord_rashi": "Dhanu",
+                "lord_retrograde": true
+              },
+              {
+                "house": 2,
+                "rashi": "Makara",
+                "lord": "Saturn",
+                "lord_house": 9,
+                "lord_rashi": "Simha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 3,
+                "rashi": "Kumbha",
+                "lord": "Saturn",
+                "lord_house": 9,
+                "lord_rashi": "Simha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 4,
+                "rashi": "Meena",
+                "lord": "Jupiter",
+                "lord_house": 1,
+                "lord_rashi": "Dhanu",
+                "lord_retrograde": true
+              },
+              {
+                "house": 5,
+                "rashi": "Mesha",
+                "lord": "Mars",
+                "lord_house": 8,
+                "lord_rashi": "Karka",
+                "lord_retrograde": false
+              },
+              {
+                "house": 6,
+                "rashi": "Vrishabha",
+                "lord": "Venus",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 7,
+                "rashi": "Mithuna",
+                "lord": "Mercury",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": true
+              },
+              {
+                "house": 8,
+                "rashi": "Karka",
+                "lord": "Moon",
+                "lord_house": 9,
+                "lord_rashi": "Simha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 9,
+                "rashi": "Simha",
+                "lord": "Sun",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 10,
+                "rashi": "Kanya",
+                "lord": "Mercury",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": true
+              },
+              {
+                "house": 11,
+                "rashi": "Tula",
+                "lord": "Venus",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 12,
+                "rashi": "Vrishchika",
+                "lord": "Mars",
+                "lord_house": 8,
+                "lord_rashi": "Karka",
+                "lord_retrograde": false
+              }
+            ],
+            "graha_placements": {
+              "Sun": {
+                "rashi": "Vrishabha",
+                "house": 6,
+                "nakshatra": "Mrigashira",
+                "pada": 1,
+                "navamsa_rashi": "Simha",
+                "navamsa_house": 12
+              },
+              "Moon": {
+                "rashi": "Simha",
+                "house": 9,
+                "nakshatra": "PurvaPhalguni",
+                "pada": 1,
+                "navamsa_rashi": "Simha",
+                "navamsa_house": 12
+              },
+              "Mercury": {
+                "rashi": "Vrishabha",
+                "house": 6,
+                "nakshatra": "Rohini",
+                "pada": 4,
+                "navamsa_rashi": "Karka",
+                "navamsa_house": 11
+              },
+              "Venus": {
+                "rashi": "Vrishabha",
+                "house": 6,
+                "nakshatra": "Mrigashira",
+                "pada": 1,
+                "navamsa_rashi": "Simha",
+                "navamsa_house": 12
+              },
+              "Mars": {
+                "rashi": "Karka",
+                "house": 8,
+                "nakshatra": "Ashlesha",
+                "pada": 2,
+                "navamsa_rashi": "Makara",
+                "navamsa_house": 5
+              },
+              "Jupiter": {
+                "rashi": "Dhanu",
+                "house": 1,
+                "nakshatra": "UttaraAshadha",
+                "pada": 1,
+                "navamsa_rashi": "Dhanu",
+                "navamsa_house": 4
+              },
+              "Saturn": {
+                "rashi": "Simha",
+                "house": 9,
+                "nakshatra": "Magha",
+                "pada": 3,
+                "navamsa_rashi": "Mithuna",
+                "navamsa_house": 10
+              },
+              "Rahu": {
+                "rashi": "Makara",
+                "house": 2,
+                "nakshatra": "Dhanishtha",
+                "pada": 2,
+                "navamsa_rashi": "Kanya",
+                "navamsa_house": 1
+              },
+              "Ketu": {
+                "rashi": "Karka",
+                "house": 8,
+                "nakshatra": "Ashlesha",
+                "pada": 4,
+                "navamsa_rashi": "Meena",
+                "navamsa_house": 7
+              }
+            },
+            "panchanga": {
+              "tithi": "Saptami",
+              "nakshatra": "PurvaPhalguni",
+              "vara": "Soma",
+              "yoga": "Vajra",
+              "karana": "Vanija"
+            }
+          },
+          "grid_points": [
+            [
+              -1,
+              -1,
+              0
+            ],
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              0
+            ],
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "configuration": {
+            "d1_lagna": "Dhanu",
+            "d9_lagna": "Simha",
+            "lagna_nakshatra": "PurvaAshadha",
+            "lagna_pada": 1,
+            "D1_house_signs": [
+              "Dhanu",
+              "Makara",
+              "Kumbha",
+              "Meena",
+              "Mesha",
+              "Vrishabha",
+              "Mithuna",
+              "Karka",
+              "Simha",
+              "Kanya",
+              "Tula",
+              "Vrishchika"
+            ],
+            "D9_house_signs": [
+              "Simha",
+              "Kanya",
+              "Tula",
+              "Vrishchika",
+              "Dhanu",
+              "Makara",
+              "Kumbha",
+              "Meena",
+              "Mesha",
+              "Vrishabha",
+              "Mithuna",
+              "Karka"
+            ],
+            "house_lords": [
+              {
+                "house": 1,
+                "rashi": "Dhanu",
+                "lord": "Jupiter",
+                "lord_house": 1,
+                "lord_rashi": "Dhanu",
+                "lord_retrograde": true
+              },
+              {
+                "house": 2,
+                "rashi": "Makara",
+                "lord": "Saturn",
+                "lord_house": 9,
+                "lord_rashi": "Simha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 3,
+                "rashi": "Kumbha",
+                "lord": "Saturn",
+                "lord_house": 9,
+                "lord_rashi": "Simha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 4,
+                "rashi": "Meena",
+                "lord": "Jupiter",
+                "lord_house": 1,
+                "lord_rashi": "Dhanu",
+                "lord_retrograde": true
+              },
+              {
+                "house": 5,
+                "rashi": "Mesha",
+                "lord": "Mars",
+                "lord_house": 8,
+                "lord_rashi": "Karka",
+                "lord_retrograde": false
+              },
+              {
+                "house": 6,
+                "rashi": "Vrishabha",
+                "lord": "Venus",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 7,
+                "rashi": "Mithuna",
+                "lord": "Mercury",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": true
+              },
+              {
+                "house": 8,
+                "rashi": "Karka",
+                "lord": "Moon",
+                "lord_house": 9,
+                "lord_rashi": "Simha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 9,
+                "rashi": "Simha",
+                "lord": "Sun",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 10,
+                "rashi": "Kanya",
+                "lord": "Mercury",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": true
+              },
+              {
+                "house": 11,
+                "rashi": "Tula",
+                "lord": "Venus",
+                "lord_house": 6,
+                "lord_rashi": "Vrishabha",
+                "lord_retrograde": false
+              },
+              {
+                "house": 12,
+                "rashi": "Vrishchika",
+                "lord": "Mars",
+                "lord_house": 8,
+                "lord_rashi": "Karka",
+                "lord_retrograde": false
+              }
+            ],
+            "graha_placements": {
+              "Sun": {
+                "rashi": "Vrishabha",
+                "house": 6,
+                "nakshatra": "Mrigashira",
+                "pada": 1,
+                "navamsa_rashi": "Simha",
+                "navamsa_house": 1
+              },
+              "Moon": {
+                "rashi": "Simha",
+                "house": 9,
+                "nakshatra": "PurvaPhalguni",
+                "pada": 1,
+                "navamsa_rashi": "Simha",
+                "navamsa_house": 1
+              },
+              "Mercury": {
+                "rashi": "Vrishabha",
+                "house": 6,
+                "nakshatra": "Rohini",
+                "pada": 4,
+                "navamsa_rashi": "Karka",
+                "navamsa_house": 12
+              },
+              "Venus": {
+                "rashi": "Vrishabha",
+                "house": 6,
+                "nakshatra": "Mrigashira",
+                "pada": 1,
+                "navamsa_rashi": "Simha",
+                "navamsa_house": 1
+              },
+              "Mars": {
+                "rashi": "Karka",
+                "house": 8,
+                "nakshatra": "Ashlesha",
+                "pada": 2,
+                "navamsa_rashi": "Makara",
+                "navamsa_house": 6
+              },
+              "Jupiter": {
+                "rashi": "Dhanu",
+                "house": 1,
+                "nakshatra": "UttaraAshadha",
+                "pada": 1,
+                "navamsa_rashi": "Dhanu",
+                "navamsa_house": 5
+              },
+              "Saturn": {
+                "rashi": "Simha",
+                "house": 9,
+                "nakshatra": "Magha",
+                "pada": 3,
+                "navamsa_rashi": "Mithuna",
+                "navamsa_house": 11
+              },
+              "Rahu": {
+                "rashi": "Makara",
+                "house": 2,
+                "nakshatra": "Dhanishtha",
+                "pada": 2,
+                "navamsa_rashi": "Kanya",
+                "navamsa_house": 2
+              },
+              "Ketu": {
+                "rashi": "Karka",
+                "house": 8,
+                "nakshatra": "Ashlesha",
+                "pada": 4,
+                "navamsa_rashi": "Meena",
+                "navamsa_house": 8
+              }
+            },
+            "panchanga": {
+              "tithi": "Saptami",
+              "nakshatra": "PurvaPhalguni",
+              "vara": "Soma",
+              "yoga": "Vajra",
+              "karana": "Vanija"
+            }
+          },
+          "grid_points": [
+            [
+              -1,
+              -1,
+              -1
+            ],
+            [
+              0,
+              -1,
+              -1
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              -1,
+              1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              -1,
+              -1
+            ],
+            [
+              1,
+              -1,
+              0
+            ],
+            [
+              1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              -1
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

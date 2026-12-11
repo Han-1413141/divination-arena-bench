@@ -1,0 +1,85 @@
+{
+  "astroland_evidence_groups": {
+    "archive_cases_outside_sampler": 12,
+    "archive_prashna_paper": "c00fe4a4a6f3855cb133640182a5aa0b91fce49a5c8a212db7c18956e5a0ec4e",
+    "cross_stratum_holder_exclusion": {
+      "excluded_case_ids_for_one_previously_used_case": [
+        "HW0704174FB",
+        "HW123CBEFEE",
+        "HW197D49688",
+        "HWCFDB78751"
+      ],
+      "retrospective_cases_after_excluding_prospective_paper": 3,
+      "thread_opener_group": "HW-V17-F2"
+    },
+    "forum_prashna_views_checked": 7,
+    "ordinary_horary_prospective_migrated_forum": {
+      "case_packets": 2,
+      "house_systems": [
+        "EqualAsc",
+        "Placidus",
+        "Regiomontanus"
+      ],
+      "paper_sha256": "e0e297675d587afdcf8f55af6e4c7d3f54d6c52e657259d1113b886a22010d4d",
+      "sampling_blocks": 1,
+      "scored_slots": 2
+    },
+    "ordinary_horary_retrospective_withheld_outcome": {
+      "case_packets": 5,
+      "house_systems": [
+        "EqualAsc",
+        "Placidus",
+        "Regiomontanus"
+      ],
+      "paper_sha256": "3f5ff02d1a96b8f85ee891bb1f9fb2786b2c32c2ddf376bc688bb5f48c95478d",
+      "sampling_blocks": 3,
+      "scored_slots": 5
+    }
+  },
+  "derived_example": {
+    "by_method": {
+      "islamic_16": 4,
+      "jyotish_prashna": 2,
+      "western_15": 3
+    },
+    "independent_event_clusters": 8,
+    "packet_count": 8,
+    "paper_sha256": "1c51b0d80b52fb414324d2462a20d6045752d4705bac178c1107f5b6c0bb5959",
+    "printed_questions": 9,
+    "sampling_blocks": 4,
+    "scored_slots": 9,
+    "verified": true
+  },
+  "extra_independent_scored_items": 0,
+  "geomancy_assisted_ordered_views_verified": 24,
+  "geomancy_score_items_per_profile": {
+    "islamic_16": 7,
+    "western_15": 7
+  },
+  "historical_papers_verified": {
+    "prashna_example.json": "e434f902658c732fc83e61c5a1a51e5245e257bef3fa25e90005a3510edf6441",
+    "real100.json": "460cce57a71ddaf0ec419d166853575028518577a41e8ccc5f3a4dcff7a7e230",
+    "v14_loading_example.json": "48851512e4f56f9815e0bfe6521668f5374ef5a2577fb0c211b8b360afb8159a",
+    "v15_loading_example.json": "752771dd4ae8c5716eb8d4e41daa18cfc770d1c6d566174de287d2a4bb169a5a",
+    "v16_loading_example.json": "e09b1c0eff5d73e46cb3715e715d9e405dd9ad052ee361851e854d576bbe7683"
+  },
+  "new_liuyao_case": "RWCE2130AFE1E3",
+  "new_liuyao_identified_views": [
+    "liuyao",
+    "taiyi",
+    "xiaochengtu",
+    "yilin",
+    "yizhan"
+  ],
+  "no_score_from_historical_reader_transferred": true,
+  "option_label_content_checks": 48,
+  "original_scored_item_capacity": 282,
+  "prashna_source_event_ids": [
+    "AH8A50D28C",
+    "AH47DC9E12"
+  ],
+  "provider_requests": 0,
+  "release": "1.7.0",
+  "six_original_geomancy_events": 6,
+  "v17_source_group_size": 6
+}

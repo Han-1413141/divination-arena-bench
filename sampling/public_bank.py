@@ -29,7 +29,7 @@ def need(ok, message):
         raise ValueError(message)
 
 
-def register(root):
+def register(root, *, extra_views=()):
     """校对同一发行版的两份目录、分卷摘要和题包，将变体归回其原案。"""
     root = Path(root).resolve()
     commits = {}
@@ -52,8 +52,8 @@ def register(root):
         original["version"] == supplemental["version"],
         "editions.json 和 supplements.json 版本不一致",
     )
-    supported_versions = {"1.3.0", "1.4.0", "1.5.0", "1.6.0"}
-    need(original["version"] in supported_versions, "仅接受 v1.3.0 至 v1.6.0 的已登记目录")
+    supported_versions = {"1.3.0", "1.4.0", "1.5.0", "1.6.0", "1.7.0"}
+    need(original["version"] in supported_versions, "仅接受 v1.3.0 至 v1.7.0 的已登记目录")
     eventmap = metadata("forms/supplement_clusters.json")
     sourceblocks = {}
     current_minor = int(original["version"].split(".")[1])
@@ -135,6 +135,16 @@ def register(root):
         for cid in ids:
             cases[cid]["source_blocks"].append(block)
 
+    if original["version"] == "1.7.0":
+        roles = metadata("forms/v17_horary_source_roles.json")
+        for holder, members in roles["cross_stratum_exclusion_blocks"].items():
+            need(
+                members and len(members) == len(set(members)) and set(members) <= cases.keys(),
+                "跨层发帖人排除组含无效案号 " + holder,
+            )
+            for cid in members:
+                cases[cid].setdefault("exclusion_holders", []).append(holder)
+
     def add_derived(cid, method, rel, h, manifest, qids):
         c = cases[cid]
         need(qids == c["qids"], "迁移盘的计分项发生变化")
@@ -161,16 +171,21 @@ def register(root):
                 "jp_views/manifest.json",
                 r["qids"],
             )
-    return {
+    bank = {
         "root": str(root),
         "version": original["version"],
         "commitments": commits,
         "cases": cases,
     }
+    if extra_views:
+        from derived_methods import extend
+
+        return extend(bank, extra_views)
+    return bank
 
 
-def connected(cases):
-    """将共享原事件或公开案源组的题包合并，包括间接相连的组。"""
+def connected(cases, *, include_holders=False):
+    """合并间接相关的事件及来源组。排除已用样本时亦可合并跨层的同发帖人。"""
     parents = {c: c for c in cases}
 
     def root(x):
@@ -181,7 +196,11 @@ def connected(cases):
 
     labels = {}
     for cid, row in sorted(cases.items()):
-        for label in [("event", row["event"]), *(("source", b) for b in row["source_blocks"])]:
+        groups = [("event", row["event"])]
+        groups.extend(("source", block) for block in row["source_blocks"])
+        if include_holders:
+            groups.extend(("holder", holder) for holder in row.get("exclusion_holders", ()))
+        for label in groups:
             if label in labels:
                 parents[root(cid)] = root(labels[label])
             else:

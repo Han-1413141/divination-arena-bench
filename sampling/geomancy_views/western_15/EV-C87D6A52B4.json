@@ -1,0 +1,225 @@
+{
+  "case_id": "EV-C87D6A52B4",
+  "profile": "western_15",
+  "tradition": "西方地占十五图盾盘",
+  "form": {
+    "context": "一位读者急于寻找丢失的手机。里面有联系人资料、家庭照片和视频。他说自己去过图书馆，可能是手机从外套里掉了出来，也可能是忘在桌上。馆里当时人很多，包括儿童和学生。馆方让他第二天上午再去问。",
+    "instructions": "依据给出的西方地占十五图盾盘回答两个问题。两问涉及同一件失物。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "失主最终会找回手机吗？",
+        "options": [
+          "未找回",
+          "能找回"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "无论第一问如何判断，最值得重点寻找的具体位置在哪里？请只给一处。"
+      }
+    ]
+  },
+  "chart": {
+    "mothers_top_down": [
+      "2111",
+      "1122",
+      "2122",
+      "2222"
+    ],
+    "construction": "母序依次为一至四。四女分别从各母的顶行至底行横读。两图同位点数相加，奇数归一、偶数归二。",
+    "figures": [
+      {
+        "position": 1,
+        "role": "母图",
+        "dot_rows": "2111",
+        "name": "Caput Draconis",
+        "parents": [],
+        "chinese_name": "龙首",
+        "meaning": "龙首。书中按宫位解释，在第一、第二宫分别取增长之意。",
+        "attribution": "月球升交点"
+      },
+      {
+        "position": 2,
+        "role": "母图",
+        "dot_rows": "1122",
+        "name": "Fortuna Minor",
+        "parents": [],
+        "chinese_name": "小吉运",
+        "meaning": "较小的好运。同属太阳，书中配给夜间或力量较弱的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 3,
+        "role": "母图",
+        "dot_rows": "2122",
+        "name": "Rubeus",
+        "parents": [],
+        "chinese_name": "红",
+        "meaning": "红色。书中用它表示火星较为不利的一面。",
+        "attribution": "火星"
+      },
+      {
+        "position": 4,
+        "role": "母图",
+        "dot_rows": "2222",
+        "name": "Populus",
+        "parents": [],
+        "chinese_name": "人群",
+        "meaning": "众人、群体。书中把人群配给满月后渐亏的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 5,
+        "role": "子图",
+        "dot_rows": "2122",
+        "name": "Rubeus",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "红",
+        "meaning": "红色。书中用它表示火星较为不利的一面。",
+        "attribution": "火星"
+      },
+      {
+        "position": 6,
+        "role": "子图",
+        "dot_rows": "1112",
+        "name": "Cauda Draconis",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "龙尾",
+        "meaning": "龙尾。书中指示按相同宫位，与龙首作相反判断。",
+        "attribution": "月球降交点"
+      },
+      {
+        "position": 7,
+        "role": "子图",
+        "dot_rows": "1222",
+        "name": "Laetitia",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "喜悦",
+        "meaning": "高兴、欣慰。书中列为木星的另一吉象，力量较小。",
+        "attribution": "木星"
+      },
+      {
+        "position": 8,
+        "role": "子图",
+        "dot_rows": "1222",
+        "name": "Laetitia",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "喜悦",
+        "meaning": "高兴、欣慰。书中列为木星的另一吉象，力量较小。",
+        "attribution": "木星"
+      },
+      {
+        "position": 9,
+        "role": "侄图",
+        "dot_rows": "1211",
+        "name": "Puella",
+        "parents": [
+          1,
+          2
+        ],
+        "chinese_name": "少女",
+        "meaning": "少女。书中把这幅图列为金星的一种有利表现。",
+        "attribution": "金星"
+      },
+      {
+        "position": 10,
+        "role": "侄图",
+        "dot_rows": "2122",
+        "name": "Rubeus",
+        "parents": [
+          3,
+          4
+        ],
+        "chinese_name": "红",
+        "meaning": "红色。书中用它表示火星较为不利的一面。",
+        "attribution": "火星"
+      },
+      {
+        "position": 11,
+        "role": "侄图",
+        "dot_rows": "1212",
+        "name": "Amissio",
+        "parents": [
+          5,
+          6
+        ],
+        "chinese_name": "失去",
+        "meaning": "失去、丧失。属金星，书中以逆行或受太阳光芒遮蔽来说明它。",
+        "attribution": "金星"
+      },
+      {
+        "position": 12,
+        "role": "侄图",
+        "dot_rows": "2222",
+        "name": "Populus",
+        "parents": [
+          7,
+          8
+        ],
+        "chinese_name": "人群",
+        "meaning": "众人、群体。书中把人群配给满月后渐亏的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 13,
+        "role": "右证人",
+        "dot_rows": "1111",
+        "name": "Via",
+        "parents": [
+          9,
+          10
+        ],
+        "chinese_name": "道路",
+        "meaning": "路、行程。它与人群同属月亮，书中将道路配给初生至渐盈的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 14,
+        "role": "左证人",
+        "dot_rows": "1212",
+        "name": "Amissio",
+        "parents": [
+          11,
+          12
+        ],
+        "chinese_name": "失去",
+        "meaning": "失去、丧失。属金星，书中以逆行或受太阳光芒遮蔽来说明它。",
+        "attribution": "金星"
+      },
+      {
+        "position": 15,
+        "role": "判官",
+        "dot_rows": "2121",
+        "name": "Acquisitio",
+        "parents": [
+          13,
+          14
+        ],
+        "chinese_name": "获得",
+        "meaning": "所得、收益。与喜悦同属木星，是这一对中力量较强的吉象。",
+        "attribution": "木星"
+      }
+    ]
+  }
+}

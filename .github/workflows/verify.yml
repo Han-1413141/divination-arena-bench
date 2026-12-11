@@ -27,6 +27,10 @@ jobs:
           python3 -B geomancy_pairs/run.py verify
           python3 -B bench.py --root archives/russian-image-identification verify
           python3 -B bench.py --root archives/russian-missing-object-image verify
+          python3 -B archives/jinkou-and-historical/archive.py verify
+          python3 -m pip install -r archives/map-dowsing/requirements.txt
+          python3 -B archives/map-dowsing/verify_archive.py
+          python3 -B -m options_study describe --plan options_study/runes_example.json
           python3 -B verify_native_annexes.py
           python3 -B jp_views/verify.py
       - name: Check method coverage and every assisted paper
@@ -59,13 +63,24 @@ jobs:
           ref: 5bdc487cd7e28e43fe6bbff2d9b88ecc7512b098
           path: historical-releases/v15
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ba8aa519f5b63fcbf8d998d2384e0a42e6d073ea
+          path: historical-releases/v13
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: cf37d5a24550623b41c18bd4f0495b41f54d57ed
+          path: historical-releases/v16
+          persist-credentials: false
       - name: Reproduce current and frozen clustered papers
         run: |
           python3 -m pip install -r sampling/requirements.txt
-          python3 -B sampling/sampler.py verify --root . --paper sampling/v16_loading_example.json
-          python3 -B sampling/sampler.py verify --root historical-releases/v15 --paper sampling/v15_loading_example.json
-          python3 -B sampling/sampler.py verify --root historical-releases/v14 --paper sampling/v14_loading_example.json
-          python3 -B sampling/prashna_sampler.py verify --include-prashna --root historical-releases/v14 --paper sampling/prashna_example.json
+          python3 -B sampling/verify_delivery.py
+          python3 -B -m horary_prashna_v17 check
+          python3 -B sampling/horary_archive.py verify --paper sampling/v17_horary_archive_example.json
+          python3 -B sampling/build_geomancy_views.py --check
+          python3 -B sampling/verify_v17_views.py --v13 historical-releases/v13 --v14 historical-releases/v14 --v15 historical-releases/v15 --v16 historical-releases/v16 --out sampling/v17_views_validation.json
       - name: Verify all paired charts, question IDs and source hashes
         run: python3 -B paired.py verify
       - name: Verify shared calendrical features

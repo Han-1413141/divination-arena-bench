@@ -76,7 +76,15 @@ def lookup(unit, section, selector=None):
     if section == "index":
         if selector is not None:
             raise ValueError("index 不接受附加值")
-        return TOPICS.copy()
+        topics = TOPICS.copy()
+        systems = tuple(chart["分宫"])
+        if len(systems) != 2:
+            example = "EqualAsc" if "EqualAsc" in systems else systems[0]
+            topics["house_cusps"] = (
+                "十二宫宫头。可按宫号查看本案所给宫制，或指定宫制与宫号。例如 "
+                + example + ":7。本案提供 " + "、".join(systems) + "。"
+            )
+        return topics
     if section == "calendar":
         basis = dict(chart["起盘依据"])
         basis.update({key: chart[key] for key in ("时间含义", "地点精度", "宫制", "profile")})

@@ -1,0 +1,220 @@
+{
+  "case_id": "EV-1257E60F3D",
+  "profile": "western_15",
+  "tradition": "西方地占十五图盾盘",
+  "form": {
+    "instructions": "选出一个结果，写出选项内容。只判断所问月份内是否出现好转。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "问事人于7月末说，自己正为日常生计发愁。他想知道，在接下来的8月内，自己的经济状况有没有出现具体好转？",
+        "options": [
+          "当月出现了具体的经济好转",
+          "当月没有出现经济好转"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "mothers_top_down": [
+      "1212",
+      "2222",
+      "2121",
+      "1222"
+    ],
+    "construction": "母序依次为一至四。四女分别从各母的顶行至底行横读。两图同位点数相加，奇数归一、偶数归二。",
+    "figures": [
+      {
+        "position": 1,
+        "role": "母图",
+        "dot_rows": "1212",
+        "name": "Amissio",
+        "parents": [],
+        "chinese_name": "失去",
+        "meaning": "失去、丧失。属金星，书中以逆行或受太阳光芒遮蔽来说明它。",
+        "attribution": "金星"
+      },
+      {
+        "position": 2,
+        "role": "母图",
+        "dot_rows": "2222",
+        "name": "Populus",
+        "parents": [],
+        "chinese_name": "人群",
+        "meaning": "众人、群体。书中把人群配给满月后渐亏的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 3,
+        "role": "母图",
+        "dot_rows": "2121",
+        "name": "Acquisitio",
+        "parents": [],
+        "chinese_name": "获得",
+        "meaning": "所得、收益。与喜悦同属木星，是这一对中力量较强的吉象。",
+        "attribution": "木星"
+      },
+      {
+        "position": 4,
+        "role": "母图",
+        "dot_rows": "1222",
+        "name": "Laetitia",
+        "parents": [],
+        "chinese_name": "喜悦",
+        "meaning": "高兴、欣慰。书中列为木星的另一吉象，力量较小。",
+        "attribution": "木星"
+      },
+      {
+        "position": 5,
+        "role": "子图",
+        "dot_rows": "1221",
+        "name": "Carcer",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "牢狱",
+        "meaning": "拘束、难以脱身。书中将它和悲哀都配给土星，认为拘束较重。",
+        "attribution": "土星"
+      },
+      {
+        "position": 6,
+        "role": "子图",
+        "dot_rows": "2212",
+        "name": "Albus",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "白",
+        "meaning": "白色。书中将它列为水星的有利表现。",
+        "attribution": "水星"
+      },
+      {
+        "position": 7,
+        "role": "子图",
+        "dot_rows": "1222",
+        "name": "Laetitia",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "喜悦",
+        "meaning": "高兴、欣慰。书中列为木星的另一吉象，力量较小。",
+        "attribution": "木星"
+      },
+      {
+        "position": 8,
+        "role": "子图",
+        "dot_rows": "2212",
+        "name": "Albus",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "白",
+        "meaning": "白色。书中将它列为水星的有利表现。",
+        "attribution": "水星"
+      },
+      {
+        "position": 9,
+        "role": "侄图",
+        "dot_rows": "1212",
+        "name": "Amissio",
+        "parents": [
+          1,
+          2
+        ],
+        "chinese_name": "失去",
+        "meaning": "失去、丧失。属金星，书中以逆行或受太阳光芒遮蔽来说明它。",
+        "attribution": "金星"
+      },
+      {
+        "position": 10,
+        "role": "侄图",
+        "dot_rows": "1121",
+        "name": "Puer",
+        "parents": [
+          3,
+          4
+        ],
+        "chinese_name": "少年",
+        "meaning": "少年。书中把这幅图配给火星较有利的一面。",
+        "attribution": "火星"
+      },
+      {
+        "position": 11,
+        "role": "侄图",
+        "dot_rows": "1211",
+        "name": "Puella",
+        "parents": [
+          5,
+          6
+        ],
+        "chinese_name": "少女",
+        "meaning": "少女。书中把这幅图列为金星的一种有利表现。",
+        "attribution": "金星"
+      },
+      {
+        "position": 12,
+        "role": "侄图",
+        "dot_rows": "1212",
+        "name": "Amissio",
+        "parents": [
+          7,
+          8
+        ],
+        "chinese_name": "失去",
+        "meaning": "失去、丧失。属金星，书中以逆行或受太阳光芒遮蔽来说明它。",
+        "attribution": "金星"
+      },
+      {
+        "position": 13,
+        "role": "右证人",
+        "dot_rows": "2111",
+        "name": "Caput Draconis",
+        "parents": [
+          9,
+          10
+        ],
+        "chinese_name": "龙首",
+        "meaning": "龙首。书中按宫位解释，在第一、第二宫分别取增长之意。",
+        "attribution": "月球升交点"
+      },
+      {
+        "position": 14,
+        "role": "左证人",
+        "dot_rows": "2221",
+        "name": "Tristitia",
+        "parents": [
+          11,
+          12
+        ],
+        "chinese_name": "悲哀",
+        "meaning": "忧愁、悲伤。属土星，其判断与牢狱有所区别。",
+        "attribution": "土星"
+      },
+      {
+        "position": 15,
+        "role": "判官",
+        "dot_rows": "2112",
+        "name": "Conjunctio",
+        "parents": [
+          13,
+          14
+        ],
+        "chinese_name": "结合",
+        "meaning": "结合、相逢。书中把它和白象一同配给水星，认为结合较为有利。",
+        "attribution": "水星"
+      }
+    ]
+  }
+}

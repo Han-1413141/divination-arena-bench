@@ -1,0 +1,495 @@
+{
+  "case_id": "EV-C87D6A52B4",
+  "profile": "islamic_16",
+  "tradition": "伊斯兰地占十六图（刊行图 1）",
+  "form": {
+    "context": "一位读者急于寻找丢失的手机。里面有联系人资料、家庭照片和视频。他说自己去过图书馆，可能是手机从外套里掉了出来，也可能是忘在桌上。馆里当时人很多，包括儿童和学生。馆方让他第二天上午再去问。",
+    "instructions": "依据给出的伊斯兰地占十六图（刊行图 1）回答两个问题。两问涉及同一件失物。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "失主最终会找回手机吗？",
+        "options": [
+          "未找回",
+          "能找回"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "无论第一问如何判断，最值得重点寻找的具体位置在哪里？请只给一处。"
+      }
+    ]
+  },
+  "chart": {
+    "mothers_top_down": [
+      "2111",
+      "1122",
+      "2122",
+      "2222"
+    ],
+    "construction": "四母从第一至第四输入，每图从顶到底读点。第五图取第四至第一母的底行，其后依次向上取行。图十六合第一图与第十五图。图名对照分列 1920 年学术比较表和 1952 年开罗刊本。后者各页有分歧时列候选，唯一图名留空。",
+    "figures": [
+      {
+        "position": 1,
+        "marks": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "label": "灵魂与生命",
+        "names_in_1920_comparative_table": [
+          "رايه فرح",
+          "العتبة الداخلة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": "راية الفرح",
+          "readings": [
+            {
+              "name": "راية الفرح",
+              "printed_pages": [
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 2,
+        "marks": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "label": "财产与收入",
+        "names_in_1920_comparative_table": [
+          "النصرة الخارجة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "انكيس",
+              "printed_pages": [
+                8
+              ]
+            },
+            {
+              "name": "نصرة خارجة",
+              "printed_pages": [
+                8,
+                11,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 3,
+        "marks": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "label": "兄弟姐妹",
+        "names_in_1920_comparative_table": [
+          "حمرة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": []
+        }
+      },
+      {
+        "position": 4,
+        "marks": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "label": "父母",
+        "names_in_1920_comparative_table": [
+          "جماعة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "طريق",
+              "printed_pages": [
+                11
+              ]
+            },
+            {
+              "name": "جماعة",
+              "printed_pages": [
+                8,
+                11,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 5,
+        "marks": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "label": "子女",
+        "names_in_1920_comparative_table": [
+          "انكيس"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "أحيان",
+              "printed_pages": [
+                39
+              ]
+            },
+            {
+              "name": "حمرة",
+              "printed_pages": [
+                8
+              ]
+            },
+            {
+              "name": "انكيس",
+              "printed_pages": [
+                11,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 6,
+        "marks": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "label": "疾病",
+        "names_in_1920_comparative_table": [
+          "انكيس"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "أحيان",
+              "printed_pages": [
+                39
+              ]
+            },
+            {
+              "name": "حمرة",
+              "printed_pages": [
+                8
+              ]
+            },
+            {
+              "name": "انكيس",
+              "printed_pages": [
+                11,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 7,
+        "marks": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "label": "女性与性事",
+        "names_in_1920_comparative_table": [
+          "رايه فرح",
+          "العتبة الداخلة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": "راية الفرح",
+          "readings": [
+            {
+              "name": "راية الفرح",
+              "printed_pages": [
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 8,
+        "marks": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "label": "杀戮与死亡",
+        "names_in_1920_comparative_table": [
+          "بياض"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "بياض",
+              "printed_pages": [
+                8,
+                11,
+                39
+              ]
+            },
+            {
+              "name": "حمرة",
+              "printed_pages": [
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 9,
+        "marks": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "label": "移动与变化",
+        "names_in_1920_comparative_table": [
+          "نقى خد"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "نقي الخد",
+              "printed_pages": [
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 10,
+        "marks": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "label": "权势与荣誉",
+        "names_in_1920_comparative_table": [
+          "حمرة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": []
+        }
+      },
+      {
+        "position": 11,
+        "marks": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "label": "希望与期盼",
+        "names_in_1920_comparative_table": [
+          "جماعة"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "طريق",
+              "printed_pages": [
+                11
+              ]
+            },
+            {
+              "name": "جماعة",
+              "printed_pages": [
+                8,
+                11,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 12,
+        "marks": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "label": "敌人与嫉妒者",
+        "names_in_1920_comparative_table": [
+          "القبض الداخل"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "قبض خارج",
+              "printed_pages": [
+                11,
+                39
+              ]
+            },
+            {
+              "name": "قبض داخل",
+              "printed_pages": [
+                8,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 13,
+        "marks": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "label": "问事人",
+        "names_in_1920_comparative_table": [
+          "طريق"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "طريق",
+              "printed_pages": [
+                8
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 14,
+        "marks": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "label": "所问之事",
+        "names_in_1920_comparative_table": [
+          "القبض الداخل"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "قبض خارج",
+              "printed_pages": [
+                11,
+                39
+              ]
+            },
+            {
+              "name": "قبض داخل",
+              "printed_pages": [
+                8,
+                39
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 15,
+        "marks": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "label": "结果",
+        "names_in_1920_comparative_table": [
+          "القبض الخارج"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "نقي الخد",
+              "printed_pages": [
+                8
+              ]
+            },
+            {
+              "name": "قبض خارج",
+              "printed_pages": [
+                8
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "position": 16,
+        "marks": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "label": "结果之结果",
+        "names_in_1920_comparative_table": [
+          "جودلة",
+          "كوسج",
+          "فرخ"
+        ],
+        "name_comparison_1952": {
+          "unambiguous_name": null,
+          "readings": [
+            {
+              "name": "جودلة",
+              "printed_pages": [
+                39,
+                6
+              ]
+            },
+            {
+              "name": "نقي الخد",
+              "printed_pages": [
+                11
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

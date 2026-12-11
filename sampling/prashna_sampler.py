@@ -29,7 +29,7 @@ def read_public_file(base, relative, expected=None):
 def add_prashna(bank):
     """保留原题号、事件和题主组，只向原案登记一种可选盘面。"""
     root = Path(bank["root"])
-    need(bank["version"] == "1.4.0", "印度卜问附卷只对 v1.4.0 开放")
+    need(bank["version"] in {"1.4.0", "1.5.0", "1.6.0", "1.7.0"}, "印度卜问附卷适用 v1.4.0 至 v1.7.0")
     _, manifest, sha = read_public_file(root, SUPPLEMENT)
     need(manifest["method"] == METHOD, "变体清单的方法标识不符")
     pairs = manifest["pairs"]
@@ -112,8 +112,11 @@ def main():
     if args.action == "verify":
         need(args.paper is not None, "请提供冻结试卷 --paper")
         paper = data(args.paper)
-        if SUPPLEMENT in paper["contract"]["public_metadata_sha256"]:
-            add_prashna(bank)
+        contract = paper["contract"]
+        if contract["sampler_sha256"] == digest(Path(__file__).with_name("sampler.py")):
+            from derived_methods import extend, requested_by_paper
+
+            extend(bank, requested_by_paper(paper))
         result = audit(bank, paper)
     else:
         methods = set(args.methods)
@@ -124,7 +127,9 @@ def main():
                 views != "original",
                 "启用印度变体时请选择 derived 或 both；原题请省略 --include-prashna",
             )
-            add_prashna(bank)
+            from derived_methods import extend
+
+            extend(bank, ["prashna"])
         excluded = excluded_ids(args.exclude)
         if args.action == "capacity":
             _, result = plan_pool(bank, methods, evidence, excluded, views)

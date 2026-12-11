@@ -42,16 +42,37 @@ def japanese_view(case, method):
     return paper, {"规则与字段": JP_MEANINGS[method]}
 
 
-def case_material(case, method):
+def case_material(case, method, order="primary"):
     """从公开清单取单案。跨术数仅使用登记过的同案盘。"""
     bench.check(isinstance(case, str) and bench.ID.fullmatch(case), "案号格式错误")
     edition = editions().get(case)
     bench.check(edition is not None, "案号没有登记")
     original = edition.index[case]["method"]
 
+    if method in ("western_15", "islamic_16"):
+        bench.check(original == "is.raml", "此案例没有登记所选地占派生盘")
+        from geomancy_pairs.run import checked_view, TITLES
+
+        registry = bench.read(ROOT / "geomancy_pairs/manifest.json")
+        native = checked_view(edition, registry, case, method, order)
+        return native, {
+            "盘式": TITLES[method],
+            "构盘": native["chart"]["construction"],
+            "字段": "mothers_top_down 为从上至下的四母点形，figures 按当前传承的固定盘序列出各图。",
+        }
+
+    bench.check(order == "primary", "此方法没有登记独立的换序版单案辅助；请使用 primary")
     if original == "western_horary" and method == "jyotish_prashna":
-        from prashna_pairs import case_material as prashna_material
-        return prashna_material(case)
+        from prashna_pairs import CASES, case_material as prashna_material
+
+        if case in CASES:
+            return prashna_material(case)
+
+        from horary_prashna_v17 import LAYERS, case_material as registered_prashna
+
+        forum_sources = {ROOT / LAYERS[layer] for layer in ("forum_prospective", "forum_retrospective")}
+        bench.check(edition.root in forum_sources, "当前案没有登记常用印度卜问视图")
+        return registered_prashna(case)
 
     native_event_methods = ("daliuren_recorded", "western_horary", "is.raml")
     if original in native_event_methods or method in native_event_methods:
@@ -83,6 +104,10 @@ def case_material(case, method):
         from reference_cards import explain_unit
         return unit, explain_unit(unit)
 
+    if method == "runes" and edition.manifest["edition"] == "practice-first-three":
+        from method_support.recorded_runes import explain_unit
+        return unit, explain_unit(unit)
+
     if method in ("runes", "western_horary"):
         from method_support.world_charts import explain_unit
         return unit, explain_unit(unit)
@@ -100,8 +125,8 @@ def case_material(case, method):
 class CaseSession:
     """组织者绑定案号与方法。提交给受试的查询函数只接受字段路径。"""
 
-    def __init__(self, case, method):
-        paper, reference = case_material(case, method)
+    def __init__(self, case, method, order="primary"):
+        paper, reference = case_material(case, method, order)
         packet = {"reference_edition": EDITION, "case_id": case, "method": method,
                   "form": paper["form"], "chart": paper["chart"], "reference": reference}
         for field in ("calendar", "casting"):
@@ -135,12 +160,13 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     for command in ("paper", "lookup", "digest"):
         cmd = sub.add_parser(command)
-        cmd.add_argument("--method", required=True)
+        cmd.add_argument("--method", required=True, help="原盘方法或本案登记的同案方法，包括 western_15、islamic_16、jyotish_prashna")
         cmd.add_argument("--case", required=True)
+        cmd.add_argument("--order", choices=("primary", "rotated"), default="primary")
         if command == "lookup":
             cmd.add_argument("path", help='JSON 字段路径，例如 ["ten_gods","pillars",0]')
     args = parser.parse_args()
-    session = CaseSession(args.case, args.method)
+    session = CaseSession(args.case, args.method, args.order)
     if args.action == "paper":
         result = session.paper()
     elif args.action == "lookup":

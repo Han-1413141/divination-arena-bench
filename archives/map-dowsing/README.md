@@ -16,3 +16,5 @@
 ```powershell
 python -B archives/map-dowsing/check_local_assets.py MD-01 --map original_map.jpg --photo target_photo.jpg
 ```
+
+从仓库根目录运行 `python -B archives/map-dowsing/verify_archive.py`，可复核两宗目标的格号、四种所需图像，以及检查程序对图片缺失或内容不符的处理。离线执行前需安装本目录 `requirements.txt` 中的 Pillow。

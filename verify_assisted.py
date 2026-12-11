@@ -35,8 +35,14 @@ def all_cases():
     for case in bench.read(ROOT / "jp_views/manifest.json")["pairs"]:
         for method in case["derived"]:
             yield "jp_views", method, case["event_id"]
+    for method, profile in bench.read(ROOT / "geomancy_pairs/manifest.json")["profiles"].items():
+        for case in profile["cases"]:
+            yield "geomancy_pairs", method, case
     for row in bench.read(ROOT / "prashna_pairs/manifest.json")["pairs"]:
         yield "prashna_pairs", row["method"], row["event_id"]
+    for row in bench.read(ROOT / "horary_prashna_v17/manifest.json")["pairs"]:
+        if row["layer"] in ("forum_prospective", "forum_retrospective"):
+            yield "horary_prashna_v17_forum", row["method"], row["event_id"]
 
 
 def verify_all():

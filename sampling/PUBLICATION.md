@@ -1,6 +1,6 @@
 # 公开使用与各版本复现
 
-本包和公开题库可放在不同目录。出卷器使用指定的题库路径，不需要账户、密钥、网络、受试模型、仓库的 Git 历史或维护者的评分册。入口支持 v1.3.0、v1.4.0、v1.5.0、v1.6.0，同时核对 editions.json 与 supplements.json 的版本。分卷、盘和组的文件摘要绑定在新生成的清单中。
+本包和公开题库可放在不同目录。出卷器使用指定的题库路径，不需要账户、密钥、网络、受试模型、仓库的 Git 历史或维护者的评分册。入口支持 v1.3.0、v1.4.0、v1.5.0、v1.6.0 和 v1.7.0，同时核对 editions.json 与 supplements.json 的版本。分卷、盘和组的文件摘要绑定在新生成的清单中。
 
 ## 可以随研究代码发布的文件
 
@@ -68,3 +68,11 @@ python -B ./v1.4/sampling/verify_prashna.py --root ./v1.4 --v13-root ./v1.3
 ~~~
 
 `public_files.json` 记录本目录的当前文件字节摘要。公开示例中的“原题 SHA”与“变体题包 SHA”各指实际输入文件，不把新闻、赛方揭晓或模型输出作为受试输入。
+
+## v1.7 公开抽卷文件
+
+`public_files.json` 中登记 `derived_methods.py`、`build_geomancy_views.py`、`verify_v17_views.py` 和 `geomancy_views/` 下十二个可直接发送的公开地占题包。各题包由 `geomancy_pairs/run.py` 按原四母重算，内容摘要与 `geomancy_pairs/manifest.json` 的标准顺序记录核对。读取前还核对原案文件摘要、问题内容、题号、事件标识与来源组。印度盘读取原有的 `prashna_pairs/` 和本版新增的 `horary_prashna_v17/`。派生方法只描述模型将看到的盘，不作原赛人答参照。全量收录在抽卷母库中仅增加方法视图，没有增加独立原案或计分项。
+
+`frozen_v16/` 保存上一版抽卷代码供核验旧卷，旧试卷和旧契约文件维持原字节。CI 检查重放 v1.3 至 v1.6 的五份既有示例（含独立印度卜问例）及 v1.7 的跨方法示例。库仍使用 `requirements.txt` 中的 NumPy 及 SciPy 版本；生成两种地占预排盘不另需网络服务。
+
+v1.7 默认题库额外读取 `forms/v17_source_blocks.json` 及 `forms/v17_horary_source_roles.json`。前者记录抽卷的整组约束，后者的 `cross_stratum_exclusion_blocks` 用于排除既发案及其同一发帖者的案例。两个文件的字节摘要都写入新卷契约。已经冻结的 v1.3 至 v1.6 试卷按旧程序和旧发行目录复现。

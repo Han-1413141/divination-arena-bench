@@ -1,0 +1,220 @@
+{
+  "case_id": "EV-D855F90C22",
+  "profile": "western_15",
+  "tradition": "西方地占十五图盾盘",
+  "form": {
+    "instructions": "只选一个符合判断的选项，以选项内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "一位母亲和孩子打算傍晚出发，去村里与家人一起过宰牲节。她担心路上的安全。他们后来是否健康抵达并过了节？",
+        "options": [
+          "健康抵达并过节",
+          "没有健康抵达并过节"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "mothers_top_down": [
+      "2222",
+      "1122",
+      "1212",
+      "1221"
+    ],
+    "construction": "母序依次为一至四。四女分别从各母的顶行至底行横读。两图同位点数相加，奇数归一、偶数归二。",
+    "figures": [
+      {
+        "position": 1,
+        "role": "母图",
+        "dot_rows": "2222",
+        "name": "Populus",
+        "parents": [],
+        "chinese_name": "人群",
+        "meaning": "众人、群体。书中把人群配给满月后渐亏的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 2,
+        "role": "母图",
+        "dot_rows": "1122",
+        "name": "Fortuna Minor",
+        "parents": [],
+        "chinese_name": "小吉运",
+        "meaning": "较小的好运。同属太阳，书中配给夜间或力量较弱的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 3,
+        "role": "母图",
+        "dot_rows": "1212",
+        "name": "Amissio",
+        "parents": [],
+        "chinese_name": "失去",
+        "meaning": "失去、丧失。属金星，书中以逆行或受太阳光芒遮蔽来说明它。",
+        "attribution": "金星"
+      },
+      {
+        "position": 4,
+        "role": "母图",
+        "dot_rows": "1221",
+        "name": "Carcer",
+        "parents": [],
+        "chinese_name": "牢狱",
+        "meaning": "拘束、难以脱身。书中将它和悲哀都配给土星，认为拘束较重。",
+        "attribution": "土星"
+      },
+      {
+        "position": 5,
+        "role": "子图",
+        "dot_rows": "2111",
+        "name": "Caput Draconis",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "龙首",
+        "meaning": "龙首。书中按宫位解释，在第一、第二宫分别取增长之意。",
+        "attribution": "月球升交点"
+      },
+      {
+        "position": 6,
+        "role": "子图",
+        "dot_rows": "2122",
+        "name": "Rubeus",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "红",
+        "meaning": "红色。书中用它表示火星较为不利的一面。",
+        "attribution": "火星"
+      },
+      {
+        "position": 7,
+        "role": "子图",
+        "dot_rows": "2212",
+        "name": "Albus",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "白",
+        "meaning": "白色。书中将它列为水星的有利表现。",
+        "attribution": "水星"
+      },
+      {
+        "position": 8,
+        "role": "子图",
+        "dot_rows": "2221",
+        "name": "Tristitia",
+        "parents": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "chinese_name": "悲哀",
+        "meaning": "忧愁、悲伤。属土星，其判断与牢狱有所区别。",
+        "attribution": "土星"
+      },
+      {
+        "position": 9,
+        "role": "侄图",
+        "dot_rows": "1122",
+        "name": "Fortuna Minor",
+        "parents": [
+          1,
+          2
+        ],
+        "chinese_name": "小吉运",
+        "meaning": "较小的好运。同属太阳，书中配给夜间或力量较弱的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 10,
+        "role": "侄图",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [
+          3,
+          4
+        ],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 11,
+        "role": "侄图",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [
+          5,
+          6
+        ],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 12,
+        "role": "侄图",
+        "dot_rows": "2211",
+        "name": "Fortuna Major",
+        "parents": [
+          7,
+          8
+        ],
+        "chinese_name": "大吉运",
+        "meaning": "较强的好运。Turner 将它配给日间得势的太阳。",
+        "attribution": "太阳"
+      },
+      {
+        "position": 13,
+        "role": "右证人",
+        "dot_rows": "1111",
+        "name": "Via",
+        "parents": [
+          9,
+          10
+        ],
+        "chinese_name": "道路",
+        "meaning": "路、行程。它与人群同属月亮，书中将道路配给初生至渐盈的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 14,
+        "role": "左证人",
+        "dot_rows": "2222",
+        "name": "Populus",
+        "parents": [
+          11,
+          12
+        ],
+        "chinese_name": "人群",
+        "meaning": "众人、群体。书中把人群配给满月后渐亏的月相。",
+        "attribution": "月亮"
+      },
+      {
+        "position": 15,
+        "role": "判官",
+        "dot_rows": "1111",
+        "name": "Via",
+        "parents": [
+          13,
+          14
+        ],
+        "chinese_name": "道路",
+        "meaning": "路、行程。它与人群同属月亮，书中将道路配给初生至渐盈的月相。",
+        "attribution": "月亮"
+      }
+    ]
+  }
+}

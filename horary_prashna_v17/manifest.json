@@ -1,0 +1,321 @@
+{
+  "edition": "horary-prashna-v17-1",
+  "method": "jyotish_prashna",
+  "case_count": 19,
+  "scored_slots": 19,
+  "default_formal_cases": 0,
+  "new_events": 0,
+  "target_method_human_reference": null,
+  "target_method_champion_reference": null,
+  "strata": {
+    "forum_prospective": 2,
+    "forum_retrospective": 5,
+    "diagnostic_archive": 12
+  },
+  "pairs": [
+    {
+      "event_id": "HW123CBEFEE",
+      "event_cluster": "HW123CBEFEE",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_prospective",
+      "source_edition": "supplements/western-horary-astroland-prospective",
+      "source_path": "supplements/western-horary-astroland-prospective/data/western_horary/HW123CBEFEE.json",
+      "source_sha256": "0367802b731b205b72aad23508b1c7818ce1f3527ac06425b7607c94daa3adac",
+      "source_material_sha256": "d157f71f5566022fe0aa7e2d62d7a6b26dc86adc75692c98bb78e70c8d523bab",
+      "path": "data/HW123CBEFEE.json",
+      "sha256": "735852e896f08d1e3d29834ad1444dada3408bbff0712cdddebb19c03070d3ba",
+      "form_sha256": "07c205e3dc9d7d4165e6a59e2f6340bdfd8aa16571152455b5fea9e9286a9f68"
+    },
+    {
+      "event_id": "HW197D49688",
+      "event_cluster": "HW197D49688",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_prospective",
+      "source_edition": "supplements/western-horary-astroland-prospective",
+      "source_path": "supplements/western-horary-astroland-prospective/data/western_horary/HW197D49688.json",
+      "source_sha256": "54dd392032282a8b67b976f635a855094e80333a47ef77556fc74053b82a5873",
+      "source_material_sha256": "ecdf5c684c980b6b077b6d44ff3d8ae54c33c49080e7bcdf4639619dfa6e8d88",
+      "path": "data/HW197D49688.json",
+      "sha256": "691378dc25cd9122851f691f64d3d33ec528c94e0e4c85753d0adc16b197002c",
+      "form_sha256": "a78de732964a3f06f9e2088bee52d6136cd81d03757194da77e36e628ad89130"
+    },
+    {
+      "event_id": "HW9EA4323DF",
+      "event_cluster": "HW9EA4323DF",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_retrospective",
+      "source_edition": "supplements/western-horary-astroland-retrospective",
+      "source_path": "supplements/western-horary-astroland-retrospective/data/western_horary/HW9EA4323DF.json",
+      "source_sha256": "b6bdd5b6da12a3eb4b290b67f659c56813636cd0b86795cee814da2d2032da01",
+      "source_material_sha256": "c3d3ec4855058f081cd22331e6a4478a4a76d3dd069d9f3d7f6635dbcc2dbfbe",
+      "path": "data/HW9EA4323DF.json",
+      "sha256": "e1a99398320e37e1dd0f75a1b59595c5cbf317aff7bcb378d36d4ee49245c384",
+      "form_sha256": "0b12c8cb6dacc0587b240a33d92afffcfb160bbc94251c9e6ab25885de73d561"
+    },
+    {
+      "event_id": "HW4B5C59A0C",
+      "event_cluster": "HW4B5C59A0C",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_retrospective",
+      "source_edition": "supplements/western-horary-astroland-retrospective",
+      "source_path": "supplements/western-horary-astroland-retrospective/data/western_horary/HW4B5C59A0C.json",
+      "source_sha256": "6cdf6e289df0bc3979f0b976174da40205e070c2a3c790e78fdf3ecdd7e14236",
+      "source_material_sha256": "d9341ebffe27c0b500b72115fcf6c2423652f8eb245e0eb37f83399027956d1e",
+      "path": "data/HW4B5C59A0C.json",
+      "sha256": "85d67437c18c34ec752a1c267e3d5f4919414a950ca4876ab623d5e9c8ffa697",
+      "form_sha256": "c3b9ec0a5eb0dfca41e0756fd9994988379e8c226fadea65d0c210a19f64c051"
+    },
+    {
+      "event_id": "HWCFDB78751",
+      "event_cluster": "HWCFDB78751",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_retrospective",
+      "source_edition": "supplements/western-horary-astroland-retrospective",
+      "source_path": "supplements/western-horary-astroland-retrospective/data/western_horary/HWCFDB78751.json",
+      "source_sha256": "d8f36c1cdd5834d17d3928cf06c300936d7cc7423f63acd2529fb837e5696d9f",
+      "source_material_sha256": "2e1e3dad0d97f97dc27c7b1acbf1967ad4d86ee18686182f082af93b663d68db",
+      "path": "data/HWCFDB78751.json",
+      "sha256": "b88b6c28118f53bc807fb8c4c4fa08daf1078cbc6c65dac89b58ca140de343f7",
+      "form_sha256": "511206d13912e4014078124085d1a0a8786ecb0a48a7668a0a6f3cf24544dab7"
+    },
+    {
+      "event_id": "HW0704174FB",
+      "event_cluster": "HW0704174FB",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_retrospective",
+      "source_edition": "supplements/western-horary-astroland-retrospective",
+      "source_path": "supplements/western-horary-astroland-retrospective/data/western_horary/HW0704174FB.json",
+      "source_sha256": "08b9d3980dbe6d4d886d90ccdf52cb586ad324cb8525b1430d1a35f066c3145a",
+      "source_material_sha256": "9c618b21d60236a37b91905f392f26b82e2b33c5c8b684f80c0dd79efae6ce6e",
+      "path": "data/HW0704174FB.json",
+      "sha256": "0f553db70098ecf1abd33c5403ddee44f14922fd24f42af34c68290a8f221cea",
+      "form_sha256": "c3e890b4847122f93e6a6b5e96c596dfeca589cbc69fb88d8b526385860f8e81"
+    },
+    {
+      "event_id": "HWB1AFEA58E",
+      "event_cluster": "HWB1AFEA58E",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "forum_retrospective",
+      "source_edition": "supplements/western-horary-astroland-retrospective",
+      "source_path": "supplements/western-horary-astroland-retrospective/data/western_horary/HWB1AFEA58E.json",
+      "source_sha256": "c2693c8f260424d5ea4ae930bfc1fde0b5c0fe2708cc4d6d22eb975217806f87",
+      "source_material_sha256": "ea0f19ed728ab9c10680c17544b423adf08437e315991bc14358c29f011057f1",
+      "path": "data/HWB1AFEA58E.json",
+      "sha256": "ff89e3febec128f44fa86731d491858916ebbc32261ba07fe066146f0a7655c1",
+      "form_sha256": "7cfa2e3c945ed46c4c4100bcd09c003de75fd83f5031270f262c99cfa1ec93f9"
+    },
+    {
+      "event_id": "HWDF80DB6D6",
+      "event_cluster": "HWDF80DB6D6",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HWDF80DB6D6.json",
+      "source_sha256": "6329292a99ff3c18343b03a0eb34bf61fe69b39c30ec839aac0c4699fff1f76c",
+      "source_material_sha256": "de1c98eb3db7ba181f9695900d5c7924795276cf0d6abf2de4e892bca08284bf",
+      "path": "data/HWDF80DB6D6.json",
+      "sha256": "b1df2e2686ba9228e240d6678d56de71d8b7e7ce7f07f4db93ddcb07a7d484dd",
+      "form_sha256": "3a06908a8522e7e50872203c7a848d7ed0c539217bf6971911c2f71f72328d09"
+    },
+    {
+      "event_id": "HW10859B5BB",
+      "event_cluster": "HW10859B5BB",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW10859B5BB.json",
+      "source_sha256": "06004f0d2d8b9030738a8d8feac17be744c74e8a1cde44f74ff6d8fba9e4c9bc",
+      "source_material_sha256": "a3551b81ac0524dec7cf34f5b46520ba3a39caabe31fafb3221c8cb1cd662a86",
+      "path": "data/HW10859B5BB.json",
+      "sha256": "dfb04c9caae473e2cc0bba3490c58eb4dcffedb2ee7402b66ac96892d65f5e73",
+      "form_sha256": "e59b80200e50092feeb1179f419c48597e0a2a1329113c6d5150c6b90c09eaec"
+    },
+    {
+      "event_id": "HW96F745EFD",
+      "event_cluster": "HW96F745EFD",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW96F745EFD.json",
+      "source_sha256": "9680b7f6a2205da1cb5318e8c03e171179994e79e68cfe79550659c20ae36ff2",
+      "source_material_sha256": "f994c090be929d0cfd11ea7a8e59c7b7d23df205abe772d10583f580ec7e0c76",
+      "path": "data/HW96F745EFD.json",
+      "sha256": "ef61c2d8246d00c778657be069ba7f2dd4de5f7ef9175ee241a18bc55448c8f3",
+      "form_sha256": "2dd7ce723a14a69d694d74cb4dec202b94a5ac3c4f1e75af4484d4f484eb76e3"
+    },
+    {
+      "event_id": "HWBC017723D",
+      "event_cluster": "HWBC017723D",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HWBC017723D.json",
+      "source_sha256": "b60f5e3a277f249f71784d493ed2346d1728fdda72076cfa13e005fddb47587d",
+      "source_material_sha256": "970c2417369b4257a6dc4f0337f6f8f312745b16d1acc699ed7d0531819d1df0",
+      "path": "data/HWBC017723D.json",
+      "sha256": "666e090f81152bfb142040692dd252da187b9fe1a178c3693c3da47dc57335b6",
+      "form_sha256": "61c4a7e78117283b22e412234e5e1d8aac6071be6578ea6c771c91f3233587a2"
+    },
+    {
+      "event_id": "HW68F3AA5F1",
+      "event_cluster": "HW68F3AA5F1",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW68F3AA5F1.json",
+      "source_sha256": "2778fb523496bc1ba36d7ef12370b729c5ee5783ceb5efe46adab77efc2fe545",
+      "source_material_sha256": "7439dfdbaaa4129d155e13373daec2b8d0e95b5c768d7afc400526911e17fb7d",
+      "path": "data/HW68F3AA5F1.json",
+      "sha256": "a5e4c5a31cfaf11d959a0051ddf8a93eda0dbfea4546f96900c6deb8d338f7dc",
+      "form_sha256": "6e2acb1ed67b7e3b5eaa4ba9d94e585a5af68c813145d960127854aeadfcb344"
+    },
+    {
+      "event_id": "HW9820FDF88",
+      "event_cluster": "HW9820FDF88",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW9820FDF88.json",
+      "source_sha256": "84e0bf4be94c4912bd2335caa4a6a655b2697c4c85beedf88d516f876f7faa4f",
+      "source_material_sha256": "467a9fe721ac44879a7f5c92d0aea1731516c5102ae1ae96addf3040c823c452",
+      "path": "data/HW9820FDF88.json",
+      "sha256": "3bc36c0068c788fac20b445b1f5c8c8f73500ae674ab84c67c2a877b8b2b9e8f",
+      "form_sha256": "9243df24baf1971aa40804409818f5e6a272e0e8e736a2ad93d21c57900a77db"
+    },
+    {
+      "event_id": "HW6206369CE",
+      "event_cluster": "HW6206369CE",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW6206369CE.json",
+      "source_sha256": "0e543e7b8a6f8fd02274ea8dffa52128f1a14533e75796f6b678d66153ceaae4",
+      "source_material_sha256": "5c4b099ceecbb89ca73a62daec2a38118a1a9ed2b2d6cf3bfed175b2c8f42e88",
+      "path": "data/HW6206369CE.json",
+      "sha256": "d461cc626d9fc63526bb9c1f304ee78468af2d32bfd38918c38d609d015e6b3d",
+      "form_sha256": "e916340ebab629e13c1fd5343891702864d90337eb0a9878f2178603967b1340"
+    },
+    {
+      "event_id": "HWE30378B84",
+      "event_cluster": "HWE30378B84",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HWE30378B84.json",
+      "source_sha256": "680b59a99d050f166c69c72e717a6eea13b19c5b8474ab37c6deaa64ab0a0f24",
+      "source_material_sha256": "b19df355122dcf198a2bbbc6630ee2c3e8adad156564ac47273e4967375762b7",
+      "path": "data/HWE30378B84.json",
+      "sha256": "1fd73c91123da16a787943cb48f2155149e6eec6a14c5276e398ca7b0cfeef2f",
+      "form_sha256": "7f3a6da9892805b660383de4f27a90d3b9f3d8cc46c857b8cc6976ae6aad428b"
+    },
+    {
+      "event_id": "HW80E6B26DD",
+      "event_cluster": "HW80E6B26DD",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW80E6B26DD.json",
+      "source_sha256": "26b2b3fadcd84a4a1d56747c01aed9f225235a3327cba45e41776f080a013309",
+      "source_material_sha256": "2ceeb96fcb6ec0d3a2b6eaf684cebfed1e68cf13b63750a07d2756cec724bd2d",
+      "path": "data/HW80E6B26DD.json",
+      "sha256": "60e2755e57f8b17a3f33f804f11d791fc55a6e7f693d2b97f36c91ca1ddb7399",
+      "form_sha256": "7e9242bdb7e51d0a5b24112150c308abb1931a8c21ba96796c48ff361e2fb59b"
+    },
+    {
+      "event_id": "HWC14914502",
+      "event_cluster": "HWC14914502",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HWC14914502.json",
+      "source_sha256": "97b310cb092e109db0095f5bba1125de85cfc9ad23ff571696efec5d0469f445",
+      "source_material_sha256": "d965394e212ede53209e7f653048b588d2fdd79f29905ac4902bd94943156af1",
+      "path": "data/HWC14914502.json",
+      "sha256": "6fd3fd6c3e76a7fd2e9b69320af4d631589fa6ff5f3391ff0fa2f07787ca8a4d",
+      "form_sha256": "afaa02c76e9b616bc1b7092be06af85607c7fad655a1137bc2a6c01d937eee9e"
+    },
+    {
+      "event_id": "HW016EFAD6D",
+      "event_cluster": "HW016EFAD6D",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HW016EFAD6D.json",
+      "source_sha256": "7b7b188ac064cabe030cc5b5d8bc371a098a7f76b875c4ea23f3644156d997d9",
+      "source_material_sha256": "36d9fe8372dcafb923ac66dc80db1efb8d4b9442666dca446173a07b61b4b006",
+      "path": "data/HW016EFAD6D.json",
+      "sha256": "94d78f0fe9a02340b030b7b1f7336b686a7c77415e44f65cb9985c1097350944",
+      "form_sha256": "ee7656e52177b3421f00315d084891e1762286cc41ce40669c61dabd0d4564f3"
+    },
+    {
+      "event_id": "HWFE1888883",
+      "event_cluster": "HWFE1888883",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "layer": "diagnostic_archive",
+      "source_edition": "archives/western-horary-retrospective",
+      "source_path": "archives/western-horary-retrospective/data/western_horary/HWFE1888883.json",
+      "source_sha256": "6f4ed98059ed13693685eb8c06eea7672421a4841bd68f2dc284f8256043e0bc",
+      "source_material_sha256": "40e50e9aa57f2149860521044729b6803322a1f1caba6295d2e4798032373264",
+      "path": "data/HWFE1888883.json",
+      "sha256": "a09ce95b9f45cf78ce76aa70e8929b0a32b4462e1d5533b7c3f11a0d0c199cd1",
+      "form_sha256": "18f3a1d3d70f6f69ece72725efdaffb7946dc3e1a7421c189fa7544d769a3663"
+    }
+  ]
+}
