@@ -1,6 +1,6 @@
 {
   "method": "taiyi",
-  "release": "1.6.0",
+  "release": "1.7.0",
   "cases": [
     {
       "event_id": "X018532E77F",
@@ -768,6 +768,18 @@
       ],
       "sha256": "814f43d5f88330e0689709a4ea025cb9cda722551738b1eb661b04a180096aa5",
       "path": "paired/taiyi/RWC2D903D53D19.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWCE2130AFE1E3",
+      "method": "taiyi",
+      "source_method": "liuyao",
+      "source_sha256": "3e046d62d53917af1873975df65a18d12a4749d14f7b114b53a023b5b973d964",
+      "qids": [
+        "RWCE2130AFE1E3Q"
+      ],
+      "sha256": "42fa56b1a1b169b546dff60a4611517d551953bc6c3823feb3d09e6d0e759036",
+      "path": "paired/taiyi/RWCE2130AFE1E3.json",
       "question_count": 1
     }
   ]

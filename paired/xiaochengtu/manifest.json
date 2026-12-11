@@ -1,6 +1,6 @@
 {
   "method": "xiaochengtu",
-  "release": "1.6.0",
+  "release": "1.7.0",
   "cases": [
     {
       "event_id": "XB3F536A6C8",
@@ -1680,6 +1680,18 @@
       ],
       "sha256": "4f2446efd93f89cbd64b4fefeb48e7649a00693c9a7d3475cf9e75897f536a82",
       "path": "paired/xiaochengtu/RWE8192C669537.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWCE2130AFE1E3",
+      "method": "xiaochengtu",
+      "source_method": "liuyao",
+      "source_sha256": "3e046d62d53917af1873975df65a18d12a4749d14f7b114b53a023b5b973d964",
+      "qids": [
+        "RWCE2130AFE1E3Q"
+      ],
+      "sha256": "b82d0dfea4d55ee892d77f08ad6531c7c37b409061211ac2eb3a260fafb4442b",
+      "path": "paired/xiaochengtu/RWCE2130AFE1E3.json",
       "question_count": 1
     }
   ]

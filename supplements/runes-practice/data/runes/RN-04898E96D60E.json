@@ -1,0 +1,59 @@
+{
+  "case_id": "RN-04898E96D60E",
+  "method": "runes",
+  "form": {
+    "context": "一位求职者在三月下旬询问，有没有可能在四月十五日前找到并入职一份新工作。读符者记为 Hadeken 基本牌式，使用红碧玉材质的经典弗萨克符文。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "到四月十五日，提问者是否已经入职一份新工作？",
+        "options": [
+          "已经入职",
+          "没有入职"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "layout": "先按记录依次列出三符，第四符为结果，最后一符专用于补充结果符。",
+      "draws": [
+        {
+          "position": "起列第1符",
+          "name": "Othala",
+          "orientation": "unmarked",
+          "source_spelling": "ОТАЛ",
+          "orientation_as_recorded": "未标注"
+        },
+        {
+          "position": "起列第2符",
+          "name": "Kenaz",
+          "orientation": "unmarked",
+          "source_spelling": "КАНО",
+          "orientation_as_recorded": "未标注"
+        },
+        {
+          "position": "起列第3符",
+          "name": "Fehu",
+          "orientation": "reversed",
+          "source_spelling": "ФЕХУ пп",
+          "orientation_as_recorded": "逆位"
+        },
+        {
+          "position": "结果符",
+          "name": "Isa",
+          "orientation": "not_used",
+          "source_spelling": "ИСА необратимая",
+          "orientation_as_recorded": "原答称不可倒置"
+        },
+        {
+          "position": "结果符的补符",
+          "name": "Tiwaz",
+          "orientation": "reversed",
+          "source_spelling": "ТЕЙВАЗ пп",
+          "orientation_as_recorded": "逆位"
+        }
+      ]
+    }
+  }
+}

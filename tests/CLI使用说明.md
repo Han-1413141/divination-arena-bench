@@ -47,6 +47,7 @@ python -B bench.py score --answers /private/submissions.json --key /private/key.
 | `{"kind":"exact","expected":"-3","aliases":["负三"]}` | 仅按登记内容及同义项评分；规范化保留正负号和小数点。原题允许日期或单位换算时，持有人可预先登记等值表达，或采用下述专用裁决。 |
 | `{"kind":"open","expected":"合成圆形","aliases":["圆"],"rejected":["三角形"]}` | 既有同义项判对，事先登记的反例判错，其他新说法待盲审。 |
 | `{"kind":"all","parts":{"形状":{"expected":"方"},"颜色":{"expected":"蓝"}}}` | 多个必要组成部分同时正确才得一项。结构化答案缺项、添项或有一项错误都判错；整段自由回答需盲审。 |
+| `recorded_time_prediction` | 单一应期。隔离规则给定 `month_ganzhi`、`day_ganzhi`、`civil_date`、`days_after_cast` 及 `expected`。支持单月、单日、月日合答和起卦后天数。多个不同候选按错，未能解释的自由措辞交双盲复核。 |
 | `{"kind":"private"}` | 此项需要持有人的专用判分规则。非空答复保留待审，直到有两份符合要求的独立裁决。 |
 | `{"kind":"calendar_day","expected":"2032-02-29","year":2032}` | 统一核对公历月日。可写中文数字，写年份时须匹配，区间与多日不算单日。 |
 | `{"kind":"integer","expected":12,"units":["人"]}` | 精确整数，可写中文数字或登记的单位，含范围或其他含义的表述不直接命中。 |

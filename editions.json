@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "editions": [
     {
       "name": "赛事主卷",
@@ -49,18 +49,25 @@
       "cases": 2,
       "scored_targets": 2,
       "manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf"
+    },
+    {
+      "name": "天机六爻第 23 期第三卦",
+      "root": "editions/liuyao-ranked-23",
+      "cases": 1,
+      "scored_targets": 1,
+      "manifest_sha256": "4560b33939e32bb50f5e79a39266a3a49e05a7bdbf618ef7afee8e59d0291cb8"
     }
   ],
   "totals": {
-    "cases": 141,
-    "questions": 164,
-    "printed": 165
+    "cases": 142,
+    "questions": 165,
+    "printed": 166
   },
   "by_method": {
     "liuyao": {
-      "cases": 134,
-      "questions": 134,
-      "printed": 134
+      "cases": 135,
+      "questions": 135,
+      "printed": 135
     },
     "qimen": {
       "cases": 6,

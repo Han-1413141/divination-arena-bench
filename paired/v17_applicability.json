@@ -1,0 +1,47 @@
+{
+  "event_id": "RWCE2130AFE1E3",
+  "qids": [
+    "RWCE2130AFE1E3Q"
+  ],
+  "pre_event": {
+    "base": "升",
+    "changed": "升",
+    "moving_positions": [],
+    "four_pillars": [
+      "庚子",
+      "乙酉",
+      "乙丑",
+      "壬午"
+    ],
+    "casting_as_printed": null,
+    "calendar_time_field": "原图时间栏已遮盖",
+    "clock_or_lunar_printed_and_legible": false,
+    "relative_days": 60,
+    "relative_months": 13
+  },
+  "derived": [
+    "yizhan",
+    "xiaochengtu",
+    "yilin",
+    "taiyi"
+  ],
+  "omissions": {
+    "daliuren": "requires_clock_or_solar_term",
+    "qimen_time": "requires_clock_or_solar_term",
+    "xiaoliuren": "requires_lunar_date",
+    "meihua_time": "requires_lunar_date",
+    "meihua_single": "zero_moving_lines"
+  },
+  "reason_codes": {
+    "requires_clock_or_solar_term": "只有四柱或农历月日，缺少可核的中气换将或拆补所需的实际节气。",
+    "requires_lunar_date": "原件缺农历月日，匿名题面只有四柱。",
+    "zero_moving_lines": "原盘六爻均静，没有可据以分体用的唯一动爻。"
+  },
+  "taiyi_source_comparison": {
+    "dun": "阴",
+    "bureau": 19,
+    "compared": 10,
+    "agreed": 10
+  },
+  "date_provenance": "历表表示相对干支。赛事反馈所用的年月日和构建原题时的事后日期核验不作为派生输入。"
+}

@@ -62,6 +62,13 @@ PUBLISHED_TO_ENTRY = {
 # These notes describe the input and the human comparison of the released
 # historical rounds. Actual packet and question counts come from their manifests.
 NATIVE_EVENT_SUPPLEMENTS = {
+    "supplements/runes-practice": {
+        "method": "runes",
+        "source_family": "俄语 Спасатели 论坛的卢恩实占及当事人反馈",
+        "chart_condition": "保留答手实录的符序、位置和朝向，未记朝向的符单独标明。",
+        "human_reference_scope": "三名普通读符者各自判断一问，问事人随后反馈。没有赛事排名。",
+        "reading_program": "method_support/world_charts.py",
+    },
     "supplements/russian-physical-targets": {
         "method": ["tarot", "petit_lenormand"],
         "source_family": "俄语 «Спасатели» 论坛现场实物练习",
@@ -89,6 +96,20 @@ NATIVE_EVENT_SUPPLEMENTS = {
         "chart_condition": "题主所刊天地盘、十二天将、四课、三传。个别三传与程序复算不同，采用原刊。题面不含原帖附件。",
         "human_reference_scope": "每案首份事前可判的普通回答。原赛未设冠军，部分答者未说明使用大六壬。",
         "reading_program": "method_support/event_family.py",
+    },
+    "supplements/western-horary-astroland-prospective": {
+        "method": "western_horary",
+        "source_family": "Astroland 迁档所载事前问事",
+        "chart_condition": "按原问时地重建，并列 Regiomontanus、Placidus 和上升等宫三种宫制。",
+        "human_reference_scope": "普通答手在所报现实结果发生前作答。原始服务器时戳未保留。",
+        "reading_program": "method_support/native_horary.py",
+    },
+    "supplements/western-horary-astroland-retrospective": {
+        "method": "western_horary",
+        "source_family": "Astroland 知情题主给读者出的练习",
+        "chart_condition": "按原问时地重建，并列 Regiomontanus、Placidus 和上升等宫三种宫制。",
+        "human_reference_scope": "发帖人此前已有结果，普通读者先答再揭晓。主管案删去原帖中题主称自己误断的暗示。",
+        "reading_program": "method_support/native_horary.py",
     },
     "supplements/western-horary": {
         "method": "western_horary",

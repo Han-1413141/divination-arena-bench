@@ -148,7 +148,7 @@ class Edition:
         # Do not include identifiers linking to evidence, other cases, score slots, or any private material.
         source=doc.get("form") or doc
         form={k:source[k] for k in ("context","instructions","questions","rationale") if k in source}
-        if self.manifest.get("edition") in {"liuyao-ranked-first-question-1.0.0", "liuyao-ranked-recovered-1.0.0"}:
+        if self.manifest.get("edition") in {"liuyao-ranked-first-question-1.0.0", "liuyao-ranked-recovered-1.0.0", "liuyao-ranked-23-1.0.0"}:
             form["source_chart_observations"] = source["source_chart_observations"]
         if self.manifest.get("edition") in {"russian-v16-physical-targets", "russian-v16-missing-object-image", "russian-v15-image-identification"}:
             form["input_condition"] = source["input_condition"]
@@ -255,6 +255,11 @@ def month_day(value,year):
 def short_hit(value,rule,q):
     kind=rule.get("kind","exact")
     if value is None or value=="":return False
+    if kind=="recorded_time_prediction":
+        if not isinstance(value,str):
+            return False
+        from scoring_time import single_prediction
+        return single_prediction(normalize(value), rule, aliases(rule))
     if kind=="calendar_day":
         year=rule["year"]; check(type(year) is int and month_day(rule["expected"],year) is not None,"私有应期规则无效")
         return month_day(value,year)==month_day(rule["expected"],year)

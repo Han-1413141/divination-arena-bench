@@ -1,0 +1,52 @@
+{
+  "case_id": "RN-18E415210DED",
+  "method": "runes",
+  "form": {
+    "context": "提问者想知道，这次工作能否给自己带来报酬。原答只称双方已约定一个期限，没有写出具体截止日期。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "提问者在这次工作中拿到报酬了吗？",
+        "options": [
+          "拿到了",
+          "没有拿到"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "layout": "三个依次列出的符，另记一个结果符；原帖未说明结果符如何得出。",
+      "draws": [
+        {
+          "position": "第1符",
+          "name": "Hagalaz",
+          "orientation": "unmarked",
+          "source_spelling": "Хагалаз",
+          "orientation_as_recorded": "未标注"
+        },
+        {
+          "position": "第2符",
+          "name": "Uruz",
+          "orientation": "unmarked",
+          "source_spelling": "Уруз",
+          "orientation_as_recorded": "未标注"
+        },
+        {
+          "position": "第3符",
+          "name": "Gebo",
+          "orientation": "unmarked",
+          "source_spelling": "Гебо",
+          "orientation_as_recorded": "未标注"
+        },
+        {
+          "position": "结果符",
+          "name": "Wunjo",
+          "orientation": "unmarked",
+          "source_spelling": "Вуньо",
+          "orientation_as_recorded": "未标注"
+        }
+      ]
+    }
+  }
+}

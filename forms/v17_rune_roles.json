@@ -1,0 +1,60 @@
+{
+  "scope": "以同一论坛的数字账号核对六个角色。旧卷对照仅含能定位作者的帖子。缺少历史身份材料时无法排除其他重合。默认抽卷按问事人、发题者或供盘者跨案归组；需要完全排除已观察到的同答手时，应同时排除 previously_registered_case_roles 所列其他卷的全部案号。",
+  "roles": {
+    "RN-V17-Q01": {
+      "case": "RN-18E415210DED",
+      "role": "querent",
+      "previously_registered_case_roles": []
+    },
+    "RN-V17-Q02": {
+      "case": "RN-C21D512C2AC4",
+      "role": "querent",
+      "previously_registered_case_roles": []
+    },
+    "RN-V17-Q03": {
+      "case": "RN-04898E96D60E",
+      "role": "querent",
+      "previously_registered_case_roles": []
+    },
+    "RN-V17-R01": {
+      "case": "RN-18E415210DED",
+      "role": "reader",
+      "previously_registered_case_roles": []
+    },
+    "RN-V17-R02": {
+      "case": "RN-C21D512C2AC4",
+      "role": "reader",
+      "previously_registered_case_roles": []
+    },
+    "RN-V17-R03": {
+      "case": "RN-04898E96D60E",
+      "role": "reader",
+      "previously_registered_case_roles": [
+        {
+          "case": "RV-1BF0DD944562",
+          "role": "respondent"
+        },
+        {
+          "case": "RV-33498219C034",
+          "role": "draw_provider"
+        },
+        {
+          "case": "RV-33498219C034",
+          "role": "respondent"
+        },
+        {
+          "case": "RV-7069E8083E09",
+          "role": "respondent"
+        },
+        {
+          "case": "RV-D8223F42FD66",
+          "role": "respondent"
+        },
+        {
+          "case": "RV-E1582D35B2D6",
+          "role": "respondent"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,964 @@
+{
+  "case_id": "RWCE2130AFE1E3",
+  "method": "liuyao",
+  "form": {
+    "case": "RWCE2130AFE1E3",
+    "context": "一位求职者已向一家用人单位应聘，现问录取结果和得知结果的时间。\n【六爻排盘】\n月建乙酉，日辰乙丑，甲子旬，戌亥空。年庚子，时壬午。\n本卦 地风升（上坤下巽，震宫木，第5卦四世，世4应1，普通卦）。静卦。\n初爻至上爻依次列出。之卦六亲从本宫，之卦同位与原卦动变分列。\n1　青龙　阴静　应　妻财辛丑土（爻生月五行、临日、与日比和）\n2　朱雀　阳静　　　父母辛亥水（得月生、受日克、旬空）。伏兄弟庚寅木（飞生伏，受月克、爻克日五行）\n3　勾陈　阳静　　　官鬼辛酉金（临月、与月比和、得日生）\n4　螣蛇　阴静　世　妻财癸丑土（爻生月五行、临日、与日比和）。伏子孙庚午火（伏生飞，爻克月五行、爻生日五行）\n5　白虎　阴静　　　父母癸亥水（得月生、受日克、旬空）\n6　玄武　阴静　　　官鬼癸酉金（临月、与月比和、得日生）\n自明日起十二日按序：丙寅、丁卯、戊辰、己巳、庚午、辛未、壬申、癸酉、甲戌、乙亥、丙子、丁丑。距下旬起日9天。\n自次月起十二个月建按序：丙戌、丁亥、戊子、己丑、庚寅、辛卯、壬辰、癸巳、甲午、乙未、丙申、丁酉。\n自次年起十二流年按序：辛丑、壬寅、癸卯、甲辰、乙巳、丙午、丁未、戊申、己酉、庚戌、辛亥、壬子。",
+    "questions": [
+      {
+        "id": "RWCE2130AFE1E3Q",
+        "kind": "open",
+        "stem": "用人单位最终录取了这位应聘者吗？如果录取，何时收到通知？如果没有录取，何时得知结果？",
+        "answer_fields": [
+          "录取结果",
+          "获知时间"
+        ],
+        "asked_unit": "录取结果填“录取”或“未录取”。获知时间给出一个判断，可用一个月支、一个日支、具体干支、月支加日支或相对起卦日的天数。起卦日为第0天。"
+      }
+    ],
+    "source_chart_observations": {
+      "four_pillars": [
+        "庚子",
+        "乙酉",
+        "乙丑",
+        "壬午"
+      ],
+      "xun_empty_as_printed": [
+        "戌",
+        "亥"
+      ],
+      "auxiliary_markers_as_printed": {
+        "驿马": [
+          "亥"
+        ],
+        "咸池": [
+          "午"
+        ],
+        "贵人": [
+          "子",
+          "申"
+        ]
+      },
+      "reference_days_60": [
+        {
+          "offset_days": 0,
+          "ganzhi": "乙丑"
+        },
+        {
+          "offset_days": 1,
+          "ganzhi": "丙寅"
+        },
+        {
+          "offset_days": 2,
+          "ganzhi": "丁卯"
+        },
+        {
+          "offset_days": 3,
+          "ganzhi": "戊辰"
+        },
+        {
+          "offset_days": 4,
+          "ganzhi": "己巳"
+        },
+        {
+          "offset_days": 5,
+          "ganzhi": "庚午"
+        },
+        {
+          "offset_days": 6,
+          "ganzhi": "辛未"
+        },
+        {
+          "offset_days": 7,
+          "ganzhi": "壬申"
+        },
+        {
+          "offset_days": 8,
+          "ganzhi": "癸酉"
+        },
+        {
+          "offset_days": 9,
+          "ganzhi": "甲戌"
+        },
+        {
+          "offset_days": 10,
+          "ganzhi": "乙亥"
+        },
+        {
+          "offset_days": 11,
+          "ganzhi": "丙子"
+        },
+        {
+          "offset_days": 12,
+          "ganzhi": "丁丑"
+        },
+        {
+          "offset_days": 13,
+          "ganzhi": "戊寅"
+        },
+        {
+          "offset_days": 14,
+          "ganzhi": "己卯"
+        },
+        {
+          "offset_days": 15,
+          "ganzhi": "庚辰"
+        },
+        {
+          "offset_days": 16,
+          "ganzhi": "辛巳"
+        },
+        {
+          "offset_days": 17,
+          "ganzhi": "壬午"
+        },
+        {
+          "offset_days": 18,
+          "ganzhi": "癸未"
+        },
+        {
+          "offset_days": 19,
+          "ganzhi": "甲申"
+        },
+        {
+          "offset_days": 20,
+          "ganzhi": "乙酉"
+        },
+        {
+          "offset_days": 21,
+          "ganzhi": "丙戌"
+        },
+        {
+          "offset_days": 22,
+          "ganzhi": "丁亥"
+        },
+        {
+          "offset_days": 23,
+          "ganzhi": "戊子"
+        },
+        {
+          "offset_days": 24,
+          "ganzhi": "己丑"
+        },
+        {
+          "offset_days": 25,
+          "ganzhi": "庚寅"
+        },
+        {
+          "offset_days": 26,
+          "ganzhi": "辛卯"
+        },
+        {
+          "offset_days": 27,
+          "ganzhi": "壬辰"
+        },
+        {
+          "offset_days": 28,
+          "ganzhi": "癸巳"
+        },
+        {
+          "offset_days": 29,
+          "ganzhi": "甲午"
+        },
+        {
+          "offset_days": 30,
+          "ganzhi": "乙未"
+        },
+        {
+          "offset_days": 31,
+          "ganzhi": "丙申"
+        },
+        {
+          "offset_days": 32,
+          "ganzhi": "丁酉"
+        },
+        {
+          "offset_days": 33,
+          "ganzhi": "戊戌"
+        },
+        {
+          "offset_days": 34,
+          "ganzhi": "己亥"
+        },
+        {
+          "offset_days": 35,
+          "ganzhi": "庚子"
+        },
+        {
+          "offset_days": 36,
+          "ganzhi": "辛丑"
+        },
+        {
+          "offset_days": 37,
+          "ganzhi": "壬寅"
+        },
+        {
+          "offset_days": 38,
+          "ganzhi": "癸卯"
+        },
+        {
+          "offset_days": 39,
+          "ganzhi": "甲辰"
+        },
+        {
+          "offset_days": 40,
+          "ganzhi": "乙巳"
+        },
+        {
+          "offset_days": 41,
+          "ganzhi": "丙午"
+        },
+        {
+          "offset_days": 42,
+          "ganzhi": "丁未"
+        },
+        {
+          "offset_days": 43,
+          "ganzhi": "戊申"
+        },
+        {
+          "offset_days": 44,
+          "ganzhi": "己酉"
+        },
+        {
+          "offset_days": 45,
+          "ganzhi": "庚戌"
+        },
+        {
+          "offset_days": 46,
+          "ganzhi": "辛亥"
+        },
+        {
+          "offset_days": 47,
+          "ganzhi": "壬子"
+        },
+        {
+          "offset_days": 48,
+          "ganzhi": "癸丑"
+        },
+        {
+          "offset_days": 49,
+          "ganzhi": "甲寅"
+        },
+        {
+          "offset_days": 50,
+          "ganzhi": "乙卯"
+        },
+        {
+          "offset_days": 51,
+          "ganzhi": "丙辰"
+        },
+        {
+          "offset_days": 52,
+          "ganzhi": "丁巳"
+        },
+        {
+          "offset_days": 53,
+          "ganzhi": "戊午"
+        },
+        {
+          "offset_days": 54,
+          "ganzhi": "己未"
+        },
+        {
+          "offset_days": 55,
+          "ganzhi": "庚申"
+        },
+        {
+          "offset_days": 56,
+          "ganzhi": "辛酉"
+        },
+        {
+          "offset_days": 57,
+          "ganzhi": "壬戌"
+        },
+        {
+          "offset_days": 58,
+          "ganzhi": "癸亥"
+        },
+        {
+          "offset_days": 59,
+          "ganzhi": "甲子"
+        }
+      ],
+      "reference_months_13": [
+        {
+          "offset_months": 0,
+          "ganzhi": "乙酉",
+          "branch": "酉"
+        },
+        {
+          "offset_months": 1,
+          "branch": "戌",
+          "ganzhi": "丙戌"
+        },
+        {
+          "offset_months": 2,
+          "branch": "亥",
+          "ganzhi": "丁亥"
+        },
+        {
+          "offset_months": 3,
+          "branch": "子",
+          "ganzhi": "戊子"
+        },
+        {
+          "offset_months": 4,
+          "branch": "丑",
+          "ganzhi": "己丑"
+        },
+        {
+          "offset_months": 5,
+          "branch": "寅",
+          "ganzhi": "庚寅"
+        },
+        {
+          "offset_months": 6,
+          "branch": "卯",
+          "ganzhi": "辛卯"
+        },
+        {
+          "offset_months": 7,
+          "branch": "辰",
+          "ganzhi": "壬辰"
+        },
+        {
+          "offset_months": 8,
+          "branch": "巳",
+          "ganzhi": "癸巳"
+        },
+        {
+          "offset_months": 9,
+          "branch": "午",
+          "ganzhi": "甲午"
+        },
+        {
+          "offset_months": 10,
+          "branch": "未",
+          "ganzhi": "乙未"
+        },
+        {
+          "offset_months": 11,
+          "branch": "申",
+          "ganzhi": "丙申"
+        },
+        {
+          "offset_months": 12,
+          "branch": "酉",
+          "ganzhi": "丁酉"
+        }
+      ]
+    }
+  },
+  "chart": {
+    "version": "liuyao-1.0.0",
+    "input": {
+      "base_hex": "升",
+      "changed_hex": "升",
+      "month_branch": "酉",
+      "month_ganzhi": "乙酉",
+      "day_ganzhi": "乙丑",
+      "year": "庚子",
+      "hour": "壬午"
+    },
+    "calendar": {
+      "month_ganzhi": "乙酉",
+      "month_branch": "酉",
+      "month_element": "金",
+      "month_clash": "卯",
+      "month_union": "辰",
+      "day_ganzhi": "乙丑",
+      "day_branch": "丑",
+      "day_element": "土",
+      "day_clash": "未",
+      "day_union": "子",
+      "year_ganzhi": "庚子",
+      "year_branch": "子",
+      "hour_ganzhi": "壬午",
+      "hour_branch": "午",
+      "xun": "甲子",
+      "xun_empty": [
+        "戌",
+        "亥"
+      ],
+      "days_until_next_xun": 9,
+      "next_12_days": [
+        {
+          "offset_days": 1,
+          "ganzhi": "丙寅"
+        },
+        {
+          "offset_days": 2,
+          "ganzhi": "丁卯"
+        },
+        {
+          "offset_days": 3,
+          "ganzhi": "戊辰"
+        },
+        {
+          "offset_days": 4,
+          "ganzhi": "己巳"
+        },
+        {
+          "offset_days": 5,
+          "ganzhi": "庚午"
+        },
+        {
+          "offset_days": 6,
+          "ganzhi": "辛未"
+        },
+        {
+          "offset_days": 7,
+          "ganzhi": "壬申"
+        },
+        {
+          "offset_days": 8,
+          "ganzhi": "癸酉"
+        },
+        {
+          "offset_days": 9,
+          "ganzhi": "甲戌"
+        },
+        {
+          "offset_days": 10,
+          "ganzhi": "乙亥"
+        },
+        {
+          "offset_days": 11,
+          "ganzhi": "丙子"
+        },
+        {
+          "offset_days": 12,
+          "ganzhi": "丁丑"
+        }
+      ],
+      "next_12_months": [
+        {
+          "offset_months": 1,
+          "branch": "戌",
+          "ganzhi": "丙戌"
+        },
+        {
+          "offset_months": 2,
+          "branch": "亥",
+          "ganzhi": "丁亥"
+        },
+        {
+          "offset_months": 3,
+          "branch": "子",
+          "ganzhi": "戊子"
+        },
+        {
+          "offset_months": 4,
+          "branch": "丑",
+          "ganzhi": "己丑"
+        },
+        {
+          "offset_months": 5,
+          "branch": "寅",
+          "ganzhi": "庚寅"
+        },
+        {
+          "offset_months": 6,
+          "branch": "卯",
+          "ganzhi": "辛卯"
+        },
+        {
+          "offset_months": 7,
+          "branch": "辰",
+          "ganzhi": "壬辰"
+        },
+        {
+          "offset_months": 8,
+          "branch": "巳",
+          "ganzhi": "癸巳"
+        },
+        {
+          "offset_months": 9,
+          "branch": "午",
+          "ganzhi": "甲午"
+        },
+        {
+          "offset_months": 10,
+          "branch": "未",
+          "ganzhi": "乙未"
+        },
+        {
+          "offset_months": 11,
+          "branch": "申",
+          "ganzhi": "丙申"
+        },
+        {
+          "offset_months": 12,
+          "branch": "酉",
+          "ganzhi": "丁酉"
+        }
+      ],
+      "next_12_years": [
+        {
+          "offset_years": 1,
+          "branch": "丑",
+          "ganzhi": "辛丑"
+        },
+        {
+          "offset_years": 2,
+          "branch": "寅",
+          "ganzhi": "壬寅"
+        },
+        {
+          "offset_years": 3,
+          "branch": "卯",
+          "ganzhi": "癸卯"
+        },
+        {
+          "offset_years": 4,
+          "branch": "辰",
+          "ganzhi": "甲辰"
+        },
+        {
+          "offset_years": 5,
+          "branch": "巳",
+          "ganzhi": "乙巳"
+        },
+        {
+          "offset_years": 6,
+          "branch": "午",
+          "ganzhi": "丙午"
+        },
+        {
+          "offset_years": 7,
+          "branch": "未",
+          "ganzhi": "丁未"
+        },
+        {
+          "offset_years": 8,
+          "branch": "申",
+          "ganzhi": "戊申"
+        },
+        {
+          "offset_years": 9,
+          "branch": "酉",
+          "ganzhi": "己酉"
+        },
+        {
+          "offset_years": 10,
+          "branch": "戌",
+          "ganzhi": "庚戌"
+        },
+        {
+          "offset_years": 11,
+          "branch": "亥",
+          "ganzhi": "辛亥"
+        },
+        {
+          "offset_years": 12,
+          "branch": "子",
+          "ganzhi": "壬子"
+        }
+      ]
+    },
+    "base": {
+      "name": "升",
+      "full_name": "地风升",
+      "upper": "坤",
+      "lower": "巽",
+      "bits_bottom_up": "011000",
+      "palace": "震",
+      "palace_element": "木",
+      "palace_rank": 5,
+      "palace_stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "hex_type": "普通卦"
+    },
+    "changed": {
+      "name": "升",
+      "full_name": "地风升",
+      "upper": "坤",
+      "lower": "巽",
+      "bits_bottom_up": "011000",
+      "palace": "震",
+      "palace_element": "木",
+      "palace_rank": 5,
+      "palace_stage": "四世",
+      "shi": 4,
+      "ying": 1,
+      "hex_type": "普通卦"
+    },
+    "moving_positions": [],
+    "lines": [
+      {
+        "position": 1,
+        "polarity": "阴",
+        "role": "应",
+        "stem": "辛",
+        "branch": "丑",
+        "ganzhi": "辛丑",
+        "element": "土",
+        "kin": "妻财",
+        "month_branch_relation": null,
+        "month_element_relation": "爻生月五行",
+        "day_branch_relation": "同支",
+        "day_element_relation": "与日比和",
+        "xun_empty": false,
+        "six_spirit": "青龙",
+        "moving": false,
+        "changed": {
+          "position": 1,
+          "polarity": "阴",
+          "role": "应",
+          "stem": "辛",
+          "branch": "丑",
+          "ganzhi": "辛丑",
+          "element": "土",
+          "kin": "妻财",
+          "month_branch_relation": null,
+          "month_element_relation": "爻生月五行",
+          "day_branch_relation": "同支",
+          "day_element_relation": "与日比和",
+          "xun_empty": false,
+          "own_palace_kin": "妻财"
+        },
+        "motion_relation": null
+      },
+      {
+        "position": 2,
+        "polarity": "阳",
+        "role": null,
+        "stem": "辛",
+        "branch": "亥",
+        "ganzhi": "辛亥",
+        "element": "水",
+        "kin": "父母",
+        "month_branch_relation": null,
+        "month_element_relation": "得月生",
+        "day_branch_relation": null,
+        "day_element_relation": "受日克",
+        "xun_empty": true,
+        "six_spirit": "朱雀",
+        "moving": false,
+        "changed": {
+          "position": 2,
+          "polarity": "阳",
+          "role": null,
+          "stem": "辛",
+          "branch": "亥",
+          "ganzhi": "辛亥",
+          "element": "水",
+          "kin": "父母",
+          "month_branch_relation": null,
+          "month_element_relation": "得月生",
+          "day_branch_relation": null,
+          "day_element_relation": "受日克",
+          "xun_empty": true,
+          "own_palace_kin": "父母"
+        },
+        "motion_relation": null
+      },
+      {
+        "position": 3,
+        "polarity": "阳",
+        "role": null,
+        "stem": "辛",
+        "branch": "酉",
+        "ganzhi": "辛酉",
+        "element": "金",
+        "kin": "官鬼",
+        "month_branch_relation": "同支",
+        "month_element_relation": "与月比和",
+        "day_branch_relation": null,
+        "day_element_relation": "得日生",
+        "xun_empty": false,
+        "six_spirit": "勾陈",
+        "moving": false,
+        "changed": {
+          "position": 3,
+          "polarity": "阳",
+          "role": null,
+          "stem": "辛",
+          "branch": "酉",
+          "ganzhi": "辛酉",
+          "element": "金",
+          "kin": "官鬼",
+          "month_branch_relation": "同支",
+          "month_element_relation": "与月比和",
+          "day_branch_relation": null,
+          "day_element_relation": "得日生",
+          "xun_empty": false,
+          "own_palace_kin": "官鬼"
+        },
+        "motion_relation": null
+      },
+      {
+        "position": 4,
+        "polarity": "阴",
+        "role": "世",
+        "stem": "癸",
+        "branch": "丑",
+        "ganzhi": "癸丑",
+        "element": "土",
+        "kin": "妻财",
+        "month_branch_relation": null,
+        "month_element_relation": "爻生月五行",
+        "day_branch_relation": "同支",
+        "day_element_relation": "与日比和",
+        "xun_empty": false,
+        "six_spirit": "螣蛇",
+        "moving": false,
+        "changed": {
+          "position": 4,
+          "polarity": "阴",
+          "role": "世",
+          "stem": "癸",
+          "branch": "丑",
+          "ganzhi": "癸丑",
+          "element": "土",
+          "kin": "妻财",
+          "month_branch_relation": null,
+          "month_element_relation": "爻生月五行",
+          "day_branch_relation": "同支",
+          "day_element_relation": "与日比和",
+          "xun_empty": false,
+          "own_palace_kin": "妻财"
+        },
+        "motion_relation": null
+      },
+      {
+        "position": 5,
+        "polarity": "阴",
+        "role": null,
+        "stem": "癸",
+        "branch": "亥",
+        "ganzhi": "癸亥",
+        "element": "水",
+        "kin": "父母",
+        "month_branch_relation": null,
+        "month_element_relation": "得月生",
+        "day_branch_relation": null,
+        "day_element_relation": "受日克",
+        "xun_empty": true,
+        "six_spirit": "白虎",
+        "moving": false,
+        "changed": {
+          "position": 5,
+          "polarity": "阴",
+          "role": null,
+          "stem": "癸",
+          "branch": "亥",
+          "ganzhi": "癸亥",
+          "element": "水",
+          "kin": "父母",
+          "month_branch_relation": null,
+          "month_element_relation": "得月生",
+          "day_branch_relation": null,
+          "day_element_relation": "受日克",
+          "xun_empty": true,
+          "own_palace_kin": "父母"
+        },
+        "motion_relation": null
+      },
+      {
+        "position": 6,
+        "polarity": "阴",
+        "role": null,
+        "stem": "癸",
+        "branch": "酉",
+        "ganzhi": "癸酉",
+        "element": "金",
+        "kin": "官鬼",
+        "month_branch_relation": "同支",
+        "month_element_relation": "与月比和",
+        "day_branch_relation": null,
+        "day_element_relation": "得日生",
+        "xun_empty": false,
+        "six_spirit": "玄武",
+        "moving": false,
+        "changed": {
+          "position": 6,
+          "polarity": "阴",
+          "role": null,
+          "stem": "癸",
+          "branch": "酉",
+          "ganzhi": "癸酉",
+          "element": "金",
+          "kin": "官鬼",
+          "month_branch_relation": "同支",
+          "month_element_relation": "与月比和",
+          "day_branch_relation": null,
+          "day_element_relation": "得日生",
+          "xun_empty": false,
+          "own_palace_kin": "官鬼"
+        },
+        "motion_relation": null
+      }
+    ],
+    "hidden": [
+      {
+        "position": 2,
+        "stem": "庚",
+        "branch": "寅",
+        "ganzhi": "庚寅",
+        "kin": "兄弟",
+        "element": "木",
+        "fly_ganzhi": "辛亥",
+        "fly_element": "水",
+        "fly_kin": "父母",
+        "fly_to_hidden": "飞生伏",
+        "month_branch_relation": null,
+        "month_element_relation": "受月克",
+        "day_branch_relation": null,
+        "day_element_relation": "爻克日五行",
+        "xun_empty": false
+      },
+      {
+        "position": 4,
+        "stem": "庚",
+        "branch": "午",
+        "ganzhi": "庚午",
+        "kin": "子孙",
+        "element": "火",
+        "fly_ganzhi": "癸丑",
+        "fly_element": "土",
+        "fly_kin": "妻财",
+        "fly_to_hidden": "伏生飞",
+        "month_branch_relation": null,
+        "month_element_relation": "爻克月五行",
+        "day_branch_relation": null,
+        "day_element_relation": "爻生日五行",
+        "xun_empty": false
+      }
+    ],
+    "kin_index": {
+      "父母": {
+        "element": "水",
+        "derived_roles": {
+          "元神": {
+            "element": "金",
+            "kin": "官鬼"
+          },
+          "忌神": {
+            "element": "土",
+            "kin": "妻财"
+          },
+          "仇神": {
+            "element": "火",
+            "kin": "子孙"
+          }
+        },
+        "visible": [
+          2,
+          5
+        ],
+        "moving_to": [],
+        "hidden": [],
+        "month_matches_kin": false,
+        "day_matches_kin": false
+      },
+      "兄弟": {
+        "element": "木",
+        "derived_roles": {
+          "元神": {
+            "element": "水",
+            "kin": "父母"
+          },
+          "忌神": {
+            "element": "金",
+            "kin": "官鬼"
+          },
+          "仇神": {
+            "element": "土",
+            "kin": "妻财"
+          }
+        },
+        "visible": [],
+        "moving_to": [],
+        "hidden": [
+          2
+        ],
+        "month_matches_kin": false,
+        "day_matches_kin": false
+      },
+      "子孙": {
+        "element": "火",
+        "derived_roles": {
+          "元神": {
+            "element": "木",
+            "kin": "兄弟"
+          },
+          "忌神": {
+            "element": "水",
+            "kin": "父母"
+          },
+          "仇神": {
+            "element": "金",
+            "kin": "官鬼"
+          }
+        },
+        "visible": [],
+        "moving_to": [],
+        "hidden": [
+          4
+        ],
+        "month_matches_kin": false,
+        "day_matches_kin": false
+      },
+      "妻财": {
+        "element": "土",
+        "derived_roles": {
+          "元神": {
+            "element": "火",
+            "kin": "子孙"
+          },
+          "忌神": {
+            "element": "木",
+            "kin": "兄弟"
+          },
+          "仇神": {
+            "element": "水",
+            "kin": "父母"
+          }
+        },
+        "visible": [
+          1,
+          4
+        ],
+        "moving_to": [],
+        "hidden": [],
+        "month_matches_kin": false,
+        "day_matches_kin": true
+      },
+      "官鬼": {
+        "element": "金",
+        "derived_roles": {
+          "元神": {
+            "element": "土",
+            "kin": "妻财"
+          },
+          "忌神": {
+            "element": "火",
+            "kin": "子孙"
+          },
+          "仇神": {
+            "element": "木",
+            "kin": "兄弟"
+          }
+        },
+        "visible": [
+          3,
+          6
+        ],
+        "moving_to": [],
+        "hidden": [],
+        "month_matches_kin": true,
+        "day_matches_kin": false
+      }
+    },
+    "relations": {
+      "base_type": "普通卦",
+      "changed_type": "普通卦",
+      "base_position_pairs": [],
+      "changed_position_pairs": [],
+      "base_three_branches_present": {}
+    }
+  }
+}

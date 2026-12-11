@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "reference_scope": "每行只比较来源、题意和条件对应的答卷。不同分母不相加。",
   "by_edition": {
     "editions/lenormand-ranked": {
@@ -1155,6 +1155,96 @@
         }
       },
       "all_readers_by_method_unit": "按入卷供盘者采用的术数分组。其他读者的方法可能不同；统计单位为答手×问项。"
+    },
+    "supplements/western-horary-astroland-prospective": {
+      "manifest_sha256": "72577b1ace526f7d3d0966385bd75f39e148e8020b70c89692f9040279aebe25",
+      "formal_first_place_items": 0,
+      "formal_first_place_opportunities": 2,
+      "observations": [
+        {
+          "reference": "ordinary_readers_explicit",
+          "correct": 2,
+          "total": 3,
+          "unit": "participant_case"
+        },
+        {
+          "reference": "ordinary_readers_all_including_unclear",
+          "correct": 2,
+          "total": 5,
+          "unit": "participant_case"
+        }
+      ],
+      "participant_coverage": {
+        "F4": {
+          "correct": 1,
+          "explicit": 1,
+          "all_responses": 1
+        },
+        "F2": {
+          "correct": 1,
+          "explicit": 1,
+          "all_responses": 2
+        },
+        "F1": {
+          "correct": 0,
+          "explicit": 1,
+          "all_responses": 2
+        }
+      },
+      "input_relation": "问事及通知日期依迁档所载，未核得原站在当时的独立时间戳。",
+      "historical_conditions_by_case": {
+        "HW123CBEFEE": "问事人后来知道读者建议，是否送修可能受到影响。"
+      }
+    },
+    "supplements/western-horary-astroland-retrospective": {
+      "manifest_sha256": "933730a1ddd1fbc74a46c0417e8cb7046ac7911fd4c4340fabd3dba9fbf25319",
+      "formal_first_place_items": 0,
+      "formal_first_place_opportunities": 5,
+      "observations": [
+        {
+          "reference": "ordinary_readers_explicit",
+          "correct": 5,
+          "total": 5,
+          "unit": "participant_case"
+        },
+        {
+          "reference": "ordinary_readers_all_including_unclear",
+          "correct": 5,
+          "total": 6,
+          "unit": "participant_case"
+        }
+      ],
+      "participant_coverage": {
+        "F2": {
+          "correct": 3,
+          "explicit": 3,
+          "all_responses": 3
+        },
+        "F1": {
+          "correct": 2,
+          "explicit": 2,
+          "all_responses": 3
+        }
+      },
+      "input_relation": "题主已知结果。答手发言在该帖公布结果之前。主管案删除了原发帖人的事后暗示。",
+      "historical_conditions_by_case": {
+        "HWB1AFEA58E": "原帖透露给答手：发帖人自己此前猜错。公开卷删除了该事后暗示。",
+        "all_five": "五案均为发帖人已知结局后出题，参与者作答在楼内公开反馈之前。"
+      }
+    },
+    "supplements/runes-practice": {
+      "manifest_sha256": "a06503f652f66e36abcac293cd1cf07bba728f34c18186de1ebbaf5ac46a0e13",
+      "formal_first_place_items": 0,
+      "formal_first_place_opportunities": 3,
+      "observations": [
+        {
+          "reference": "recorded_rune_reader_prereveal",
+          "correct": 3,
+          "total": 3,
+          "unit": "participant_case"
+        }
+      ],
+      "input_relation": "三位普通读者各自解读实际所用的一组符，三位问事人事后分别反馈。同场其他读者、全部问事以及没有后续反馈的问事均不在此分母。"
     }
   }
 }

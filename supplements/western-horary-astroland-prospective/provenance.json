@@ -1,0 +1,22 @@
+{
+  "research_manifest_sha256": "74ac1b243a5dd538547c539367b4b1fe6e62e4bb8ac076f5045f1535cd56c436",
+  "research_answer_commitment": {
+    "manifest_sha256": "74ac1b243a5dd538547c539367b4b1fe6e62e4bb8ac076f5045f1535cd56c436",
+    "answer_commitment_sha256": "13321613ed3b36ff9d09ca771d612621dfa141b3aabedeeb9f54fd37ba52160f",
+    "scheme": "SHA256(32 secret bytes || exact UTF-8 holder key file bytes)"
+  },
+  "release_manifest_sha256": "72577b1ace526f7d3d0966385bd75f39e148e8020b70c89692f9040279aebe25",
+  "source_method_id": "astrology",
+  "release_method_id": "western_horary",
+  "case_source_map": {
+    "HW123CBEFEE": {
+      "source_unit_sha256": "22d67446d28c1a925d8d830794102e1192db7df5295fc4643731a3fb51c7b3b3",
+      "release_unit_sha256": "0367802b731b205b72aad23508b1c7818ce1f3527ac06425b7607c94daa3adac"
+    },
+    "HW197D49688": {
+      "source_unit_sha256": "9d83af7160186fa6356b2fed661f05e48e6b57ac8466f0d4d5432a686291eb5e",
+      "release_unit_sha256": "54dd392032282a8b67b976f635a855094e80333a47ef77556fc74053b82a5873"
+    }
+  },
+  "adaptation": "保留原问、盘面数值、三种分宫和场景。统一方法键，另为用时地点及是非题型增设可查询字段。"
+}

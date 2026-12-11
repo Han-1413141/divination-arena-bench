@@ -27,19 +27,19 @@
       "commitment": "30c5ae6eb334f585bc2e5f60eb67145000cbad66f953d897bf2de555660c717a"
     },
     "paired/yizhan": {
-      "manifest_sha256": "326ec8e784fd0bea804bd7c82998f0595677697b001c49d324b1108e5e8bf517",
-      "case_count": 140,
-      "commitment": "05643a38b1b7e5eaba54f8f12d74854b34b5f424fefc1ef668095ea06589c67c"
+      "manifest_sha256": "206d3da5d0d9146c2a61894a459f2e4189206281e3cd9b189ce7a486d5eb9b29",
+      "case_count": 141,
+      "commitment": "5c1c48572ef64216a8f44872df6308845e0d75e807bf00eef653738e8e201e1d"
     },
     "paired/xiaochengtu": {
-      "manifest_sha256": "6d4d9afdaeb2140efe0494748b7c2b9267e8b5cc833a7a6a7df08fb79ec06f30",
-      "case_count": 140,
-      "commitment": "1a3bda43f6a42a1f98faa12a3c111e8c1c3b03e4a1bae58b330c716dd666c0fc"
+      "manifest_sha256": "285338d573c8a556d6976a19dc3c7775fd1ef76eddd365df4a65e976156d4f3c",
+      "case_count": 141,
+      "commitment": "551138ccd969d8d868d9e35e4276216c26a4effacb4cd5508e2c4a05caee224d"
     },
     "paired/yilin": {
-      "manifest_sha256": "9e90d8b0367472e7ce77c5996e546a67cb8c1c39d6a879e750869cc0b8ac053b",
-      "case_count": 140,
-      "commitment": "65e15feee500cce303d5e8437625d3a9cb6fa68a571df7ae7701f365b0d2db33"
+      "manifest_sha256": "33c9be1770e425145bd58551d80a393b67b98e8a83e89336cdad8f9c95e5314c",
+      "case_count": 141,
+      "commitment": "f6802013a50a2935e7dfb233790de5c5f53144cecfb3c4a3c31202de6884f528"
     },
     "paired/meihua_single": {
       "manifest_sha256": "b98eff2c88e661be36d89051f0e5fa41b6c218b4e21c128ccb9197db0fab5446",
@@ -67,9 +67,9 @@
       "commitment": "4626d14ab71b240a5a59418b2fdedaa3c803297691a87ebf7e1928de81fa5663"
     },
     "paired/taiyi": {
-      "manifest_sha256": "c9f9101b37ddc0932a3102dd2cf53b6d8e7c0382eee0b9312fc0f934c3956e35",
-      "case_count": 64,
-      "commitment": "9cb433b31a3b36c716944efdb8a07ed0f95f1951d61ef94a418ee5bce8d765a5"
+      "manifest_sha256": "721d0ee0293327fcc53ecad5c768297d24d643df4c3ad9cce67baa57da2f637b",
+      "case_count": 65,
+      "commitment": "12bff597a299bfb1ef98888ea588841bcddab48f68ce8c43615cd17a853cf131"
     },
     "editions/lenormand-ranked": {
       "manifest_sha256": "57cc35fa89af9397fd6ea51cf8d0477d62d8b17cdbc305e025dc80bf6b20c9d1",
@@ -180,6 +180,26 @@
       "manifest_sha256": "1020b323126b63f9bbbcecefabb2d6c609f872d3a78cc46ef828739b18821d01",
       "case_count": 6,
       "commitment": "ca0dc862d3413d1a1c85e36f9abf0e7f61ee71409c49d1965dabe17f32d927a1"
+    },
+    "editions/liuyao-ranked-23": {
+      "manifest_sha256": "4560b33939e32bb50f5e79a39266a3a49e05a7bdbf618ef7afee8e59d0291cb8",
+      "case_count": 1,
+      "commitment": "401df21affeefd8351a6850bb3ba87aa4b0af360275910cba937d37a715d5a72"
+    },
+    "supplements/western-horary-astroland-prospective": {
+      "manifest_sha256": "72577b1ace526f7d3d0966385bd75f39e148e8020b70c89692f9040279aebe25",
+      "case_count": 2,
+      "commitment": "93abbee6000ca5011a8d9eeef6fe39c8028f34fed40adc55588c99198d4a7fd4"
+    },
+    "supplements/western-horary-astroland-retrospective": {
+      "manifest_sha256": "933730a1ddd1fbc74a46c0417e8cb7046ac7911fd4c4340fabd3dba9fbf25319",
+      "case_count": 5,
+      "commitment": "a600f7fb4302b12c11868d5d4b2e99dfdbdadb2b49d162c74fe14c90b65d4415"
+    },
+    "supplements/runes-practice": {
+      "manifest_sha256": "a06503f652f66e36abcac293cd1cf07bba728f34c18186de1ebbaf5ac46a0e13",
+      "case_count": 3,
+      "commitment": "940bafb09cf36a3acb6cc9330eae995e62fda8b46328405f8fa6e75f3f3d67d8"
     }
   }
 }

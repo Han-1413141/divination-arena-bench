@@ -17,7 +17,7 @@ class NativeEventCharts(unittest.TestCase):
         cls.units = {case: edition.unit(case) for case, edition in assist.editions().items()
                      if edition.index[case]["method"] in ("daliuren_recorded", "western_horary")}
 
-    def test_all_eleven_originals(self):
+    def test_all_registered_originals(self):
         counts = {"daliuren_recorded": 0, "western_horary": 0}
         for case, unit in self.units.items():
             method = unit["method"]
@@ -30,7 +30,7 @@ class NativeEventCharts(unittest.TestCase):
                 self.assertEqual(bench.lookup(unit, "all"), unit["chart"])
                 with self.assertRaises(ValueError):
                     assist.CaseSession(case, "daliuren" if method == "daliuren_recorded" else "astrology")
-        self.assertEqual(counts, {"daliuren_recorded": 9, "western_horary": 2})
+        self.assertEqual(counts, {"daliuren_recorded": 9, "western_horary": 9})
 
     def test_read_recorded_transmissions_and_calendar(self):
         for case, unit in self.units.items():

@@ -1,6 +1,6 @@
 {
   "schema": "divination.method-support/1.0",
-  "version": "1.6",
+  "version": "1.7",
   "classification_sources": [
     {
       "title": "《汉书·艺文志》术数略",
@@ -3218,8 +3218,8 @@
           "layer": "paired",
           "method": "taiyi",
           "manifest": "paired/taiyi/manifest.json",
-          "cases": 64,
-          "scored_slots": 64,
+          "cases": 65,
+          "scored_slots": 65,
           "human": null
         }
       ],
@@ -3762,8 +3762,8 @@
           "layer": "paired",
           "method": "yizhan",
           "manifest": "paired/yizhan/manifest.json",
-          "cases": 140,
-          "scored_slots": 140,
+          "cases": 141,
+          "scored_slots": 141,
           "human": null
         },
         {
@@ -3975,14 +3975,14 @@
           "layer": "original",
           "method": "liuyao",
           "manifest": "editions.json",
-          "cases": 134,
-          "scored_slots": 134,
+          "cases": 135,
+          "scored_slots": 135,
           "human": {
-            "cases": 134,
-            "questions": 134,
+            "cases": 135,
+            "questions": 135,
             "champion_correct": 90,
-            "champion_covered": 134,
-            "champion_accuracy": 0.6716417910447762
+            "champion_covered": 135,
+            "champion_accuracy": 0.6666666666666666
           }
         },
         {
@@ -4269,8 +4269,8 @@
           "layer": "paired",
           "method": "yilin",
           "manifest": "paired/yilin/manifest.json",
-          "cases": 140,
-          "scored_slots": 140,
+          "cases": 141,
+          "scored_slots": 141,
           "human": null
         },
         {
@@ -4498,8 +4498,8 @@
           "layer": "paired",
           "method": "xiaochengtu",
           "manifest": "paired/xiaochengtu/manifest.json",
-          "cases": 140,
-          "scored_slots": 140,
+          "cases": 141,
+          "scored_slots": 141,
           "human": null
         },
         {
@@ -9077,9 +9077,41 @@
           "scored_slots": 2,
           "human": null,
           "human_condition": "由原赛问事时地按印度卜问规则重排，无印度卜问读者同盘作答。"
+        },
+        {
+          "layer": "prashna_pairs",
+          "method": "jyotish_prashna",
+          "manifest": "horary_prashna_v17/manifest.json",
+          "cases": 2,
+          "scored_slots": 2,
+          "source_stratum": "forum_prospective",
+          "human": null,
+          "human_condition": "事前问事。原读者使用西洋卜问。"
+        },
+        {
+          "layer": "prashna_pairs",
+          "method": "jyotish_prashna",
+          "manifest": "horary_prashna_v17/manifest.json",
+          "cases": 5,
+          "scored_slots": 5,
+          "source_stratum": "forum_retrospective",
+          "human": null,
+          "human_condition": "知情发帖人向读者封题。原读者使用西洋卜问。"
         }
       ],
       "case_view_routes": [
+        {
+          "method": "jyotish_prashna",
+          "layer": "prashna_pairs",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料"
+        },
+        {
+          "method": "jyotish_prashna",
+          "layer": "prashna_pairs",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料"
+        },
         {
           "method": "jyotish_prashna",
           "layer": "prashna_pairs",
@@ -12262,6 +12294,72 @@
               }
             ]
           }
+        },
+        {
+          "layer": "supplement",
+          "method": "western_horary",
+          "manifest": "supplements/western-horary-astroland-prospective/manifest.json",
+          "case_packets": 2,
+          "scored_slots": 2,
+          "human_condition": "ordinary_horary_prospective_migrated_forum",
+          "human": null,
+          "event_evidence": {
+            "source_family": "Astroland 迁档所载事前问事",
+            "chart_condition": "按原问时地重建，并列 Regiomontanus、Placidus 和上升等宫三种宫制。",
+            "human_reference_scope": "普通答手在所报现实结果发生前作答。原始服务器时戳未保留。",
+            "reading_program": "method_support/native_horary.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "ordinary_readers_explicit",
+                "correct": 2,
+                "total": 3,
+                "unit": "participant_case"
+              },
+              {
+                "reference": "ordinary_readers_all_including_unclear",
+                "correct": 2,
+                "total": 5,
+                "unit": "participant_case"
+              }
+            ]
+          }
+        },
+        {
+          "layer": "supplement",
+          "method": "western_horary",
+          "manifest": "supplements/western-horary-astroland-retrospective/manifest.json",
+          "case_packets": 5,
+          "scored_slots": 5,
+          "human_condition": "ordinary_horary_retrospective_withheld_outcome",
+          "human": null,
+          "event_evidence": {
+            "source_family": "Astroland 知情题主给读者出的练习",
+            "chart_condition": "按原问时地重建，并列 Regiomontanus、Placidus 和上升等宫三种宫制。",
+            "human_reference_scope": "发帖人此前已有结果，普通读者先答再揭晓。主管案删去原帖中题主称自己误断的暗示。",
+            "reading_program": "method_support/native_horary.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "ordinary_readers_explicit",
+                "correct": 5,
+                "total": 5,
+                "unit": "participant_case"
+              },
+              {
+                "reference": "ordinary_readers_all_including_unclear",
+                "correct": 5,
+                "total": 6,
+                "unit": "participant_case"
+              }
+            ]
+          }
         }
       ],
       "case_view_routes": [
@@ -12272,6 +12370,22 @@
           "ability": "仅查公开单案的预排盘及已提供资料",
           "manifest": "supplements/western-horary/manifest.json",
           "reading_program": "method_support/world_charts.py"
+        },
+        {
+          "method": "western_horary",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/western-horary-astroland-prospective/manifest.json",
+          "reading_program": "method_support/native_horary.py"
+        },
+        {
+          "method": "western_horary",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/western-horary-astroland-retrospective/manifest.json",
+          "reading_program": "method_support/native_horary.py"
         }
       ],
       "support_level": "public_interface"
@@ -13487,6 +13601,33 @@
           "scored_slots": 3,
           "human_condition": "overall_winner_reported_draw",
           "human": null
+        },
+        {
+          "layer": "supplement",
+          "method": "runes",
+          "manifest": "supplements/runes-practice/manifest.json",
+          "case_packets": 3,
+          "scored_slots": 3,
+          "human_condition": "ordinary_rune_reading_querent_feedback",
+          "human": null,
+          "event_evidence": {
+            "source_family": "俄语 Спасатели 论坛的卢恩实占及当事人反馈",
+            "chart_condition": "保留答手实录的符序、位置和朝向，未记朝向的符单独标明。",
+            "human_reference_scope": "三名普通读符者各自判断一问，问事人随后反馈。没有赛事排名。",
+            "reading_program": "method_support/world_charts.py"
+          },
+          "historical_responses": {
+            "source": "results/international_human_reference.json",
+            "formal_first_place_items": 0,
+            "observations": [
+              {
+                "reference": "recorded_rune_reader_prereveal",
+                "correct": 3,
+                "total": 3,
+                "unit": "participant_case"
+              }
+            ]
+          }
         }
       ],
       "case_view_routes": [
@@ -13495,6 +13636,14 @@
           "layer": "supplement",
           "entry_point": "assist.py",
           "ability": "仅查公开单案的预排盘及已提供资料"
+        },
+        {
+          "method": "runes",
+          "layer": "supplement",
+          "entry_point": "assist.py",
+          "ability": "仅查公开单案的预排盘及已提供资料",
+          "manifest": "supplements/runes-practice/manifest.json",
+          "reading_program": "method_support/world_charts.py"
         }
       ],
       "support_level": "public_interface"
@@ -20942,14 +21091,15 @@
     }
   },
   "edition_index_sha256": {
-    "editions.json": "0ec58bab129ba47e8b0e1740e1836419ffd91e1993520b42cc5665d566692403",
-    "paired/index.json": "ce1b1e0d1d5c0000084ac51391064995617c176a28e02e02fb583c2c50f0f0c2",
-    "supplements.json": "588c6554a46000f6d8e2c603bb6d7bc28fe478e1e8d6066187671f9e1cc149ce",
+    "editions.json": "4e18cda0073c384d7a03dad2a988010aea9f18d8493e660366d204135de06667",
+    "paired/index.json": "2247e132729124b5aa732059dae6876b70cd6b9cdcd38828a1b817307709ead0",
+    "supplements.json": "6bdbeb777a0ca3f0c6fa0196e4289da4a56021ddc81932d4764ac1a6d798f7b6",
     "jp_views/manifest.json": "9e252932a32d9f9bafc72643ec6c230f51c045bafe40977e0a805ab40a93c3b2",
     "prashna_pairs/manifest.json": "4f112ddd61c43ea4f261de9c51416e8c118b842c79e2d48f186252df623ed463",
+    "horary_prashna_v17/manifest.json": "05338ed379489847a36b3884dc3917217c4d4a459cc02d75dc675c3606e0d8fd",
     "geomancy_pairs/manifest.json": "1d9fa7098c8aa5b81101a91f76ab84c36c8f0fa95e1ace5e9bac89c4b9447981",
-    "results/human_reference.json": "febd630d578c78b157ba74287d595a448230d663a9b0ecbc17393de5ae244699",
-    "results/international_human_reference.json": "2bb271f65f01e1492efd8280705e049dde1d8b23b08465d456a6c086306d0005"
+    "results/human_reference.json": "1f342e4d53d5dccd6ab73ef3f79184d300bfab5e68f8822fd2f8652af0188430",
+    "results/international_human_reference.json": "0dd195db220d39651e5e5618f025b9f9c28e0136e6fc0054e257107e7769605e"
   },
   "coverage": {
     "taxonomy_entries": 209,
@@ -20992,15 +21142,15 @@
     "layer_counts": {
       "original": {
         "method_conditions": 3,
-        "scored_slots_across_methods": 164
+        "scored_slots_across_methods": 165
       },
       "paired": {
         "method_conditions": 9,
-        "scored_slots_across_methods": 766
+        "scored_slots_across_methods": 770
       },
       "supplement": {
-        "method_conditions": 23,
-        "scored_slots_across_methods": 107
+        "method_conditions": 26,
+        "scored_slots_across_methods": 117
       },
       "jp_views": {
         "method_conditions": 4,
@@ -21011,8 +21161,8 @@
         "scored_slots_across_methods": 14
       },
       "prashna_pairs": {
-        "method_conditions": 1,
-        "scored_slots_across_methods": 2
+        "method_conditions": 3,
+        "scored_slots_across_methods": 9
       }
     }
   }

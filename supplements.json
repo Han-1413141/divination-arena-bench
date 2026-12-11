@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "editions": [
     {
       "name": "小雷诺曼共用原牌",
@@ -180,6 +180,33 @@
       "manifest_sha256": "1020b323126b63f9bbbcecefabb2d6c609f872d3a78cc46ef828739b18821d01",
       "scorebook_commitment": "ca0dc862d3413d1a1c85e36f9abf0e7f61ee71409c49d1965dabe17f32d927a1",
       "level": "recorded_physical_target_image_rewritten"
+    },
+    {
+      "name": "Astroland 西洋卜问，事前问事",
+      "root": "supplements/western-horary-astroland-prospective",
+      "cases": 2,
+      "scored_targets": 2,
+      "manifest_sha256": "72577b1ace526f7d3d0966385bd75f39e148e8020b70c89692f9040279aebe25",
+      "scorebook_commitment": "93abbee6000ca5011a8d9eeef6fe39c8028f34fed40adc55588c99198d4a7fd4",
+      "level": "ordinary_horary_prospective_migrated_forum"
+    },
+    {
+      "name": "Astroland 西洋卜问，已知结果后向读者出题",
+      "root": "supplements/western-horary-astroland-retrospective",
+      "cases": 5,
+      "scored_targets": 5,
+      "manifest_sha256": "933730a1ddd1fbc74a46c0417e8cb7046ac7911fd4c4340fabd3dba9fbf25319",
+      "scorebook_commitment": "a600f7fb4302b12c11868d5d4b2e99dfdbdadb2b49d162c74fe14c90b65d4415",
+      "level": "ordinary_horary_retrospective_withheld_outcome"
+    },
+    {
+      "name": "俄语卢恩问事，读符者事前作答及问事人反馈",
+      "root": "supplements/runes-practice",
+      "cases": 3,
+      "scored_targets": 3,
+      "manifest_sha256": "a06503f652f66e36abcac293cd1cf07bba728f34c18186de1ebbaf5ac46a0e13",
+      "scorebook_commitment": "940bafb09cf36a3acb6cc9330eae995e62fda8b46328405f8fa6e75f3f3d67d8",
+      "level": "ordinary_rune_reading_querent_feedback"
     }
   ]
 }

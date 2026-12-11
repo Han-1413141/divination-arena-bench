@@ -1,0 +1,31 @@
+{
+  "edition": "western-horary-astroland-prospective-1.0.0",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "western_horary": 2
+  },
+  "cases": [
+    {
+      "id": "HW123CBEFEE",
+      "method": "western_horary",
+      "path": "data/western_horary/HW123CBEFEE.json",
+      "sha256": "0367802b731b205b72aad23508b1c7818ce1f3527ac06425b7607c94daa3adac",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "HW197D49688",
+      "method": "western_horary",
+      "path": "data/western_horary/HW197D49688.json",
+      "sha256": "54dd392032282a8b67b976f635a855094e80333a47ef77556fc74053b82a5873",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    }
+  ]
+}

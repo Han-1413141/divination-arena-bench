@@ -1,0 +1,62 @@
+{
+  "research_manifest_sha256": "65ec514153a5753fcaef32a48d7a7e1d89d00fd4d83176202c787125d9432037",
+  "research_answer_commitment": {
+    "manifest_sha256": "65ec514153a5753fcaef32a48d7a7e1d89d00fd4d83176202c787125d9432037",
+    "answer_commitment_sha256": "27fa7dbf6dfce885359c5558a8c1bafb595437cb631f64168d1984068e8e24e3",
+    "scheme": "SHA256(32 secret bytes || exact UTF-8 holder key file bytes)"
+  },
+  "release_manifest_sha256": "365ea4dc1facc0f0ce48faa63ebcc055b364295ce685614019cc8473029ee470",
+  "source_method_id": "astrology",
+  "release_method_id": "western_horary",
+  "case_source_map": {
+    "HWDF80DB6D6": {
+      "source_unit_sha256": "c2f6a26bf5771cc564a58fd593e1b7c6f5caec77ea51920ef7a9be29133234e1",
+      "release_unit_sha256": "6329292a99ff3c18343b03a0eb34bf61fe69b39c30ec839aac0c4699fff1f76c"
+    },
+    "HW10859B5BB": {
+      "source_unit_sha256": "852fc5d374eaf311fc8159a7897c50aa1e960b1da2b14d1efcce8d72679dc662",
+      "release_unit_sha256": "06004f0d2d8b9030738a8d8feac17be744c74e8a1cde44f74ff6d8fba9e4c9bc"
+    },
+    "HW96F745EFD": {
+      "source_unit_sha256": "2b9ec68cc52ca82124d6c32cd1697e2bb4a453e6fce422145af55902621bfbc1",
+      "release_unit_sha256": "9680b7f6a2205da1cb5318e8c03e171179994e79e68cfe79550659c20ae36ff2"
+    },
+    "HWBC017723D": {
+      "source_unit_sha256": "d4f7094d489752803bfb68ce6cd001daf22f6529cfdbe3d450ab9da90c0dc7d9",
+      "release_unit_sha256": "b60f5e3a277f249f71784d493ed2346d1728fdda72076cfa13e005fddb47587d"
+    },
+    "HW68F3AA5F1": {
+      "source_unit_sha256": "153de6ce053e77978ac9a208ad957dbb1ed2c418c4498d868c7aa8d08a0c3584",
+      "release_unit_sha256": "2778fb523496bc1ba36d7ef12370b729c5ee5783ceb5efe46adab77efc2fe545"
+    },
+    "HW9820FDF88": {
+      "source_unit_sha256": "7a95b3def04165d901e5d82f53336737be4d143cffa9c488cc082035610e1c63",
+      "release_unit_sha256": "84e0bf4be94c4912bd2335caa4a6a655b2697c4c85beedf88d516f876f7faa4f"
+    },
+    "HW6206369CE": {
+      "source_unit_sha256": "46f9f943b3654488ed16e6cb09cb89233d0f2f2a2217dab100e351c6161376a8",
+      "release_unit_sha256": "0e543e7b8a6f8fd02274ea8dffa52128f1a14533e75796f6b678d66153ceaae4"
+    },
+    "HWE30378B84": {
+      "source_unit_sha256": "d469aa7bda81e097025b03e415d2e83a57d82305a4736416d5d4076b400a8289",
+      "release_unit_sha256": "680b59a99d050f166c69c72e717a6eea13b19c5b8474ab37c6deaa64ab0a0f24"
+    },
+    "HW80E6B26DD": {
+      "source_unit_sha256": "53b7d5ebf66acab8c4d7726fcd2094fc2c9856b8a00e943b847127db5a1d9dd6",
+      "release_unit_sha256": "26b2b3fadcd84a4a1d56747c01aed9f225235a3327cba45e41776f080a013309"
+    },
+    "HWC14914502": {
+      "source_unit_sha256": "ad661a28906501b672347579daf322669c3a1e370193f5f083b082a938cbc5db",
+      "release_unit_sha256": "97b310cb092e109db0095f5bba1125de85cfc9ad23ff571696efec5d0469f445"
+    },
+    "HW016EFAD6D": {
+      "source_unit_sha256": "7cef4cd300760aee5aec82e5c4e8db00f86604cc565f64f81df7403c67597337",
+      "release_unit_sha256": "7b7b188ac064cabe030cc5b5d8bc371a098a7f76b875c4ea23f3644156d997d9"
+    },
+    "HWFE1888883": {
+      "source_unit_sha256": "f3a2e2e6ee9920c871b684ba38e3fdb1fe152d4d5ae28c3617a86f3dab76abc2",
+      "release_unit_sha256": "6f4ed98059ed13693685eb8c06eea7672421a4841bd68f2dc284f8256043e0bc"
+    }
+  },
+  "adaptation": "保留原问、盘面数值、三种分宫和场景。统一方法键，另为用时地点及是非题型增设可查询字段。"
+}

@@ -18,11 +18,11 @@
   },
   "collection": {
     "liuyao": {
-      "cases": 134,
-      "questions": 134,
+      "cases": 135,
+      "questions": 135,
       "champion_correct": 90,
-      "champion_covered": 134,
-      "champion_accuracy": 0.6716417910447762
+      "champion_covered": 135,
+      "champion_accuracy": 0.6666666666666666
     },
     "qimen": {
       "cases": 6,
@@ -106,6 +106,15 @@
         "cases": 2,
         "questions": 2,
         "champion_covered": 2,
+        "champion_correct": 0,
+        "champion_accuracy": 0.0
+      }
+    },
+    "editions/liuyao-ranked-23": {
+      "liuyao": {
+        "cases": 1,
+        "questions": 1,
+        "champion_covered": 1,
         "champion_correct": 0,
         "champion_accuracy": 0.0
       }

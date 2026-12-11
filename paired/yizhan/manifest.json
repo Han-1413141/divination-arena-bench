@@ -1,6 +1,6 @@
 {
   "method": "yizhan",
-  "release": "1.6.0",
+  "release": "1.7.0",
   "cases": [
     {
       "event_id": "XB3F536A6C8",
@@ -1680,6 +1680,18 @@
       ],
       "sha256": "96555869e35d26294880d613046c30ef8e07e490f3009d2a716bb87e57000fe0",
       "path": "paired/yizhan/RWE8192C669537.json",
+      "question_count": 1
+    },
+    {
+      "event_id": "RWCE2130AFE1E3",
+      "method": "yizhan",
+      "source_method": "liuyao",
+      "source_sha256": "3e046d62d53917af1873975df65a18d12a4749d14f7b114b53a023b5b973d964",
+      "qids": [
+        "RWCE2130AFE1E3Q"
+      ],
+      "sha256": "14caf6a67a058be9021c40dcb730e4eea2f065835c2cb37093a2e0eaa046a10d",
+      "path": "paired/yizhan/RWCE2130AFE1E3.json",
       "question_count": 1
     }
   ]

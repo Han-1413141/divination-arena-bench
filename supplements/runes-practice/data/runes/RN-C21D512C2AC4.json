@@ -1,0 +1,31 @@
+{
+  "case_id": "RN-C21D512C2AC4",
+  "method": "runes",
+  "form": {
+    "context": "考生在考试前一晚提问，预期第二天的这门考试很难。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "考生通过了第二天这门考试吗？",
+        "options": [
+          "通过了",
+          "没有通过"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "layout": "单符，原答明确注明逆位。",
+      "draws": [
+        {
+          "position": "单符",
+          "name": "Ehwaz",
+          "orientation": "reversed",
+          "source_spelling": "эваз — перевёрнутая",
+          "orientation_as_recorded": "逆位"
+        }
+      ]
+    }
+  }
+}

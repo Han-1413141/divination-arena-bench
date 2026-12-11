@@ -1,9 +1,9 @@
 {
-  "edition": "1.6.0",
-  "original_event_count": 141,
-  "original_scored_facts": 164,
-  "new_original_events_since_v1": 38,
-  "new_scored_facts_since_v1": 52,
+  "edition": "1.7.0",
+  "original_event_count": 142,
+  "original_scored_facts": 165,
+  "new_original_events_since_v1": 39,
+  "new_scored_facts_since_v1": 53,
   "reference_for_new_contests": {
     "qimen-more": {
       "qimen": {
@@ -32,40 +32,86 @@
         "questions": 2,
         "champion_correct": 0
       }
+    },
+    "liuyao-ranked-23": {
+      "liuyao": {
+        "events": 1,
+        "questions": 1,
+        "champion_correct": 0
+      }
     }
   },
-  "number_of_existing_events_represented_by_derived_charts": 140,
+  "number_of_existing_events_represented_by_derived_charts": 141,
   "derived_method_opportunities": {
-    "yizhan": 140,
-    "xiaochengtu": 140,
-    "yilin": 140,
+    "yizhan": 141,
+    "xiaochengtu": 141,
+    "yilin": 141,
     "meihua_single": 60,
     "daliuren": 55,
     "xiaoliuren": 56,
     "meihua_time": 56,
     "qimen_time": 55,
-    "taiyi": 64
+    "taiyi": 65
   },
-  "total_derived_method_opportunities": 766,
+  "total_derived_method_opportunities": 770,
   "published_pilot100_sha256": "9ead1c688b00d1fdbc05c30f56485568c3ad285f555866b8875d7b99d9f6b136",
   "pilot100_changed": false,
-  "ten_gods_source_events": 146,
+  "ten_gods_source_events": 147,
   "model_scores_transferred": false,
   "human_champion_scores_transferred": false,
-  "supplementary_case_packets": 90,
-  "supplementary_scored_slots": 107,
-  "supplementary_event_clusters": 87,
-  "supplementary_editions": 20,
+  "supplementary_case_packets": 100,
+  "supplementary_scored_slots": 117,
+  "supplementary_event_clusters": 97,
+  "supplementary_editions": 23,
   "new_v13_recorded_cases": 11,
   "new_v13_scored_slots": 11,
   "new_v13_champion_comparable_slots": 0,
   "new_v13_model_calls": 0,
-  "all_case_packets": 231,
-  "all_scored_slots": 271,
-  "all_event_clusters": 228,
+  "all_case_packets": 242,
+  "all_scored_slots": 282,
+  "all_event_clusters": 239,
   "geomancy_paired_method_opportunities": {
     "western_15": 7,
     "islamic_16": 7
   },
-  "geomancy_paired_source_events": 6
+  "geomancy_paired_source_events": 6,
+  "astroland_ordinary_replies": {
+    "prospective": {
+      "events": 2,
+      "correct": 2,
+      "explicit": 3,
+      "all": 5
+    },
+    "retrospective_withheld": {
+      "events": 5,
+      "correct": 5,
+      "explicit": 5,
+      "all": 6
+    },
+    "verified_champions": 0
+  },
+  "astrowings_display_archive": {
+    "cases": 12,
+    "historical_pre_reveal_replies": 0,
+    "counted_in_scored_bank": false
+  },
+  "indian_horary_paired": {
+    "original_astropro_cases": 2,
+    "astroland_prospective_cases": 2,
+    "astroland_retrospective_exercises": 5,
+    "registered_method_opportunities": 9,
+    "separate_archive_method_opportunities": 12,
+    "new_independent_events": 0,
+    "indian_horary_historical_reader_observations": 0
+  },
+  "runes_practice": {
+    "recorded_cases": 3,
+    "scored_slots": 3,
+    "distinct_questioners": 3,
+    "distinct_readers": 3,
+    "draw_providers_correct": 3,
+    "draw_providers_covered": 3,
+    "champion_covered": 0,
+    "model_calls": 0
+  }
 }

@@ -172,7 +172,7 @@ def build_base(root):
             "source_section": row["source_section"], "sources": deduplicate(refs, "url"),
         })
     return {
-        "schema": "divination.method-support/1.0", "version": "1.6", "classification_sources": CLASSIFICATION,
+        "schema": "divination.method-support/1.0", "version": "1.7", "classification_sources": CLASSIFICATION,
         "classification_crosswalk": taxonomy["source_class_crosswalk"], "prior_taxonomy_sha256": sha(taxonomy_file),
         "source_scope": SCOPE, "interfaces": cards, "entries": entries,
     }
@@ -279,6 +279,17 @@ def compile_facts():
         "cases": len(pairs), "scored_slots": sum(len(row["qids"]) for row in pairs), "human": None,
         "human_condition": "由原赛问事时地按印度卜问规则重排，无印度卜问读者同盘作答。",
     })
+    forum_prashna = "horary_prashna_v17/manifest.json"
+    forum_rows = read(RELEASE / forum_prashna)["pairs"]
+    for tag, label in (("forum_prospective", "事前问事"), ("forum_retrospective", "知情发帖人向读者封题")):
+        chosen = [row for row in forum_rows if row["layer"] == tag]
+        if not chosen or any(row["method"] != "jyotish_prashna" for row in chosen):
+            raise ValueError("论坛卜问的同案印度盘分层不全")
+        sets["in.prasna"].append({
+            "layer": "prashna_pairs", "method": "jyotish_prashna", "manifest": forum_prashna,
+            "cases": len(chosen), "scored_slots": sum(len(row["qids"]) for row in chosen),
+            "source_stratum": tag, "human": None, "human_condition": label + "。原读者使用西洋卜问。",
+        })
     geomancy = "geomancy_pairs/manifest.json"
     profiles = read(RELEASE / geomancy)["profiles"]
     for code, tradition in (("western_15", "eu.geomancy"), ("islamic_16", "is.raml")):
@@ -288,7 +299,7 @@ def compile_facts():
             "cases": len(profile["cases"]), "scored_slots": profile["score_items"], "human": None,
             "human_condition": "同一原始四母和事实。未核得原读者在该派生版本下的同期原答。",
         })
-    return sets, {f: sha(RELEASE / f) for f in files + [prashna, geomancy, "results/human_reference.json", historic_path]}
+    return sets, {f: sha(RELEASE / f) for f in files + [prashna, forum_prashna, geomancy, "results/human_reference.json", historic_path]}
 
 def build_public_registry():
     locator = RELEASE / "chart_plugins/public_registry.json"
@@ -384,7 +395,7 @@ def build_public_registry():
     return public
 
 def refresh(base):
-    base["version"] = "1.6"
+    base["version"] = "1.7"
     base["source_scope"] = SCOPE.copy()
     facts, stamps = compile_facts()
     public = build_public_registry()
