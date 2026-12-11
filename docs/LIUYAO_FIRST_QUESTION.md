@@ -14,3 +14,7 @@ python -B bench.py --root supplements/liuyao-first-question score --method liuya
 ```
 
 公开材料为原创匿名问法、原图可核的事实字段与程序重算盘。原帖、盘图、反馈图、选手答卷和榜单没有取得开放转载授权，均由研究方分开核存。公开档案有被模型记忆的可能，正式测评应使用离线同卷条件。[项目权利说明](../LICENSE.md)
+
+## v1.6 的四柱辅助资料
+
+六道首问原盘都保留年、月、日、时四柱。v1.6 的答题接口按起卦日干列出十神和藏干，辅助题面的摘要见[本版清单](../forms/v16_first_question_inputs.json)。去掉这一栏即可逐案复现 [v1.5 的辅助题面摘要](../forms/v15_first_question_inputs.json)。
