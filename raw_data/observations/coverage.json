@@ -1,0 +1,84 @@
+{
+  "schema": "divination.raw-observations/1",
+  "source_dataset": "1.8.0",
+  "total": {
+    "case_packets": 249,
+    "scored_slots": 290,
+    "event_groups": 245,
+    "with_reported_fields": 249,
+    "with_derived_fields_in_this_table": 174
+  },
+  "by_original_method": {
+    "daliuren_recorded": {
+      "case_packets": 9,
+      "scored_slots": 9,
+      "event_groups": 9,
+      "with_reported_fields": 9,
+      "with_derived_fields_in_this_table": 8
+    },
+    "is.raml": {
+      "case_packets": 6,
+      "scored_slots": 7,
+      "event_groups": 6,
+      "with_reported_fields": 6,
+      "with_derived_fields_in_this_table": 5
+    },
+    "liuyao": {
+      "case_packets": 141,
+      "scored_slots": 141,
+      "event_groups": 141,
+      "with_reported_fields": 141,
+      "with_derived_fields_in_this_table": 141
+    },
+    "oracle_cards": {
+      "case_packets": 1,
+      "scored_slots": 1,
+      "event_groups": 1,
+      "with_reported_fields": 1,
+      "with_derived_fields_in_this_table": 1
+    },
+    "petit_lenormand": {
+      "case_packets": 21,
+      "scored_slots": 24,
+      "event_groups": 18,
+      "with_reported_fields": 21,
+      "with_derived_fields_in_this_table": 0
+    },
+    "qimen": {
+      "case_packets": 6,
+      "scored_slots": 29,
+      "event_groups": 6,
+      "with_reported_fields": 6,
+      "with_derived_fields_in_this_table": 0
+    },
+    "runes": {
+      "case_packets": 11,
+      "scored_slots": 14,
+      "event_groups": 10,
+      "with_reported_fields": 11,
+      "with_derived_fields_in_this_table": 0
+    },
+    "tarot": {
+      "case_packets": 36,
+      "scored_slots": 47,
+      "event_groups": 36,
+      "with_reported_fields": 36,
+      "with_derived_fields_in_this_table": 1
+    },
+    "western_horary": {
+      "case_packets": 9,
+      "scored_slots": 9,
+      "event_groups": 9,
+      "with_reported_fields": 9,
+      "with_derived_fields_in_this_table": 9
+    },
+    "yizhan_recorded": {
+      "case_packets": 9,
+      "scored_slots": 9,
+      "event_groups": 9,
+      "with_reported_fields": 9,
+      "with_derived_fields_in_this_table": 9
+    }
+  },
+  "observations_sha256": "b25b419c68b6773a499720eb9afb06f0c098cde48ca5305fc69e179c52f49936"
+}
