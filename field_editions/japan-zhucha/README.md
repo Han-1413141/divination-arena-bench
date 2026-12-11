@@ -28,9 +28,9 @@
 把本目录放到兼容 v1.8 的仓库根目录下，从仓库根目录运行以下一条命令。Python 3.10 或更新版本即可，不访问网络。
 
 ```powershell
-python -B field_editions_after_v18/verify.py --bench ./bench.py
+python -B field_editions/japan-zhucha/verify.py --bench ./bench.py
 ```
 
-校验程序对三份题包调用仓库原有的 `bench.py verify`，并核对案号、同案归组、题数和照片指纹数量。需要打印一题时，例如运行 `python -B bench.py --root field_editions_after_v18/editions/runes paper --case YO-A48B763E`。评分沿用现有 `bench.py score --key ... --answers ...`；对外不发行私有答案。分割样本时按 `cluster_id` 一并划分两个同物视图。
+校验程序对三份题包调用仓库原有的 `bench.py verify`，并核对案号、同案归组、题数和照片指纹数量。需要打印一题时，例如运行 `python -B bench.py --root field_editions/japan-zhucha/editions/runes paper --case YO-A48B763E`。评分沿用现有 `bench.py score --key ... --answers ...`；对外不发行私有答案。分割样本时按 `cluster_id` 一并划分两个同物视图。
 
 仅将 `editions` 下对应的单份题包用于出卷，不向受试提供来源链接、获奖者信息、其他答卷或隔离答案。历史网页公开可查，有训练污染可能。本扩展不含原帖全文、原始照片或开封图。见[使用与许可](RIGHTS.md)。

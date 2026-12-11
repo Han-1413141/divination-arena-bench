@@ -29,3 +29,5 @@ python -B bench.py --root field_editions/italian-sibilla lookup --case <同一�
 ~~~
 
 本次扩展没有新派模型，以上数量和人类结果均来自资料。v1.8.0 仍按原口径报告 249 个题包、290 个计分项、245 个事件组。扩展材料含图像条件不同、事后回顾或实际受到干预的题，不把新增 50 个作答机会加成原赛事主卷的 50 道新题。
+
+[下载固定版本的完整增补卷](https://github.com/Han-1413141/divination-arena-bench/releases/tag/field-v0.1.0)。从同一标签的仓库执行 `python -B field_editions/export.py --out ../divination-field-v0.1.0.zip`，可按 Git 中的原字节重建完整 ZIP 和逐文件 SHA-256。
