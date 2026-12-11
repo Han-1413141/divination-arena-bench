@@ -1,30 +1,37 @@
 """Create separately downloadable case inputs and organizer source materials using tracked files."""
 import argparse
 import hashlib
+import io
 import json
 from pathlib import Path
 import subprocess
+import tarfile
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
 EDITION="v1.8.0"
 SUPPLEMENT="r1"
 
-def read(path):
-    return json.loads((ROOT/path).read_bytes())
-
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
-def tracked():
-    names=subprocess.check_output(["git","-C",ROOT,"ls-files","-z"])
-    return {item.decode() for item in names.split(b"\0") if item}
+def committed_files():
+    """Use Git's committed bytes on every OS, irrespective of checkout newline settings."""
+    data = subprocess.check_output(["git", "-C", str(ROOT), "archive", "--format=tar", "HEAD"])
+    files = {}
+    with tarfile.open(fileobj=io.BytesIO(data), mode="r:") as archive:
+        for member in archive:
+            if member.isfile():
+                path = Path(member.name)
+                if path.is_absolute() or ".." in path.parts:
+                    raise ValueError(f"Invalid archive path: {member.name}")
+                files[member.name] = archive.extractfile(member).read()
+    return files
 
-def checked_blob(name, allowed):
-    path=(ROOT/name)
-    if name not in allowed or path.is_symlink() or not path.resolve().is_relative_to(ROOT):
-        raise ValueError(f"Not a tracked regular data file: {name}")
-    return path.read_bytes()
+def checked_blob(name, files):
+    if name not in files:
+        raise ValueError(f"Missing committed data file: {name}")
+    return files[name]
 
 def write_bundle(name, payloads, output):
     index={k:sha(v) for k,v in sorted(payloads.items())}
@@ -44,13 +51,13 @@ def write_bundle(name, payloads, output):
     return {"file":name,"sha256":sha(target.read_bytes()),"files":len(packet),"bytes":target.stat().st_size}
 
 def pack(out):
-    allowed=tracked()
+    allowed=committed_files()
     out.mkdir(parents=True,exist_ok=True)
     cases={}
     ids=set(); slots=0
     for registry in ["editions.json","supplements.json"]:
         cases[registry]=checked_blob(registry,allowed)
-        index=read(registry)
+        index=json.loads(cases[registry])
         if index["version"]!=EDITION[1:]:raise ValueError("Unexpected dataset version")
         for edition in index["editions"]:
             folder=Path(edition["root"])
