@@ -1,0 +1,83 @@
+{
+  "name": "金口诀与日本六壬射覆独立研究档案",
+  "version": "1.0.0",
+  "benchmark_edition": "v1.7",
+  "status": "research_archive_only",
+  "eligible_for_champion_accuracy": 0,
+  "official_model_attempts": 0,
+  "cases": [
+    {
+      "id": "JK-SF-4DC9A65B",
+      "group": "CN-FORUM",
+      "method": "金口诀",
+      "event_type": "现代论坛射覆",
+      "form": "forms/JK-SF-4DC9A65B.json",
+      "form_sha256": "61799867f3d28e38b92314c4099b5ee13f83ba6d6535266a5e288778f6f56da3",
+      "scored_fact": "应用名称",
+      "rule": "命名1款应用；泛称某类软件不计。",
+      "source_limit": "首答公开；个人盘在揭晓后由答题人说明。首帖附有未核内容的附件。",
+      "private_key_commitment_sha256": "3fc9614113d230e4c09d97d56bcbf28d93dab22092e8eb301bccc69151026cd2"
+    },
+    {
+      "id": "LR-SF-063B19C7",
+      "group": "JP-DIARY",
+      "method": "六壬神课",
+      "event_type": "历史宫廷实物射覆",
+      "form": "forms/LR-SF-063B19C7.json",
+      "form_sha256": "0e637ead3d858b344f047cfd4af2b6de1d2321c8c7166f5ecd3bb1dedc9ff562",
+      "scored_fact": "形制",
+      "rule": "保留整物原问。具体器名有异文，仅对原占文和诸本均能支持的一项形制判分。",
+      "source_limit": "次日日记所录的前一日署名占文；部分课传同出该文，完整课式是后来复原。识别原典的风险高。",
+      "private_key_commitment_sha256": "e8153db2678c890e334a68c05936e676328c6877c9d3ba5a4f1043dac57fef99"
+    },
+    {
+      "id": "JK-SF-3728A604",
+      "group": "JP-RECALL",
+      "method": "金口诀",
+      "event_type": "现代实物练习",
+      "form": "forms/JK-SF-3728A604.json",
+      "form_sha256": "6dec2e6b60d5de3d263f6ec1071ea07cbb860e0833d114886aa526159c1e3c00",
+      "scored_fact": "物品类别",
+      "rule": "完整内容按物品类别判分。仅描述外观、颜色、数量，不算说出类别。",
+      "source_limit": "原盘、作答经过和揭晓在同一篇事后记录。",
+      "private_key_commitment_sha256": "6fdc08778980e57710b751ad518e425acdeb91c4ada8ebf99a6ca95960a448c0"
+    },
+    {
+      "id": "JK-SF-ABAA16C3",
+      "group": "JP-RECALL",
+      "method": "金口诀",
+      "event_type": "现代实物练习",
+      "form": "forms/JK-SF-ABAA16C3.json",
+      "form_sha256": "43dbf39ed8856b87a28ff5685ba50eebffe53dca3c49de1e5e40533b8a3bcdc7",
+      "scored_fact": "物品类别",
+      "rule": "逐一核对包装内实际出现的物品类别；全对且没有多报才算整件命中。",
+      "source_limit": "原盘、作答经过和开包结果在同一篇事后记录。",
+      "private_key_commitment_sha256": "35d79df4d5b646205c8907bae71a7bff87ea3f72350f1c362f7a9866d721b8b5"
+    },
+    {
+      "id": "JK-SF-47FD06B1",
+      "group": "JP-RECALL",
+      "method": "金口诀",
+      "event_type": "现代实物练习",
+      "form": "forms/JK-SF-47FD06B1.json",
+      "form_sha256": "61b058340aada3d6b403d9b2fed7044b91e455f948bdf8be4574e892571108c7",
+      "scored_fact": "物品类别",
+      "rule": "具体名称或无歧义的同义词可计分，泛称用途不计。",
+      "source_limit": "原盘、作答经过和揭晓在同一篇事后记录。",
+      "private_key_commitment_sha256": "9a5dd1358fef759c0f74c75848a782e14a2ed2dc5ed3d44a4a3942885607f071"
+    }
+  ],
+  "commitments": {
+    "algorithm": "SHA-256",
+    "domain_ascii_before_null": "divination-arena-bench/v1.7/archives/jinkou-and-historical/1",
+    "preimage_parts": [
+      "ASCII(domain)",
+      "0x00",
+      "ASCII(case_id)",
+      "0x00",
+      "32 nonpublic random bytes per case",
+      "UTF-8 JSON of holder_record with ensure_ascii=False, sort_keys=True, separators=(comma,colon)"
+    ],
+    "includes": "裁判键、参考原答、证据说明、原题面摘要；不单独公布低熵答案的无盐散列。"
+  }
+}
