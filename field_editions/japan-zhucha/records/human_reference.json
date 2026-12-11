@@ -1,0 +1,131 @@
+{
+  "strata": [
+    {
+      "condition": "personal_cast_with_submission",
+      "label_zh": "首答与读者原卦同帖",
+      "method_view_count": 2,
+      "distinct_event_count": 2,
+      "events": [
+        "YO-A48B763E",
+        "YO-E3B67105"
+      ],
+      "ordinary_correct": 0,
+      "ordinary_submissions": 2,
+      "unit": "首个可核答复；论坛以每位读者的回复计。",
+      "champion_accuracy": null
+    },
+    {
+      "condition": "personal_cast_logged_after_choice_before_reveal",
+      "label_zh": "先选物，揭晓前再补个人用卦",
+      "method_view_count": 1,
+      "distinct_event_count": 1,
+      "events": [
+        "YO-35C0DF96"
+      ],
+      "ordinary_correct": 1,
+      "ordinary_submissions": 1,
+      "unit": "首个可核答复；论坛以每位读者的回复计。",
+      "champion_accuracy": null
+    },
+    {
+      "condition": "host_cast_only",
+      "label_zh": "首答时仅有可核的主持人提示卦",
+      "method_view_count": 1,
+      "distinct_event_count": 1,
+      "events": [
+        "YO-953CD27A"
+      ],
+      "ordinary_correct": 0,
+      "ordinary_submissions": 1,
+      "unit": "首个可核答复；论坛以每位读者的回复计。",
+      "champion_accuracy": null
+    },
+    {
+      "condition": "host_yi_cast_with_tarot_reader",
+      "label_zh": "主持人给出易卦，读者用塔罗",
+      "method_view_count": 1,
+      "distinct_event_count": 1,
+      "events": [
+        "YO-61E5CA38"
+      ],
+      "ordinary_correct": 1,
+      "ordinary_submissions": 1,
+      "unit": "首个可核答复；论坛以每位读者的回复计。",
+      "champion_accuracy": null
+    },
+    {
+      "condition": "personal_runes_with_submission",
+      "label_zh": "同一实物另有卢恩读者随答公布符文",
+      "method_view_count": 1,
+      "distinct_event_count": 1,
+      "events": [
+        "YO-A48B763E"
+      ],
+      "ordinary_correct": 1,
+      "ordinary_submissions": 1,
+      "unit": "首个可核答复；论坛以每位读者的回复计。",
+      "champion_accuracy": null
+    },
+    {
+      "condition": "forum_host_reported_day",
+      "label_zh": "论坛多人公开回答归日，原发题人揭晓",
+      "method_view_count": 1,
+      "distinct_event_count": 1,
+      "events": [
+        "LC-B6D92C04"
+      ],
+      "ordinary_correct": 0,
+      "ordinary_submissions": 4,
+      "unit": "首个可核答复；论坛以每位读者的回复计。",
+      "champion_accuracy": null
+    }
+  ],
+  "secondary_liuyao_readers_who_gave_a_day": {
+    "correct": 0,
+    "responses": 3,
+    "excluded_month_only": 1,
+    "subset_of_all_four": true
+  },
+  "secondary_japan_all_recovered_explicit_choices": [
+    {
+      "round": 2,
+      "known_correct_choices_before_reveal": 4,
+      "recovered_people_with_choices": 8,
+      "entire_field_denominator": null
+    },
+    {
+      "round": 3,
+      "known_correct_choices_before_reveal": 2,
+      "recovered_people_with_choices": 3,
+      "entire_field_denominator": null
+    },
+    {
+      "round": 4,
+      "known_correct_choices_before_reveal": 0,
+      "recovered_people_with_choices": 1,
+      "entire_field_denominator": null
+    },
+    {
+      "round": 5,
+      "known_correct_choices_before_reveal": 0,
+      "recovered_people_with_choices": 1,
+      "entire_field_denominator": null
+    },
+    {
+      "round": 6,
+      "known_correct_choices_before_reveal": 1,
+      "recovered_people_with_choices": 1,
+      "entire_field_denominator": null
+    }
+  ],
+  "secondary_japan_coverage": "仅为找回且内容具体的赛前选项，可混用术数；与各层选中的读者有重叠，不累加。",
+  "known_organizer_named_correct_minimum_by_round": {
+    "2": 6,
+    "4": 7,
+    "6": 8
+  },
+  "champion_announced": false,
+  "full_competition_submission_denominator": null,
+  "repeat_participants": "日本第 2 至 5 期易占视图为同一普通读者，第 6 期为另一位，第 2 期卢恩为第三位。同一论坛题的四人可以按先后看到前人公开回答。",
+  "no_pooled_accuracy": true
+}

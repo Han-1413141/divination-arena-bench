@@ -1,0 +1,65 @@
+{
+  "schema": "russian-field-editions/1",
+  "primary_stratum": "physical",
+  "original_cases_in_primary": 2,
+  "score_items_in_primary": 4,
+  "separate_photo_cases": 3,
+  "separate_photo_items": 3,
+  "paired_event_increment": 0,
+  "editions": {
+    "physical": {
+      "manifest": "physical/manifest.json",
+      "manifest_sha256": "8c7a500f7d5838d2ccb9388d8b2bce7e3c12c9bc76a2445cab98702d85c82158",
+      "cases": {
+        "RF-3F024C6DDADA": {
+          "paper": "physical/papers/RF-3F024C6DDADA.json",
+          "file_sha256": "2c62ac80b66058dfa58bde872ec8e7a4bb30687650d8caf0859f80223ff144ae",
+          "observation": "observations/physical/RF-3F024C6DDADA.json",
+          "observation_sha256": "71bdd3cf790baeedf33fdcc131cf72675d4e0d3e94af6fa659adb4d9a95b0010"
+        },
+        "RF-E1D3CB99CBF6": {
+          "paper": "physical/papers/RF-E1D3CB99CBF6.json",
+          "file_sha256": "8bba0cd58ff3eaef9b057b20c7ccabdfa742616ab56e646be93ecfeaddd63c2e",
+          "observation": "observations/physical/RF-E1D3CB99CBF6.json",
+          "observation_sha256": "69eb8b81ecce96e72a855c8b3a25d854d7b2d6d8c2f1eb87307c102458b203ef"
+        }
+      }
+    },
+    "photo-archive": {
+      "manifest": "photo-archive/manifest.json",
+      "manifest_sha256": "e5faead0ea9caf7c110f282dd33ad16affa769f3cbf7e4ffa802526dbd012a8c",
+      "cases": {
+        "RF-D5FFABE64E4A": {
+          "paper": "photo-archive/papers/RF-D5FFABE64E4A.json",
+          "file_sha256": "839879d822080f33b77c98cc8912b2c021c4d3c893f9fadbaae942d33a444cd9",
+          "observation": "observations/photo-archive/RF-D5FFABE64E4A.json",
+          "observation_sha256": "8c58acd9de5f75ff1a764dbde5c7dca7c2e033b25ae2262cd0805ad98eb07967"
+        },
+        "RF-4D648C93E194": {
+          "paper": "photo-archive/papers/RF-4D648C93E194.json",
+          "file_sha256": "a1f65fbbd9236490d2cc50345d910e20c7910ca5a8005deae2f9831f3788122b",
+          "observation": "observations/photo-archive/RF-4D648C93E194.json",
+          "observation_sha256": "d18fbb8e6e6841c31e36659f87f9e17ade6968874b7ed49eb26ad434e93dd591"
+        },
+        "RF-FB1A436E7D68": {
+          "paper": "photo-archive/papers/RF-FB1A436E7D68.json",
+          "file_sha256": "bc79e8312c91ce4c4fd3e328c7fb45d68cd8b384b91a7d071aaa60723a49eaea",
+          "observation": "observations/photo-archive/RF-FB1A436E7D68.json",
+          "observation_sha256": "cad2b853ab7a9e34b74a7c2e4c28c7f6a876df1721e493f912f0129d14a4b603"
+        }
+      }
+    },
+    "cup-reader": {
+      "manifest": "paired-round-reader/manifest.json",
+      "manifest_sha256": "59af0933534cae9dcc14871587696b3652ab438035982b3ab3dc4b80bc4754d2",
+      "cases": {
+        "RF-3F024C6DDADA": {
+          "paper": "paired-round-reader/RF-3F024C6DDADA.json",
+          "file_sha256": "333a2a059ec7c8153b8781c2f295dd0cddbee401cf3dfa34d6685f6c8a1c51f6",
+          "observation": "observations/cup-reader/RF-3F024C6DDADA.json",
+          "observation_sha256": "c759a5812ece9fb02dc5f7d84bebbb1115a5b814f3cfa02c4b0fe8c89a95ce7e"
+        }
+      }
+    }
+  }
+}

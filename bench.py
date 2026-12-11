@@ -12,7 +12,7 @@ from datetime import date
 from pathlib import Path
 
 METHODS = ("liuyao", "qimen", "astrology", "petit_lenormand", "tarot", "yizhan_recorded", "runes", "oracle_cards",
-           "daliuren_recorded", "western_horary", "is.raml")
+           "daliuren_recorded", "western_horary", "is.raml", "vera_sibilla")
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 PRIVATE_FIELDS = {"gold", "official_key", "official_answer", "correct_answer", "champion_answer",
                   "champion_hit", "answer_key", "required_route", "answer_field", "key_commitment_private",
@@ -148,7 +148,7 @@ class Edition:
         # Do not include identifiers linking to evidence, other cases, score slots, or any private material.
         source=doc.get("form") or doc
         form={k:source[k] for k in ("context","instructions","questions","rationale") if k in source}
-        if self.manifest.get("edition") in {"liuyao-ranked-first-question-1.0.0", "liuyao-ranked-recovered-1.0.0", "liuyao-ranked-23-1.0.0"}:
+        if self.manifest.get("edition") in {"liuyao-ranked-first-question-1.0.0", "liuyao-ranked-recovered-1.0.0", "liuyao-ranked-23-1.0.0", "tianji-original-whole-1.0.0"}:
             form["source_chart_observations"] = source["source_chart_observations"]
         if self.manifest.get("edition") in {"russian-v16-physical-targets", "russian-v16-missing-object-image", "russian-v15-image-identification"}:
             form["input_condition"] = source["input_condition"]

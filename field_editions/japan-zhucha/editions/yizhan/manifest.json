@@ -1,0 +1,66 @@
+{
+  "edition": "YO-M5-v1",
+  "case_count": 5,
+  "question_count": 5,
+  "printed_question_count": 5,
+  "methods": {
+    "yizhan_recorded": 5
+  },
+  "cases": [
+    {
+      "id": "YO-A48B763E",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/YO-A48B763E.json",
+      "sha256": "d4819c558fbe838e4d006495219c0ce10363b9202c185bc6a298be3121dd6d38",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "subset": "personal_cast_with_submission"
+    },
+    {
+      "id": "YO-35C0DF96",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/YO-35C0DF96.json",
+      "sha256": "a0896e42e14c91ac81ea25aab50227086d6bf4cb5ab2e6acda04c7856611bbf5",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "subset": "personal_cast_logged_after_choice_before_reveal"
+    },
+    {
+      "id": "YO-E3B67105",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/YO-E3B67105.json",
+      "sha256": "51e9867f03b64166ab30ab7b5811ea4ef543efd71a683020ce2d113c8e86f811",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "subset": "personal_cast_with_submission"
+    },
+    {
+      "id": "YO-953CD27A",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/YO-953CD27A.json",
+      "sha256": "9665d9cfdd58bfa3b43168b38b7682928c30f6148a88b0d819d160159e448518",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "subset": "host_cast_only"
+    },
+    {
+      "id": "YO-61E5CA38",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/YO-61E5CA38.json",
+      "sha256": "01f67eb5802a97f1f0c4017f73a5b51cba9a1b80ce720d8a47a666499da27816",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "subset": "host_yi_cast_with_tarot_reader"
+    }
+  ]
+}

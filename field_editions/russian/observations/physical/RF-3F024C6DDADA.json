@@ -1,0 +1,93 @@
+{
+  "case_id": "RF-3F024C6DDADA",
+  "method": "tarot",
+  "view": "physical",
+  "pre_reveal_context_zh": "题主把一件物品藏在三只杯子中的一只。原答把杯子分别称为红色（另有人称粉色）、绿色和蓝色。题主要求按颜色报杯子。",
+  "original_question_facts": [
+    {
+      "id": "Q1",
+      "prompt": "物件藏在哪种颜色的杯子里？",
+      "options": [
+        "红色（粉色）",
+        "绿色",
+        "蓝色"
+      ]
+    },
+    {
+      "id": "Q2",
+      "prompt": "请描述藏物，可报出名称，也可用形状、材质和用途说明它是什么。"
+    }
+  ],
+  "draws": {
+    "draw-1": {
+      "deck_as_transcribed": "Таро Призраков",
+      "cards": [
+        {
+          "original_name": "5жезлов(п)",
+          "card": "权杖五",
+          "orientation_as_reported": "逆位",
+          "position": "红杯第1张"
+        },
+        {
+          "original_name": "4монет",
+          "card": "星币四",
+          "orientation_as_reported": "未注明",
+          "position": "红杯第2张"
+        },
+        {
+          "original_name": "паж кубков(п)",
+          "card": "圣杯侍从",
+          "orientation_as_reported": "逆位",
+          "position": "红杯第3张"
+        },
+        {
+          "original_name": "луна(п)",
+          "card": "月亮",
+          "orientation_as_reported": "逆位",
+          "position": "绿杯"
+        },
+        {
+          "original_name": "2мечей",
+          "card": "宝剑二",
+          "orientation_as_reported": "未注明",
+          "position": "蓝杯第1张"
+        },
+        {
+          "original_name": "жрец",
+          "card": "教皇",
+          "orientation_as_reported": "未注明",
+          "position": "蓝杯第2张"
+        },
+        {
+          "original_name": "императрица",
+          "card": "皇后",
+          "orientation_as_reported": "未注明",
+          "position": "蓝杯第3张"
+        }
+      ]
+    },
+    "draw-2": {
+      "deck_as_transcribed": "Таро Призраков",
+      "cards": [
+        {
+          "original_name": "8кубков(п)",
+          "card": "圣杯八",
+          "orientation_as_reported": "逆位",
+          "position": "藏物第1张"
+        },
+        {
+          "original_name": "9жезлов",
+          "card": "权杖九",
+          "orientation_as_reported": "未注明",
+          "position": "藏物第2张"
+        }
+      ]
+    }
+  },
+  "question_to_draw": {
+    "Q1": "draw-1",
+    "Q2": "draw-2"
+  },
+  "visual_input": "原题有图；本公开包不含图像",
+  "answer_text_included": false
+}

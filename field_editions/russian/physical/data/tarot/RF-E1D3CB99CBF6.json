@@ -1,0 +1,62 @@
+{
+  "case_id": "RF-E1D3CB99CBF6",
+  "method": "tarot",
+  "form": {
+    "context": "题主喜欢造型独特的首饰和首饰盒。这次用的是一只青蛙形的盒子。原题强调物品的外形比报出品类更重要。",
+    "instructions": "原题展示题主的实物照片，本卷只保留能从赛前文字复核的线索及一位答手预先记录的牌。原答手可看到照片和此前的公开回复。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "盒子里放的是什么物件？"
+      },
+      {
+        "id": "Q2",
+        "prompt": "藏物有什么特别的造型？"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Ванесса（Vanessa Tarot）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "倒吊人",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "圣杯四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "圣杯五",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      },
+      "Q2": {
+        "deck": "Ванесса（Vanessa Tarot）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "倒吊人",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "圣杯四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "圣杯五",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  }
+}

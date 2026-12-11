@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-682D6901D058",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "当事人正在等一封挂号信，特意为这次问事定下了截止日期。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "问事人是否在 8 月 14 日结束前收到了挂号信？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "Gran consolazione",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "Viaggio",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "Imeneo",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "原帖明确标为逆位的照录，其他牌保持未注明。",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "Gran consolazione",
+          "match": "reference_lookup",
+          "id": "C07",
+          "suit": "fiori",
+          "rank": 7,
+          "suit_zh": "梅花",
+          "title_it": "Gran consolazione",
+          "title_zh": "莫大安慰",
+          "common_zh": "满足、安定",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "Viaggio",
+          "match": "reference_lookup",
+          "id": "C03",
+          "suit": "fiori",
+          "rank": 3,
+          "suit_zh": "梅花",
+          "title_it": "Viaggio",
+          "title_zh": "旅行",
+          "common_zh": "出行、迁动",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "若问行期则可能推迟",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "Imeneo",
+          "match": "reference_lookup",
+          "id": "C01",
+          "suit": "fiori",
+          "rank": 1,
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻",
+          "common_zh": "正式结合、签约",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "Gran consolazione",
+        "match": "reference_lookup",
+        "id": "C07",
+        "suit": "fiori",
+        "rank": 7,
+        "suit_zh": "梅花",
+        "title_it": "Gran consolazione",
+        "title_zh": "莫大安慰",
+        "common_zh": "满足、安定",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "Viaggio",
+        "match": "reference_lookup",
+        "id": "C03",
+        "suit": "fiori",
+        "rank": 3,
+        "suit_zh": "梅花",
+        "title_it": "Viaggio",
+        "title_zh": "旅行",
+        "common_zh": "出行、迁动",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "若问行期则可能推迟",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "Imeneo",
+        "match": "reference_lookup",
+        "id": "C01",
+        "suit": "fiori",
+        "rank": 1,
+        "suit_zh": "梅花",
+        "title_it": "Imeneo",
+        "title_zh": "婚姻",
+        "common_zh": "正式结合、签约",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

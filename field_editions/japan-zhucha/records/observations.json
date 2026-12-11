@@ -1,0 +1,308 @@
+[
+  {
+    "method": "yizhan_recorded",
+    "event_id": "YO-A48B763E",
+    "cluster_id": "YO-A48B763E",
+    "qid": "Q1",
+    "edition": "yizhan",
+    "stratum": "personal_cast_with_submission",
+    "public_case_file": "editions/yizhan/data/yizhan_recorded/YO-A48B763E.json",
+    "ordinary_reader": "JP-R01",
+    "reader_submission": {
+      "post_url": "https://x.com/i/web/status/1986723410756640919",
+      "utc": "2025-11-07T09:12:27.317+00:00",
+      "native_response_sha256": "0f810bfb47b4e9a9bc231ecdc29701931cb5179bb02284d0ad6b1f5266448fe4"
+    },
+    "recorded_before_reveal": true,
+    "source_observations": {
+      "host_hints": [
+        {
+          "base_hex_as_printed": "山地剥",
+          "line_number_from_bottom": 4,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1986386089087820185",
+            "utc": "2025-11-06T10:52:03.564+00:00",
+            "native_response_sha256": "ff483ade723d9372d3e09d2571c85771e5d084ef58d9318f6fb11ebf4047717e"
+          }
+        }
+      ],
+      "personal_yi_cast": {
+        "base_hex_as_printed": "山雷颐",
+        "line_number_from_bottom": 4,
+        "witness": {
+          "post_url": "https://x.com/i/web/status/1986723410756640919",
+          "utc": "2025-11-07T09:12:27.317+00:00",
+          "native_response_sha256": "0f810bfb47b4e9a9bc231ecdc29701931cb5179bb02284d0ad6b1f5266448fe4"
+        }
+      },
+      "personal_tarot_as_reported": null
+    },
+    "available_peer_guesses_notice": "只能核实相关公开发帖的先后，无法确定读者读过每条。"
+  },
+  {
+    "method": "runes",
+    "event_id": "YO-A48B763E",
+    "cluster_id": "YO-A48B763E",
+    "qid": "Q1",
+    "edition": "runes",
+    "stratum": "personal_runes_with_submission",
+    "public_case_file": "editions/runes/data/runes/YO-A48B763E.json",
+    "ordinary_reader": "JP-R03",
+    "reader_submission": {
+      "post_url": "https://x.com/i/web/status/1986677206593249559",
+      "utc": "2025-11-07T06:08:51.386+00:00",
+      "native_response_sha256": "daee29bab822fcb6a1700a9d20f5fef01de32237269f6ee7e8408138910b4d85"
+    },
+    "source_observations": {
+      "personal_runes": [
+        {
+          "position": 1,
+          "rune": "Ansuz",
+          "notation_ja": "アンスズ",
+          "orientation": null
+        },
+        {
+          "position": 2,
+          "rune": "Ehwaz",
+          "notation_ja": "エワズ",
+          "orientation": null
+        }
+      ],
+      "position_roles_as_reported": null,
+      "shared_yi_hint": [
+        {
+          "base_hex_as_printed": "山地剥",
+          "line_number_from_bottom": 4,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1986386089087820185",
+            "utc": "2025-11-06T10:52:03.564+00:00",
+            "native_response_sha256": "ff483ade723d9372d3e09d2571c85771e5d084ef58d9318f6fb11ebf4047717e"
+          }
+        }
+      ],
+      "other_visible_guesses": "按符文原答的发布时间另行截取，见该视图题面。"
+    }
+  },
+  {
+    "method": "yizhan_recorded",
+    "event_id": "YO-35C0DF96",
+    "cluster_id": "YO-35C0DF96",
+    "qid": "Q1",
+    "edition": "yizhan",
+    "stratum": "personal_cast_logged_after_choice_before_reveal",
+    "public_case_file": "editions/yizhan/data/yizhan_recorded/YO-35C0DF96.json",
+    "ordinary_reader": "JP-R01",
+    "reader_submission": {
+      "post_url": "https://x.com/i/web/status/1988770201140388198",
+      "utc": "2025-11-13T00:45:40.172+00:00",
+      "native_response_sha256": "f4ce6a7eaf5561ab6337c9e1800d95ca8561a0ce23b4213de623e2a7ab0af812"
+    },
+    "recorded_before_reveal": true,
+    "source_observations": {
+      "host_hints": [
+        {
+          "base_hex_as_printed": "水风井",
+          "line_number_from_bottom": 6,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1988593024394527177",
+            "utc": "2025-11-12T13:01:37.944+00:00",
+            "native_response_sha256": "87810518d97f253f8f15b33352ea6f477dc23ef76351351cc336a6bd7a530429"
+          }
+        },
+        {
+          "base_hex_as_printed": "艮为山",
+          "line_number_from_bottom": 6,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1988734098668744738",
+            "utc": "2025-11-12T22:22:12.672+00:00",
+            "native_response_sha256": "ccb05a38f31df8793bc80f60b28b3d5d776e84869f09d1af62caf379675e7b61"
+          }
+        }
+      ],
+      "personal_yi_cast": {
+        "base_hex_as_printed": "泽风大过",
+        "line_number_from_bottom": 4,
+        "witness": {
+          "post_url": "https://x.com/i/web/status/1988779851709575624",
+          "utc": "2025-11-13T01:24:01.047+00:00",
+          "native_response_sha256": "5fd831f458d1da50114d9eb2ddf6df25bad1b47b2e4ee73ded943fbb63dfcd86"
+        }
+      },
+      "personal_tarot_as_reported": null
+    },
+    "available_peer_guesses_notice": "只能核实相关公开发帖的先后，无法确定读者读过每条。"
+  },
+  {
+    "method": "yizhan_recorded",
+    "event_id": "YO-E3B67105",
+    "cluster_id": "YO-E3B67105",
+    "qid": "Q1",
+    "edition": "yizhan",
+    "stratum": "personal_cast_with_submission",
+    "public_case_file": "editions/yizhan/data/yizhan_recorded/YO-E3B67105.json",
+    "ordinary_reader": "JP-R01",
+    "reader_submission": {
+      "post_url": "https://x.com/i/web/status/1992405912863252505",
+      "utc": "2025-11-23T01:32:41.395+00:00",
+      "native_response_sha256": "764be4a44aca0b7ec2b2f060e2f9360313849ef81e888677555ab0f5eae0a266"
+    },
+    "recorded_before_reveal": true,
+    "source_observations": {
+      "host_hints": [
+        {
+          "base_hex_as_printed": "火泽睽",
+          "line_number_from_bottom": 4,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1991323434132074716",
+            "utc": "2025-11-20T01:51:18.354+00:00",
+            "native_response_sha256": "6d95be58a66c0a796da1af943243bd27d438467567b0a535a3addcca7b50f7b7"
+          }
+        }
+      ],
+      "personal_yi_cast": {
+        "base_hex_as_printed": "风泽中孚",
+        "line_number_from_bottom": 4,
+        "witness": {
+          "post_url": "https://x.com/i/web/status/1992405912863252505",
+          "utc": "2025-11-23T01:32:41.395+00:00",
+          "native_response_sha256": "764be4a44aca0b7ec2b2f060e2f9360313849ef81e888677555ab0f5eae0a266"
+        }
+      },
+      "personal_tarot_as_reported": null
+    },
+    "available_peer_guesses_notice": "只能核实相关公开发帖的先后，无法确定读者读过每条。"
+  },
+  {
+    "method": "yizhan_recorded",
+    "event_id": "YO-953CD27A",
+    "cluster_id": "YO-953CD27A",
+    "qid": "Q1",
+    "edition": "yizhan",
+    "stratum": "host_cast_only",
+    "public_case_file": "editions/yizhan/data/yizhan_recorded/YO-953CD27A.json",
+    "ordinary_reader": "JP-R01",
+    "reader_submission": {
+      "post_url": "https://x.com/i/web/status/1994543708180812215",
+      "utc": "2025-11-28T23:07:31.517+00:00",
+      "native_response_sha256": "70b0cf7d0bbe87e032a9dc681a4853a76ade853c5336167a86a4bb47b7a932ec"
+    },
+    "recorded_before_reveal": true,
+    "source_observations": {
+      "host_hints": [
+        {
+          "base_hex_as_printed": "山风蛊",
+          "line_number_from_bottom": 5,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1994254834221060555",
+            "utc": "2025-11-28T03:59:38.598+00:00",
+            "native_response_sha256": "5552baefc42b266d285354e8fa84c98b8a92f8355ef4a58bb2a391e70dd27b57"
+          }
+        }
+      ],
+      "personal_yi_cast": null,
+      "personal_tarot_as_reported": null
+    },
+    "available_peer_guesses_notice": "只能核实相关公开发帖的先后，无法确定读者读过每条。"
+  },
+  {
+    "method": "yizhan_recorded",
+    "event_id": "YO-61E5CA38",
+    "cluster_id": "YO-61E5CA38",
+    "qid": "Q1",
+    "edition": "yizhan",
+    "stratum": "host_yi_cast_with_tarot_reader",
+    "public_case_file": "editions/yizhan/data/yizhan_recorded/YO-61E5CA38.json",
+    "ordinary_reader": "JP-R02",
+    "reader_submission": {
+      "post_url": "https://x.com/i/web/status/1996514111895834725",
+      "utc": "2025-12-04T09:37:12.371+00:00",
+      "native_response_sha256": "08f8127b7349253f52e6a47b0d0bba19e8b1f9da66a8b2b1458af7f1e7c99f1f"
+    },
+    "recorded_before_reveal": true,
+    "source_observations": {
+      "host_hints": [
+        {
+          "base_hex_as_printed": "风泽中孚",
+          "line_number_from_bottom": 3,
+          "source": {
+            "post_url": "https://x.com/i/web/status/1996358362729213996",
+            "utc": "2025-12-03T23:18:18.876+00:00",
+            "native_response_sha256": "3fa045bdcf851833a19187615273a0c0f275e62774cbb0d922d008fa227f1593"
+          }
+        }
+      ],
+      "personal_yi_cast": null,
+      "personal_tarot_as_reported": [
+        {
+          "name": "权杖王牌",
+          "orientation": "逆位"
+        },
+        {
+          "name": "隐者",
+          "position": "答者称为提示牌",
+          "orientation": "未载"
+        }
+      ]
+    },
+    "available_peer_guesses_notice": "只能核实相关公开发帖的先后，无法确定读者读过每条。"
+  },
+  {
+    "method": "liuyao",
+    "event_id": "LC-B6D92C04",
+    "cluster_id": "LC-B6D92C04",
+    "qid": "Q1",
+    "edition": "liuyao",
+    "stratum": "forum_host_reported_day",
+    "public_case_file": "editions/liuyao/data/liuyao/LC-B6D92C04.json",
+    "ordinary_readers": [
+      "CN-H1",
+      "CN-H2",
+      "CN-H3",
+      "CN-H4"
+    ],
+    "submission_timestamps_as_displayed": [
+      "2001-11-09 00:38:58",
+      "2001-11-10 09:35:25",
+      "2001-11-10 15:38:21",
+      "2001-11-10 16:29:09"
+    ],
+    "source_observations": {
+      "input_as_published": {
+        "base_hex": "井",
+        "changed_hex": "需",
+        "month_branch": "未",
+        "month_ganzhi": "癸未",
+        "day_ganzhi": "辛丑",
+        "year": "乙亥",
+        "hour": null
+      },
+      "base": "井",
+      "changed": "需",
+      "original_moving_positions_bottom_up": [
+        1
+      ],
+      "six_spirits_observed_and_calculated": {
+        "original_record": "本盘的六神、六亲、地支、世应、伏神和动位按赛前原图核录。原文用“腾蛇”。",
+        "printed_six_spirits_from_bottom": [
+          "青龙",
+          "朱雀",
+          "勾陈",
+          "螣蛇",
+          "白虎",
+          "玄武"
+        ],
+        "computed_six_spirits_from_day_stem": [
+          "白虎",
+          "玄武",
+          "青龙",
+          "朱雀",
+          "勾陈",
+          "螣蛇"
+        ],
+        "derived": "日旬空、逐爻月日关系及后续干支表为补排。年、月、日据原题，时辰未载。"
+      },
+      "full_structured_plate": "editions/liuyao/data/liuyao/LC-B6D92C04.json#/chart",
+      "same_round_companion_is_scoreable": false
+    }
+  }
+]

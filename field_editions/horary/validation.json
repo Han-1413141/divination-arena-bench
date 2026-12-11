@@ -1,0 +1,92 @@
+{
+  "editions": {
+    "prospective": {
+      "cases": 4,
+      "scored_items": 4,
+      "manifest_sha256": "4e49bff4e63cf86c044c44f22afb2d272c36775bbdb9f1d5bf1ee0cdcbfef4cc",
+      "scorebook_commitment_sha256": "5866e8997b891df66af73f7c8d724837575a8de495d1f95b8f0f4b1202a1a524",
+      "test_correct": 4,
+      "test_wrong_correct": 0,
+      "formal_model_calls": 0
+    },
+    "retrospective": {
+      "cases": 2,
+      "scored_items": 2,
+      "manifest_sha256": "3e4d35bb963446d50ba800d9dd5f58d62f7fcfeca6c3bc78ac16201a7c18a153",
+      "scorebook_commitment_sha256": "7ae7b15b0b933b51a4b47a40fd3fab19074817d3f7797400276fe7b7ee403afa",
+      "test_correct": 2,
+      "test_wrong_correct": 0,
+      "formal_model_calls": 0
+    },
+    "archive": {
+      "cases": 1,
+      "scored_items": 1,
+      "manifest_sha256": "331b9d4ab5fd7c91e4c9a09d8dbed4793831b3dac39308cfa650f60dc3d6f3e3",
+      "scorebook_commitment_sha256": "ad4b9c89e52c0524ac6ce2add3065889b3da391c96285a0d329b45968be3ec2a",
+      "test_correct": 1,
+      "test_wrong_correct": 0,
+      "formal_model_calls": 0
+    }
+  },
+  "charts": {
+    "HX7764E3C111": {
+      "basis": "recomputed",
+      "original_control_abs_error_degrees": {
+        "ASC": 0.116744,
+        "MC": 0.15851,
+        "Moon": 0.010322
+      },
+      "traditional_planet_two_engine_max_deg": 0.0005934,
+      "regiomontanus_two_engine_max_deg": 1.13e-05
+    },
+    "HXC1073F6CAD": {
+      "basis": "recomputed",
+      "original_control_abs_error_degrees": {
+        "ASC": 5.3e-05,
+        "MC": 0.000138,
+        "Moon": 0.000151
+      },
+      "traditional_planet_two_engine_max_deg": 0.0008953,
+      "regiomontanus_two_engine_max_deg": 2.37e-05
+    },
+    "HX1C68A1B9A6": {
+      "basis": "source_published_wheel",
+      "readings": 10,
+      "cusp_note": "上升和天顶采用原图标示的角分。其余中间宫头按原轮盘的尖端角度读取，估计精度约 1°，非星历精算。",
+      "image_sha256": "7173dce7f1e2d9e942225df493da4d670c5f81ee0704dd2714e7fa89b96bb318"
+    },
+    "HXCE7EDC8234": {
+      "basis": "source_published_wheel",
+      "readings": 10,
+      "cusp_note": "上升和天顶采用原图标示的角分。其余中间宫头按原轮盘的尖端角度读取，估计精度约 1°，非星历精算。",
+      "image_sha256": "ed6caf254efcbd71f96c6f252dea36cabcac476d2efd5ed15a0a5bbc0c6cc187"
+    },
+    "HX3CE5A44643": {
+      "basis": "source_published_wheel",
+      "readings": 10,
+      "cusp_note": "原图下方印有宫头数值。未标秒的宫头保留角分。",
+      "image_sha256": "4665f26ba045039db4e129ff2cda4cd2d08755ff22fd35e30893601bd51d12fa"
+    },
+    "HX4D45C9672D": {
+      "basis": "recomputed",
+      "original_control_abs_error_degrees": {
+        "ASC": 0.132253
+      },
+      "traditional_planet_two_engine_max_deg": 0.002632,
+      "regiomontanus_two_engine_max_deg": 0.0001974
+    },
+    "HX9D4BE60302": {
+      "basis": "recomputed",
+      "original_control_abs_error_degrees": {
+        "ASC": 0.017627,
+        "MC": 0.011049,
+        "Moon": 0.001689
+      },
+      "traditional_planet_two_engine_max_deg": 0.000965,
+      "regiomontanus_two_engine_max_deg": 4.9e-06,
+      "printed_twelve_cusps_regiomontanus_max_delta_deg": 0.01763
+    }
+  },
+  "scorebook_commitment_scheme": "SHA256(nonce32 || NUL || canonical UTF-8 key, sorted keys, compact separators)",
+  "formal_model_calls": 0
+}

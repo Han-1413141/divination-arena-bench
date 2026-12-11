@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-3C32778C8926",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "问事人不确定对方会不会在接下来这一周给自己打电话。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "在这段时间里，问事人接到对方的电话了吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "Allegria",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "Malinconia",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "Prigione",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "逆位有标记，其他牌未另写正位",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "Allegria",
+          "match": "reference_lookup",
+          "id": "C09",
+          "suit": "fiori",
+          "rank": 9,
+          "suit_zh": "梅花",
+          "title_it": "Allegria",
+          "title_zh": "欢庆",
+          "common_zh": "聚会、喜事",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "过度放纵",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "Malinconia",
+          "match": "reference_lookup",
+          "id": "D05",
+          "suit": "quadri",
+          "rank": 5,
+          "suit_zh": "方块",
+          "title_it": "Malinconia",
+          "title_zh": "惆怅",
+          "common_zh": "怀旧、失落",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "忧伤加重",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "Prigione",
+          "match": "reference_lookup",
+          "id": "S09",
+          "suit": "picche",
+          "rank": 9,
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢",
+          "common_zh": "限制、束缚",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "Allegria",
+        "match": "reference_lookup",
+        "id": "C09",
+        "suit": "fiori",
+        "rank": 9,
+        "suit_zh": "梅花",
+        "title_it": "Allegria",
+        "title_zh": "欢庆",
+        "common_zh": "聚会、喜事",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "过度放纵",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "Malinconia",
+        "match": "reference_lookup",
+        "id": "D05",
+        "suit": "quadri",
+        "rank": 5,
+        "suit_zh": "方块",
+        "title_it": "Malinconia",
+        "title_zh": "惆怅",
+        "common_zh": "怀旧、失落",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "忧伤加重",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "Prigione",
+        "match": "reference_lookup",
+        "id": "S09",
+        "suit": "picche",
+        "rank": 9,
+        "suit_zh": "黑桃",
+        "title_it": "Prigione",
+        "title_zh": "监牢",
+        "common_zh": "限制、束缚",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

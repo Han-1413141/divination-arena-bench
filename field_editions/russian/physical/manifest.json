@@ -1,0 +1,33 @@
+{
+  "edition": "spasateli-followup-physical-1",
+  "case_count": 2,
+  "question_count": 4,
+  "printed_question_count": 4,
+  "methods": {
+    "tarot": 4
+  },
+  "cases": [
+    {
+      "id": "RF-3F024C6DDADA",
+      "method": "tarot",
+      "path": "data/tarot/RF-3F024C6DDADA.json",
+      "sha256": "9f1ac66b170fbf5c2d8a27ec5fca589ab9fd36e597e9e19b7f687a87f3ce5161",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2
+    },
+    {
+      "id": "RF-E1D3CB99CBF6",
+      "method": "tarot",
+      "path": "data/tarot/RF-E1D3CB99CBF6.json",
+      "sha256": "428a6a71e165a14b65204c14c4f9563d70768567512b106123f03ef2390f2db7",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2
+    }
+  ]
+}

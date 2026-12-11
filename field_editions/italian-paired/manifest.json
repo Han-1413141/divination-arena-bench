@@ -1,0 +1,88 @@
+{
+  "edition": "cuorifiori-paired-and-regional-0.1.0",
+  "case_count": 6,
+  "question_count": 6,
+  "printed_question_count": 6,
+  "event_groups": 4,
+  "methods": {
+    "corti_damore": 1,
+    "facile_sibilla_regionale": 1,
+    "french_cartomancy": 2,
+    "petit_lenormand": 1,
+    "tarot": 1
+  },
+  "cases": [
+    {
+      "id": "CF-EC-804",
+      "path": "units/CF-EC-804.json",
+      "method": "corti_damore",
+      "event_group": "CF-E01",
+      "stratum": "personal_outcome",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "fc7e5e79ec1239b46602a64b88dcd7416c8a2db715cfc88210698f611faae235"
+    },
+    {
+      "id": "CF-RG-167",
+      "path": "units/CF-RG-167.json",
+      "method": "facile_sibilla_regionale",
+      "event_group": "CF-E02",
+      "stratum": "personal_outcome",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "d9dcfb1fd04909335c2e251c29057b342fefdbc640ba6a135f9ec0f5513eeb89"
+    },
+    {
+      "id": "CF-LN-396",
+      "path": "units/CF-LN-396.json",
+      "method": "petit_lenormand",
+      "event_group": "CF-E03",
+      "stratum": "paired_ordinary",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "60fd4906c9a1c010e19ab2e31000436a2f37b3d7a63fc6886ef2f9d1b96e48c2"
+    },
+    {
+      "id": "CF-FR-251",
+      "path": "units/CF-FR-251.json",
+      "method": "french_cartomancy",
+      "event_group": "CF-E03",
+      "stratum": "paired_ordinary",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "1f3b24b853e3c3ba873aa1553d71f1e1e3f0f728be5eb12d593794bc5e4e28d5"
+    },
+    {
+      "id": "CF-FR-472",
+      "path": "units/CF-FR-472.json",
+      "method": "french_cartomancy",
+      "event_group": "CF-E04",
+      "stratum": "paired_intervention",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "90321d809bd7f4eb96697c7d596e4a86e6407c8ac8cc7dd7de8f6b072b76c094"
+    },
+    {
+      "id": "CF-TR-915",
+      "path": "units/CF-TR-915.json",
+      "method": "tarot",
+      "event_group": "CF-E04",
+      "stratum": "paired_intervention",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "sha256": "15ad2c057280d39b13116e6c66bb472afb4e2b7ce80988cef905902032db110b"
+    }
+  ]
+}

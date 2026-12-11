@@ -1,0 +1,47 @@
+{
+  "case_id": "RF-E1D3CB99CBF6",
+  "method": "tarot",
+  "view": "physical",
+  "pre_reveal_context_zh": "题主喜欢造型独特的首饰和首饰盒。这次用的是一只青蛙形的盒子。原题强调物品的外形比报出品类更重要。",
+  "original_question_facts": [
+    {
+      "id": "Q1",
+      "prompt": "盒子里放的是什么物件？"
+    },
+    {
+      "id": "Q2",
+      "prompt": "藏物有什么特别的造型？"
+    }
+  ],
+  "draws": {
+    "draw-1": {
+      "deck_as_transcribed": "Ванесса（Vanessa Tarot）",
+      "cards": [
+        {
+          "original_name": "Повешенный",
+          "card": "倒吊人",
+          "orientation_as_reported": "未注明",
+          "position": "第1张"
+        },
+        {
+          "original_name": "4к.",
+          "card": "圣杯四",
+          "orientation_as_reported": "未注明",
+          "position": "第2张"
+        },
+        {
+          "original_name": "5к.",
+          "card": "圣杯五",
+          "orientation_as_reported": "未注明",
+          "position": "第3张"
+        }
+      ]
+    }
+  },
+  "question_to_draw": {
+    "Q1": "draw-1",
+    "Q2": "draw-1"
+  },
+  "visual_input": "原题有图；本公开包不含图像",
+  "answer_text_included": false
+}

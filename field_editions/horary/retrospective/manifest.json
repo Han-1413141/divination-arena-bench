@@ -1,0 +1,31 @@
+{
+  "edition": "western-horary-lost-objects-retrospective-candidate.1",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "western_horary": 2
+  },
+  "cases": [
+    {
+      "id": "HX3CE5A44643",
+      "method": "western_horary",
+      "path": "data/western_horary/HX3CE5A44643.json",
+      "sha256": "ca6798d3348442a6c24902d64b29892147e65986447bbb435e326d09118345d4",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "HX4D45C9672D",
+      "method": "western_horary",
+      "path": "data/western_horary/HX4D45C9672D.json",
+      "sha256": "29a053e1f5b146ef9a6acd10e99e520c80e2413746ff76ac5902880e9e440cf2",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    }
+  ]
+}

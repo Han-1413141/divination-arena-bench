@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-0B30380AB9B5",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "问事人已参加考试，正在等成绩。评分为 1 至 4 分，4 分最高。自我感觉答得好，但有些题目容易中招。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这次会拿到最高档的 4 分吗？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "Dispiacere",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "Amore",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "Artista",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "原作者明确全部逆位",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "Dispiacere",
+          "match": "reference_lookup",
+          "id": "S01",
+          "suit": "picche",
+          "rank": 1,
+          "suit_zh": "黑桃",
+          "title_it": "Dispiacere",
+          "title_zh": "悲伤",
+          "common_zh": "令人难过的消息",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "短暂的不快",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "Amore",
+          "match": "reference_lookup",
+          "id": "H04",
+          "suit": "cuori",
+          "rank": 4,
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情",
+          "common_zh": "情意、亲密关系",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "感情不专",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "Artista",
+          "match": "reference_lookup",
+          "id": "H07",
+          "suit": "cuori",
+          "rank": 7,
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家",
+          "common_zh": "学业、智识工作",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "犹豫",
+          "directional_school": "Il Crogiuolo (2026)"
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "Dispiacere",
+        "match": "reference_lookup",
+        "id": "S01",
+        "suit": "picche",
+        "rank": 1,
+        "suit_zh": "黑桃",
+        "title_it": "Dispiacere",
+        "title_zh": "悲伤",
+        "common_zh": "令人难过的消息",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "短暂的不快",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "Amore",
+        "match": "reference_lookup",
+        "id": "H04",
+        "suit": "cuori",
+        "rank": 4,
+        "suit_zh": "红心",
+        "title_it": "Amore",
+        "title_zh": "爱情",
+        "common_zh": "情意、亲密关系",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "感情不专",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "Artista",
+        "match": "reference_lookup",
+        "id": "H07",
+        "suit": "cuori",
+        "rank": 7,
+        "suit_zh": "红心",
+        "title_it": "Artista",
+        "title_zh": "艺术家",
+        "common_zh": "学业、智识工作",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "犹豫",
+        "directional_school": "Il Crogiuolo (2026)"
+      }
+    }
+  }
+}

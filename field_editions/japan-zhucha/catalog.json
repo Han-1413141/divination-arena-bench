@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "title": "日本实物射覆与煮茶六爻读者赛扩展",
+  "base": "divination-arena-bench v1.8",
+  "unique_events": 6,
+  "method_views": 7,
+  "scoreable_questions_per_view": 1,
+  "unique_question_targets": 6,
+  "information_conditions": 6,
+  "champion_events": 0,
+  "model_submissions": 0,
+  "model_accuracy": null,
+  "editions": {
+    "yizhan": {
+      "edition": "YO-M5-v1",
+      "manifest": "editions/yizhan/manifest.json",
+      "manifest_sha256": "bb50cc0468d1777e183530163e6ef1baa33431f57850c713e5d94b86d472dbfd",
+      "method": "yizhan_recorded",
+      "view_count": 5
+    },
+    "runes": {
+      "edition": "YO-R1-v1",
+      "manifest": "editions/runes/manifest.json",
+      "manifest_sha256": "cb72705ef7fac4c96f4faca85ef3eff1da3b0c742331f153713ff751cacbcc23",
+      "method": "runes",
+      "view_count": 1
+    },
+    "liuyao": {
+      "edition": "LY-FT-A01-v1",
+      "manifest": "editions/liuyao/manifest.json",
+      "manifest_sha256": "82f521dfa684448df80ca3a90c1250421295b5da1f9f7a7745bd666ec623fc36",
+      "method": "liuyao",
+      "view_count": 1
+    }
+  },
+  "split_unit": "cluster_id; views that share an event must stay together",
+  "source_register": "records/events.json",
+  "observations_by_view": "records/observations.json",
+  "human_comparison": "records/human_reference.json"
+}

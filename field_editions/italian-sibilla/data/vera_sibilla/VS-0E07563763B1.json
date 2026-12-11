@@ -1,0 +1,243 @@
+{
+  "case_id": "VS-0E07563763B1",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "一项实习已经批准，手续办妥。问事人的朋友还在等一封确认开始日期的邮件，原先预计的通知时间已经过了。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "对方是否会在本周内寄到写有实习开始日期的正式邮件？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "Belvedere",
+        "orientation_reported": "reversed",
+        "role": "切牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "viaggio",
+        "orientation_reported": "unknown",
+        "role": "切牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "allegria",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 4,
+        "name_as_reported": "lettera",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 5,
+        "name_as_reported": "fedeltà",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "原帖明确标为逆位的照录，其他牌保持未注明。",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "切牌",
+          "reported_card": "Belvedere",
+          "match": "reference_lookup",
+          "id": "H03",
+          "suit": "cuori",
+          "rank": 3,
+          "suit_zh": "红心",
+          "title_it": "Belvedere",
+          "title_zh": "眺望台",
+          "common_zh": "等待中的人或消息临近",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "延迟",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 2,
+          "position": "切牌",
+          "reported_card": "viaggio",
+          "match": "reference_lookup",
+          "id": "C03",
+          "suit": "fiori",
+          "rank": 3,
+          "suit_zh": "梅花",
+          "title_it": "Viaggio",
+          "title_zh": "旅行",
+          "common_zh": "出行、迁动",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "allegria",
+          "match": "reference_lookup",
+          "id": "C09",
+          "suit": "fiori",
+          "rank": 9,
+          "suit_zh": "梅花",
+          "title_it": "Allegria",
+          "title_zh": "欢庆",
+          "common_zh": "聚会、喜事",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 4,
+          "position": "主牌",
+          "reported_card": "lettera",
+          "match": "reference_lookup",
+          "id": "D02",
+          "suit": "quadri",
+          "rank": 2,
+          "suit_zh": "方块",
+          "title_it": "Lettera",
+          "title_zh": "信",
+          "common_zh": "消息、文件",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "音讯受阻",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 5,
+          "position": "主牌",
+          "reported_card": "fedeltà",
+          "match": "reference_lookup",
+          "id": "H09",
+          "suit": "cuori",
+          "rank": 9,
+          "suit_zh": "红心",
+          "title_it": "Fedeltà",
+          "title_zh": "忠诚",
+          "common_zh": "守信、持久的感情",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    },
+    "reference_notes_in_original_prompt": {
+      "Belvedere（逆）": "未到、来者不利或难约束。",
+      "Viaggio": "旅程、换地方或改变主意。",
+      "Allegria": "欢乐、满足、克服困难后的庆祝。",
+      "Lettera（逆）": "原帖所采用的释法沿用正位，指消息、电话或文书。",
+      "Fedeltà": "守约、诚实、忠诚。"
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "切牌",
+        "reported_card": "Belvedere",
+        "match": "reference_lookup",
+        "id": "H03",
+        "suit": "cuori",
+        "rank": 3,
+        "suit_zh": "红心",
+        "title_it": "Belvedere",
+        "title_zh": "眺望台",
+        "common_zh": "等待中的人或消息临近",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "延迟",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "2": {
+        "index": 2,
+        "position": "切牌",
+        "reported_card": "viaggio",
+        "match": "reference_lookup",
+        "id": "C03",
+        "suit": "fiori",
+        "rank": 3,
+        "suit_zh": "梅花",
+        "title_it": "Viaggio",
+        "title_zh": "旅行",
+        "common_zh": "出行、迁动",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "allegria",
+        "match": "reference_lookup",
+        "id": "C09",
+        "suit": "fiori",
+        "rank": 9,
+        "suit_zh": "梅花",
+        "title_it": "Allegria",
+        "title_zh": "欢庆",
+        "common_zh": "聚会、喜事",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "4": {
+        "index": 4,
+        "position": "主牌",
+        "reported_card": "lettera",
+        "match": "reference_lookup",
+        "id": "D02",
+        "suit": "quadri",
+        "rank": 2,
+        "suit_zh": "方块",
+        "title_it": "Lettera",
+        "title_zh": "信",
+        "common_zh": "消息、文件",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "音讯受阻",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "5": {
+        "index": 5,
+        "position": "主牌",
+        "reported_card": "fedeltà",
+        "match": "reference_lookup",
+        "id": "H09",
+        "suit": "cuori",
+        "rank": 9,
+        "suit_zh": "红心",
+        "title_it": "Fedeltà",
+        "title_zh": "忠诚",
+        "common_zh": "守信、持久的感情",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

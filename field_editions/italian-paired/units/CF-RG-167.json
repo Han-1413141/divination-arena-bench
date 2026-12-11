@@ -1,0 +1,59 @@
+{
+  "case_id": "CF-RG-167",
+  "method": "facile_sibilla_regionale",
+  "form": {
+    "context": "问事人正在等待一通电话，使用 Facile Sibilla Regionale。",
+    "instructions": "只按题意选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "问事人会在接下来的一周收到正在等的电话吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Facile Sibilla Regionale",
+      "layout": "三张顺序牌。",
+      "cards": [
+        {
+          "source_name": "Novità (CS)",
+          "zh": "消息、来讯",
+          "rank": "cavaliere",
+          "suit": "spade 剑",
+          "layout_position": "第1张",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "原问记有 nuntius，指报信人。"
+        },
+        {
+          "source_name": "Ruota di Fortuna (AD)",
+          "zh": "命运之轮",
+          "rank": "asso",
+          "suit": "denari 钱币",
+          "layout_position": "第2张",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "变动、机遇。"
+        },
+        {
+          "source_name": "Parole (5B)",
+          "zh": "话语",
+          "rank": 5,
+          "suit": "bastoni 棍",
+          "layout_position": "第3张",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "语言、口头交流。"
+        }
+      ],
+      "orientation_policy": "按原题记录；未记的正逆位不作推断。",
+      "study_aids": {}
+    }
+  }
+}

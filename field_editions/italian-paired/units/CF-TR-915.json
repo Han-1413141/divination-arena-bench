@@ -1,0 +1,59 @@
+{
+  "case_id": "CF-TR-915",
+  "method": "tarot",
+  "form": {
+    "context": "两人争吵后，男方不再主动联系，女方的电话和消息也一直没有得到回复。",
+    "instructions": "只按题意选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "接下来约一周内，男方会主动联系女方，或对她作出实质回复吗？仅要求她别再联系或辱骂她，不算实质回复。",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "塔罗，采用原帖标明的 Nodntap 和 Masino 释义",
+      "layout": "三张牌位分别为前提、发展和结果。",
+      "cards": [
+        {
+          "source_name": "Diavolo",
+          "zh": "魔鬼",
+          "rank": "XV",
+          "suit": null,
+          "layout_position": "前提",
+          "orientation": "正位（据原问标记）",
+          "orientation_basis": "同列另外两张明确注明逆位，该张未注逆。",
+          "reference_zh": "束缚、依赖、自设限制。"
+        },
+        {
+          "source_name": "Carro rov.",
+          "zh": "战车",
+          "rank": "VII",
+          "suit": null,
+          "layout_position": "发展",
+          "orientation": "逆位",
+          "orientation_basis": "作者在该牌后标注 rov.",
+          "reference_zh": "原问逆位义含停滞、失去控制。"
+        },
+        {
+          "source_name": "9 bastoni rov.",
+          "zh": "权杖九",
+          "rank": 9,
+          "suit": "bastoni 权杖",
+          "layout_position": "结果",
+          "orientation": "逆位",
+          "orientation_basis": "作者在该牌后标注 rov.",
+          "reference_zh": "原问逆位义含防守无力、措手不及。"
+        }
+      ],
+      "orientation_policy": "按原题记录；未记的正逆位不作推断。",
+      "study_aids": {}
+    }
+  }
+}

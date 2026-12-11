@@ -1,0 +1,51 @@
+{
+  "case_id": "RF-FB1A436E7D68",
+  "method": "tarot",
+  "form": {
+    "context": "题主要求辨认遮图中的内容。读者为两个候选分别列出牌，对其他候选没有公布牌。",
+    "instructions": "这是一份遮图竞猜的文字诊断卷。原图未提供，历史参赛者可以观看图像及此前公开的回复。不得将成绩作为同图条件准确率。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "图片中是什么？",
+        "options": [
+          "下一年的小日历",
+          "装有药物的小安瓿",
+          "毛绒泰迪熊",
+          "著名画家",
+          "吉他",
+          "动物园里的大象"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Ангелы-Хранители",
+        "cards_in_source_order": [
+          {
+            "position": "吉他第1张",
+            "card": "星币骑士",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "吉他第2张",
+            "card": "星币二",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "画家第1张",
+            "card": "宝剑五",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "画家第2张",
+            "card": "星币八",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  }
+}

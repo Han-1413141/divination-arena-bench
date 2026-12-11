@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+[新增的真实问事与赛事附卷](field_editions/)收录 43 个事件、45 个不同事实问题，含新取得的冠军原答、跨牌法同案和逐案原始观测。原有 v1.8.0 和固定百题保持冻结。
+
 **[原始数据与题源](raw_data/README.md)** · [32 个分卷逐组出处](raw_data/catalog/README.md) · [249 案原始观测](raw_data/observations/cases.jsonl) · [上游原件和许可](raw_data/upstream/README.md) · [下载完整数据](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-v1.8.0-r1)
 
 [赛事原卷](editions.json)含 142 案、165 个计分项，印出 166 问。原赛人类参照按同题事实计，六爻为 90/135，奇门遁甲为 13/29，小雷诺曼为 1/1。[固定百题](forms/pilot100.json)保持原有 91 案、100 个计分项，分卷升级未改写首测题面或历史答卷。

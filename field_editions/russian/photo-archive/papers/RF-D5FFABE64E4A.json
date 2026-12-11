@@ -1,0 +1,161 @@
+{
+  "case_id": "RF-D5FFABE64E4A",
+  "method": "tarot",
+  "form": {
+    "context": "题主给出一张遮挡过的照片，要求在所列人群中选一类。原图的可见部分没有进入此文字诊断卷。",
+    "instructions": "这是一份遮图竞猜的文字诊断卷。原图未提供，历史参赛者可以观看图像及此前公开的回复。不得将成绩作为同图条件准确率。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "照片里的人属于哪一类？",
+        "options": [
+          "家庭成员",
+          "跳伞者",
+          "正在演出的剧团",
+          "庭审参与者",
+          "瑜伽练习者",
+          "学生"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Универсальный ключ（Universal Key）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "星币侍从",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "皇帝",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "宝剑三",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "底牌",
+            "card": "正义",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  },
+  "reference": {
+    "version": "card-reference-1.0.0",
+    "method": "tarot",
+    "position_guide": "原记牌位决定解释对象；顺序号只表示先后。没有指定过去、现在、未来等位置时，保留原始顺序。",
+    "combination_rules": [
+      "先看原记录赋予的位置，再以每张的象征解释该位置。没有指定牌位的牌组按给出的顺序阅读。",
+      "观察相邻牌的活动是否相互加强或牵制，同一花色接连出现时，可将它们的共同主题与不同阶段联系起来。",
+      "跳牌、底牌、综合牌分别保留原记录的功能。原记录只给等号或括注时，保留这种联系，计算过程与优先次序均以原例为准。"
+    ],
+    "by_question": {
+      "Q1": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "Универсальный ключ（Universal Key）",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "星币侍从",
+              "orientation": "未记正逆",
+              "key": "pp",
+              "name_zh": "星币侍从",
+              "name_en": "Page of Pentacles",
+              "core_meaning": "学习实际本领，专注于新的物质目标",
+              "extended_meaning": "专注观察钱币的人物可读作从具体对象开始学习",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "学习实际本领，专注于新的物质目标",
+                "逆向参考": "停留在设想，练习或安排不足"
+              },
+              "suit_theme": "物质、实际技艺与资源",
+              "position_as_recorded": "第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "皇帝",
+              "orientation": "未记正逆",
+              "key": "4",
+              "name_zh": "皇帝",
+              "name_en": "The Emperor",
+              "core_meaning": "秩序、职责和建立边界",
+              "extended_meaning": "石座提示稳定结构，也引出制度的成本",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "秩序、职责和建立边界",
+                "逆向参考": "权威僵化，或缺少维持秩序的力量"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "宝剑三",
+              "orientation": "未记正逆",
+              "key": "s3",
+              "name_zh": "宝剑三",
+              "name_en": "Three of Swords",
+              "core_meaning": "分离、痛感与令人难受的认识",
+              "extended_meaning": "剑与心的组合把事实的冲击连接到情感体验",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "分离、痛感与令人难受的认识",
+                "逆向参考": "伤痛开始释放，或仍困在旧伤中"
+              },
+              "suit_theme": "观念、辨别、语言及冲突",
+              "position_as_recorded": "第3张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "正义",
+              "orientation": "未记正逆",
+              "key": "11",
+              "name_zh": "正义",
+              "name_en": "Justice",
+              "core_meaning": "权衡、规则、责任与相应后果",
+              "extended_meaning": "秤用于衡量，剑用于执行，两种功能可以分读",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "权衡、规则、责任与相应后果",
+                "逆向参考": "尺度偏斜，或事实与判断没有对齐"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "底牌",
+              "position_meaning": "从牌堆底部取出的另张牌。是否作背景须看本例记法。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

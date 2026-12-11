@@ -1,0 +1,461 @@
+{
+  "case_id": "YO-953CD27A",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "候选物从左至右为装在透明盒里的图钉、三枚深色占星骰子，以及卷在透明切割器里的胶带。另一张照片是横放的浅色信封，表面能看到折痕和轻微隆起。\n山风蛊，第5爻动。主持人知道实物，提示可以从艮和巽分别考虑，避免拘泥于卦名。",
+    "instructions": "从三个候选中选一个，用完整选项文字提交。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "主持人把哪样东西放进了信封？",
+        "options": [
+          "图钉",
+          "占星骰子",
+          "胶带"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "host_hints_in_time_order": [
+      {
+        "note": "主持人知道实物，提示可以从艮和巽分别考虑，避免拘泥于卦名。",
+        "plate": {
+          "source_role": "主持人已知实物，在参赛者作答前公开取卦提示。",
+          "original_base": "山风蛊",
+          "original_moving_line": 5,
+          "values_bottom_up_derived": [
+            8,
+            7,
+            7,
+            8,
+            6,
+            7
+          ],
+          "chart": {
+            "version": "yizhan-1.0.0",
+            "method": "yizhan",
+            "input": {
+              "base_hex": "蛊",
+              "changed_hex": "巽",
+              "moving_lines": [
+                5
+              ]
+            },
+            "base": {
+              "name": "蛊",
+              "full_name": "山风蛊",
+              "king_wen": 18,
+              "upper": "艮",
+              "upper_image": "山",
+              "lower": "巽",
+              "lower_image": "风",
+              "bits_bottom_up": "011001"
+            },
+            "nuclear": {
+              "name": "归妹",
+              "full_name": "雷泽归妹",
+              "king_wen": 54,
+              "upper": "震",
+              "upper_image": "雷",
+              "lower": "兑",
+              "lower_image": "泽",
+              "bits_bottom_up": "110100"
+            },
+            "changed": {
+              "name": "巽",
+              "full_name": "巽为风",
+              "king_wen": 57,
+              "upper": "巽",
+              "upper_image": "风",
+              "lower": "巽",
+              "lower_image": "风",
+              "bits_bottom_up": "011011"
+            },
+            "complement": {
+              "name": "随",
+              "full_name": "泽雷随",
+              "king_wen": 17,
+              "upper": "兑",
+              "upper_image": "泽",
+              "lower": "震",
+              "lower_image": "雷",
+              "bits_bottom_up": "100110"
+            },
+            "reversed": {
+              "name": "随",
+              "full_name": "泽雷随",
+              "king_wen": 17,
+              "upper": "兑",
+              "upper_image": "泽",
+              "lower": "震",
+              "lower_image": "雷",
+              "bits_bottom_up": "100110"
+            },
+            "moving_positions": [
+              5
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "title": "初六",
+                "polarity": "阴",
+                "moving": false,
+                "usual_6_to_9_value": 8,
+                "changed_polarity": "阴",
+                "base_text": "幹父之蠱，有子考，无咎，厲終吉。",
+                "changed_text": "進退，利武人之貞。"
+              },
+              {
+                "position": 2,
+                "title": "九二",
+                "polarity": "阳",
+                "moving": false,
+                "usual_6_to_9_value": 7,
+                "changed_polarity": "阳",
+                "base_text": "幹母之蠱，不可貞。",
+                "changed_text": "巽在牀下，用史巫紛若，吉无咎。"
+              },
+              {
+                "position": 3,
+                "title": "九三",
+                "polarity": "阳",
+                "moving": false,
+                "usual_6_to_9_value": 7,
+                "changed_polarity": "阳",
+                "base_text": "幹父之蠱，小有悔，无大咎。",
+                "changed_text": "頻巽，吝。"
+              },
+              {
+                "position": 4,
+                "title": "六四",
+                "polarity": "阴",
+                "moving": false,
+                "usual_6_to_9_value": 8,
+                "changed_polarity": "阴",
+                "base_text": "裕父之蠱，往見吝。",
+                "changed_text": "悔亡，田獲三品。"
+              },
+              {
+                "position": 5,
+                "title": "六五",
+                "polarity": "阴",
+                "moving": true,
+                "usual_6_to_9_value": 6,
+                "changed_polarity": "阳",
+                "base_text": "幹父之蠱，用譽。",
+                "changed_text": "貞吉悔亡，无不利。无初有終，先庚三日，後庚三日，吉。"
+              },
+              {
+                "position": 6,
+                "title": "上九",
+                "polarity": "阳",
+                "moving": false,
+                "usual_6_to_9_value": 7,
+                "changed_polarity": "阳",
+                "base_text": "不事王侯，高尚其事。",
+                "changed_text": "巽在牀下，喪其資斧，貞凶。"
+              }
+            ],
+            "relations": {
+              "base": [
+                {
+                  "position": 1,
+                  "matches_position_polarity": false,
+                  "central": false,
+                  "paired_position": 4,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 2,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": true,
+                      "soft_against_firm": "承刚"
+                    }
+                  ]
+                },
+                {
+                  "position": 2,
+                  "matches_position_polarity": false,
+                  "central": true,
+                  "paired_position": 5,
+                  "response": true,
+                  "neighbours": [
+                    {
+                      "position": 1,
+                      "relative": "下邻",
+                      "polarity": "阴",
+                      "opposite_polarities": true,
+                      "soft_against_firm": null
+                    },
+                    {
+                      "position": 3,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    }
+                  ]
+                },
+                {
+                  "position": 3,
+                  "matches_position_polarity": true,
+                  "central": false,
+                  "paired_position": 6,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 2,
+                      "relative": "下邻",
+                      "polarity": "阳",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    },
+                    {
+                      "position": 4,
+                      "relative": "上邻",
+                      "polarity": "阴",
+                      "opposite_polarities": true,
+                      "soft_against_firm": null
+                    }
+                  ]
+                },
+                {
+                  "position": 4,
+                  "matches_position_polarity": true,
+                  "central": false,
+                  "paired_position": 1,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 3,
+                      "relative": "下邻",
+                      "polarity": "阳",
+                      "opposite_polarities": true,
+                      "soft_against_firm": "乘刚"
+                    },
+                    {
+                      "position": 5,
+                      "relative": "上邻",
+                      "polarity": "阴",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    }
+                  ]
+                },
+                {
+                  "position": 5,
+                  "matches_position_polarity": false,
+                  "central": true,
+                  "paired_position": 2,
+                  "response": true,
+                  "neighbours": [
+                    {
+                      "position": 4,
+                      "relative": "下邻",
+                      "polarity": "阴",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    },
+                    {
+                      "position": 6,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": true,
+                      "soft_against_firm": "承刚"
+                    }
+                  ]
+                },
+                {
+                  "position": 6,
+                  "matches_position_polarity": false,
+                  "central": false,
+                  "paired_position": 3,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 5,
+                      "relative": "下邻",
+                      "polarity": "阴",
+                      "opposite_polarities": true,
+                      "soft_against_firm": null
+                    }
+                  ]
+                }
+              ],
+              "changed": [
+                {
+                  "position": 1,
+                  "matches_position_polarity": false,
+                  "central": false,
+                  "paired_position": 4,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 2,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": true,
+                      "soft_against_firm": "承刚"
+                    }
+                  ]
+                },
+                {
+                  "position": 2,
+                  "matches_position_polarity": false,
+                  "central": true,
+                  "paired_position": 5,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 1,
+                      "relative": "下邻",
+                      "polarity": "阴",
+                      "opposite_polarities": true,
+                      "soft_against_firm": null
+                    },
+                    {
+                      "position": 3,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    }
+                  ]
+                },
+                {
+                  "position": 3,
+                  "matches_position_polarity": true,
+                  "central": false,
+                  "paired_position": 6,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 2,
+                      "relative": "下邻",
+                      "polarity": "阳",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    },
+                    {
+                      "position": 4,
+                      "relative": "上邻",
+                      "polarity": "阴",
+                      "opposite_polarities": true,
+                      "soft_against_firm": null
+                    }
+                  ]
+                },
+                {
+                  "position": 4,
+                  "matches_position_polarity": true,
+                  "central": false,
+                  "paired_position": 1,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 3,
+                      "relative": "下邻",
+                      "polarity": "阳",
+                      "opposite_polarities": true,
+                      "soft_against_firm": "乘刚"
+                    },
+                    {
+                      "position": 5,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": true,
+                      "soft_against_firm": "承刚"
+                    }
+                  ]
+                },
+                {
+                  "position": 5,
+                  "matches_position_polarity": true,
+                  "central": true,
+                  "paired_position": 2,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 4,
+                      "relative": "下邻",
+                      "polarity": "阴",
+                      "opposite_polarities": true,
+                      "soft_against_firm": null
+                    },
+                    {
+                      "position": 6,
+                      "relative": "上邻",
+                      "polarity": "阳",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    }
+                  ]
+                },
+                {
+                  "position": 6,
+                  "matches_position_polarity": false,
+                  "central": false,
+                  "paired_position": 3,
+                  "response": false,
+                  "neighbours": [
+                    {
+                      "position": 5,
+                      "relative": "下邻",
+                      "polarity": "阳",
+                      "opposite_polarities": false,
+                      "soft_against_firm": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "texts": {
+              "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+              "base_judgment": "元亨。利涉大川。先甲三日，後甲三日。",
+              "changed_judgment": "小亨。利有攸往。利見大人。",
+              "base_lines": [
+                "幹父之蠱，有子考，无咎，厲終吉。",
+                "幹母之蠱，不可貞。",
+                "幹父之蠱，小有悔，无大咎。",
+                "裕父之蠱，往見吝。",
+                "幹父之蠱，用譽。",
+                "不事王侯，高尚其事。"
+              ],
+              "changed_lines": [
+                "進退，利武人之貞。",
+                "巽在牀下，用史巫紛若，吉无咎。",
+                "頻巽，吝。",
+                "悔亡，田獲三品。",
+                "貞吉悔亡，无不利。无初有終，先庚三日，後庚三日，吉。",
+                "巽在牀下，喪其資斧，貞凶。"
+              ],
+              "all_moving_special": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》相应页面贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "按卦爻位置列出经文，保留原字形。",
+    "sources": [
+      {
+        "title": "周易/巽",
+        "revid": 10644966,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10644966",
+        "sha256_wikitext": "99a815af7cfac36d8d46784002467f6e70babf49e7fe4bb930976d0e78dc066c"
+      },
+      {
+        "title": "周易/蠱",
+        "revid": 2106145,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2106145",
+        "sha256_wikitext": "b823e1f7c186f7ae3ea27e22955595a873311c8c8f1c00a1b09d00f887df6a5a"
+      }
+    ]
+  }
+}

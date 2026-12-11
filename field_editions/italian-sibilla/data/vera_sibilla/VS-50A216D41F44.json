@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-50A216D41F44",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "临近圣诞节，问事人正在等邮寄包裹。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "能在圣诞节当天或之前收到包裹吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "consolante sorpresa",
+        "orientation_reported": "upright",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "dispiacere",
+        "orientation_reported": "upright",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "messaggero",
+        "orientation_reported": "upright",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "同一抽牌者在揭晓前的后帖明确，本次只用正位。",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "consolante sorpresa",
+          "match": "reference_lookup",
+          "id": "C06",
+          "suit": "fiori",
+          "rank": 6,
+          "suit_zh": "梅花",
+          "title_it": "Consolante sorpresa",
+          "title_zh": "令人欣慰的意外",
+          "common_zh": "不期而至的收获",
+          "reference_face_note_zh": null,
+          "orientation": "upright",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "dispiacere",
+          "match": "reference_lookup",
+          "id": "S01",
+          "suit": "picche",
+          "rank": 1,
+          "suit_zh": "黑桃",
+          "title_it": "Dispiacere",
+          "title_zh": "悲伤",
+          "common_zh": "令人难过的消息",
+          "reference_face_note_zh": null,
+          "orientation": "upright",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "messaggero",
+          "match": "reference_lookup",
+          "id": "D11",
+          "suit": "quadri",
+          "rank": 11,
+          "suit_zh": "方块",
+          "title_it": "Messaggiero",
+          "title_zh": "信使",
+          "common_zh": "中间人、消息送达",
+          "reference_face_note_zh": null,
+          "orientation": "upright",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "consolante sorpresa",
+        "match": "reference_lookup",
+        "id": "C06",
+        "suit": "fiori",
+        "rank": 6,
+        "suit_zh": "梅花",
+        "title_it": "Consolante sorpresa",
+        "title_zh": "令人欣慰的意外",
+        "common_zh": "不期而至的收获",
+        "reference_face_note_zh": null,
+        "orientation": "upright",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "dispiacere",
+        "match": "reference_lookup",
+        "id": "S01",
+        "suit": "picche",
+        "rank": 1,
+        "suit_zh": "黑桃",
+        "title_it": "Dispiacere",
+        "title_zh": "悲伤",
+        "common_zh": "令人难过的消息",
+        "reference_face_note_zh": null,
+        "orientation": "upright",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "messaggero",
+        "match": "reference_lookup",
+        "id": "D11",
+        "suit": "quadri",
+        "rank": 11,
+        "suit_zh": "方块",
+        "title_it": "Messaggiero",
+        "title_zh": "信使",
+        "common_zh": "中间人、消息送达",
+        "reference_face_note_zh": null,
+        "orientation": "upright",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

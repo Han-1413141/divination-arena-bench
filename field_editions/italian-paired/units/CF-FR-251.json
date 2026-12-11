@@ -1,0 +1,118 @@
+{
+  "case_id": "CF-FR-251",
+  "method": "french_cartomancy",
+  "form": {
+    "context": "临近学年末。一名学生本学年成绩有起伏，部分科目成绩较弱。母亲丧偶，因工作繁忙，学生的姐姐也会帮忙。一名年轻老师愿意帮助。家长想知道这次学年评定的结果。",
+    "instructions": "只按题意选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这次公布的学年评定会准许这名学生升班吗？列有待补科目也算准许升班。",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "52 张法式纸牌，Kapherus 方法",
+      "layout": "切牌两张，主列五张，额外统计主列的红黑花色。",
+      "cards": [
+        {
+          "source_name": "6 cuori",
+          "zh": "红心六",
+          "rank": 6,
+          "suit": "cuori 红心",
+          "layout_position": "切牌1",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": ""
+        },
+        {
+          "source_name": "re cuori",
+          "zh": "红心国王",
+          "rank": "re",
+          "suit": "cuori 红心",
+          "layout_position": "切牌2",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": ""
+        },
+        {
+          "source_name": "donna di picche",
+          "zh": "黑桃王后",
+          "rank": "donna",
+          "suit": "picche 黑桃",
+          "layout_position": "主牌1",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "成年女性。"
+        },
+        {
+          "source_name": "7 fiori",
+          "zh": "梅花七",
+          "rank": 7,
+          "suit": "fiori 梅花",
+          "layout_position": "主牌2",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "投入精力、工作。"
+        },
+        {
+          "source_name": "re fiori",
+          "zh": "梅花国王",
+          "rank": "re",
+          "suit": "fiori 梅花",
+          "layout_position": "主牌3",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "男性、支持者。"
+        },
+        {
+          "source_name": "5 fiori",
+          "zh": "梅花五",
+          "rank": 5,
+          "suit": "fiori 梅花",
+          "layout_position": "主牌4",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "改变、行动、努力。"
+        },
+        {
+          "source_name": "5 quadri",
+          "zh": "方块五",
+          "rank": 5,
+          "suit": "quadri 方块",
+          "layout_position": "主牌5",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "行动后果、可达到的目标。"
+        }
+      ],
+      "orientation_policy": "按原题记录；未记的正逆位不作推断。",
+      "study_aids": {
+        "main_colors_in_order": [
+          "黑",
+          "黑",
+          "黑",
+          "黑",
+          "红"
+        ],
+        "main_color_counts": {
+          "红": 1,
+          "黑": 4
+        },
+        "equal_adjacent_main_ranks": [
+          [
+            4,
+            5
+          ]
+        ],
+        "source_color_rule": "按该读者所用五牌法，一红四黑偏向否，仍可有变化。"
+      }
+    }
+  }
+}

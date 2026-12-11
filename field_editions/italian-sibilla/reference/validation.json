@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "unit_tests_passed": 6,
+    "verified_source_bytes": 27391262,
+    "individually_inspected_printed_titles_and_corner_ranks": 52,
+    "verified_image_streams": 13,
+    "cases_read": 0,
+    "model_requests": 0
+  },
+  "source_sha256": "0f2372d81be0d57178cfabd180992bac3508e6ccae3ff5096593e8be9b445232",
+  "python": "3.13.6",
+  "artifact_sha256": {
+    "README.md": "460c0eae81357319256774ed97b0e8f4d527efcff91272a9550f50908cd34648",
+    "cards.json": "bda2e6b54693b2be38dc38dd4461c86d3f7a3e8766ab6eb8bc0e7a37d99af26d",
+    "sibilla.py": "c6e5d4a420c7583ddeae5fb2bd30ed4b01550dad0f794fb9bbf9d47f6bd3e807",
+    "sources.json": "601b372990e61f14f4bb57f8126fc2b7270ebeec98a13dbee6ed85d749adf93b",
+    "test_sibilla.py": "49d64cabcd2e741af0b61e959cd7cbfb521c633bed690b717223f9c0bc00d67e",
+    "integration.json": "36048c2e6de93113e4293e066174790f428fed0e446148b006cf4e0162e0dcdb",
+    "verify_reference.py": "193fde5bf5678cf271c804508d8ab78d0f02a01f385e44c99729cc79d441dccb"
+  }
+}

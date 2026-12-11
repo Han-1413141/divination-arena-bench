@@ -1,0 +1,56 @@
+{
+  "case_id": "RF-FB1A436E7D68",
+  "method": "tarot",
+  "view": "photo-archive",
+  "pre_reveal_context_zh": "题主要求辨认遮图中的内容。读者为两个候选分别列出牌，对其他候选没有公布牌。",
+  "original_question_facts": [
+    {
+      "id": "Q1",
+      "prompt": "图片中是什么？",
+      "options": [
+        "下一年的小日历",
+        "装有药物的小安瓿",
+        "毛绒泰迪熊",
+        "著名画家",
+        "吉他",
+        "动物园里的大象"
+      ]
+    }
+  ],
+  "draws": {
+    "draw-1": {
+      "deck_as_transcribed": "Ангелы-Хранители",
+      "cards": [
+        {
+          "original_name": "Рыцарь дисков",
+          "card": "星币骑士",
+          "orientation_as_reported": "未注明",
+          "position": "吉他第1张"
+        },
+        {
+          "original_name": "2 дисков",
+          "card": "星币二",
+          "orientation_as_reported": "未注明",
+          "position": "吉他第2张"
+        },
+        {
+          "original_name": "5 мечей",
+          "card": "宝剑五",
+          "orientation_as_reported": "未注明",
+          "position": "画家第1张"
+        },
+        {
+          "original_name": "8 дисков",
+          "card": "星币八",
+          "orientation_as_reported": "未注明",
+          "position": "画家第2张"
+        }
+      ]
+    }
+  },
+  "question_to_draw": {
+    "Q1": "draw-1"
+  },
+  "visual_input": "原题有图；本公开包不含图像",
+  "answer_text_included": false
+}

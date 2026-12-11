@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-CD564EA414B5",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "问事人的工作任务落后于进度，家事和其他工作也占用时间。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "到这一周结束前，问事人能完成这项工作吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "COSTANZA",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "MORTE",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "FEDELTA'",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "未注明方向",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "COSTANZA",
+          "match": "reference_lookup",
+          "id": "H10",
+          "suit": "cuori",
+          "rank": 10,
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心",
+          "common_zh": "坚持、长久",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "MORTE",
+          "match": "reference_lookup",
+          "id": "S05",
+          "suit": "picche",
+          "rank": 5,
+          "suit_zh": "黑桃",
+          "title_it": "Morte",
+          "title_zh": "死亡",
+          "common_zh": "某事告终、关系终止",
+          "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "FEDELTA'",
+          "match": "reference_lookup",
+          "id": "H09",
+          "suit": "cuori",
+          "rank": 9,
+          "suit_zh": "红心",
+          "title_it": "Fedeltà",
+          "title_zh": "忠诚",
+          "common_zh": "守信、持久的感情",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "COSTANZA",
+        "match": "reference_lookup",
+        "id": "H10",
+        "suit": "cuori",
+        "rank": 10,
+        "suit_zh": "红心",
+        "title_it": "Costanza",
+        "title_zh": "恒心",
+        "common_zh": "坚持、长久",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "MORTE",
+        "match": "reference_lookup",
+        "id": "S05",
+        "suit": "picche",
+        "rank": 5,
+        "suit_zh": "黑桃",
+        "title_it": "Morte",
+        "title_zh": "死亡",
+        "common_zh": "某事告终、关系终止",
+        "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "FEDELTA'",
+        "match": "reference_lookup",
+        "id": "H09",
+        "suit": "cuori",
+        "rank": 9,
+        "suit_zh": "红心",
+        "title_it": "Fedeltà",
+        "title_zh": "忠诚",
+        "common_zh": "守信、持久的感情",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

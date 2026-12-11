@@ -1,0 +1,362 @@
+{
+  "HX7764E3C111": {
+    "case_id": "HX7764E3C111",
+    "method": "western_horary",
+    "origin": "https://www.astro-ciel.com/t2085-objet-perdu#31811",
+    "original_chart_sha256": "f8f3e3af7e6032c2183ed60d63436a1ee75cc9aa9998c76f74c11278c9e0bb7e",
+    "same_querent_block": "Q-A",
+    "event_cluster": "HX7764E3C111",
+    "scoring_facts": 1,
+    "input_kind": "original_question_datetime_and_place",
+    "published_location": "马斯库什（Mascouche）",
+    "used_civil_datetime": "2012-05-29T18:24:00-04:00",
+    "used_iana_timezone": "America/Toronto",
+    "used_latitude": 45.75,
+    "used_longitude": -73.6,
+    "coordinate_basis": "原问仅标城市，坐标取市区代表点。开帖者随后确认初版盘有误，现存首帖图与订正后的月亮位置相符。",
+    "source_degree_controls_tropical": {
+      "ASC": 225.26666666666668,
+      "MC": 148.23333333333332,
+      "Moon": 172.8
+    },
+    "computed_fields": "完整盘、三种分宫、落宫、相位、顺逆由所披露输入重算。原站可核数值另列。"
+  },
+  "HXC1073F6CAD": {
+    "case_id": "HXC1073F6CAD",
+    "method": "western_horary",
+    "origin": "https://www.astro-ciel.com/t6017-trois-cd#102517",
+    "original_chart_sha256": "fba3fd5be5cff8f6d0e8641d2588b194c1cc8f88335bb60d088b186410e79a0c",
+    "same_querent_block": "Q-HXC1073F6CAD",
+    "event_cluster": "HXC1073F6CAD",
+    "scoring_facts": 1,
+    "input_kind": "original_question_datetime_and_place",
+    "published_location": "桑斯（Sens）",
+    "used_civil_datetime": "2013-12-25T19:19:00+01:00",
+    "used_iana_timezone": "Europe/Paris",
+    "used_latitude": 48.2,
+    "used_longitude": 3.283333333333333,
+    "coordinate_basis": "原问事图印有 48°12′N、3°17′E，世界时 18:19。",
+    "source_degree_controls_tropical": {
+      "ASC": 123.35388888888889,
+      "MC": 13.5375,
+      "Moon": 186.3113888888889
+    },
+    "computed_fields": "完整盘、三种分宫、落宫、相位、顺逆由所披露输入重算。原站可核数值另列。"
+  },
+  "HX1C68A1B9A6": {
+    "case_id": "HX1C68A1B9A6",
+    "method": "western_horary",
+    "origin": "https://www.astro-ciel.com/t3831-ou-sont-mes-cles#61002",
+    "original_chart_sha256": "7173dce7f1e2d9e942225df493da4d670c5f81ee0704dd2714e7fa89b96bb318",
+    "same_querent_block": "Q-A",
+    "event_cluster": "HX1C68A1B9A6",
+    "scoring_facts": 1,
+    "input_kind": "published_question_wheel",
+    "observed_time_note": "未标明钟点。2013-02-08 是题帖发布日期。",
+    "published_location": null,
+    "source_asc_mc_tropical_dms": [
+      [
+        25,
+        36
+      ],
+      [
+        282,
+        20
+      ]
+    ],
+    "source_10_body_tropical_dms": {
+      "太阳": [
+        320,
+        0
+      ],
+      "月亮": [
+        297,
+        8
+      ],
+      "水星": [
+        335,
+        2
+      ],
+      "金星": [
+        308,
+        8
+      ],
+      "火星": [
+        335,
+        9
+      ],
+      "木星": [
+        66,
+        28
+      ],
+      "土星": [
+        221,
+        26
+      ],
+      "天王星": [
+        5,
+        57
+      ],
+      "海王星": [
+        332,
+        21
+      ],
+      "冥王星": [
+        280,
+        36
+      ]
+    },
+    "dms_definition": "黄道起点为白羊座 0°，数组为绝对黄道度、角分、可选角秒。",
+    "source_first_6_cusps_tropical_dms": null,
+    "read_chart_offsets_from_asc_deg": [
+      0,
+      34.7,
+      57.4,
+      76.73,
+      98.7,
+      129.2
+    ],
+    "house_precision": "中间宫头由原图刻度读取，约 ±1°。",
+    "computed_fields": "依据记录黄经计算星座、角距相位、上升等宫、落宫。未推导原帖未公开的地点或时区。"
+  },
+  "HXCE7EDC8234": {
+    "case_id": "HXCE7EDC8234",
+    "method": "western_horary",
+    "origin": "https://www.astro-ciel.com/t14952-qh-ou-est-mon-porte-feuille#324035",
+    "original_chart_sha256": "ed6caf254efcbd71f96c6f252dea36cabcac476d2efd5ed15a0a5bbc0c6cc187",
+    "same_querent_block": "Q-HXCE7EDC8234",
+    "event_cluster": "HXCE7EDC8234",
+    "scoring_facts": 1,
+    "input_kind": "published_question_wheel",
+    "observed_time_note": "2018-01-22 19:57（民用时间，地点仅私信提供）",
+    "published_location": null,
+    "source_asc_mc_tropical_dms": [
+      [
+        152,
+        48
+      ],
+      [
+        55,
+        15
+      ]
+    ],
+    "source_10_body_tropical_dms": {
+      "太阳": [
+        302,
+        42
+      ],
+      "月亮": [
+        6,
+        39
+      ],
+      "水星": [
+        286,
+        27
+      ],
+      "金星": [
+        305,
+        56
+      ],
+      "火星": [
+        237,
+        41
+      ],
+      "木星": [
+        230,
+        11
+      ],
+      "土星": [
+        273,
+        52
+      ],
+      "天王星": [
+        24,
+        45
+      ],
+      "海王星": [
+        342,
+        29
+      ],
+      "冥王星": [
+        289,
+        31
+      ]
+    },
+    "dms_definition": "黄道起点为白羊座 0°，数组为绝对黄道度、角分、可选角秒。",
+    "source_first_6_cusps_tropical_dms": null,
+    "read_chart_offsets_from_asc_deg": [
+      0,
+      21.6,
+      48.6,
+      82.45,
+      119.5,
+      152.4
+    ],
+    "house_precision": "中间宫头由原图刻度读取，约 ±1°。",
+    "computed_fields": "依据记录黄经计算星座、角距相位、上升等宫、落宫。未推导原帖未公开的地点或时区。"
+  },
+  "HX3CE5A44643": {
+    "case_id": "HX3CE5A44643",
+    "method": "western_horary",
+    "origin": "https://www.astro-ciel.com/t6914-cb-retrouvee#120580",
+    "original_chart_sha256": "4665f26ba045039db4e129ff2cda4cd2d08755ff22fd35e30893601bd51d12fa",
+    "same_querent_block": "Q-HX3CE5A44643",
+    "event_cluster": "HX3CE5A44643",
+    "scoring_facts": 1,
+    "input_kind": "published_question_wheel",
+    "observed_time_note": "2014-05-05 19:26（民用时间，原帖未写时区）",
+    "published_location": null,
+    "source_asc_mc_tropical_dms": [
+      [
+        208,
+        0,
+        20
+      ],
+      [
+        124,
+        6,
+        54
+      ]
+    ],
+    "source_10_body_tropical_dms": {
+      "太阳": [
+        45,
+        8,
+        20
+      ],
+      "月亮": [
+        119,
+        45,
+        23
+      ],
+      "水星": [
+        56,
+        11,
+        20
+      ],
+      "金星": [
+        3,
+        2,
+        7
+      ],
+      "火星": [
+        190,
+        22,
+        27
+      ],
+      "木星": [
+        105,
+        41,
+        40
+      ],
+      "土星": [
+        230,
+        23,
+        48
+      ],
+      "天王星": [
+        14,
+        18,
+        30
+      ],
+      "海王星": [
+        337,
+        15,
+        49
+      ],
+      "冥王星": [
+        283,
+        28,
+        26
+      ]
+    },
+    "dms_definition": "黄道起点为白羊座 0°，数组为绝对黄道度、角分、可选角秒。",
+    "source_first_6_cusps_tropical_dms": [
+      [
+        208,
+        0,
+        20
+      ],
+      [
+        235,
+        51
+      ],
+      [
+        268,
+        27
+      ],
+      [
+        304,
+        6,
+        54
+      ],
+      [
+        337,
+        33
+      ],
+      [
+        5,
+        30
+      ]
+    ],
+    "read_chart_offsets_from_asc_deg": null,
+    "house_precision": "采用原图表列的宫头数值。",
+    "computed_fields": "依据记录黄经计算星座、角距相位、上升等宫、落宫。未推导原帖未公开的地点或时区。"
+  },
+  "HX4D45C9672D": {
+    "case_id": "HX4D45C9672D",
+    "method": "western_horary",
+    "origin": "https://astropro.ru/?id=4350&p=frum",
+    "original_chart_sha256": null,
+    "same_querent_block": "Q-HX4D45C9672D",
+    "event_cluster": "HX4D45C9672D",
+    "scoring_facts": 1,
+    "input_kind": "original_question_datetime_and_place",
+    "published_location": "彼尔姆",
+    "used_civil_datetime": "2010-09-14T20:48:00+06:00",
+    "used_iana_timezone": "Asia/Yekaterinburg",
+    "used_latitude": 58.01,
+    "used_longitude": 56.25,
+    "coordinate_basis": "原问仅标城市、UTC+6，坐标取市区代表点。",
+    "source_degree_controls_tropical": {
+      "ASC": 6
+    },
+    "computed_fields": "完整盘、三种分宫、落宫、相位、顺逆由所披露输入重算。原站可核数值另列。"
+  },
+  "HX9D4BE60302": {
+    "case_id": "HX9D4BE60302",
+    "method": "western_horary",
+    "origin": "https://www.revistastellium.com/?p=1218",
+    "original_chart_sha256": "64f47f8d9b2a37c4bb7f4ec6b121169e2a9c7144bf9abb5d0503c6ac6ede4c56",
+    "same_querent_block": "Q-HX9D4BE60302",
+    "event_cluster": "HX9D4BE60302",
+    "scoring_facts": 1,
+    "input_kind": "original_question_datetime_and_place",
+    "published_location": "格林尼治（美国康涅狄格州）",
+    "used_civil_datetime": "2022-01-01T20:20:00-05:00",
+    "used_iana_timezone": "America/New_York",
+    "used_latitude": 41.026,
+    "used_longitude": -73.628,
+    "coordinate_basis": "原图明确写 Greenwich, CT，使用市镇代表点。钟点写作 20:20 EST +5，依当地东部标准时间换算为翌日 01:20 UTC。",
+    "source_degree_controls_tropical": {
+      "ASC": 146.95,
+      "MC": 50.46666666666667,
+      "Moon": 271.45
+    },
+    "computed_fields": "完整盘、三种分宫、落宫、相位、顺逆由所披露输入重算。原站可核数值另列。",
+    "source_twelve_cusps_deg": [
+      146.95,
+      170.166667,
+      196.483333,
+      230.466667,
+      268.983333,
+      301.533333,
+      326.95,
+      350.166667,
+      16.483333,
+      50.466667,
+      88.983333,
+      121.533333
+    ]
+  }
+}

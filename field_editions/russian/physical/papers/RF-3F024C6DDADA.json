@@ -1,0 +1,300 @@
+{
+  "case_id": "RF-3F024C6DDADA",
+  "method": "tarot",
+  "form": {
+    "context": "题主把一件物品藏在三只杯子中的一只。原答把杯子分别称为红色（另有人称粉色）、绿色和蓝色。题主要求按颜色报杯子。",
+    "instructions": "原题展示题主的实物照片，本卷只保留能从赛前文字复核的线索及一位答手预先记录的牌。原答手可看到照片和此前的公开回复。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "物件藏在哪种颜色的杯子里？",
+        "options": [
+          "红色（粉色）",
+          "绿色",
+          "蓝色"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "请描述藏物，可报出名称，也可用形状、材质和用途说明它是什么。"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Таро Призраков",
+        "cards_in_source_order": [
+          {
+            "position": "红杯第1张",
+            "card": "权杖五",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "红杯第2张",
+            "card": "星币四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "红杯第3张",
+            "card": "圣杯侍从",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "绿杯",
+            "card": "月亮",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "蓝杯第1张",
+            "card": "宝剑二",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "蓝杯第2张",
+            "card": "教皇",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "蓝杯第3张",
+            "card": "皇后",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      },
+      "Q2": {
+        "deck": "Таро Призраков",
+        "cards_in_source_order": [
+          {
+            "position": "藏物第1张",
+            "card": "圣杯八",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "藏物第2张",
+            "card": "权杖九",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  },
+  "reference": {
+    "version": "card-reference-1.0.0",
+    "method": "tarot",
+    "position_guide": "原记牌位决定解释对象；顺序号只表示先后。没有指定过去、现在、未来等位置时，保留原始顺序。",
+    "combination_rules": [
+      "先看原记录赋予的位置，再以每张的象征解释该位置。没有指定牌位的牌组按给出的顺序阅读。",
+      "观察相邻牌的活动是否相互加强或牵制，同一花色接连出现时，可将它们的共同主题与不同阶段联系起来。",
+      "跳牌、底牌、综合牌分别保留原记录的功能。原记录只给等号或括注时，保留这种联系，计算过程与优先次序均以原例为准。"
+    ],
+    "by_question": {
+      "Q1": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "Таро Призраков",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "权杖五",
+              "orientation": "逆位",
+              "key": "w5",
+              "name_zh": "权杖五",
+              "name_en": "Five of Wands",
+              "core_meaning": "争持、同场较量和磨合",
+              "extended_meaning": "多人各执一杖，目标和动作未必协调",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "reading_for_orientation": "争执转入暗处，或开始停止无效竞争",
+              "suit_theme": "意志与行动、推动事务的方式",
+              "position_as_recorded": "红杯第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "星币四",
+              "orientation": "未记正逆",
+              "key": "p4",
+              "name_zh": "星币四",
+              "name_en": "Four of Pentacles",
+              "core_meaning": "保有资源，重视安全与控制",
+              "extended_meaning": "钱币占住手足的位置，提示持有也可能限制行动",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "保有资源，重视安全与控制",
+                "逆向参考": "过度紧握，或开始放松控制"
+              },
+              "suit_theme": "物质、实际技艺与资源",
+              "position_as_recorded": "红杯第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "圣杯侍从",
+              "orientation": "逆位",
+              "key": "cp",
+              "name_zh": "圣杯侍从",
+              "name_en": "Page of Cups",
+              "core_meaning": "敏感、想象、新的情感讯息",
+              "extended_meaning": "杯中出现意外形象，提示好奇和出乎意料的回应",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "reading_for_orientation": "情绪表达不稳，或内容超出经验",
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "红杯第3张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "月亮",
+              "orientation": "逆位",
+              "key": "18",
+              "name_zh": "月亮",
+              "name_en": "The Moon",
+              "core_meaning": "不确定、反射的影像和本能反应",
+              "extended_meaning": "暗处的道路提示所见有限，需关注尚未辨明之处",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "reading_for_orientation": "疑点渐清，或仍受片面印象影响",
+              "suit_theme": null,
+              "position_as_recorded": "绿杯",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "宝剑二",
+              "orientation": "未记正逆",
+              "key": "s2",
+              "name_zh": "宝剑二",
+              "name_en": "Two of Swords",
+              "core_meaning": "相持、暂时平衡与推迟选择",
+              "extended_meaning": "双剑交叉而眼睛被遮，提示信息与处境有限",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "相持、暂时平衡与推迟选择",
+                "逆向参考": "平衡难以维持，原先搁置的矛盾显现"
+              },
+              "suit_theme": "观念、辨别、语言及冲突",
+              "position_as_recorded": "蓝杯第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "教皇",
+              "orientation": "未记正逆",
+              "key": "5",
+              "name_zh": "教皇",
+              "name_en": "The Hierophant",
+              "core_meaning": "传授惯例，共同认可的准则",
+              "extended_meaning": "讲授者与听者可分别指教育关系的两端",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "传授惯例，共同认可的准则",
+                "逆向参考": "质疑传统，或形式压过理解"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "蓝杯第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "皇后",
+              "orientation": "未记正逆",
+              "key": "3",
+              "name_zh": "皇后",
+              "name_en": "The Empress",
+              "core_meaning": "滋养、丰盛和事物的成长",
+              "extended_meaning": "麦田、树木与舒适坐席把抽象关怀落实到实际供给",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "滋养、丰盛和事物的成长",
+                "逆向参考": "照料耗竭，或过多干预成长"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "蓝杯第3张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            }
+          ]
+        }
+      ],
+      "Q2": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "Таро Призраков",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "圣杯八",
+              "orientation": "逆位",
+              "key": "c8",
+              "name_zh": "圣杯八",
+              "name_en": "Eight of Cups",
+              "core_meaning": "主动离开已有所得，寻找其他意义",
+              "extended_meaning": "杯仍在原地，人物已经转身，强调取舍",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "reading_for_orientation": "徘徊难去，或回到尚未处理之事",
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "藏物第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "权杖九",
+              "orientation": "未记正逆",
+              "key": "w9",
+              "name_zh": "权杖九",
+              "name_en": "Nine of Wands",
+              "core_meaning": "经历压力后仍戒备，坚持守护",
+              "extended_meaning": "已有伤势与仍站立的姿态可同时成立",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "经历压力后仍戒备，坚持守护",
+                "逆向参考": "长期紧张造成疲惫，警戒反而碍事"
+              },
+              "suit_theme": "意志与行动、推动事务的方式",
+              "position_as_recorded": "藏物第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

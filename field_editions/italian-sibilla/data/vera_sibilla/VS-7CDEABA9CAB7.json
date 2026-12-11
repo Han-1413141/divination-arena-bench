@@ -1,0 +1,236 @@
+{
+  "case_id": "VS-7CDEABA9CAB7",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "问事人在等一封与工作有关的答复邮件。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这封回复会在本周内收到吗？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "Fedeltà",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "Falsità",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "Allegrezza al cuore",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 4,
+        "name_as_reported": "Vecchia Signora",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 5,
+        "name_as_reported": "Allegria",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "原帖明确标为逆位的照录，其他牌保持未注明。",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "Fedeltà",
+          "match": "reference_lookup",
+          "id": "H09",
+          "suit": "cuori",
+          "rank": 9,
+          "suit_zh": "红心",
+          "title_it": "Fedeltà",
+          "title_zh": "忠诚",
+          "common_zh": "守信、持久的感情",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "Falsità",
+          "match": "reference_lookup",
+          "id": "D04",
+          "suit": "quadri",
+          "rank": 4,
+          "suit_zh": "方块",
+          "title_it": "Falsità",
+          "title_zh": "虚假",
+          "common_zh": "欺骗、话不由衷",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "真相显露",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "Allegrezza al cuore",
+          "match": "reference_lookup",
+          "id": "H05",
+          "suit": "cuori",
+          "rank": 5,
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦",
+          "common_zh": "庆贺、订约",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "家庭争执",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 4,
+          "position": "主牌",
+          "reported_card": "Vecchia Signora",
+          "match": "reference_lookup",
+          "id": "S02",
+          "suit": "picche",
+          "rank": 2,
+          "suit_zh": "黑桃",
+          "title_it": "Vecchia Signora",
+          "title_zh": "年长妇人",
+          "common_zh": "经验、往事",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 5,
+          "position": "主牌",
+          "reported_card": "Allegria",
+          "match": "reference_lookup",
+          "id": "C09",
+          "suit": "fiori",
+          "rank": 9,
+          "suit_zh": "梅花",
+          "title_it": "Allegria",
+          "title_zh": "欢庆",
+          "common_zh": "聚会、喜事",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "Fedeltà",
+        "match": "reference_lookup",
+        "id": "H09",
+        "suit": "cuori",
+        "rank": 9,
+        "suit_zh": "红心",
+        "title_it": "Fedeltà",
+        "title_zh": "忠诚",
+        "common_zh": "守信、持久的感情",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "Falsità",
+        "match": "reference_lookup",
+        "id": "D04",
+        "suit": "quadri",
+        "rank": 4,
+        "suit_zh": "方块",
+        "title_it": "Falsità",
+        "title_zh": "虚假",
+        "common_zh": "欺骗、话不由衷",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "真相显露",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "Allegrezza al cuore",
+        "match": "reference_lookup",
+        "id": "H05",
+        "suit": "cuori",
+        "rank": 5,
+        "suit_zh": "红心",
+        "title_it": "Allegrezza al cuore",
+        "title_zh": "由衷的喜悦",
+        "common_zh": "庆贺、订约",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "家庭争执",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "4": {
+        "index": 4,
+        "position": "主牌",
+        "reported_card": "Vecchia Signora",
+        "match": "reference_lookup",
+        "id": "S02",
+        "suit": "picche",
+        "rank": 2,
+        "suit_zh": "黑桃",
+        "title_it": "Vecchia Signora",
+        "title_zh": "年长妇人",
+        "common_zh": "经验、往事",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "5": {
+        "index": 5,
+        "position": "主牌",
+        "reported_card": "Allegria",
+        "match": "reference_lookup",
+        "id": "C09",
+        "suit": "fiori",
+        "rank": 9,
+        "suit_zh": "梅花",
+        "title_it": "Allegria",
+        "title_zh": "欢庆",
+        "common_zh": "聚会、喜事",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

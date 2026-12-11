@@ -1,0 +1,35 @@
+{
+  "case_id": "RF-4D648C93E194",
+  "method": "tarot",
+  "form": {
+    "context": "题目要求辨认画面中的人体器官。原题给了图，当前只提供其候选名称。题目不涉及某名患者的诊断。",
+    "instructions": "这是一份遮图竞猜的文字诊断卷。原图未提供，历史参赛者可以观看图像及此前公开的回复。不得将成绩作为同图条件准确率。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "画面中的是哪个器官？",
+        "options": [
+          "肺",
+          "心脏",
+          "肝",
+          "胃",
+          "肾"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Pagan Cats",
+        "cards_in_source_order": [
+          {
+            "position": "所记牌",
+            "card": "圣杯十",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  }
+}

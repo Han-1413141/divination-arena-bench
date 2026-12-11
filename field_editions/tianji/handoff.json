@@ -1,0 +1,37 @@
+{
+  "edition": "tianji-original-whole-1.0.0",
+  "manifest_sha256": "fa0dc52d5dc4fef5b668242f18a5cdfaea981be7f499731f7add341d5fddefdd",
+  "holder_key_commitment_sha256": "3fe7760b61071f5074e2fd4ab5894089d035f01c666a988d3b7dd19b9623684a",
+  "prior_unique_liuyao_chart_signatures": 141,
+  "new_cases": 4,
+  "scored_whole_items": 4,
+  "unique_new_events": 4,
+  "historical_primary_or_linked_answers": 4,
+  "historical_correct": 1,
+  "human_evidence_classes": {
+    "same_round_native_first_prize": 2,
+    "linked_across_rounds": 1,
+    "same_round_award_and_rank_image_crosswalk": 1
+  },
+  "model_requests": 0,
+  "champion_comparison_by_class": {
+    "same_round_native_first_prize": {
+      "events": 2,
+      "covered": 2,
+      "correct": 1,
+      "accuracy": 0.5
+    },
+    "linked_across_rounds": {
+      "events": 1,
+      "covered": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "same_round_award_and_rank_image_crosswalk": {
+      "events": 1,
+      "covered": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  }
+}

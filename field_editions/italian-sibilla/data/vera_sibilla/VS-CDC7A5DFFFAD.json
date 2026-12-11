@@ -1,0 +1,196 @@
+{
+  "case_id": "VS-CDC7A5DFFFAD",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "发帖人昨天网购，正在等商家发货。当时正值圣诞节前。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "最迟明天能收到这次订购的包裹吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "ammalato",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "allegrezza al cuore",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "amica",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 4,
+        "name_as_reported": "sacerdote",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "未注明方向",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "ammalato",
+          "match": "reference_lookup",
+          "id": "S04",
+          "suit": "picche",
+          "rank": 4,
+          "suit_zh": "黑桃",
+          "title_it": "Ammalato",
+          "title_zh": "病人",
+          "common_zh": "精力衰退、事情停滞",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "allegrezza al cuore",
+          "match": "reference_lookup",
+          "id": "H05",
+          "suit": "cuori",
+          "rank": 5,
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦",
+          "common_zh": "庆贺、订约",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "amica",
+          "match": "reference_lookup",
+          "id": "C04",
+          "suit": "fiori",
+          "rank": 4,
+          "suit_zh": "梅花",
+          "title_it": "Amica",
+          "title_zh": "女友人",
+          "common_zh": "友谊、倾听",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 4,
+          "position": "主牌",
+          "reported_card": "sacerdote",
+          "match": "reference_lookup",
+          "id": "S13",
+          "suit": "picche",
+          "rank": 13,
+          "suit_zh": "黑桃",
+          "title_it": "Sacerdote",
+          "title_zh": "祭司",
+          "common_zh": "有威信的顾问、律法",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "ammalato",
+        "match": "reference_lookup",
+        "id": "S04",
+        "suit": "picche",
+        "rank": 4,
+        "suit_zh": "黑桃",
+        "title_it": "Ammalato",
+        "title_zh": "病人",
+        "common_zh": "精力衰退、事情停滞",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "allegrezza al cuore",
+        "match": "reference_lookup",
+        "id": "H05",
+        "suit": "cuori",
+        "rank": 5,
+        "suit_zh": "红心",
+        "title_it": "Allegrezza al cuore",
+        "title_zh": "由衷的喜悦",
+        "common_zh": "庆贺、订约",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "amica",
+        "match": "reference_lookup",
+        "id": "C04",
+        "suit": "fiori",
+        "rank": 4,
+        "suit_zh": "梅花",
+        "title_it": "Amica",
+        "title_zh": "女友人",
+        "common_zh": "友谊、倾听",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "4": {
+        "index": 4,
+        "position": "主牌",
+        "reported_card": "sacerdote",
+        "match": "reference_lookup",
+        "id": "S13",
+        "suit": "picche",
+        "rank": 13,
+        "suit_zh": "黑桃",
+        "title_it": "Sacerdote",
+        "title_zh": "祭司",
+        "common_zh": "有威信的顾问、律法",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

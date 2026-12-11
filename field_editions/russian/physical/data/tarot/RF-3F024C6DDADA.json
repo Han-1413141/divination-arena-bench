@@ -1,0 +1,82 @@
+{
+  "case_id": "RF-3F024C6DDADA",
+  "method": "tarot",
+  "form": {
+    "context": "题主把一件物品藏在三只杯子中的一只。原答把杯子分别称为红色（另有人称粉色）、绿色和蓝色。题主要求按颜色报杯子。",
+    "instructions": "原题展示题主的实物照片，本卷只保留能从赛前文字复核的线索及一位答手预先记录的牌。原答手可看到照片和此前的公开回复。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "物件藏在哪种颜色的杯子里？",
+        "options": [
+          "红色（粉色）",
+          "绿色",
+          "蓝色"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "请描述藏物，可报出名称，也可用形状、材质和用途说明它是什么。"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Таро Призраков",
+        "cards_in_source_order": [
+          {
+            "position": "红杯第1张",
+            "card": "权杖五",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "红杯第2张",
+            "card": "星币四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "红杯第3张",
+            "card": "圣杯侍从",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "绿杯",
+            "card": "月亮",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "蓝杯第1张",
+            "card": "宝剑二",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "蓝杯第2张",
+            "card": "教皇",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "蓝杯第3张",
+            "card": "皇后",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      },
+      "Q2": {
+        "deck": "Таро Призраков",
+        "cards_in_source_order": [
+          {
+            "position": "藏物第1张",
+            "card": "圣杯八",
+            "orientation_as_reported": "逆位"
+          },
+          {
+            "position": "藏物第2张",
+            "card": "权杖九",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  }
+}

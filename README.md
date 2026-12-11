@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[新增的真实问事与赛事附卷](field_editions/)收录 43 个事件、45 个不同事实问题，含新取得的冠军原答、跨牌法同案和逐案原始观测。原有 v1.8.0 和固定百题保持冻结。
+
 **[原始数据与题源](raw_data/README.md)** · [32 个分卷逐组出处](raw_data/catalog/README.md) · [249 案原始观测](raw_data/observations/cases.jsonl) · [上游原件和许可](raw_data/upstream/README.md) · [下载完整数据](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-v1.8.0-r1)
 
 v1.8.0 共 **249 个案例题包、290 个计分项、245 个事件组**。赛事主卷 142 案、165 项；24 份附卷 107 案、125 项。新增七份卢恩实占盘，涉及六组现实事项，按八项事实分别计分。揭晓前首个有方向的判断合计答中 1/8。[本批题目和判断条件](docs/RUNES_FOLLOWUP.md) · [先前的三道卢恩题](docs/RUNES_PRACTICE.md)

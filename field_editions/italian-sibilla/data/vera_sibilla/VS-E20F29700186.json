@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-E20F29700186",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "当事人正在等舞蹈演出的宣传单电子稿。她在晚上提出这个问题。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "含宣传单的邮件会在次日上午收到吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "BAMBINO",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "GRAN SIGNORE",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "AMMALATO",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "原帖没有逐张注明正逆位。",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "BAMBINO",
+          "match": "reference_lookup",
+          "id": "D07",
+          "suit": "quadri",
+          "rank": 7,
+          "suit_zh": "方块",
+          "title_it": "Bambino",
+          "title_zh": "孩子",
+          "common_zh": "开端、初步计划",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "GRAN SIGNORE",
+          "match": "reference_lookup",
+          "id": "H13",
+          "suit": "cuori",
+          "rank": 13,
+          "suit_zh": "红心",
+          "title_it": "Gran Signore",
+          "title_zh": "大人物",
+          "common_zh": "有影响力的帮助者",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "AMMALATO",
+          "match": "reference_lookup",
+          "id": "S04",
+          "suit": "picche",
+          "rank": 4,
+          "suit_zh": "黑桃",
+          "title_it": "Ammalato",
+          "title_zh": "病人",
+          "common_zh": "精力衰退、事情停滞",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "BAMBINO",
+        "match": "reference_lookup",
+        "id": "D07",
+        "suit": "quadri",
+        "rank": 7,
+        "suit_zh": "方块",
+        "title_it": "Bambino",
+        "title_zh": "孩子",
+        "common_zh": "开端、初步计划",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "GRAN SIGNORE",
+        "match": "reference_lookup",
+        "id": "H13",
+        "suit": "cuori",
+        "rank": 13,
+        "suit_zh": "红心",
+        "title_it": "Gran Signore",
+        "title_zh": "大人物",
+        "common_zh": "有影响力的帮助者",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "AMMALATO",
+        "match": "reference_lookup",
+        "id": "S04",
+        "suit": "picche",
+        "rank": 4,
+        "suit_zh": "黑桃",
+        "title_it": "Ammalato",
+        "title_zh": "病人",
+        "common_zh": "精力衰退、事情停滞",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

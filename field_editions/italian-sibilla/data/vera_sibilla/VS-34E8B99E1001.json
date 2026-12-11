@@ -1,0 +1,161 @@
+{
+  "case_id": "VS-34E8B99E1001",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "报考者下周参加驾照理论考试。他准备时间较少，模拟题通常只错一两道。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这次驾照理论考试能通过吗？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "Denaro",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "Amore",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "Leggerezza",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "前两张明确标逆位；第三张没有单列方向，抽牌者另引用它的正位释义。",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "Denaro",
+          "match": "reference_lookup",
+          "id": "H06",
+          "suit": "cuori",
+          "rank": 6,
+          "suit_zh": "红心",
+          "title_it": "Denaro",
+          "title_zh": "钱财",
+          "common_zh": "财物和资源",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "财务受阻（邻牌不利时）",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "Amore",
+          "match": "reference_lookup",
+          "id": "H04",
+          "suit": "cuori",
+          "rank": 4,
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情",
+          "common_zh": "情意、亲密关系",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "感情不专",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "Leggerezza",
+          "match": "reference_lookup",
+          "id": "C10",
+          "suit": "fiori",
+          "rank": 10,
+          "suit_zh": "梅花",
+          "title_it": "Leggerezza",
+          "title_zh": "轻率",
+          "common_zh": "草率、态度易变",
+          "reference_face_note_zh": null,
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    },
+    "reference_notes_in_original_prompt": {
+      "Denaro（逆）": "钱财困难、欠账或拖延。",
+      "Amore（逆）": "原帖列出感情偏失这一义项。",
+      "Leggerezza": "原帖谈到的正位义涵盖轻率与轻松。"
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "Denaro",
+        "match": "reference_lookup",
+        "id": "H06",
+        "suit": "cuori",
+        "rank": 6,
+        "suit_zh": "红心",
+        "title_it": "Denaro",
+        "title_zh": "钱财",
+        "common_zh": "财物和资源",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "财务受阻（邻牌不利时）",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "Amore",
+        "match": "reference_lookup",
+        "id": "H04",
+        "suit": "cuori",
+        "rank": 4,
+        "suit_zh": "红心",
+        "title_it": "Amore",
+        "title_zh": "爱情",
+        "common_zh": "情意、亲密关系",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "感情不专",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "Leggerezza",
+        "match": "reference_lookup",
+        "id": "C10",
+        "suit": "fiori",
+        "rank": 10,
+        "suit_zh": "梅花",
+        "title_it": "Leggerezza",
+        "title_zh": "轻率",
+        "common_zh": "草率、态度易变",
+        "reference_face_note_zh": null,
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "release": "field-v0.1.0",
+  "base_release": "v1.8.0",
+  "total": {
+    "events": 43,
+    "distinct_fact_questions": 45,
+    "case_forms": 47,
+    "method_question_presentations": 50
+  },
+  "by_collection": {
+    "意大利西比拉牌": {
+      "events": 17,
+      "distinct_fact_questions": 17,
+      "case_forms": 17,
+      "method_question_presentations": 17
+    },
+    "意大利同案与地方牌": {
+      "events": 4,
+      "distinct_fact_questions": 4,
+      "case_forms": 6,
+      "method_question_presentations": 6
+    },
+    "日本射覆与煮茶擂台": {
+      "events": 6,
+      "distinct_fact_questions": 6,
+      "case_forms": 7,
+      "method_question_presentations": 7
+    },
+    "西洋卜问寻物": {
+      "events": 7,
+      "distinct_fact_questions": 7,
+      "case_forms": 7,
+      "method_question_presentations": 7
+    },
+    "俄语塔罗射覆": {
+      "events": 5,
+      "distinct_fact_questions": 7,
+      "case_forms": 6,
+      "method_question_presentations": 9
+    },
+    "天机六爻联赛": {
+      "events": 4,
+      "distinct_fact_questions": 4,
+      "case_forms": 4,
+      "method_question_presentations": 4
+    }
+  },
+  "by_method_presentations": {
+    "corti_damore": 1,
+    "facile_sibilla_regionale": 1,
+    "french_cartomancy": 2,
+    "liuyao": 5,
+    "petit_lenormand": 1,
+    "runes": 1,
+    "tarot": 10,
+    "vera_sibilla": 17,
+    "western_horary": 7,
+    "yizhan_recorded": 5
+  },
+  "subjects_sent": 0
+}

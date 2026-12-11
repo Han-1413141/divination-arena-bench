@@ -1,0 +1,41 @@
+{
+  "edition": "spasateli-followup-photo-archive-1",
+  "case_count": 3,
+  "question_count": 3,
+  "printed_question_count": 3,
+  "methods": {
+    "tarot": 3
+  },
+  "cases": [
+    {
+      "id": "RF-D5FFABE64E4A",
+      "method": "tarot",
+      "path": "data/tarot/RF-D5FFABE64E4A.json",
+      "sha256": "0ffe6468c3a9b821efb8bd73b1f7b5b529815ce609cd4c55fbf8eebc8ee847ae",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RF-4D648C93E194",
+      "method": "tarot",
+      "path": "data/tarot/RF-4D648C93E194.json",
+      "sha256": "0828dd3fbe39d97c6d0c8f5e8142a23f3a9c440f510748fe1990e9b77f454c5d",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "RF-FB1A436E7D68",
+      "method": "tarot",
+      "path": "data/tarot/RF-FB1A436E7D68.json",
+      "sha256": "c7865f6112e5223fa85a0c9a7daa77f19ab1d774fd8b94b62c06baaac8b0bca5",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    }
+  ]
+}

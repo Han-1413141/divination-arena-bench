@@ -1,0 +1,71 @@
+{
+  "case_id": "CF-FR-472",
+  "method": "french_cartomancy",
+  "form": {
+    "context": "两人争吵后，男方不再主动联系，女方的电话和消息也一直没有得到回复。",
+    "instructions": "只按题意选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "接下来约一周内，男方会主动联系女方，或对她作出实质回复吗？仅要求她别再联系或辱骂她，不算实质回复。",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "52 张法式纸牌，原作者所用的 Annika 释义",
+      "layout": "三张正位牌，原帖牌面图标的先后次序。",
+      "cards": [
+        {
+          "source_name": "Tre quadri",
+          "zh": "方块三",
+          "rank": 3,
+          "suit": "quadri 方块",
+          "layout_position": "第1张",
+          "orientation": "正位",
+          "orientation_basis": "作者明说所用牌均按正位",
+          "reference_zh": "小幅收益或变化。"
+        },
+        {
+          "source_name": "Tre cuori",
+          "zh": "红心三",
+          "rank": 3,
+          "suit": "cuori 红心",
+          "layout_position": "第2张",
+          "orientation": "正位",
+          "orientation_basis": "作者明说所用牌均按正位",
+          "reference_zh": "小群体、情感增长。"
+        },
+        {
+          "source_name": "Cinque fiori",
+          "zh": "梅花五",
+          "rank": 5,
+          "suit": "fiori 梅花",
+          "layout_position": "第3张",
+          "orientation": "正位",
+          "orientation_basis": "作者明说所用牌均按正位",
+          "reference_zh": "付出努力、采取行动。"
+        }
+      ],
+      "orientation_policy": "按原题记录；未记的正逆位不作推断。",
+      "study_aids": {
+        "colors_in_order": [
+          "红",
+          "红",
+          "黑"
+        ],
+        "equal_adjacent_ranks": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "physical": {
+    "questions": 4,
+    "cases": 2,
+    "first_reader_correct": 0,
+    "formal_champion_coverage": 0,
+    "scorebook_salted_commitment": "5de86400b79af9c73d1d7f5d369b96a1296f6fb9e35039e938b942194548a735",
+    "manifest_sha256": "8c7a500f7d5838d2ccb9388d8b2bce7e3c12c9bc76a2445cab98702d85c82158",
+    "model_requests": 0
+  },
+  "diagnostic_only": {
+    "questions": 3,
+    "cases": 3,
+    "first_reader_correct": 0,
+    "formal_champion_coverage": 0,
+    "scorebook_salted_commitment": "5ba00dcda0239e4d71810dcc16bc35b4c32bdfb6c261db4cbdfc7b593011b2dc",
+    "manifest_sha256": "e5faead0ea9caf7c110f282dd33ad16affa769f3cbf7e4ffa802526dbd012a8c",
+    "model_requests": 0
+  },
+  "same_event_cup_reader": {
+    "cases": 1,
+    "same_scored_items": 2,
+    "new_scored_items": 0,
+    "correct": 2,
+    "out_of": 2,
+    "input_sha256": "9b01ffe8757e6d6e072499c918a7d07ecc28058a4d5e8ee3364dd11818c67664",
+    "comparison": "单独获题主整答肯定的一位并列杯奖答手。选择依据包含赛后信息。"
+  },
+  "screen": {
+    "source_pointers": 2106,
+    "whole_rounds": 26,
+    "distinct_question_reply_reveal_posts": 509,
+    "held_rounds": 21,
+    "source_books_unmodified": true
+  },
+  "roles": {
+    "verified_posts": 16,
+    "distinct_site_accounts": 10,
+    "cross_release_accounts": 8,
+    "detected_edit_notices": 0
+  }
+}

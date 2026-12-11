@@ -1,0 +1,156 @@
+{
+  "case_id": "VS-43E6CA4BACA3",
+  "method": "vera_sibilla",
+  "form": {
+    "context": "问事人向卖家提出了购买一本已售罄的书的报价，正在等答复。书价不高，问事人表示这本书并非非买不可。",
+    "instructions": "回答原问，使用选项文字。可查询这一案已列出的牌和牌义。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "卖家接受了这次买书的报价吗？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "recorded_draw": [
+      {
+        "order": 1,
+        "name_as_reported": "allegrezza al cuore",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 2,
+        "name_as_reported": "Sospiri",
+        "orientation_reported": "reversed",
+        "role": "主牌"
+      },
+      {
+        "order": 3,
+        "name_as_reported": "Mercante",
+        "orientation_reported": "unknown",
+        "role": "主牌"
+      }
+    ],
+    "orientation_note": "逆位有标记，其他牌未另写正位",
+    "layout": "按原帖顺序列出切牌（若有）与主牌。各自的首位仅指第一个列出的牌。",
+    "reference_note": "参考版花色、点数和牌义与原帖实录分开。未记朝向时不按正位处理。",
+    "reference_cards": {
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified",
+      "observations": [
+        {
+          "index": 1,
+          "position": "主牌",
+          "reported_card": "allegrezza al cuore",
+          "match": "reference_lookup",
+          "id": "H05",
+          "suit": "cuori",
+          "rank": 5,
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦",
+          "common_zh": "庆贺、订约",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "家庭争执",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 2,
+          "position": "主牌",
+          "reported_card": "Sospiri",
+          "match": "reference_lookup",
+          "id": "S06",
+          "suit": "picche",
+          "rank": 6,
+          "suit_zh": "黑桃",
+          "title_it": "Sospiri",
+          "title_zh": "叹息",
+          "common_zh": "挂念、等待",
+          "reference_face_note_zh": null,
+          "orientation": "reversed",
+          "directional_gloss_zh": "等待结束",
+          "directional_school": "Il Crogiuolo (2026)"
+        },
+        {
+          "index": 3,
+          "position": "主牌",
+          "reported_card": "Mercante",
+          "match": "reference_lookup",
+          "id": "D13",
+          "suit": "quadri",
+          "rank": 13,
+          "suit_zh": "方块",
+          "title_it": "Mercante",
+          "title_zh": "商人",
+          "common_zh": "交易、营生",
+          "reference_face_note_zh": "原牌的商人也有不可信的一面。",
+          "orientation": "unknown",
+          "directional_gloss_zh": null,
+          "directional_school": null
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "card": {
+      "1": {
+        "index": 1,
+        "position": "主牌",
+        "reported_card": "allegrezza al cuore",
+        "match": "reference_lookup",
+        "id": "H05",
+        "suit": "cuori",
+        "rank": 5,
+        "suit_zh": "红心",
+        "title_it": "Allegrezza al cuore",
+        "title_zh": "由衷的喜悦",
+        "common_zh": "庆贺、订约",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "家庭争执",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "2": {
+        "index": 2,
+        "position": "主牌",
+        "reported_card": "Sospiri",
+        "match": "reference_lookup",
+        "id": "S06",
+        "suit": "picche",
+        "rank": 6,
+        "suit_zh": "黑桃",
+        "title_it": "Sospiri",
+        "title_zh": "叹息",
+        "common_zh": "挂念、等待",
+        "reference_face_note_zh": null,
+        "orientation": "reversed",
+        "directional_gloss_zh": "等待结束",
+        "directional_school": "Il Crogiuolo (2026)"
+      },
+      "3": {
+        "index": 3,
+        "position": "主牌",
+        "reported_card": "Mercante",
+        "match": "reference_lookup",
+        "id": "D13",
+        "suit": "quadri",
+        "rank": 13,
+        "suit_zh": "方块",
+        "title_it": "Mercante",
+        "title_zh": "商人",
+        "common_zh": "交易、营生",
+        "reference_face_note_zh": "原牌的商人也有不可信的一面。",
+        "orientation": "unknown",
+        "directional_gloss_zh": null,
+        "directional_school": null
+      }
+    }
+  }
+}

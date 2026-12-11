@@ -1,0 +1,890 @@
+{
+  "reference_edition": "Masenghini-0027",
+  "schema_version": 1,
+  "cards": [
+    {
+      "id": "H01",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 1,
+      "title_it": "Conversazione",
+      "title_zh": "交谈",
+      "aliases_it": [],
+      "common_zh": "约见、商谈",
+      "reverse_example_zh": "意见未定",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "H02",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 2,
+      "title_it": "Casa",
+      "title_zh": "房屋",
+      "aliases_it": [],
+      "common_zh": "家人、居所",
+      "reverse_example_zh": "家庭不和",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "H03",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 3,
+      "title_it": "Belvedere",
+      "title_zh": "眺望台",
+      "aliases_it": [],
+      "common_zh": "等待中的人或消息临近",
+      "reverse_example_zh": "延迟",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "H04",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 4,
+      "title_it": "Amore",
+      "title_zh": "爱情",
+      "aliases_it": [],
+      "common_zh": "情意、亲密关系",
+      "reverse_example_zh": "感情不专",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 1,
+        "column": 4
+      }
+    },
+    {
+      "id": "H05",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 5,
+      "title_it": "Allegrezza al cuore",
+      "title_zh": "由衷的喜悦",
+      "aliases_it": [
+        "Allegrezza del cuore"
+      ],
+      "common_zh": "庆贺、订约",
+      "reverse_example_zh": "家庭争执",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "H06",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 6,
+      "title_it": "Denaro",
+      "title_zh": "钱财",
+      "aliases_it": [
+        "Denari"
+      ],
+      "common_zh": "财物和资源",
+      "reverse_example_zh": "财务受阻（邻牌不利时）",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "H07",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 7,
+      "title_it": "Artista",
+      "title_zh": "艺术家",
+      "aliases_it": [
+        "Letterato",
+        "Letterato o Artista"
+      ],
+      "common_zh": "学业、智识工作",
+      "reverse_example_zh": "犹豫",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "H08",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 8,
+      "title_it": "Speranza",
+      "title_zh": "希望",
+      "aliases_it": [],
+      "common_zh": "期盼、转机",
+      "reverse_example_zh": "期望落空",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 2,
+        "column": 4
+      }
+    },
+    {
+      "id": "H09",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 9,
+      "title_it": "Fedeltà",
+      "title_zh": "忠诚",
+      "aliases_it": [],
+      "common_zh": "守信、持久的感情",
+      "reverse_example_zh": "失信",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "H10",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 10,
+      "title_it": "Costanza",
+      "title_zh": "恒心",
+      "aliases_it": [],
+      "common_zh": "坚持、长久",
+      "reverse_example_zh": "缺乏持久性",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "H11",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 11,
+      "title_it": "L’Amante",
+      "title_zh": "男恋人",
+      "aliases_it": [
+        "Amante"
+      ],
+      "common_zh": "涉及感情的男性",
+      "reverse_example_zh": "感情上的自利",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "H12",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 12,
+      "title_it": "L’Amatrice",
+      "title_zh": "女恋人",
+      "aliases_it": [
+        "Amatrice"
+      ],
+      "common_zh": "涉及感情的女性",
+      "reverse_example_zh": "感情上的不坦诚",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 3,
+        "column": 4
+      }
+    },
+    {
+      "id": "H13",
+      "suit": "cuori",
+      "suit_zh": "红心",
+      "rank": 13,
+      "title_it": "Gran Signore",
+      "title_zh": "大人物",
+      "aliases_it": [],
+      "common_zh": "有影响力的帮助者",
+      "reverse_example_zh": "滥用影响力",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "id": "D01",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 1,
+      "title_it": "Stanza",
+      "title_zh": "房间",
+      "aliases_it": [],
+      "common_zh": "私人空间、私下商谈",
+      "reverse_example_zh": "秘密传开",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 4,
+        "column": 1
+      }
+    },
+    {
+      "id": "D02",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 2,
+      "title_it": "Lettera",
+      "title_zh": "信",
+      "aliases_it": [],
+      "common_zh": "消息、文件",
+      "reverse_example_zh": "音讯受阻",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 4,
+        "column": 2
+      }
+    },
+    {
+      "id": "D03",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 3,
+      "title_it": "Donna di servizio",
+      "title_zh": "女佣",
+      "aliases_it": [],
+      "common_zh": "帮忙、馈赠",
+      "reverse_example_zh": "请求落空",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 4,
+        "column": 3
+      }
+    },
+    {
+      "id": "D04",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 4,
+      "title_it": "Falsità",
+      "title_zh": "虚假",
+      "aliases_it": [],
+      "common_zh": "欺骗、话不由衷",
+      "reverse_example_zh": "真相显露",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 4,
+        "column": 4
+      }
+    },
+    {
+      "id": "D05",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 5,
+      "title_it": "Malinconia",
+      "title_zh": "惆怅",
+      "aliases_it": [],
+      "common_zh": "怀旧、失落",
+      "reverse_example_zh": "忧伤加重",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 5,
+        "column": 1
+      }
+    },
+    {
+      "id": "D06",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 6,
+      "title_it": "Pensiero",
+      "title_zh": "思考",
+      "aliases_it": [],
+      "common_zh": "筹划、作决定",
+      "reverse_example_zh": "心存疑问",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "id": "D07",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 7,
+      "title_it": "Bambino",
+      "title_zh": "孩子",
+      "aliases_it": [],
+      "common_zh": "开端、初步计划",
+      "reverse_example_zh": "不成熟",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 5,
+        "column": 3
+      }
+    },
+    {
+      "id": "D08",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 8,
+      "title_it": "Omaggio di preziosi",
+      "title_zh": "贵重赠礼",
+      "aliases_it": [
+        "Presente di pietre preziose",
+        "Dono di pietre preziose"
+      ],
+      "common_zh": "赠予、提议",
+      "reverse_example_zh": "价值有限",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 5,
+        "column": 4
+      },
+      "selected_face_note_zh": "牌面另提劝告和阻碍。"
+    },
+    {
+      "id": "D09",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 9,
+      "title_it": "I Deliranti",
+      "title_zh": "失态的人们",
+      "aliases_it": [
+        "Deliranti"
+      ],
+      "common_zh": "混乱、失去节制",
+      "reverse_example_zh": "判断失误",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 6,
+        "column": 1
+      }
+    },
+    {
+      "id": "D10",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 10,
+      "title_it": "Ladro",
+      "title_zh": "窃贼",
+      "aliases_it": [],
+      "common_zh": "失物、受损",
+      "reverse_example_zh": "阻力加重",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 6,
+        "column": 2
+      }
+    },
+    {
+      "id": "D11",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 11,
+      "title_it": "Messaggiero",
+      "title_zh": "信使",
+      "aliases_it": [
+        "Messaggero",
+        "Messaggiere"
+      ],
+      "common_zh": "中间人、消息送达",
+      "reverse_example_zh": "消息延迟",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 6,
+        "column": 3
+      }
+    },
+    {
+      "id": "D12",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 12,
+      "title_it": "Donna maritata",
+      "title_zh": "已婚女子",
+      "aliases_it": [],
+      "common_zh": "成熟、有担当的女性",
+      "reverse_example_zh": "嫉妒",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 6,
+        "column": 4
+      },
+      "selected_face_note_zh": "老版牌面将此人物与嫉妒相联。"
+    },
+    {
+      "id": "D13",
+      "suit": "quadri",
+      "suit_zh": "方块",
+      "rank": 13,
+      "title_it": "Mercante",
+      "title_zh": "商人",
+      "aliases_it": [],
+      "common_zh": "交易、营生",
+      "reverse_example_zh": "经营失当",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 12,
+        "column": 2
+      },
+      "selected_face_note_zh": "原牌的商人也有不可信的一面。"
+    },
+    {
+      "id": "C01",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 1,
+      "title_it": "Imeneo",
+      "title_zh": "婚姻",
+      "aliases_it": [],
+      "common_zh": "正式结合、签约",
+      "reverse_example_zh": "关系中重物质",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "id": "C02",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 2,
+      "title_it": "Superbia",
+      "title_zh": "骄傲",
+      "aliases_it": [],
+      "common_zh": "自负或重外表；另有正位取获胜的读法",
+      "reverse_example_zh": "虚荣",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 7,
+        "column": 2
+      },
+      "selected_face_note_zh": "牌面着重虚荣。"
+    },
+    {
+      "id": "C03",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 3,
+      "title_it": "Viaggio",
+      "title_zh": "旅行",
+      "aliases_it": [],
+      "common_zh": "出行、迁动",
+      "reverse_example_zh": "若问行期则可能推迟",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 7,
+        "column": 3
+      }
+    },
+    {
+      "id": "C04",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 4,
+      "title_it": "Amica",
+      "title_zh": "女友人",
+      "aliases_it": [],
+      "common_zh": "友谊、倾听",
+      "reverse_example_zh": "实际援助",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 7,
+        "column": 4
+      }
+    },
+    {
+      "id": "C05",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 5,
+      "title_it": "Fortuna",
+      "title_zh": "好运",
+      "aliases_it": [],
+      "common_zh": "意外的机会、成功",
+      "reverse_example_zh": "进展较慢",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 8,
+        "column": 1
+      },
+      "selected_face_note_zh": "牌面明确将成功一义限于正位。"
+    },
+    {
+      "id": "C06",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 6,
+      "title_it": "Consolante sorpresa",
+      "title_zh": "令人欣慰的意外",
+      "aliases_it": [],
+      "common_zh": "不期而至的收获",
+      "reverse_example_zh": "出乎意料的失望",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 8,
+        "column": 2
+      }
+    },
+    {
+      "id": "C07",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 7,
+      "title_it": "Gran consolazione",
+      "title_zh": "莫大安慰",
+      "aliases_it": [],
+      "common_zh": "满足、安定",
+      "reverse_example_zh": "落空",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 8,
+        "column": 3
+      }
+    },
+    {
+      "id": "C08",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 8,
+      "title_it": "La Riunione",
+      "title_zh": "重聚",
+      "aliases_it": [
+        "Riunione"
+      ],
+      "common_zh": "重逢、和解",
+      "reverse_example_zh": "分开",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 8,
+        "column": 4
+      }
+    },
+    {
+      "id": "C09",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 9,
+      "title_it": "Allegria",
+      "title_zh": "欢庆",
+      "aliases_it": [],
+      "common_zh": "聚会、喜事",
+      "reverse_example_zh": "过度放纵",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 9,
+        "column": 1
+      }
+    },
+    {
+      "id": "C10",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 10,
+      "title_it": "Leggerezza",
+      "title_zh": "轻率",
+      "aliases_it": [],
+      "common_zh": "草率、态度易变",
+      "reverse_example_zh": "提高警觉",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 9,
+        "column": 2
+      }
+    },
+    {
+      "id": "C11",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 11,
+      "title_it": "Domestico",
+      "title_zh": "男仆",
+      "aliases_it": [],
+      "common_zh": "身边的男性助手或同事",
+      "reverse_example_zh": "不可靠",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 9,
+        "column": 3
+      },
+      "selected_face_note_zh": "此版牌面也给这位男仆赋有敌意。"
+    },
+    {
+      "id": "C12",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 12,
+      "title_it": "Giovine Fanciulla",
+      "title_zh": "少女",
+      "aliases_it": [
+        "Giovane Fanciulla",
+        "Giovanetta"
+      ],
+      "common_zh": "年轻女子、事情初起",
+      "reverse_example_zh": "尚未成熟",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 9,
+        "column": 4
+      },
+      "selected_face_note_zh": "老版另提心意易变。"
+    },
+    {
+      "id": "C13",
+      "suit": "fiori",
+      "suit_zh": "梅花",
+      "rank": 13,
+      "title_it": "Dottore",
+      "title_zh": "医生",
+      "aliases_it": [],
+      "common_zh": "专业人士、求助",
+      "reverse_example_zh": "建议失当",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 12,
+        "column": 3
+      }
+    },
+    {
+      "id": "S01",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 1,
+      "title_it": "Dispiacere",
+      "title_zh": "悲伤",
+      "aliases_it": [],
+      "common_zh": "令人难过的消息",
+      "reverse_example_zh": "短暂的不快",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "id": "S02",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 2,
+      "title_it": "Vecchia Signora",
+      "title_zh": "年长妇人",
+      "aliases_it": [],
+      "common_zh": "经验、往事",
+      "reverse_example_zh": "固执",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 10,
+        "column": 2
+      }
+    },
+    {
+      "id": "S03",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 3,
+      "title_it": "Vedovo",
+      "title_zh": "鳏夫",
+      "aliases_it": [],
+      "common_zh": "失去、孤单",
+      "reverse_example_zh": "离别之苦加深",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 10,
+        "column": 3
+      }
+    },
+    {
+      "id": "S04",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 4,
+      "title_it": "Ammalato",
+      "title_zh": "病人",
+      "aliases_it": [],
+      "common_zh": "精力衰退、事情停滞",
+      "reverse_example_zh": "外力造成停滞",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 10,
+        "column": 4
+      }
+    },
+    {
+      "id": "S05",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 5,
+      "title_it": "Morte",
+      "title_zh": "死亡",
+      "aliases_it": [],
+      "common_zh": "某事告终、关系终止",
+      "reverse_example_zh": "不确定",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 11,
+        "column": 1
+      },
+      "selected_face_note_zh": "此牌另有局面改变的印刷提示。"
+    },
+    {
+      "id": "S06",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 6,
+      "title_it": "Sospiri",
+      "title_zh": "叹息",
+      "aliases_it": [],
+      "common_zh": "挂念、等待",
+      "reverse_example_zh": "等待结束",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 11,
+        "column": 2
+      }
+    },
+    {
+      "id": "S07",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 7,
+      "title_it": "Disgrazia",
+      "title_zh": "灾祸",
+      "aliases_it": [],
+      "common_zh": "突变、损失",
+      "reverse_example_zh": "处境受制",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 11,
+        "column": 3
+      }
+    },
+    {
+      "id": "S08",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 8,
+      "title_it": "Gelosia",
+      "title_zh": "嫉妒",
+      "aliases_it": [
+        "Disperato per gelosia"
+      ],
+      "common_zh": "猜疑、妒意",
+      "reverse_example_zh": "怨恨加重",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 11,
+        "column": 4
+      }
+    },
+    {
+      "id": "S09",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 9,
+      "title_it": "Prigione",
+      "title_zh": "监牢",
+      "aliases_it": [],
+      "common_zh": "限制、束缚",
+      "reverse_example_zh": "束缚解除",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "id": "S10",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 10,
+      "title_it": "Militare",
+      "title_zh": "军人",
+      "aliases_it": [],
+      "common_zh": "意志、权威",
+      "reverse_example_zh": "隐藏的事情",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 13,
+        "column": 2
+      }
+    },
+    {
+      "id": "S11",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 11,
+      "title_it": "Il nemico",
+      "title_zh": "男敌人",
+      "aliases_it": [
+        "Nemico"
+      ],
+      "common_zh": "对手、阻挠",
+      "reverse_example_zh": "敌意暴露",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 13,
+        "column": 3
+      }
+    },
+    {
+      "id": "S12",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 12,
+      "title_it": "Nemica",
+      "title_zh": "女敌人",
+      "aliases_it": [],
+      "common_zh": "敌意、谗言",
+      "reverse_example_zh": "报复",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 13,
+        "column": 4
+      }
+    },
+    {
+      "id": "S13",
+      "suit": "picche",
+      "suit_zh": "黑桃",
+      "rank": 13,
+      "title_it": "Sacerdote",
+      "title_zh": "祭司",
+      "aliases_it": [],
+      "common_zh": "有威信的顾问、律法",
+      "reverse_example_zh": "不公",
+      "original_plate": {
+        "pdf_page": 1,
+        "row": 12,
+        "column": 4
+      }
+    }
+  ],
+  "source_ids": {
+    "aliases_it": [
+      "masenghini-0027",
+      "olivia",
+      "il-crogiuolo"
+    ],
+    "common_zh": [
+      "masenghini-0027",
+      "olivia",
+      "upright-blue-center",
+      "il-crogiuolo"
+    ],
+    "reverse_example_zh": "il-crogiuolo",
+    "original_plate": "masenghini-0027",
+    "selected_face_note_zh": "masenghini-0027"
+  }
+}

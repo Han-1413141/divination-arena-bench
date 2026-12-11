@@ -1,0 +1,49 @@
+{
+  "method": "vera_sibilla",
+  "version": "1.0",
+  "reference_edition": "Masenghini-0027",
+  "files": [
+    "README.md",
+    "cards.json",
+    "sibilla.py",
+    "sources.json",
+    "test_sibilla.py",
+    "integration.json",
+    "validation.json",
+    "verify_reference.py"
+  ],
+  "subject_runtime_files": [
+    "sibilla.py",
+    "cards.json"
+  ],
+  "source_research_only": [
+    "README.md",
+    "sources.json",
+    "validation.json"
+  ],
+  "python": "3.10+ standard library",
+  "call": "sibilla.spread(records, source_edition=\"unspecified\")",
+  "queryable_fields": [
+    "reported_card",
+    "index",
+    "position",
+    "orientation",
+    "id",
+    "suit",
+    "suit_zh",
+    "rank",
+    "title_it",
+    "title_zh",
+    "common_zh",
+    "directional_gloss_zh",
+    "directional_school",
+    "alternatives",
+    "reference_face_note_zh"
+  ],
+  "case_score_items": 0,
+  "restrictions": [
+    "正式受试只接收自己一案的公开牌序和与该案有关的查询返回。",
+    "检测到异版歧义时，原样保留 alternatives。",
+    "不得按陌生牌名补抽、补牌或补朝向。公开包不带 .study。"
+  ]
+}

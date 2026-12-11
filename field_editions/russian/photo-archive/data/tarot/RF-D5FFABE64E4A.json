@@ -1,0 +1,51 @@
+{
+  "case_id": "RF-D5FFABE64E4A",
+  "method": "tarot",
+  "form": {
+    "context": "题主给出一张遮挡过的照片，要求在所列人群中选一类。原图的可见部分没有进入此文字诊断卷。",
+    "instructions": "这是一份遮图竞猜的文字诊断卷。原图未提供，历史参赛者可以观看图像及此前公开的回复。不得将成绩作为同图条件准确率。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "照片里的人属于哪一类？",
+        "options": [
+          "家庭成员",
+          "跳伞者",
+          "正在演出的剧团",
+          "庭审参与者",
+          "瑜伽练习者",
+          "学生"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Универсальный ключ（Universal Key）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "星币侍从",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "皇帝",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "宝剑三",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "底牌",
+            "card": "正义",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  }
+}

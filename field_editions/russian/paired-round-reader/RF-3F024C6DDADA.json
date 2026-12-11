@@ -1,0 +1,204 @@
+{
+  "case_id": "RF-3F024C6DDADA",
+  "method": "tarot",
+  "form": {
+    "context": "题主把一件物品藏在三只杯子中的一只。原答把杯子分别称为红色（另有人称粉色）、绿色和蓝色。题主要求按颜色报杯子。",
+    "instructions": "这是同一道现场实物题的另一位读者的原盘。本卷提供文字线索，不提供原照片。题目、选项和评分项保持不变。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "物件藏在哪种颜色的杯子里？",
+        "options": [
+          "红色（粉色）",
+          "绿色",
+          "蓝色"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "请描述藏物，可报出名称，也可用形状、材质和用途说明它是什么。"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "塔罗（此答手未注明具体版式）",
+        "cards_in_source_order": [
+          {
+            "position": "粉色杯",
+            "card": "圣杯骑士",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "绿色杯",
+            "card": "权杖七",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "蓝色杯",
+            "card": "星币九",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      },
+      "Q2": {
+        "deck": "塔罗（此答手未注明具体版式）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "太阳",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "星币国王",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  },
+  "reference": {
+    "version": "card-reference-1.0.0",
+    "method": "tarot",
+    "position_guide": "原记牌位决定解释对象；顺序号只表示先后。没有指定过去、现在、未来等位置时，保留原始顺序。",
+    "combination_rules": [
+      "先看原记录赋予的位置，再以每张的象征解释该位置。没有指定牌位的牌组按给出的顺序阅读。",
+      "观察相邻牌的活动是否相互加强或牵制，同一花色接连出现时，可将它们的共同主题与不同阶段联系起来。",
+      "跳牌、底牌、综合牌分别保留原记录的功能。原记录只给等号或括注时，保留这种联系，计算过程与优先次序均以原例为准。"
+    ],
+    "by_question": {
+      "Q1": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "塔罗（此答手未注明具体版式）",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "圣杯骑士",
+              "orientation": "未记正逆",
+              "key": "cn",
+              "name_zh": "圣杯骑士",
+              "name_en": "Knight of Cups",
+              "core_meaning": "带着理想前来、邀约或传达感情",
+              "extended_meaning": "骑者持杯而行，可将姿态与实际进度分开理解",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "带着理想前来、邀约或传达感情",
+                "逆向参考": "许诺落空，或理想化使行动失实"
+              },
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "粉色杯",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "权杖七",
+              "orientation": "未记正逆",
+              "key": "w7",
+              "name_zh": "权杖七",
+              "name_en": "Seven of Wands",
+              "core_meaning": "在压力下守住立场",
+              "extended_meaning": "高低落差提示占有位置与维持位置的差别",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "在压力下守住立场",
+                "逆向参考": "被多方压力压倒，或不再愿意防守"
+              },
+              "suit_theme": "意志与行动、推动事务的方式",
+              "position_as_recorded": "绿色杯",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "星币九",
+              "orientation": "未记正逆",
+              "key": "p9",
+              "name_zh": "星币九",
+              "name_en": "Nine of Pentacles",
+              "core_meaning": "独立、物质保障与享用经营成果",
+              "extended_meaning": "园地和受训练的鸟提示经营、约束及自足",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "独立、物质保障与享用经营成果",
+                "逆向参考": "表面充裕但依赖隐含条件"
+              },
+              "suit_theme": "物质、实际技艺与资源",
+              "position_as_recorded": "蓝色杯",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            }
+          ]
+        }
+      ],
+      "Q2": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "塔罗（此答手未注明具体版式）",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "太阳",
+              "orientation": "未记正逆",
+              "key": "19",
+              "name_zh": "太阳",
+              "name_en": "The Sun",
+              "core_meaning": "明朗、活力、公开可见的进展",
+              "extended_meaning": "日光使事物清晰，也让原本隐藏的细节显现",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "明朗、活力、公开可见的进展",
+                "逆向参考": "喜悦减弱，进展迟来或自信过度"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "星币国王",
+              "orientation": "未记正逆",
+              "key": "pk",
+              "name_zh": "星币国王",
+              "name_en": "King of Pentacles",
+              "core_meaning": "稳健管理积累，承担物质责任",
+              "extended_meaning": "成熟园地与持币人物提示可持续的经营基础",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "稳健管理积累，承担物质责任",
+                "逆向参考": "占有欲强，资源管理变得僵硬"
+              },
+              "suit_theme": "物质、实际技艺与资源",
+              "position_as_recorded": "第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

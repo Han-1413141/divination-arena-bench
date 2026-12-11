@@ -1,0 +1,87 @@
+{
+  "case_id": "CF-LN-396",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "临近学年末。一名学生本学年成绩有起伏，部分科目成绩较弱。母亲丧偶，因工作繁忙，学生的姐姐也会帮忙。一名年轻老师愿意帮助。家长想知道这次学年评定的结果。",
+    "instructions": "只按题意选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这次公布的学年评定会准许这名学生升班吗？列有待补科目也算准许升班。",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Petit Lenormand",
+      "layout": "切牌两张；三张主牌从左到右，中间为中心，两端对读。",
+      "cards": [
+        {
+          "source_name": "Sole",
+          "zh": "太阳",
+          "rank": 31,
+          "suit": null,
+          "layout_position": "切牌1",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "成功、积极。"
+        },
+        {
+          "source_name": "Bouquet",
+          "zh": "花束",
+          "rank": 9,
+          "suit": null,
+          "layout_position": "切牌2",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "满意、好消息。"
+        },
+        {
+          "source_name": "Montagna",
+          "zh": "山",
+          "rank": 21,
+          "suit": null,
+          "layout_position": "主牌1",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "障碍、延迟。"
+        },
+        {
+          "source_name": "Cane",
+          "zh": "狗",
+          "rank": 18,
+          "suit": null,
+          "layout_position": "主牌2",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "忠诚、朋友、帮助。"
+        },
+        {
+          "source_name": "Sentiero",
+          "zh": "岔路",
+          "rank": 22,
+          "suit": null,
+          "layout_position": "主牌3",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "选择、不同去路。"
+        }
+      ],
+      "orientation_policy": "按原题记录；未记的正逆位不作推断。",
+      "study_aids": {
+        "reference_numbers": "数字为标准小雷诺曼牌号，原问按牌名记录。",
+        "mirror_pairs": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  }
+}

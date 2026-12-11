@@ -1,0 +1,61 @@
+{
+  "case_id": "CF-EC-804",
+  "method": "corti_damore",
+  "form": {
+    "context": "一名考生就同一次考试重新抽取三张 Corti d’amore，沿用 Otello 的释义。",
+    "instructions": "只按题意选择一个结果，返回选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这名考生通过这次考试了吗？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Corti d’amore",
+      "layout": "依发题人列出的三张牌顺序，无另列切牌。",
+      "cards": [
+        {
+          "source_name": "Tristezza / Sospiri",
+          "zh": "悲伤、叹息",
+          "rank": 6,
+          "suit": "picche 黑桃",
+          "layout_position": "第1张",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "等候时的忧虑。"
+        },
+        {
+          "source_name": "Gioia / Gran consolazione",
+          "zh": "喜悦、安慰",
+          "rank": 5,
+          "suit": "fiori 梅花",
+          "layout_position": "第2张",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "慰藉、期待之事。"
+        },
+        {
+          "source_name": "Morte",
+          "zh": "死亡、终止",
+          "rank": 5,
+          "suit": "picche 黑桃",
+          "layout_position": "第3张",
+          "orientation": "未记",
+          "orientation_basis": "原问没有标注方向",
+          "reference_zh": "表示某事告终。"
+        }
+      ],
+      "orientation_policy": "按原题记录；未记的正逆位不作推断。",
+      "study_aids": {
+        "source_scheme": "本案原问所用牌名与相应点数；不使用 Vera Sibilla 的对应牌序。"
+      }
+    }
+  }
+}

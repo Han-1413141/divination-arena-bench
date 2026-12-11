@@ -1,0 +1,226 @@
+{
+  "case_id": "RF-E1D3CB99CBF6",
+  "method": "tarot",
+  "form": {
+    "context": "题主喜欢造型独特的首饰和首饰盒。这次用的是一只青蛙形的盒子。原题强调物品的外形比报出品类更重要。",
+    "instructions": "原题展示题主的实物照片，本卷只保留能从赛前文字复核的线索及一位答手预先记录的牌。原答手可看到照片和此前的公开回复。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "盒子里放的是什么物件？"
+      },
+      {
+        "id": "Q2",
+        "prompt": "藏物有什么特别的造型？"
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "deck": "Ванесса（Vanessa Tarot）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "倒吊人",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "圣杯四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "圣杯五",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      },
+      "Q2": {
+        "deck": "Ванесса（Vanessa Tarot）",
+        "cards_in_source_order": [
+          {
+            "position": "第1张",
+            "card": "倒吊人",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第2张",
+            "card": "圣杯四",
+            "orientation_as_reported": "未注明"
+          },
+          {
+            "position": "第3张",
+            "card": "圣杯五",
+            "orientation_as_reported": "未注明"
+          }
+        ]
+      }
+    }
+  },
+  "reference": {
+    "version": "card-reference-1.0.0",
+    "method": "tarot",
+    "position_guide": "原记牌位决定解释对象；顺序号只表示先后。没有指定过去、现在、未来等位置时，保留原始顺序。",
+    "combination_rules": [
+      "先看原记录赋予的位置，再以每张的象征解释该位置。没有指定牌位的牌组按给出的顺序阅读。",
+      "观察相邻牌的活动是否相互加强或牵制，同一花色接连出现时，可将它们的共同主题与不同阶段联系起来。",
+      "跳牌、底牌、综合牌分别保留原记录的功能。原记录只给等号或括注时，保留这种联系，计算过程与优先次序均以原例为准。"
+    ],
+    "by_question": {
+      "Q1": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "Ванесса（Vanessa Tarot）",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "倒吊人",
+              "orientation": "未记正逆",
+              "key": "12",
+              "name_zh": "倒吊人",
+              "name_en": "The Hanged Man",
+              "core_meaning": "暂停行动，换一个角度理解处境",
+              "extended_meaning": "被悬起的人物改变了观察方向，也暗含暂时放手",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "暂停行动，换一个角度理解处境",
+                "逆向参考": "牺牲失去意义，或拖延本应作的调整"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "圣杯四",
+              "orientation": "未记正逆",
+              "key": "c4",
+              "name_zh": "圣杯四",
+              "name_en": "Four of Cups",
+              "core_meaning": "暂时冷淡，审视面前的选择",
+              "extended_meaning": "眼前既有的杯与递来的杯区分旧经验和新提议",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "暂时冷淡，审视面前的选择",
+                "逆向参考": "重新注意机会，或继续回避接触"
+              },
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "圣杯五",
+              "orientation": "未记正逆",
+              "key": "c5",
+              "name_zh": "圣杯五",
+              "name_en": "Five of Cups",
+              "core_meaning": "失落、哀惜和注意到损失",
+              "extended_meaning": "倾倒与仍立着的杯并存，可读出失去和保留两面",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "失落、哀惜和注意到损失",
+                "逆向参考": "开始接受损失，或反复回到遗憾"
+              },
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "第3张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            }
+          ]
+        }
+      ],
+      "Q2": [
+        {
+          "role_as_recorded": "原记主牌顺序",
+          "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。",
+          "deck_as_recorded": "Ванесса（Vanessa Tarot）",
+          "deck_note": "牌义以韦特–史密斯同名牌作参照。异版的形象、颜色、构图、指向和牌面细节须依实际版本。",
+          "cards": [
+            {
+              "source_card": "倒吊人",
+              "orientation": "未记正逆",
+              "key": "12",
+              "name_zh": "倒吊人",
+              "name_en": "The Hanged Man",
+              "core_meaning": "暂停行动，换一个角度理解处境",
+              "extended_meaning": "被悬起的人物改变了观察方向，也暗含暂时放手",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "暂停行动，换一个角度理解处境",
+                "逆向参考": "牺牲失去意义，或拖延本应作的调整"
+              },
+              "suit_theme": null,
+              "position_as_recorded": "第1张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "圣杯四",
+              "orientation": "未记正逆",
+              "key": "c4",
+              "name_zh": "圣杯四",
+              "name_en": "Four of Cups",
+              "core_meaning": "暂时冷淡，审视面前的选择",
+              "extended_meaning": "眼前既有的杯与递来的杯区分旧经验和新提议",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "暂时冷淡，审视面前的选择",
+                "逆向参考": "重新注意机会，或继续回避接触"
+              },
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "第2张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            },
+            {
+              "source_card": "圣杯五",
+              "orientation": "未记正逆",
+              "key": "c5",
+              "name_zh": "圣杯五",
+              "name_en": "Five of Cups",
+              "core_meaning": "失落、哀惜和注意到损失",
+              "extended_meaning": "倾倒与仍立着的杯并存，可读出失去和保留两面",
+              "source_ids": [
+                "WAITE",
+                "BUNNING",
+                "REVERSALS"
+              ],
+              "resolution": "identified",
+              "orientation_alternatives": {
+                "正向参考": "失落、哀惜和注意到损失",
+                "逆向参考": "开始接受损失，或反复回到遗憾"
+              },
+              "suit_theme": "情感、想象与人际回应",
+              "position_as_recorded": "第3张",
+              "position_meaning": "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
