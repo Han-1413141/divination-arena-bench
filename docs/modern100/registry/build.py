@@ -24,6 +24,11 @@ METHOD_NAMES = {
     "大六壬金口诀": "jinkoujue",
     "太乙时计": "taiyi_hourly",
     "小六壬扩展六宫": "xiaoliuren_extended_six_palaces",
+    "江氏小六壬": "xiaoliuren_jiang",
+    "elder_futhark": "runes",
+    "omikuji": "lot_oracle",
+    "小雷诺曼": "petit_lenormand",
+    "Vera Sibilla": "vera_sibilla",
 }
 HISTORICAL_RELEASE_COUNTS = {
     "v1.8.0": 202,
@@ -38,6 +43,7 @@ HISTORICAL_RELEASE_COUNTS = {
     "field-v0.9.0": 40,
     "field-v0.10.0": 46,
     "field-v0.11.0": 76,
+    "field-v0.12.0": 37,
 }
 
 
@@ -250,6 +256,28 @@ def collect() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         rows.append(event(release, case_id, [case_id], ["french_cartomancy"], french,
                           evidence_layer="public_reader_or_querent_then_outcome"))
 
+    release = "field-v0.12.0"
+    folder = "field_round12"
+    rows.extend(western_and_indian(f"{folder}/astro", release))
+    rows.extend(western_and_indian(f"{folder}/astro/supplement", release))
+    french = f"{folder}/europe/papers.json"
+    for case_id, case in read(french).items():
+        rows.append(event(release, case_id, [case_id], [case["deck"]], french,
+                          evidence_layer="public_reader_or_querent_then_outcome"))
+    rare = f"{folder}/rare/exam.json"
+    for case in read(rare):
+        if case["id"] == "F12-XLR-12":
+            # The date attached to the surviving reprint is not the date of the event.
+            continue
+        rows.append(event(release, case["id"], [case["id"]], [case["术式"]], rare,
+                          evidence_layer="author_retrospective",
+                          analysis_groups=["source_author:jiang-small-liuren:field12"]))
+    uncommon = f"{folder}/minority/public/research/source_index.json"
+    for case in read(uncommon)["rows"]:
+        if case["era"] == "modern":
+            rows.append(event(release, case["id"], [case["id"]], [case["method"]], uncommon,
+                              evidence_layer=case["evidence"]))
+
     events_seen = set()
     cases_seen: dict[str, str] = {}
     for row in rows:
@@ -272,6 +300,9 @@ def collect() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         "schema": 1,
         "modern_events": len(rows),
         "base_era_counts": dict(sorted(chronology.items())),
+        "later_undated_cases_outside_this_registry": [
+            {"case_id": "F12-XLR-12", "record_file": "field_round12/rare/source_index.json"}
+        ],
         "events_by_release": dict(release_counts),
         "events_by_native_method": dict(sorted(methods.items())),
         "gap_to_100_by_native_method": {name: max(0, 100-count) for name, count in sorted(methods.items())},

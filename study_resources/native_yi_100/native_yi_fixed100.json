@@ -1,0 +1,2610 @@
+{
+  "sort": [
+    "selection_priority",
+    "case_key",
+    "original_event_id"
+  ],
+  "full_total": 114,
+  "strict_case_target": 100,
+  "registry_sha256": "306005155dd0453c0c395c53b4fa8aefeeb7b483436560a88c3c68d539dde80b",
+  "rows": [
+    {
+      "release": "field-v0.4.0",
+      "original_event_id": "YZ-K804F2",
+      "register_path": "field_round4/case_index.json",
+      "evidence_layer": "prospective_registration_and_opened_box",
+      "analysis_groups": [],
+      "engine": "edition",
+      "case_key": "YZ-K804F2",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round4/japan/public/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "YZ-K804F2",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "72d61e3a0800a0ef988aee6542a4794ed110297466f6dcb97c93e3736208bf6e",
+      "selection_priority": 0,
+      "selection_layer": "registered_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "F11-YI-R01",
+      "register_path": "field_round11/english_yi/manifest.json",
+      "evidence_layer": "public_opening_and_participant_feedback",
+      "analysis_groups": [],
+      "engine": "file",
+      "case_key": "F11-YI-R01",
+      "native_method_label": "yizhan",
+      "paper_path": "field_round11/english_yi/papers/F11-YI-R01/yizhan-A.json",
+      "paper_source_sha256": "7748bd3549774ec52d32b3674b23037b30fe61ddcfe3f2f940dbdafce87beaeb",
+      "native_variant": "A",
+      "scoring_key": "F11-YI-R01",
+      "native_question_ids": [
+        "F11-YI-R01"
+      ],
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "20413db8715dd8b304d9e371c410b62eedce0acb3c0835d04d0e8654bc5105f9",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.10.0",
+      "original_event_id": "J10-32FB590C",
+      "register_path": "field_round10/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.10.0:MT13"
+      ],
+      "engine": "edition",
+      "case_key": "J10-32FB590C",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round10/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J10-32FB590C",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "d06dd84e0bc8971b588982ad929e895335d1785799eb822a79f64cae495c4b9b",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-03D0A830",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P02",
+        "respondent_group:5ch-iching:R16",
+        "session:5ch-iching:MP12-338"
+      ],
+      "engine": "edition",
+      "case_key": "J11-03D0A830",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-03D0A830",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "967aa4f147085df681fcf2c3d19438c67280bc2f1264d53d91302d8d0b9d908a",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-03EC870E",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P10",
+        "respondent_group:5ch-iching:P11",
+        "session:5ch-iching:MP13-92"
+      ],
+      "engine": "edition",
+      "case_key": "J11-03EC870E",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-03EC870E",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "2c8f4a4051bd17731d1bf16136d40f14b10a6f7bdbdb375d46f69f3f3a3b80a1",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-1003CE5A",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P04",
+        "respondent_group:5ch-iching:R02",
+        "session:5ch-iching:MP20-560"
+      ],
+      "engine": "edition",
+      "case_key": "J11-1003CE5A",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-1003CE5A",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "e61d211570ec21a292198bb6961ab711018cb47db0cffccacf1154eaa5c973f6",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-12DA80A1",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P04",
+        "respondent_group:5ch-iching:R01",
+        "session:5ch-iching:MP20-522"
+      ],
+      "engine": "edition",
+      "case_key": "J11-12DA80A1",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-12DA80A1",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "fcc19dadc918b5db48c0b5b2beb3a33e743759f9f370ca4e01db2b661525da55",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-1478827B",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P01",
+        "respondent_group:5ch-iching:R21",
+        "session:5ch-iching:MP15-683-684"
+      ],
+      "engine": "edition",
+      "case_key": "J11-1478827B",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-1478827B",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "261860bd62349326f8200c72471f06de7cca01ee313f59ced3544ab41327d0e9",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-4B0A4344",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H08",
+        "respondent_group:5ch-iching:R13",
+        "session:5ch-iching:MP02-420"
+      ],
+      "engine": "edition",
+      "case_key": "J11-4B0A4344",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-4B0A4344",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "e7251c22b9b813237035969f9db7d317ce9250389bee45ad21975ca1454d28c1",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-4D714F46",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P02",
+        "respondent_group:5ch-iching:P01",
+        "session:5ch-iching:MP16-266"
+      ],
+      "engine": "edition",
+      "case_key": "J11-4D714F46",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-4D714F46",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "43c9e02625b006f7c7815d4c304fe0bfeaa18ecfff833df90df12ce0767a017e",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-54AAF39D",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H02",
+        "respondent_group:5ch-iching:P02",
+        "session:5ch-iching:MP18-852"
+      ],
+      "engine": "edition",
+      "case_key": "J11-54AAF39D",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-54AAF39D",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "55d052f986256a9956a418c2a8fe8872b159691cc2436f987237aabd2e7dec69",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-668E234E",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H14",
+        "respondent_group:5ch-iching:P03",
+        "session:5ch-iching:MP13-127"
+      ],
+      "engine": "edition",
+      "case_key": "J11-668E234E",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-668E234E",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "b9a945866880076f34e826f54b207222c0fccbe5ac278569710bf94ee476a5c5",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-769BB296",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H13",
+        "respondent_group:5ch-iching:P03",
+        "session:5ch-iching:MP13-99"
+      ],
+      "engine": "edition",
+      "case_key": "J11-769BB296",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-769BB296",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "035e13b275aa937b49c196050347a3cd0b48390db3a9cf14e90cfd2a14d1cab0",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-874D0807",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P02",
+        "respondent_group:5ch-iching:P01",
+        "session:5ch-iching:MP13-43"
+      ],
+      "engine": "edition",
+      "case_key": "J11-874D0807",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-874D0807",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "d0894f42edb7b461e1a5529aad448ebebd55d90ffa225b5a3e81bd6eb5c3c3fb",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-87E3B6FA",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P01",
+        "respondent_group:5ch-iching:R21",
+        "session:5ch-iching:MP15-683-684"
+      ],
+      "engine": "edition",
+      "case_key": "J11-87E3B6FA",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-87E3B6FA",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "ca0681addd9f8e2a286ae8975d1e193cbca3ca01373e07664a24f1b55bf0b21e",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-88492E6F",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H02",
+        "respondent_group:5ch-iching:P02",
+        "session:5ch-iching:MP18-889"
+      ],
+      "engine": "edition",
+      "case_key": "J11-88492E6F",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-88492E6F",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "b42d827849550771441ce75abd340834c188d4feae260af695e62f82ba0744d7",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-90BB48B0",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P01",
+        "respondent_group:5ch-iching:P03",
+        "session:5ch-iching:MP15-914"
+      ],
+      "engine": "edition",
+      "case_key": "J11-90BB48B0",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-90BB48B0",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "6e3bebea3c524fbff97cc0a8a3583e57bc5974b73b6c1627e68e361c20c75e96",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-9DA5B894",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P01",
+        "respondent_group:5ch-iching:P02",
+        "session:5ch-iching:MP16-212"
+      ],
+      "engine": "edition",
+      "case_key": "J11-9DA5B894",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-9DA5B894",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "73579bce3fa0e504155271a2debd9ef9473a8051abc465590c8b5d4d332190e5",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-A449C02A",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H08",
+        "respondent_group:5ch-iching:P12",
+        "session:5ch-iching:MP02-428"
+      ],
+      "engine": "edition",
+      "case_key": "J11-A449C02A",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-A449C02A",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "7124841f5b47af85468c45584d07932a36c3d1c2d2878837e55ba24c360b8ff6",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-A5934D43",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P01",
+        "respondent_group:5ch-iching:P09",
+        "session:5ch-iching:MP16-436"
+      ],
+      "engine": "edition",
+      "case_key": "J11-A5934D43",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-A5934D43",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "7a48b5f46c9921ec9fc3c9111e5232409c8d32ca08b2fcf209df20b8e49459e5",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-AB62C683",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P04",
+        "respondent_group:5ch-iching:R03",
+        "session:5ch-iching:MP20-598"
+      ],
+      "engine": "edition",
+      "case_key": "J11-AB62C683",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-AB62C683",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4640f7b3560b506f837244ab53d9deb2134a89d8579c78b4ef35a1670d5bb5bd",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-E1A3B337",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P08",
+        "respondent_group:5ch-iching:R15",
+        "session:5ch-iching:MP02-918"
+      ],
+      "engine": "edition",
+      "case_key": "J11-E1A3B337",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-E1A3B337",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "8c6b8a92a2072c31f1419ec9c51f72fce05642ed1999f4b5d268d7934fb0fb99",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-E787E30D",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:H06",
+        "respondent_group:5ch-iching:P01",
+        "session:5ch-iching:MP16-371"
+      ],
+      "engine": "edition",
+      "case_key": "J11-E787E30D",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-E787E30D",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "742b3ac5da17f863d109ca8febf42f352940758ebdd8467c13923b4e204f8d0e",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-EBDB8BF1",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P04",
+        "respondent_group:5ch-iching:P06",
+        "session:5ch-iching:MP21-236"
+      ],
+      "engine": "edition",
+      "case_key": "J11-EBDB8BF1",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-EBDB8BF1",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4d13810703149ef5c28e27797e01fc5a4a5bd156c6ac8c5f1f4a9a85373b5baf",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-F0B60B94",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P04",
+        "respondent_group:5ch-iching:P07",
+        "session:5ch-iching:MP21-257"
+      ],
+      "engine": "edition",
+      "case_key": "J11-F0B60B94",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-F0B60B94",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "1bfdcd1bb4cafea9adbac319b5a6646ac04949e0b2bdc086adcc1fd9eb6b4368",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.11.0",
+      "original_event_id": "J11-FB9082CE",
+      "register_path": "field_round11/japan/public/yizhan/original/manifest.json",
+      "evidence_layer": "public_before_reveal",
+      "analysis_groups": [
+        "host_group:5ch-iching:P03",
+        "respondent_group:5ch-iching:P02",
+        "session:5ch-iching:MP16-170"
+      ],
+      "engine": "edition",
+      "case_key": "J11-FB9082CE",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round11/japan/public/yizhan/original",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J11-FB9082CE",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "96e6343c34efc8731713cfe09b59dd248086e338fadb0e1102006330cd96b24d",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-018DD6B3",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M18"
+      ],
+      "engine": "edition",
+      "case_key": "J9-018DD6B3",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-018DD6B3",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "a786c85ab5f7506a0eaf2673b54378722cf4a798cba4b00873ff793227a96af2",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-086F738C",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M31"
+      ],
+      "engine": "edition",
+      "case_key": "J9-086F738C",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-086F738C",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "359836f50f5ddfc917a8483c8d50c6bea160c6f4b82fef463c61afbf0af636dc",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-2F9626B7",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M31"
+      ],
+      "engine": "edition",
+      "case_key": "J9-2F9626B7",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-2F9626B7",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "fdfaad92c3a21f09deea92b2c2c6eff3715b23220dd2b19aa5ae017cdeddbe50",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-37B9A211",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M16"
+      ],
+      "engine": "edition",
+      "case_key": "J9-37B9A211",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-37B9A211",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "829250b8293cf92b41adf930ad92e2fdeb3b1ab6b82d9fde60b8ec307da29cae",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-3A67C091",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M20"
+      ],
+      "engine": "edition",
+      "case_key": "J9-3A67C091",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-3A67C091",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "eaa88e9bab6327d25bec197d7b3f38bce148a1d662dd32bf4ced5f65e3abce7f",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-56D5686A",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M33"
+      ],
+      "engine": "edition",
+      "case_key": "J9-56D5686A",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-56D5686A",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "bcde37ada20475641cd488b0e8682b0773925fe9ba079f89526ff2b40fd2bf9e",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-65FEC921",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M22"
+      ],
+      "engine": "edition",
+      "case_key": "J9-65FEC921",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-65FEC921",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "f32aaabd5f522ef068d7dcab275847d3e7a68b18527ce7c7d8575040dd2d90d2",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-6F0FC3E1",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M19"
+      ],
+      "engine": "edition",
+      "case_key": "J9-6F0FC3E1",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-6F0FC3E1",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "1311a3bde5e22e708c369136d9f7c0c937aa1fdc625c7978ca9c6a97100236f8",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-76673EF4",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M21"
+      ],
+      "engine": "edition",
+      "case_key": "J9-76673EF4",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-76673EF4",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "cdae4ef1f392e73895e792907b7812d20fd3d2a83f543cde6e076045f2e39fea",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-780657DC",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M28"
+      ],
+      "engine": "edition",
+      "case_key": "J9-780657DC",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-780657DC",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "9e98c5b038fcd3e308967fe091ce53b2e0c2241db2519e901e0c1f50ccd6666d",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-7D25932F",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M21"
+      ],
+      "engine": "edition",
+      "case_key": "J9-7D25932F",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-7D25932F",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "8f60bfc365abfb43a2c7457f7a6e4f7e8e6e4bc3c00e70cb5b81ccbca334d337",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-7E9924D0",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M33"
+      ],
+      "engine": "edition",
+      "case_key": "J9-7E9924D0",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-7E9924D0",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "2e5c956d8047fa61a05ad0c83e3818049cbbe4cef11073e2d95c2928f1ce332a",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-8D6D370F",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M19"
+      ],
+      "engine": "edition",
+      "case_key": "J9-8D6D370F",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-8D6D370F",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4da49a88493e28936cfeeba80d101164e68d43ad03d01b9f0f8d11205c5d59b4",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-9243B1F8",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M16"
+      ],
+      "engine": "edition",
+      "case_key": "J9-9243B1F8",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-9243B1F8",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "cb7404f51202613e1b39c6bdab957f0ea72cda512fe8dfb0bd31993767da95c6",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-986CBB1E",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M22"
+      ],
+      "engine": "edition",
+      "case_key": "J9-986CBB1E",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-986CBB1E",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "face94781e3bb61abba2446b298f067bf378dbc6fba27ffde2b1ed6f99555bbf",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-A0CA1C7C",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M20"
+      ],
+      "engine": "edition",
+      "case_key": "J9-A0CA1C7C",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-A0CA1C7C",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "6d4690882cbfe9c338598f8bcb76ffc8b1ec3e41467d8cbccd8c386515ab845f",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-B63F141E",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M18"
+      ],
+      "engine": "edition",
+      "case_key": "J9-B63F141E",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-B63F141E",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "f782a37ccb763140f6777b10e662f2c128741407f681907127302a554ed8cf28",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-B691B796",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M15"
+      ],
+      "engine": "edition",
+      "case_key": "J9-B691B796",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-B691B796",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "c3f9cc19674ccf72a1eba070dedc6d7a60bb33329c43cf350ca0ebb90e4db08b",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-BB9BCC61",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M14"
+      ],
+      "engine": "edition",
+      "case_key": "J9-BB9BCC61",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-BB9BCC61",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "dbc0907b13f4357d75a07348cd9fe59706ffe540dc6953eb6511a09e767f2824",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-DEE376F8",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M14"
+      ],
+      "engine": "edition",
+      "case_key": "J9-DEE376F8",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-DEE376F8",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "829aa57e1883fc735f2874fb626855de667836f04aa6d57522dc606eb3fd90dd",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-E0EF5C9D",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M14"
+      ],
+      "engine": "edition",
+      "case_key": "J9-E0EF5C9D",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-E0EF5C9D",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "deed4c71949e6253e0c210c0577264975e052796f31067d9f9018677091f298b",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-EAD82BEA",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M23"
+      ],
+      "engine": "edition",
+      "case_key": "J9-EAD82BEA",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-EAD82BEA",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "a556951f236e178bbb2db0185e62ead566afc28ca621d94471cbf305704ec6c2",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.9.0",
+      "original_event_id": "J9-F14DFF72",
+      "register_path": "field_round9/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.9.0:M23"
+      ],
+      "engine": "edition",
+      "case_key": "J9-F14DFF72",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round9/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "J9-F14DFF72",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "990b77999d58e880715ffa1f1cb94bd8a38c9dc06678b5e91ab41c7d5250d177",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-0D9510F1",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-0D9510F1",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-cc10a2a65f2b059501fe",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-0D9510F1",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "e26fb8bd8f99e9082dd8a4176b1514b9fc2f8c89b66c746838d2047c618f1688",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-0F628D1B",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:random_draw",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1499702025"
+      ],
+      "engine": "era",
+      "case_key": "JE-0F628D1B",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/random_draw/paper_A",
+      "packet_id": "EP-958309fe3ed590026804",
+      "native_input_tier": "random_draw",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "event_kind": "host_random_word_before_reveal",
+      "scoring_key": "JE-0F628D1B",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "subject_sha256": "6b0a20fbf753b59b5ec745e5444d237299593078f68eedde1f55b948a751e9f6",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-2E519626",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H01",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-2E519626",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-39c0e2dd105bc859eb94",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-2E519626",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "bff0065d8e15cf8cc2f0f81147bee746c135670b79f549d1d4f85d8ef8e6e060",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-37F35E1E",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H05",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-37F35E1E",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-51fd3514c9ff3291c00a",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-37F35E1E",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "eb70fecafbea5afff35e2387957851e3c46d974e773d20033fb2e04584a77b27",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-4548EF71",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:random_draw",
+        "host:field03-japan:H01",
+        "thread:field03-japan:1467448830"
+      ],
+      "engine": "era",
+      "case_key": "JE-4548EF71",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/random_draw/paper_A",
+      "packet_id": "EP-e2250dae706606533c8a",
+      "native_input_tier": "random_draw",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1",
+        "Q2"
+      ],
+      "event_kind": "host_random_word_before_reveal",
+      "scoring_key": "JE-4548EF71",
+      "event_score_strategy": "all_original_applicable_questions",
+      "image_required": false,
+      "subject_sha256": "624470854c97b72f22565e7706e407779badbe8d34a1aa0cb4bb4b2ce8e36d31",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-4D83071F",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-4D83071F",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-b0a392fb438bf800c1a4",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1",
+        "Q2"
+      ],
+      "scoring_key": "JE-4D83071F",
+      "event_score_strategy": "all_original_applicable_questions",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "0392f5df2563f52c5484744495c066f54cb71878047ba07d1931f6f0f9a9b36b",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-500EBDBC",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-500EBDBC",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-8afb1149296916164ec3",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-500EBDBC",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "6f5e3b1dad69f6beb812677f0a3b6716791aa518a07415491c264606d31dd2d8",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-7934D076",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H04",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-7934D076",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-dab53b1c62923f2a7ecf",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-7934D076",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "ec76674e32e559c2c04392e32f846aae7bd9e1270146ca3d12d94f60b1e58b26",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-997990AB",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H04",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-997990AB",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-0fc004f36933046ead49",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-997990AB",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "47a935c14a576e800edc210158026e364405d33e1d0e1eac370a1ee2b9d13baa",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-9FB26FAC",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H01",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-9FB26FAC",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-dce2c8943ad36dccc28a",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-9FB26FAC",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "0f6e151290c63c838869c9d814a029597c0292967264ba1cab8b287afd47a048",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-A4827D01",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H01",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-A4827D01",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-dc4a88b0fde6a582df3c",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1",
+        "Q2"
+      ],
+      "scoring_key": "JE-A4827D01",
+      "event_score_strategy": "all_original_applicable_questions",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "b9bfd04887ceb255f306929fced60174e47f18de3bd5485b994d6479744c0dfc",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-A5B85ACA",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H05",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-A5B85ACA",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-0c2e21abedc501a88e92",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-A5B85ACA",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "c896fb2c592a88e9e776516898e9c9d7a483d2f373485d763b060f63962f1023",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-B02200A1",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-B02200A1",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-537daf4ecf5b91526819",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-B02200A1",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "ef1fa7e0e109ccfc17d40c17202b677d005522aee5c2934f2f1dab135291cc1e",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-B9AEBB43",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-B9AEBB43",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-457a6eec25b7ce04f28c",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-B9AEBB43",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "3cdb425f1a508d3ec693117f04937e519da2ebf8fc1018bf4a3fbd6a2d1d1138",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-C61B2C99",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H02",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-C61B2C99",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-266fbca15b5adf48622e",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-C61B2C99",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4da2bd387fbad6dfc8ed6d30915d84035d8cd29798bdc862379ecf33c6c9f4ed",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.3.0",
+      "original_event_id": "japan/JE-E0E4B400",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:field03-japan:daily",
+        "host:field03-japan:H03",
+        "thread:field03-japan:1534936592"
+      ],
+      "engine": "era",
+      "case_key": "JE-E0E4B400",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round3/japan/daily/paper_A",
+      "packet_id": "EP-ec83d8ee1d595bfeb70c",
+      "native_input_tier": "daily",
+      "native_variant": "paper_A",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "JE-E0E4B400",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "d2dc9ccf49e1061ea52a2ed3a86fd46fdc23e9c78a7fdbbd2cae541418b0db0d",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-10E8",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M4"
+      ],
+      "engine": "edition",
+      "case_key": "JY-10E8",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-10E8",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4f93c16ecb42c72771c30d7c64a5c5913e80fe3b23e256ff09dad993de90e847",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-27AF",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M4"
+      ],
+      "engine": "edition",
+      "case_key": "JY-27AF",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-27AF",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "1b88c6902d5cccf291715bb8de28574d375678c5b35c988e9e1ffff31a21605f",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-3A81",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M1"
+      ],
+      "engine": "edition",
+      "case_key": "JY-3A81",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-3A81",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "28471275403abc073fec3883a155159ab0df558c2182e1fe0760b9b7354a327b",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-4D9A",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M4"
+      ],
+      "engine": "edition",
+      "case_key": "JY-4D9A",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-4D9A",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "bf36c006b1368bee728e450ae7e1774fd57ec58517658ee431dab7b56b86ab1b",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-625D",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M3"
+      ],
+      "engine": "edition",
+      "case_key": "JY-625D",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-625D",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "a8cca57709d14cbac63f1711f6ee0d9ad3500dade71adfe328cf39fdf1fbd6e1",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-72E0",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M2"
+      ],
+      "engine": "edition",
+      "case_key": "JY-72E0",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-72E0",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "578f301842cd50077558c17142fe042a1c3a27822076079fd3512ad0b11c6c9b",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-93CC",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M2"
+      ],
+      "engine": "edition",
+      "case_key": "JY-93CC",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-93CC",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "7699b14bc40dd05f5482ffa3fbef962d609ac1f928c6599e11d4ee6615f2118c",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-AEE4",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M3"
+      ],
+      "engine": "edition",
+      "case_key": "JY-AEE4",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-AEE4",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "6be7cc4e5c27d909658736c5d0191c3b70aaf358357f1a26c56844efe5b0707d",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "field-v0.8.0",
+      "original_event_id": "JY-B296",
+      "register_path": "field_round8/japan/edition/manifest.json",
+      "evidence_layer": "published_original_hexagram_and_reveal",
+      "analysis_groups": [
+        "respondent:tokyo-yizhan:R01",
+        "session:field-v0.8.0:M1"
+      ],
+      "engine": "edition",
+      "case_key": "JY-B296",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_round8/japan/edition",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "native_variant": "original",
+      "scoring_key": "JY-B296",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "650202f64ac644bf37c8706a48a3f0d8da2c81d3f1a72675884ccd548ddc8147",
+      "selection_priority": 1,
+      "selection_layer": "public_original_or_opening_before_reveal"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-0468F3B28119",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-0468F3B28119",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-867c1268841801a58ff3",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-0468F3B28119"
+      ],
+      "scoring_key": "SF-0468F3B28119",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "48a665a6e54a34ef4246010f871f9b3d609e44371cf6a262f5e33a969df9b8ba",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-1B44684EE724",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-1B44684EE724",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-0b0b4d64877b15640ff9",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-1B44684EE724"
+      ],
+      "scoring_key": "SF-1B44684EE724",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "2c3d1e090b16bb6a06d796c958b7f3412c8e503d167b68eb74cf77f6516c08f8",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-2DE88683F598",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-2DE88683F598",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-1086b05d33a4a2371bfc",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-2DE88683F598"
+      ],
+      "scoring_key": "SF-2DE88683F598",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "afecbf716f8728c3b353b24daa1bbb880d9264ad1ed722f527a3b550eb8484a5",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-3BE3FECEF218",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-3BE3FECEF218",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-25364d81264d0f9b4364",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-3BE3FECEF218"
+      ],
+      "scoring_key": "SF-3BE3FECEF218",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "9c279d0af162625b65d25822eeb6c926b7457b474cd9843ad6bcf8bc5333bab2",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-6B288F83D34B",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-6B288F83D34B",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-5e4396e7b48c6adb6be8",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-6B288F83D34B"
+      ],
+      "scoring_key": "SF-6B288F83D34B",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "264e12a285774a32942fdacaa23a1795d43e0d2fdfbc5e0b295dd09e1d781469",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-7884ED149ACC",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-7884ED149ACC",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-cbb9939419081531bb53",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-7884ED149ACC"
+      ],
+      "scoring_key": "SF-7884ED149ACC",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "8d8bb9548d1f63e91049a1ef659e3198f2250c5e0915ef60bca8498742aeb76d",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-A610C9EAE4F8",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-A610C9EAE4F8",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-539c4eff52c366089688",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-A610C9EAE4F8"
+      ],
+      "scoring_key": "SF-A610C9EAE4F8",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "226c515ed3a4528464a03ba0d2fe10d35b54759fc040274a1c259842b5f5158f",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-B8D5E8B64D26",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-B8D5E8B64D26",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-f6873d791504d1ad39e4",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-B8D5E8B64D26"
+      ],
+      "scoring_key": "SF-B8D5E8B64D26",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "6a102c1375021844f8ed13fb0cc6922de9ad3ef3e440d37dec8e4c63019f96ac",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "v1.8.0",
+      "original_event_id": "SF-F089A094D091",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "activity:v1.8-jp-shooting"
+      ],
+      "engine": "era",
+      "case_key": "SF-F089A094D091",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "supplements/jp-shooting",
+      "packet_id": "EP-a13f703091d72344746b",
+      "native_input_tier": "分级附卷",
+      "native_variant": "main",
+      "native_question_ids": [
+        "SF-F089A094D091"
+      ],
+      "scoring_key": "SF-F089A094D091",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "5ed12d9dc41cec73994eaa5cc5e49f0b1c277c99ffa20584a1b5e5aba3e1476b",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "a3146d16315875b670da",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X01C36DC04C",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-008fe7549f9075d437e2",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X01C36DC04CQ"
+      ],
+      "scoring_key": "X01C36DC04C",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "2936d8d0fd66409411c46f5f0c599c249f9a601a52d4d1e56a571c76acce159d",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "4ccd34969cb4102c7e66",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X13CF408A01",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-99b92ce7c1e3eba15148",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X13CF408A01Q"
+      ],
+      "scoring_key": "X13CF408A01",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "0b76e99660135ee56c7b41461ce1e9f9040602eb1063bc5807af0f6860445dc5",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "144237cdd44da6497874",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X26AE4B37A0",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-bfa5ff7ba4b779aefa81",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X26AE4B37A0Q"
+      ],
+      "scoring_key": "X26AE4B37A0",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "b2ec9407d48b104143b00fb64f5da472ef809f30c180b4b1c947fb21b9292c39",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "9f79e56ab2232006aaba",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X2781D7FE08",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-30c6f6bca38eaa5ca087",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X2781D7FE08Q"
+      ],
+      "scoring_key": "X2781D7FE08",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "b4ce10e754438d1640d52e540897bcac7746ea136f53f6bf78beeb4c9cfddc0a",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "67c1d9f9060ebfc2a417",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X4CF1008C6F",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-e36a0c91591eea93c505",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X4CF1008C6FQ"
+      ],
+      "scoring_key": "X4CF1008C6F",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "3a87fa4f31307a3f6030eaf05b713d313ab18f58ac489d2a2b359f0a2d463211",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "705fda74acb3a5d7a1c0",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X4EF66FA709",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-7d89190b581a50f4f5c7",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X4EF66FA709Q"
+      ],
+      "scoring_key": "X4EF66FA709",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "05e09d2d15de3bbf304a86c357981faf9366f1275c99cd2de6c2c569430d1b1a",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "fa2e2d9b72041bde32c9",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X60469722E4",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-457936ee251a1c7e6fad",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X60469722E4Q"
+      ],
+      "scoring_key": "X60469722E4",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "b3a3988e12b4ed05fe8996f8009f3e297bae1cadc482d7d0ac20b894329fdad6",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "983e5e04311ef53393ca",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X6ED3B8FA4D",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-455cd394387542dd5e64",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X6ED3B8FA4DQ"
+      ],
+      "scoring_key": "X6ED3B8FA4D",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "496da68dbe3f937f1778994fe0d634964141b0671510e8d62c0725f4f8f7dcd6",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "6d739c10e6f75a1af5a6",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X7D68BE3F25",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-d53b33e0d4374cc4c698",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X7D68BE3F25Q"
+      ],
+      "scoring_key": "X7D68BE3F25",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4f9a124b2d1948104e15b92c6c286e8282ef5b10df882a02f8453f6e76b779dc",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "304e42cd8874157597d9",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "X98A0990C98",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-c756be25aff770fe9e3a",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "X98A0990C98Q"
+      ],
+      "scoring_key": "X98A0990C98",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "27236545342ba43efc3f5b99ddfe657885cfa62c0a99ed84f668d1a3e594f5c1",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "3b90dd985adf11365160",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "XAB1827CBB9",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-d112c56ed79e43e84221",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "XAB1827CBB9Q"
+      ],
+      "scoring_key": "XAB1827CBB9",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "ba59c04d7b365be4ed7ff96b06947ec0f9083f8690d7678da54f94d745b6b49a",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "f2b05af29b4d01ae0616",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "XB2A6C33AFA",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-fdcd3ffcda8a22070b4a",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "XB2A6C33AFAQ"
+      ],
+      "scoring_key": "XB2A6C33AFA",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "4c311b0c2e102100b35c4b365019c98436b9ec46c10bd221d84d6bca9cc5269f",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "6735460b6807f38acdd9",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "XD646FEB1FB",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-41f6964a8e10793b2e32",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "XD646FEB1FBQ"
+      ],
+      "scoring_key": "XD646FEB1FB",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "2d74b829e48ff9407698f3ec6864903c9eda71859c0d7173a5d2b2b89a0f97f7",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "02956a82c3a25ff037ac",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [],
+      "engine": "era",
+      "case_key": "XF5674BEDB0",
+      "native_method_label": "yizhan",
+      "edition_root": "community_cases",
+      "packet_id": "EP-76e8afc685a15b376b9d",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "XF5674BEDB0Q"
+      ],
+      "scoring_key": "XF5674BEDB0",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "60f2a26cd68d0560c1384dc7bda3ca2d973c281a4ee0fe590199d0224031446f",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "YA-157ACE29",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "host:field02-japan:H02"
+      ],
+      "engine": "era",
+      "case_key": "YA-157ACE29",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_followups/japan/edition",
+      "packet_id": "EP-3bd2456bc1eb334a1697",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "YA-157ACE29",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "408371469bb8fee7b87a8b283ee3400f6fb7d230cd56c55d33df21e89fab44fe",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "YA-2D187B6F",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "host:field02-japan:H01"
+      ],
+      "engine": "era",
+      "case_key": "YA-2D187B6F",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_followups/japan/edition",
+      "packet_id": "EP-bc31e8a6058ee93f052b",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "YA-2D187B6F",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "48f38c40fddc024d8b1b3cd377b37c633371816bbf5cd2fa4899044363b943c2",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    },
+    {
+      "release": "field-v0.2.0",
+      "original_event_id": "YA-8310BFA5",
+      "register_path": "era_sets/evidence/native/events.jsonl",
+      "evidence_layer": "contemporary_participant",
+      "analysis_groups": [
+        "host:field02-japan:H01"
+      ],
+      "engine": "era",
+      "case_key": "YA-8310BFA5",
+      "native_method_label": "yizhan_recorded",
+      "edition_root": "field_followups/japan/edition",
+      "packet_id": "EP-ae2fc831dceba104185a",
+      "native_input_tier": "原案方法",
+      "native_variant": "main",
+      "native_question_ids": [
+        "Q1"
+      ],
+      "scoring_key": "YA-8310BFA5",
+      "event_score_strategy": "one_original_fact",
+      "image_required": false,
+      "event_kind": "historical_native_fact",
+      "subject_sha256": "7f9e210108bb787124f5613fe94c7d79995475c5412b59f88c6a54cba18a6b6b",
+      "selection_priority": 1,
+      "selection_layer": "contemporary_pre_reveal_original"
+    }
+  ],
+  "counts": {
+    "field-v0.4.0": 1,
+    "field-v0.11.0": 24,
+    "field-v0.10.0": 1,
+    "field-v0.9.0": 23,
+    "field-v0.3.0": 16,
+    "field-v0.8.0": 9,
+    "v1.8.0": 9,
+    "field-v0.2.0": 17
+  },
+  "evidence_counts": {
+    "registered_before_reveal": 1,
+    "public_original_or_opening_before_reveal": 57,
+    "contemporary_pre_reveal_original": 42
+  },
+  "reserve_case_keys": [
+    "YA-A670C41E",
+    "YA-C9DE0573",
+    "YA-CC318E74",
+    "YA-E29D740B",
+    "YA-F3D4821C",
+    "YO-A48B763E",
+    "YO-E3B67105",
+    "YO-35C0DF96",
+    "YO-61E5CA38",
+    "YO-953CD27A",
+    "F11-YI-C02",
+    "F11-YI-D03",
+    "J11-17C16594",
+    "J11-D80D59B7"
+  ]
+}

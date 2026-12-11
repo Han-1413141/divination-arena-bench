@@ -1,0 +1,57 @@
+{
+  "n": 7,
+  "cases": {
+    "H12A4BF": {
+      "max_original_rounded_asc_sun_moon": 0.0025968999999861353,
+      "max_planets_vs_swiss": 0.0010474964772413387,
+      "max_regiomontanus_cusps_vs_swiss": 4.795871291207732e-06,
+      "asc_vs_swiss": 3.244568375748713e-06
+    },
+    "H12B0DA": {
+      "max_original_rounded_asc_sun_moon": 0.0559063666666475,
+      "max_planets_vs_swiss": 0.0013883347758110176,
+      "max_regiomontanus_cusps_vs_swiss": 1.9891625385071166e-05,
+      "asc_vs_swiss": 1.4507128184959583e-05
+    },
+    "H12C761": {
+      "max_original_rounded_asc_sun_moon": 0.0433440333333408,
+      "max_planets_vs_swiss": 0.0012265665677659854,
+      "max_regiomontanus_cusps_vs_swiss": 2.884649103407355e-05,
+      "asc_vs_swiss": 1.927168975157656e-05
+    },
+    "H12D529": {
+      "max_original_rounded_asc_sun_moon": 0.006210966666685636,
+      "max_planets_vs_swiss": 0.0010572773794024215,
+      "max_regiomontanus_cusps_vs_swiss": 2.0411663371078248e-05,
+      "asc_vs_swiss": 1.3303972764333594e-05
+    },
+    "H12F32B": {
+      "max_original_rounded_asc_sun_moon": 0.009241666666639503,
+      "max_planets_vs_swiss": 0.0008980110975471689,
+      "max_regiomontanus_cusps_vs_swiss": 1.3630008197651478e-05,
+      "asc_vs_swiss": 1.0122827916347887e-05
+    },
+    "H12G63E": {
+      "max_original_rounded_asc_sun_moon": 0.0006732666666380283,
+      "max_planets_vs_swiss": 0.0014908689999231228,
+      "max_regiomontanus_cusps_vs_swiss": 2.3634735100586113e-05,
+      "asc_vs_swiss": 2.2034717574115348e-05
+    },
+    "P12A075": {
+      "max_planets_vs_astronomy": 0.0009141000000454369,
+      "max_planets_vs_swiss": 0.0010446220506423742,
+      "max_other_cusps_vs_swiss_anchored_asc": 0.001824218407080025,
+      "max_cusps_vs_numbered_program": 0.0018242399999905956,
+      "numbered_asc_delta_arcsec": 0.0,
+      "planet_residuals_swiss": {
+        "Sun": 3.773427658870787e-05,
+        "Moon": 0.0010446220506423742,
+        "Mercury": 0.00014771364237731177,
+        "Venus": 4.344992350979737e-05,
+        "Mars": 0.0002530271199248091,
+        "Jupiter": 2.953670434635569e-05,
+        "Saturn": 3.506208571479874e-06
+      }
+    }
+  }
+}

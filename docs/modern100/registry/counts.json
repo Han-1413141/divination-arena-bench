@@ -1,10 +1,16 @@
 {
   "schema": 1,
-  "modern_events": 629,
+  "modern_events": 666,
   "base_era_counts": {
     "modern": 366,
     "undated": 45
   },
+  "later_undated_cases_outside_this_registry": [
+    {
+      "case_id": "F12-XLR-12",
+      "record_file": "field_round12/rare/source_index.json"
+    }
+  ],
   "events_by_release": {
     "field-v0.1.0": 42,
     "field-v0.2.0": 90,
@@ -17,7 +23,8 @@
     "field-v0.8.0": 45,
     "field-v0.9.0": 40,
     "field-v0.10.0": 46,
-    "field-v0.11.0": 76
+    "field-v0.11.0": 76,
+    "field-v0.12.0": 37
   },
   "events_by_native_method": {
     "astrology_dice": 1,
@@ -30,21 +37,23 @@
     "jinkoujue": 1,
     "jyotish_prashna": 2,
     "kipper": 7,
-    "kp_prashna": 14,
+    "kp_prashna": 15,
     "liuyao": 184,
-    "lot_oracle": 12,
+    "lot_oracle": 13,
     "napoletane": 4,
     "oracle_cards": 1,
-    "petit_lenormand": 32,
+    "petit_lenormand": 42,
     "qimen": 10,
-    "runes": 11,
+    "runes": 14,
+    "symbolon": 1,
     "taiyi_hourly": 3,
     "tarot": 101,
     "tsyganskiy_orakul_unspecified_edition": 4,
-    "vera_sibilla": 18,
-    "western_horary": 53,
+    "vera_sibilla": 19,
+    "western_horary": 62,
     "wordtell": 25,
     "xiaoliuren_extended_six_palaces": 1,
+    "xiaoliuren_jiang": 11,
     "yizhan": 114
   },
   "gap_to_100_by_native_method": {
@@ -58,21 +67,23 @@
     "jinkoujue": 99,
     "jyotish_prashna": 98,
     "kipper": 93,
-    "kp_prashna": 86,
+    "kp_prashna": 85,
     "liuyao": 0,
-    "lot_oracle": 88,
+    "lot_oracle": 87,
     "napoletane": 96,
     "oracle_cards": 99,
-    "petit_lenormand": 68,
+    "petit_lenormand": 58,
     "qimen": 90,
-    "runes": 89,
+    "runes": 86,
+    "symbolon": 99,
     "taiyi_hourly": 97,
     "tarot": 0,
     "tsyganskiy_orakul_unspecified_edition": 96,
-    "vera_sibilla": 82,
-    "western_horary": 47,
+    "vera_sibilla": 81,
+    "western_horary": 38,
     "wordtell": 75,
     "xiaoliuren_extended_six_palaces": 99,
+    "xiaoliuren_jiang": 89,
     "yizhan": 0
   },
   "events_documented_in_multiple_native_methods": 5,

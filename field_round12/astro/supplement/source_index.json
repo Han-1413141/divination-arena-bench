@@ -1,0 +1,60 @@
+{
+  "schema": "field12-astro-source-index-v1",
+  "cases": {
+    "H12J984": {
+      "case_id": "H12J984",
+      "source": {
+        "publication": "Skyscript Horary & Electional Astrology",
+        "url": "https://mail.skyscript.co.uk/forums/viewforum.php?f=7",
+        "locator": "论坛讨论号 11174"
+      },
+      "original_observations": {
+        "rising_sign": "Taurus",
+        "Moon_sign": "Virgo",
+        "Venus_sign": "Scorpio",
+        "Saturn_sign": "Capricorn"
+      },
+      "human_answer_timing": "第3和第4帖早于2021-01-08揭晓；实际收货发生在征答前，属于盲答演练",
+      "source_layer": "blind_forum_exercise",
+      "anonymous_evidence_sha256": "dfd4ad111ff623d422c158c59fd2a4e0c8fc0966de67186b5ae76b9989074c8f",
+      "structured_chart_file": "papers/H12J984.json",
+      "structured_chart_sha256": "7d000df9e53b4d2d9dd75db33a5d8453c453bf1a5adb0e22848df2f421df2b01"
+    },
+    "H12K221": {
+      "case_id": "H12K221",
+      "source": {
+        "publication": "Skyscript Horary & Electional Astrology",
+        "url": "https://mail.skyscript.co.uk/forums/viewforum.php?f=7",
+        "locator": "论坛讨论号 2190"
+      },
+      "original_observations": {
+        "asc_deg": 323.6,
+        "original_house_system": "Regiomontanus"
+      },
+      "human_answer_timing": "第1和第2帖发布于2007-02-02；第6帖于2007-02-05反馈",
+      "source_layer": "prospective_forum",
+      "anonymous_evidence_sha256": "850278f955de2c92c7c23048f4ac84681c04914771d9397ff309b2b08c34b777",
+      "structured_chart_file": "papers/H12K221.json",
+      "structured_chart_sha256": "2b62ed0bbdd353dc0b2036befa08768f47262e0a35b53075896220c1f610a45d"
+    },
+    "H12L43A": {
+      "case_id": "H12L43A",
+      "source": {
+        "publication": "Skyscript Horary & Electional Astrology",
+        "url": "https://mail.skyscript.co.uk/forums/viewforum.php?f=7",
+        "locator": "论坛讨论号 648"
+      },
+      "original_observations": {
+        "rising_sign": "Leo",
+        "Sun_sign": "Scorpio",
+        "Saturn_sign": "Cancer",
+        "coordinates": "Brighton city reference"
+      },
+      "human_answer_timing": "第7帖同日回顾作盘及反馈，无独立事前原答",
+      "source_layer": "forum_retrospective",
+      "anonymous_evidence_sha256": "f94a4c0612b8bd7ddcd2d1c3e1d828a79bc1828c5260bd72bc0602c0ad46d6d7",
+      "structured_chart_file": "papers/H12L43A.json",
+      "structured_chart_sha256": "cbc59e28a5dcdac716e69fc631e48a94a1481606e383bbf92f98c7148335fd4f"
+    }
+  }
+}

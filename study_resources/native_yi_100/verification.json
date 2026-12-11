@@ -1,0 +1,70 @@
+{
+  "all": {
+    "verified_events": 114,
+    "releases": {
+      "field-v0.4.0": 1,
+      "field-v0.11.0": 28,
+      "field-v0.10.0": 1,
+      "field-v0.9.0": 23,
+      "field-v0.3.0": 16,
+      "field-v0.8.0": 9,
+      "v1.8.0": 9,
+      "field-v0.2.0": 22,
+      "field-v0.1.0": 5
+    },
+    "evidence": {
+      "registered_before_reveal": 1,
+      "public_original_or_opening_before_reveal": 57,
+      "contemporary_pre_reveal_original": 49,
+      "timing_or_reader_conditions_differ": 3,
+      "public_retrospective": 4
+    },
+    "multi_question_events": 3
+  },
+  "first_round": {
+    "verified_events": 100,
+    "releases": {
+      "field-v0.4.0": 1,
+      "field-v0.11.0": 24,
+      "field-v0.10.0": 1,
+      "field-v0.9.0": 23,
+      "field-v0.3.0": 16,
+      "field-v0.8.0": 9,
+      "v1.8.0": 9,
+      "field-v0.2.0": 17
+    },
+    "evidence": {
+      "registered_before_reveal": 1,
+      "public_original_or_opening_before_reveal": 57,
+      "contemporary_pre_reveal_original": 42
+    },
+    "multi_question_events": 3
+  },
+  "fixed_native_questions": 103,
+  "reserve_cases": [
+    "YA-A670C41E",
+    "YA-C9DE0573",
+    "YA-CC318E74",
+    "YA-E29D740B",
+    "YA-F3D4821C",
+    "YO-A48B763E",
+    "YO-E3B67105",
+    "YO-35C0DF96",
+    "YO-61E5CA38",
+    "YO-953CD27A",
+    "F11-YI-C02",
+    "F11-YI-D03",
+    "J11-17C16594",
+    "J11-D80D59B7"
+  ],
+  "single_case_checks": [
+    "F11-YI-R01",
+    "F11-YI-C02",
+    "F11-YI-D03",
+    "YZ-K804F2"
+  ],
+  "sha256": {
+    "native_yi_routes.json": "4c4b6f56f6d0fc29b3293e79d52544826e77b8b034a613b025aa89d8c3403479",
+    "native_yi_fixed100.json": "65366406d987768be84f5de929fa7344bffce9d0369cbfd6be7a63c6308e894e"
+  }
+}
