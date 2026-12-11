@@ -1,0 +1,97 @@
+{
+  "registry_sha256": "0812855ef29fca77e126d802e74895c572628fb8aa9f24daf1f3b23769c654cc",
+  "liuyao": {
+    "strict_modern": 102,
+    "verified": 51,
+    "verified_hits": 42,
+    "accuracy_on_verified": 0.8235294117647058,
+    "unverified": 51,
+    "accuracy_full": null,
+    "hit_lower": 52,
+    "hit_upper": 81,
+    "by_edition": [
+      {
+        "edition": ".",
+        "strict_modern": 49,
+        "verified_count": 25,
+        "verified_hits": 24,
+        "missing": 24,
+        "hit_lower": 32,
+        "hit_upper": 48
+      },
+      {
+        "edition": "editions/liuyao-24",
+        "strict_modern": 11,
+        "verified_count": 6,
+        "verified_hits": 6,
+        "missing": 5,
+        "hit_lower": 7,
+        "hit_upper": 11
+      },
+      {
+        "edition": "editions/liuyao-additional",
+        "strict_modern": 10,
+        "verified_count": 10,
+        "verified_hits": 10,
+        "missing": 0,
+        "hit_lower": 10,
+        "hit_upper": 10
+      },
+      {
+        "edition": "editions/liuyao-more",
+        "strict_modern": 22,
+        "verified_count": 0,
+        "verified_hits": 0,
+        "missing": 22,
+        "hit_lower": 1,
+        "hit_upper": 10
+      },
+      {
+        "edition": "editions/liuyao-ranked-recovered",
+        "strict_modern": 2,
+        "verified_count": 2,
+        "verified_hits": 0,
+        "missing": 0,
+        "hit_lower": 0,
+        "hit_upper": 0
+      },
+      {
+        "edition": "field_editions/tianji",
+        "strict_modern": 2,
+        "verified_count": 2,
+        "verified_hits": 1,
+        "missing": 0,
+        "hit_lower": 1,
+        "hit_upper": 1
+      },
+      {
+        "edition": "field_followups/tianji/edition",
+        "strict_modern": 5,
+        "verified_count": 5,
+        "verified_hits": 1,
+        "missing": 0,
+        "hit_lower": 1,
+        "hit_upper": 1
+      },
+      {
+        "edition": "field_round3/tianji/edition",
+        "strict_modern": 1,
+        "verified_count": 1,
+        "verified_hits": 0,
+        "missing": 0,
+        "hit_lower": 0,
+        "hit_upper": 0
+      }
+    ]
+  },
+  "qimen": {
+    "events": 6,
+    "hits": 13,
+    "total": 29
+  },
+  "petit_lenormand": {
+    "events": 1,
+    "hits": 1,
+    "total": 1
+  }
+}

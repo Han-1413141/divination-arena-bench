@@ -42,6 +42,7 @@ jobs:
       - name: Verify modern field v0.4 and the hundred-case method comparison
         run: |
           python3 -X utf8 -B field_round4/cases.py verify
+          python3 -X utf8 -B field_round5/verify.py
           python3 -X utf8 -B study_resources/modern100_paired/exam.py verify
           python3 -X utf8 -B study_resources/modern100_paired/option_order.py verify
           python3 -X utf8 -B docs/modern100/build.py . --out "$RUNNER_TEMP/modern100-count"

@@ -1,0 +1,59 @@
+{
+  "case_id": "FC5-9EB48210F2",
+  "chart": [
+    {
+      "label_zh": "骑士",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": "第一组五张牌，由左至右",
+      "source_name": "Rider",
+      "study_aid": "到来、消息、行动"
+    },
+    {
+      "label_zh": "山",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": "第一组五张牌，由左至右",
+      "source_name": "Mountain",
+      "study_aid": "阻碍、拖延、距离"
+    },
+    {
+      "label_zh": "狗",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": "第一组五张牌，由左至右",
+      "source_name": "Dog",
+      "study_aid": "友伴、忠诚、信任"
+    },
+    {
+      "label_zh": "镰刀",
+      "orientation": "not_reported",
+      "position": 4,
+      "position_question": "第一组五张牌，由左至右",
+      "source_name": "Scythe",
+      "study_aid": "突然、切断、决定"
+    },
+    {
+      "label_zh": "蛇",
+      "orientation": "not_reported",
+      "position": 5,
+      "position_question": "第一组五张牌，由左至右",
+      "source_name": "Snake",
+      "study_aid": "迂回、复杂、盘算"
+    }
+  ],
+  "context": "一位观众从上一年秋季起想看一出戏，演出时间与个人行程一直未能配合。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "上半年没有去看",
+      "一至二月看了",
+      "三至四月看了",
+      "五至六月看了"
+    ],
+    "prompt": "提问当年上半年，哪项符合这位观众实际看这出戏的情况？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}

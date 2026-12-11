@@ -1,0 +1,115 @@
+{
+  "case_count": 5,
+  "case_rows": [
+    {
+      "case_id": "FC5-2D9F2DA328",
+      "era": "modern",
+      "event_id": "PL85857-713877",
+      "forms": {
+        "A": {
+          "path": "forms/A/FC5-2D9F2DA328.json",
+          "sha256": "83a82a5e6140e32379c6e04ebedcd89b1abe5aa2a6e0ed325a209a46f0771027"
+        },
+        "B": {
+          "path": "forms/B/FC5-2D9F2DA328.json",
+          "sha256": "923fd7edeafe9838b4dc6b984851e2a9792a0d72bb679644f5a198e12e986ec4"
+        }
+      },
+      "method": "petit_lenormand",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "year": 2025
+    },
+    {
+      "case_id": "FC5-9EB48210F2",
+      "era": "modern",
+      "event_id": "PL85857-713878",
+      "forms": {
+        "A": {
+          "path": "forms/A/FC5-9EB48210F2.json",
+          "sha256": "71fc29f5d3e0e5ca6efd725f26e42e32006b79197cc60b6c02b3b9c773b8d590"
+        },
+        "B": {
+          "path": "forms/B/FC5-9EB48210F2.json",
+          "sha256": "3f0ad223b0956eaf47377e5742fb81c8dd5edff75aa4c0080778980c93cd0b49"
+        }
+      },
+      "method": "petit_lenormand",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "year": 2025
+    },
+    {
+      "case_id": "FC5-C4C2353145",
+      "era": "modern",
+      "event_id": "PL85020-FIRST",
+      "forms": {
+        "A": {
+          "path": "forms/A/FC5-C4C2353145.json",
+          "sha256": "525400aa1395fd554fc7aa73857662a591086c70e854cd9db7a0475e1199a1dd"
+        },
+        "B": {
+          "path": "forms/B/FC5-C4C2353145.json",
+          "sha256": "d080cdc5cb1c3ab4293754fb3479df1d1ec9ab4b6289e7bdc86c6f2df0887fa2"
+        }
+      },
+      "method": "tarot",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "year": 2024
+    },
+    {
+      "case_id": "FC5-F0B3D95BCE",
+      "era": "modern",
+      "event_id": "PL85247-MEET",
+      "forms": {
+        "A": {
+          "path": "forms/A/FC5-F0B3D95BCE.json",
+          "sha256": "f2493b2aeb891cd787368398be7c34538201d635e261bb2b5f48e51a6d1e4b78"
+        },
+        "B": {
+          "path": "forms/B/FC5-F0B3D95BCE.json",
+          "sha256": "fe4630a4cf1773b99d9785fe28e4c0d1ce4b75f0ec0e08fe300c518a91fe2b61"
+        }
+      },
+      "method": "tarot",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "year": 2024
+    },
+    {
+      "case_id": "FC5-434C63790E",
+      "era": "modern",
+      "event_id": "REDDIT-1R4HDKG",
+      "forms": {
+        "A": {
+          "path": "forms/A/FC5-434C63790E.json",
+          "sha256": "f51022921a9cdd99c80a240f32669a2818a4b89654c1312db6aa4d196e65a1a0"
+        },
+        "B": {
+          "path": "forms/B/FC5-434C63790E.json",
+          "sha256": "5d7729a311f55863c8385f6dccd58a7ce3f9b11beab3197d103798daa1e55a1a"
+        }
+      },
+      "method": "tarot",
+      "question_count": 1,
+      "question_ids": [
+        "Q1"
+      ],
+      "year": 2026
+    }
+  ],
+  "edition": "field05-card-channels-1",
+  "method_counts": {
+    "petit_lenormand": 2,
+    "tarot": 3
+  }
+}

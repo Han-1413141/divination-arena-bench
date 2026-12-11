@@ -1,0 +1,65 @@
+{
+  "case_id": "FC5-434C63790E",
+  "chart": [
+    {
+      "label_zh": "魔术师",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Magician",
+      "study_aid": "主动、工具、把握条件"
+    },
+    {
+      "label_zh": "星星",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "The Star",
+      "study_aid": "希望、恢复、远景"
+    },
+    {
+      "label_zh": "圣杯九",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": "与圣杯二同时掉出",
+      "source_name": "Nine of Cups",
+      "study_aid": "满足、愿望、成果"
+    },
+    {
+      "label_zh": "圣杯二",
+      "orientation": "not_reported",
+      "position": 4,
+      "position_question": "与圣杯九同时掉出",
+      "source_name": "Two of Cups",
+      "study_aid": "相互认可、合作、联结"
+    },
+    {
+      "label_zh": "权杖十",
+      "orientation": "not_reported",
+      "position": 5,
+      "position_question": "洗牌时看见，用作建议",
+      "source_name": "Ten of Wands",
+      "study_aid": "重负、承担、过度用力"
+    },
+    {
+      "label_zh": "世界",
+      "orientation": "not_reported",
+      "position": 6,
+      "position_question": "牌堆底牌",
+      "source_name": "The World",
+      "study_aid": "完成、整合、阶段圆满"
+    }
+  ],
+  "context": "一位已参加岗位会谈的求职者正在等待一项社区项目工作的最终决定。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "是",
+      "否"
+    ],
+    "prompt": "这位求职者是否收到岗位录用消息？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "匿名文本改编，附通用牌义，不含原读牌文字和图像。"
+}
