@@ -3,7 +3,7 @@
 import argparse, json, re, sys, zipfile
 from notices import Notices
 from pathlib import Path
-from native import Native, ERA, inside, canonical, sha, require, read
+from native import Native, ERA, inside, canonical, sha, require, read, engine_digest
 from build_inventory import check_subject
 
 BASE = Path(__file__).resolve().parent
@@ -41,7 +41,7 @@ def open_scope(base, era):
 def render(api, row):
     if row.get("engine_path"):
         require(
-            sha(inside(api.repo, row["engine_path"]).read_bytes())
+            engine_digest(inside(api.repo, row["engine_path"]))
             == row["engine_sha256"],
             "native engine differs from frozen version",
         )

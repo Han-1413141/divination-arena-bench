@@ -43,7 +43,7 @@ python -X utf8 -B era_sets/deliver.py references --era reference
 
 `inventory.jsonl` 列出四版原生题面及选定独立档案的全部可物理生成的条件。`bind_eras.py` 另按发布版、原案组和案号匹配来源登记；补盘须仍归入同一事件。完整但年代未明确的题面进入 `undated/reference_index.jsonl`。无题面、缺失原题必要条件、规则或工程例的记录保留相应年代的资料索引。仅 `sets/modern/manifest.jsonl` 和 `sets/classical/manifest.jsonl` 可供发卷。早期混合百题属于原实验成绩回执，已有天气材料属于另一已发布模块，两者均未再写入本工具的题面分母。
 
-`scope_id` 由年代名称、斜线及该年代 manifest 原始文件的 SHA-256 组成。`origin_sha256` 记录既有公开原件的原始字节。`paper_sha256` 记录原生程序出卷后采用 UTF-8、JSON 对象键排序、无额外空白、文件末尾一行换行的结果。数组顺序保持不变。另有固定查表时记录 `lookup_sha256`。实物类别与射覆形制的评分范围沿用各原卷；这里不新编评分键，也没有新模型成绩。查看 `scope_index.json` 和 `VERIFICATION.json` 可核本版分卷范围及实际验证结果。
+`scope_id` 由年代名称、斜线及该年代 manifest 原始文件的 SHA-256 组成。`origin_sha256` 记录既有公开原件的原始字节。 `engine_sha256` 按 LF 行末计算 Python 出卷源代码的摘要。`paper_sha256` 记录原生程序出卷后采用 UTF-8、JSON 对象键排序、无额外空白、文件末尾一行换行的结果。数组顺序保持不变。另有固定查表时记录 `lookup_sha256`。实物类别与射覆形制的评分范围沿用各原卷；这里不新编评分键，也没有新模型成绩。查看 `scope_index.json` 和 `VERIFICATION.json` 可核本版分卷范围及实际验证结果。
 
 ~~~sh
 python -X utf8 -B era_sets/build_inventory.py --check

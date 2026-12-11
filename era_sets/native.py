@@ -27,6 +27,11 @@ def sha(b):
     return hashlib.sha256(b).hexdigest()
 
 
+def engine_digest(path):
+    """Hash Python source with LF, independent of the Git checkout line endings."""
+    return sha(path.read_bytes().replace(b"\r\n", b"\n"))
+
+
 def read(p):
     return json.loads(p.read_bytes())
 

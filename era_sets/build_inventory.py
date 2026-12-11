@@ -3,7 +3,7 @@
 import argparse, json, re
 from collections import Counter
 from pathlib import Path
-from native import Native, discover, canonical, sha, read, inside, require
+from native import Native, discover, canonical, sha, read, inside, require, engine_digest
 
 BASE = Path(__file__).resolve().parent
 
@@ -65,7 +65,7 @@ def build(repo):
             r["lookup_sha256"] = sha(canonical(tables))
             r["lookup_sections"] = sorted(tables)
         if r["engine_path"]:
-            r["engine_sha256"] = sha(inside(repo, r["engine_path"]).read_bytes())
+            r["engine_sha256"] = engine_digest(inside(repo, r["engine_path"]))
         r["primary_variant"] = r["variant"] in ("main", "paper_A", "reported")
     return sorted(
         rows,
