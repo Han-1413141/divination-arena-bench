@@ -1,0 +1,463 @@
+{
+  "case_id": "JE-0D9510F1",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "出题时间为日本当地时间 2018/10/28(日) 21:48:21.68，预告揭晓时间为周三22时左右。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+    "instructions": "每问选一个选项，提交完整选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人此时的电脑桌面壁纸是哪一幅日本画？",
+        "options": [
+          "紅白梅図／尾形光琳",
+          "洛中洛外図／狩野永徳",
+          "慧可断臂図／雪舟",
+          "雷神風神／俵屋宗達",
+          "松林図（右隻）／長谷川等伯",
+          "神奈川沖浪裏／葛飾北斎"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "source_base": "山天大畜",
+        "source_changed": null,
+        "source_moving_positions": [
+          2
+        ],
+        "derived_values_bottom_up": [
+          7,
+          9,
+          7,
+          8,
+          8,
+          7
+        ],
+        "calculated_chart": {
+          "version": "yizhan-1.0.0",
+          "method": "yizhan",
+          "input": {
+            "base_hex": "大畜",
+            "changed_hex": "贲",
+            "moving_lines": [
+              2
+            ]
+          },
+          "base": {
+            "name": "大畜",
+            "full_name": "山天大畜",
+            "king_wen": 26,
+            "upper": "艮",
+            "upper_image": "山",
+            "lower": "乾",
+            "lower_image": "天",
+            "bits_bottom_up": "111001"
+          },
+          "nuclear": {
+            "name": "归妹",
+            "full_name": "雷泽归妹",
+            "king_wen": 54,
+            "upper": "震",
+            "upper_image": "雷",
+            "lower": "兑",
+            "lower_image": "泽",
+            "bits_bottom_up": "110100"
+          },
+          "changed": {
+            "name": "贲",
+            "full_name": "山火贲",
+            "king_wen": 22,
+            "upper": "艮",
+            "upper_image": "山",
+            "lower": "离",
+            "lower_image": "火",
+            "bits_bottom_up": "101001"
+          },
+          "complement": {
+            "name": "萃",
+            "full_name": "泽地萃",
+            "king_wen": 45,
+            "upper": "兑",
+            "upper_image": "泽",
+            "lower": "坤",
+            "lower_image": "地",
+            "bits_bottom_up": "000110"
+          },
+          "reversed": {
+            "name": "无妄",
+            "full_name": "天雷无妄",
+            "king_wen": 25,
+            "upper": "乾",
+            "upper_image": "天",
+            "lower": "震",
+            "lower_image": "雷",
+            "bits_bottom_up": "100111"
+          },
+          "moving_positions": [
+            2
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "title": "初九",
+              "polarity": "阳",
+              "moving": false,
+              "usual_6_to_9_value": 7,
+              "changed_polarity": "阳",
+              "base_text": "有厲利已。",
+              "changed_text": "賁其趾，舍車而徒。"
+            },
+            {
+              "position": 2,
+              "title": "九二",
+              "polarity": "阳",
+              "moving": true,
+              "usual_6_to_9_value": 9,
+              "changed_polarity": "阴",
+              "base_text": "輿說輹。",
+              "changed_text": "賁其須。"
+            },
+            {
+              "position": 3,
+              "title": "九三",
+              "polarity": "阳",
+              "moving": false,
+              "usual_6_to_9_value": 7,
+              "changed_polarity": "阳",
+              "base_text": "良馬逐，利艱貞，吉。日閑輿衛，利有攸往。",
+              "changed_text": "賁如濡如，永貞吉。"
+            },
+            {
+              "position": 4,
+              "title": "六四",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "童牛之告，元吉。",
+              "changed_text": "賁如皤如，白馬翰如，匪寇婚媾。"
+            },
+            {
+              "position": 5,
+              "title": "六五",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "豶豕之牙，吉。",
+              "changed_text": "賁於丘園，束帛戔戔，吝，終吉。"
+            },
+            {
+              "position": 6,
+              "title": "上九",
+              "polarity": "阳",
+              "moving": false,
+              "usual_6_to_9_value": 7,
+              "changed_polarity": "阳",
+              "base_text": "何天之衢，亨。",
+              "changed_text": "白賁，无咎。"
+            }
+          ],
+          "relations": {
+            "base": [
+              {
+                "position": 1,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 4,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "上邻",
+                    "polarity": "阳",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 2,
+                "matches_position_polarity": false,
+                "central": true,
+                "paired_position": 5,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 1,
+                    "relative": "下邻",
+                    "polarity": "阳",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 3,
+                    "relative": "上邻",
+                    "polarity": "阳",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 3,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 6,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "下邻",
+                    "polarity": "阳",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 4,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 4,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 1,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 3,
+                    "relative": "下邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "乘刚"
+                  },
+                  {
+                    "position": 5,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 5,
+                "matches_position_polarity": false,
+                "central": true,
+                "paired_position": 2,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 4,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 6,
+                    "relative": "上邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "承刚"
+                  }
+                ]
+              },
+              {
+                "position": 6,
+                "matches_position_polarity": false,
+                "central": false,
+                "paired_position": 3,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 5,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  }
+                ]
+              }
+            ],
+            "changed": [
+              {
+                "position": 1,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 4,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 2,
+                "matches_position_polarity": true,
+                "central": true,
+                "paired_position": 5,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 1,
+                    "relative": "下邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "乘刚"
+                  },
+                  {
+                    "position": 3,
+                    "relative": "上邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "承刚"
+                  }
+                ]
+              },
+              {
+                "position": 3,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 6,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 4,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 4,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 1,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 3,
+                    "relative": "下邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "乘刚"
+                  },
+                  {
+                    "position": 5,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 5,
+                "matches_position_polarity": false,
+                "central": true,
+                "paired_position": 2,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 4,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 6,
+                    "relative": "上邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "承刚"
+                  }
+                ]
+              },
+              {
+                "position": 6,
+                "matches_position_polarity": false,
+                "central": false,
+                "paired_position": 3,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 5,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  }
+                ]
+              }
+            ]
+          },
+          "texts": {
+            "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+            "base_judgment": "利貞，不家食吉，利涉大川。",
+            "changed_judgment": "亨。小利有攸往。",
+            "base_lines": [
+              "有厲利已。",
+              "輿說輹。",
+              "良馬逐，利艱貞，吉。日閑輿衛，利有攸往。",
+              "童牛之告，元吉。",
+              "豶豕之牙，吉。",
+              "何天之衢，亨。"
+            ],
+            "changed_lines": [
+              "賁其趾，舍車而徒。",
+              "賁其須。",
+              "賁如濡如，永貞吉。",
+              "賁如皤如，白馬翰如，匪寇婚媾。",
+              "賁於丘園，束帛戔戔，吝，終吉。",
+              "白賁，无咎。"
+            ],
+            "all_moving_special": null
+          }
+        }
+      }
+    }
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》相应页面贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "按卦爻位置编排固定修订的经文。",
+    "sources": [
+      {
+        "title": "周易/大畜",
+        "revid": 10646304,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10646304",
+        "sha256_wikitext": "5cfe64d4db6fea5edd781f4ee13b6465e27d62e1cb1ee777121b158700bbfeaa"
+      },
+      {
+        "title": "周易/賁",
+        "revid": 2405035,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2405035",
+        "sha256_wikitext": "f7418a0d3805c366e3afc6e9c7fb32c0c1da7883bf714cbe6235fe477365773c"
+      }
+    ]
+  }
+}

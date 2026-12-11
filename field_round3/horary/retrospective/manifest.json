@@ -1,0 +1,34 @@
+{
+  "edition": "horary-field03-retrospective-1",
+  "case_count": 2,
+  "question_count": 2,
+  "methods": {
+    "western_horary": 2
+  },
+  "cases": [
+    {
+      "id": "HF7802347C7",
+      "method": "western_horary",
+      "path": "data/western_horary/HF7802347C7.json",
+      "sha256": "0465a3dc86cdd240a097e1e16b7446b48c6e161d7ab8b7126b124ab3b2c2c8fd",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "event_cluster": "HF7802347C7",
+      "questioner_block": "BL-HF7802347C7"
+    },
+    {
+      "id": "HFCF0E2B53C",
+      "method": "western_horary",
+      "path": "data/western_horary/HFCF0E2B53C.json",
+      "sha256": "5e7f4ad6990a596f6bb77876da4572b81ea0278702ea5880ed26e87d487c8f5b",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "event_cluster": "HFCF0E2B53C",
+      "questioner_block": "BL-HFCF0E2B53C"
+    }
+  ]
+}

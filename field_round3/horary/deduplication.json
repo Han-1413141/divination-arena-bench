@@ -1,0 +1,30 @@
+{
+  "base_tag": "field-v0.2.0",
+  "base_commit": "f3015c27e4df31bb24b8f6e7d48d818ac8d07deb",
+  "previous_horary_cases": 26,
+  "previous_horary_by_source": {
+    "supplements/western-horary-astroland-prospective": 2,
+    "supplements/western-horary-astroland-retrospective": 5,
+    "archives/western-horary-retrospective": 12,
+    "field_editions/horary/prospective": 4,
+    "field_editions/horary/retrospective": 2,
+    "field_editions/horary/archive": 1
+  },
+  "new_events": 5,
+  "new_topic_ids": [
+    "10861",
+    "11641",
+    "1966",
+    "9441",
+    "9669"
+  ],
+  "base_tree_public_file_formats": [
+    "json",
+    "jsonl",
+    "md",
+    "csv"
+  ],
+  "topic_or_local_utc_hits": [],
+  "previous_horary_matching_source_utc": [],
+  "scope": "检索整个指定公开提交中的原帖主题号和公历当地/UTC时刻至分钟；逐盘对照既有 26 案可用的世界时。异站转述且删改时地的事件仍可能遗漏。"
+}

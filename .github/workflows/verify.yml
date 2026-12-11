@@ -22,6 +22,10 @@ jobs:
           python3 -B raw_data/field_sources/verify.py
           python3 -B raw_data/package.py --out "$RUNNER_TEMP/divination-source-export"
           python3 -B -m unittest discover -s raw_data/observations -p 'test_*.py'
+      - name: Verify third field supplement, chart reconstruction and source pointers
+        run: |
+          python3 -X utf8 -B field_round3/verify.py
+          python3 -X utf8 -B source_lookup.py --case EU-173 --raw > /dev/null
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

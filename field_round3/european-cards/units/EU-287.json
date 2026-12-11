@@ -1,0 +1,45 @@
+{
+  "case_id": "EU-287",
+  "method": "tsyganskiy_orakul_unspecified_edition",
+  "form": {
+    "context": "问事人关心这一期的工资能否按时划入银行卡。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这笔工资预付款是否在约定的星期五结束前入账？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Цыганский оракул（原读者所用名称）",
+      "layout": "依次两张，原读者完整引用问题。",
+      "cards": [
+        {
+          "position": "第1张",
+          "source_symbol": "неожиданная радость",
+          "label_zh": "意外之喜",
+          "orientation": "未记",
+          "study_note": "没有预料到的好消息。"
+        },
+        {
+          "position": "第2张",
+          "source_symbol": "судья",
+          "label_zh": "法官",
+          "orientation": "未记",
+          "study_note": "裁决、审批，或作出决定的人。"
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "保留原帖牌种名。原帖未写出版商、具体版名、牌号或是否使用整套牌，未从其他牌系补充。"
+      }
+    }
+  }
+}

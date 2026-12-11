@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[第三批原案及来源](docs/FIELD03_SOURCES.md)新增 33 个事件、36 道事实题，涵盖六爻赛事、欧洲牌占、法国卜问与日本射覆。[原始观测](field_round3/catalog/observations.jsonl) · [逐题出处与许可](field_round3/catalog/sources.jsonl) · [下载本批](https://github.com/Han-1413141/divination-arena-bench/releases/tag/field-v0.3.0)
+
 **[查看三版逐案题源和原始数据](raw_data/field_sources/)** · [386 份原始观测](raw_data/field_sources/cases.jsonl) · [赛事百题逐项出处](raw_data/field_sources/contest100.csv) · [早期 Astra 百题的资料和成绩](raw_data/field_sources/legacy_pilot/) · [下载组织者资料包](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-field-v0.2.0)
 
 [赛事与实占第二批增补卷](field_followups/)新增公开 90 个原案与 90 道事实题，包含 5 道有同届冠军原答的赛事整题、8 道日本盲题、11 道传统牌占和 66 道日常问事。[逐题与跨术数索引](field_followups/questions.csv)可查原始数据、每种盘面和方法条件。旧百题未改动。

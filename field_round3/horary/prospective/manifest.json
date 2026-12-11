@@ -1,0 +1,46 @@
+{
+  "edition": "horary-field03-prospective-1",
+  "case_count": 3,
+  "question_count": 3,
+  "methods": {
+    "western_horary": 3
+  },
+  "cases": [
+    {
+      "id": "HF18525A385",
+      "method": "western_horary",
+      "path": "data/western_horary/HF18525A385.json",
+      "sha256": "16896f986d22828603771d00b94cd95a3bfa61a91db74c7082ef4507457091ab",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "event_cluster": "HF18525A385",
+      "questioner_block": "BL-A"
+    },
+    {
+      "id": "HF8515E3070",
+      "method": "western_horary",
+      "path": "data/western_horary/HF8515E3070.json",
+      "sha256": "10df4616810790e7c3c7f88b62fca63a091d348cd14f113682f4b8c7d6d676f2",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "event_cluster": "HF8515E3070",
+      "questioner_block": "BL-A"
+    },
+    {
+      "id": "HFDEC9C9C73",
+      "method": "western_horary",
+      "path": "data/western_horary/HFDEC9C9C73.json",
+      "sha256": "cfb5b6b09641371642820cfaf1342d954c758b106817c5f69a46603f24cb73b6",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1,
+      "event_cluster": "HFDEC9C9C73",
+      "questioner_block": "BL-A"
+    }
+  ]
+}

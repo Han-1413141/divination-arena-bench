@@ -1,0 +1,133 @@
+{
+  "edition": "european-cards-field03-0.1.0",
+  "case_count": 10,
+  "printed_question_count": 10,
+  "question_count": 10,
+  "event_groups": 10,
+  "methods": {
+    "kipper": 6,
+    "tsyganskiy_orakul_unspecified_edition": 4
+  },
+  "cases": [
+    {
+      "id": "EU-461",
+      "path": "units/EU-461.json",
+      "method": "kipper",
+      "event_group": "EU-E461",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "3aae56d041662b64a6eff107039af87507d10f2c948acef958d8017597d79b18"
+    },
+    {
+      "id": "EU-725",
+      "path": "units/EU-725.json",
+      "method": "kipper",
+      "event_group": "EU-E725",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "15c1f86543f753a4ddc9df426611df18c8a7b737b4b50f642947a2073847b226"
+    },
+    {
+      "id": "EU-308",
+      "path": "units/EU-308.json",
+      "method": "kipper",
+      "event_group": "EU-E308",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "dd26560962786bf8eb74d42c6c49db919644801a533907c7665fe879debf7cfa"
+    },
+    {
+      "id": "EU-173",
+      "path": "units/EU-173.json",
+      "method": "kipper",
+      "event_group": "EU-E173",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "14a97a5174d449bf3660bc0bf27239824c7fc76cd29d06d8874ddee22c2c6209"
+    },
+    {
+      "id": "EU-849",
+      "path": "units/EU-849.json",
+      "method": "kipper",
+      "event_group": "EU-E849",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "4d7379093e04df17a47e5d2d0a30b888faeb12ad9db5366c1a32446f72d44e78"
+    },
+    {
+      "id": "EU-564",
+      "path": "units/EU-564.json",
+      "method": "kipper",
+      "event_group": "EU-E564",
+      "stratum": "request_decision_before_original_deadline",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "b39b23d82fd3585d6c3a74d154bfcb1543edc6ca6f08dc9f39e6d6d1dda69666"
+    },
+    {
+      "id": "EU-287",
+      "path": "units/EU-287.json",
+      "method": "tsyganskiy_orakul_unspecified_edition",
+      "event_group": "EU-E287",
+      "stratum": "question_preserved_in_reader_quote",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "11ad9178dbec25cbaf1d01ac63cacd02fe64a83c27d541c430b06eb47bd02c34"
+    },
+    {
+      "id": "EU-632",
+      "path": "units/EU-632.json",
+      "method": "tsyganskiy_orakul_unspecified_edition",
+      "event_group": "EU-E632",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "bd567def917e3ed7b7761be6bc40ccdd6612433b95588b8cb9a1ff3a275357ff"
+    },
+    {
+      "id": "EU-954",
+      "path": "units/EU-954.json",
+      "method": "tsyganskiy_orakul_unspecified_edition",
+      "event_group": "EU-E954",
+      "stratum": "event_feedback",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "9dd947b5181ccc13b3da009b3034151643b363d72403b32b7569d644089bb14c"
+    },
+    {
+      "id": "EU-396",
+      "path": "units/EU-396.json",
+      "method": "tsyganskiy_orakul_unspecified_edition",
+      "event_group": "EU-E396",
+      "stratum": "feedback_on_event_evening",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ],
+      "sha256": "392831ab68c3d2966c2ce57765c3b88f4193d639e3729ec472288fee45e3f87f"
+    }
+  ]
+}

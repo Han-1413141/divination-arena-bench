@@ -1,0 +1,71 @@
+{
+  "case_id": "EU-564",
+  "method": "kipper",
+  "form": {
+    "context": "员工已经请求直属主管向上级提交加薪申请。问题只涉及这次代交请求。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "直属主管是否同意为这次加薪代交申请？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Kipper",
+      "layout": "中间主题，左侧近期，右侧稍后和结果。",
+      "cards": [
+        {
+          "position": "近期，第1位",
+          "source_symbol": "Osoba Wojskowa",
+          "label_zh": "军人",
+          "orientation": "未记",
+          "study_note": "纪律、既定规章或权威角色。",
+          "standard_kipper_number": 22
+        },
+        {
+          "position": "近期，第2位",
+          "source_symbol": "Ponure Myśli",
+          "label_zh": "阴郁的念头",
+          "orientation": "未记",
+          "study_note": "顾虑、消沉或困难。",
+          "standard_kipper_number": 33
+        },
+        {
+          "position": "主题",
+          "source_symbol": "Otrzymanie Podarunku",
+          "label_zh": "收到礼物",
+          "orientation": "未记",
+          "study_note": "得到事物、接收或好意。",
+          "standard_kipper_number": 17
+        },
+        {
+          "position": "稍后，第1位",
+          "source_symbol": "Dobry List",
+          "label_zh": "好消息来信",
+          "orientation": "未记",
+          "study_note": "书面沟通、消息、邀请。",
+          "standard_kipper_number": 7
+        },
+        {
+          "position": "稍后，第2位",
+          "source_symbol": "Spotkanie",
+          "label_zh": "会面",
+          "orientation": "未记",
+          "study_note": "接触、约谈或相聚。",
+          "standard_kipper_number": 4
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "本盘注明 Kipper。牌号按标准 36 张目录对照，未确认原读者持有的具体印刷版本。"
+      }
+    }
+  }
+}

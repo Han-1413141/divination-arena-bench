@@ -1,0 +1,51 @@
+{
+  "edition": "horary-field03",
+  "case_packets": 6,
+  "unique_events": 5,
+  "unique_facts": 5,
+  "questioner_blocks": 3,
+  "groups": {
+    "prospective": {
+      "methods": {
+        "western_horary": 3
+      },
+      "case_count": 3,
+      "scored_facts": 3,
+      "manifest_sha256": "154018a8292d925010eff74803ad0c9b7eb86f1d2004afa40480f9014373a691",
+      "scorebook_commitment": "34cb678aa567b84d2088b741ea1406c3d9cdb728a76f4a384083f2ab68d3e021",
+      "pre_reveal_first_explicit_correct": 3,
+      "pre_reveal_first_explicit_n": 3,
+      "champion_accuracy": null,
+      "formal_model_calls": 0
+    },
+    "retrospective": {
+      "methods": {
+        "western_horary": 2
+      },
+      "case_count": 2,
+      "scored_facts": 2,
+      "manifest_sha256": "ab38ef31f7cb16a5777d2e9ddb462fd3a6dc12846b77b6a97791461c20d73b30",
+      "scorebook_commitment": "87d618eceed4c2948bfd18c89022cbfa36ff3a4f1ddc473a96ce914aa58aebdc",
+      "pre_reveal_first_explicit_correct": 0,
+      "pre_reveal_first_explicit_n": 2,
+      "champion_accuracy": null,
+      "formal_model_calls": 0
+    },
+    "indian_native": {
+      "methods": {
+        "jyotish_prashna": 1
+      },
+      "case_count": 1,
+      "scored_facts": 1,
+      "manifest_sha256": "099270fa7d1143a40969c3bfb0d1e98aaa0ba6f10baa030d0df19b52dff03e5c",
+      "scorebook_commitment": "7e3bd340bd635a58173601359efaac05f1d474557f9433438cf4794cc98aac0c",
+      "pre_reveal_first_explicit_correct": 0,
+      "pre_reveal_first_explicit_n": 1,
+      "champion_accuracy": null,
+      "formal_model_calls": 0
+    }
+  },
+  "commitment": "SHA256(32 private nonce bytes || NUL byte || exact UTF-8 scorebook file bytes)",
+  "target_method_human_scores_are_separate": true,
+  "formal_model_calls": 0
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "tianji-field03-whole-1.0.0",
+  "manifest_sha256": "5c520016caf6aef341e8cb3d6ca3869c47c1593b01ce8aeaacc7fa08acd0f825",
+  "scorebook_commitment_sha256": "8086d1eb7c0d648ff2003f06567f79c0f2f991b96336eeb41e2b876997e11392",
+  "whole_items": 2,
+  "distinct_events": 2,
+  "rounds": 2,
+  "distinct_champion_accounts": 2,
+  "historical_by_evidence": {
+    "same_round_award": {
+      "correct": 0,
+      "covered": 1
+    },
+    "same_round_rank_cross_edition_account": {
+      "correct": 1,
+      "covered": 1
+    }
+  },
+  "historical_all": {
+    "correct": 1,
+    "covered": 2
+  },
+  "historical_accuracy": 0.5,
+  "model_attempts": 0
+}

@@ -1,0 +1,55 @@
+{
+  "case_id": "EU-308",
+  "method": "kipper",
+  "form": {
+    "context": "毕业生正在修改论文，希望赶上自己设定的星期六期限。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这篇毕业论文是否在当周星期六结束前获得指导老师批准？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Kipper",
+      "layout": "依次三张；原问按星期六判定。",
+      "cards": [
+        {
+          "position": "第1张",
+          "source_symbol": "Nieoczekiwane pieniądze",
+          "label_zh": "意外之财",
+          "orientation": "未记",
+          "study_note": "预期之外的收获。",
+          "standard_kipper_number": 27
+        },
+        {
+          "position": "第2张",
+          "source_symbol": "Nadzieja/Rozległa Woda",
+          "label_zh": "希望与广阔水域",
+          "orientation": "未记",
+          "study_note": "期待、希望和距离。",
+          "standard_kipper_number": 36
+        },
+        {
+          "position": "第3张",
+          "source_symbol": "Osoba Główna (Pani)",
+          "label_zh": "女性主事人",
+          "orientation": "未记",
+          "study_note": "本盘以女性人物代表问事人或中心人物。",
+          "standard_kipper_number": 2
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "本盘注明 Kipper。牌号按标准 36 张目录对照，未确认原读者持有的具体印刷版本。"
+      }
+    }
+  }
+}

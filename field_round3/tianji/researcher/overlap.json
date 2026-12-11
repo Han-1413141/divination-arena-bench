@@ -1,0 +1,103 @@
+{
+  "fingerprint_fields": [
+    "本卦",
+    "之卦",
+    "年柱",
+    "月柱",
+    "日柱",
+    "时柱"
+  ],
+  "manifests": [
+    {
+      "manifest": "editions/liuyao-24/manifest.json",
+      "manifest_sha256": "010e40d91bf5fd94e2e9f89429b6729d59edad67ffb8e21d8e697ee50465c5b1",
+      "cases": 24,
+      "source_plates": 24,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "editions/liuyao-additional/manifest.json",
+      "manifest_sha256": "dcc3ce20b70d1f9e138f9f2a8e3b12672e6248e578c1c1713bba5574054b6d24",
+      "cases": 12,
+      "source_plates": 12,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "editions/liuyao-more/manifest.json",
+      "manifest_sha256": "988980d0ae240e09afb8ce44a0bcfdfb377311712a60c21440680ac2bbdd572f",
+      "cases": 31,
+      "source_plates": 31,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "editions/liuyao-ranked-23/manifest.json",
+      "manifest_sha256": "4560b33939e32bb50f5e79a39266a3a49e05a7bdbf618ef7afee8e59d0291cb8",
+      "cases": 1,
+      "source_plates": 1,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "editions/liuyao-ranked-recovered/manifest.json",
+      "manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf",
+      "cases": 2,
+      "source_plates": 2,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "field_editions/japan-zhucha/editions/liuyao/manifest.json",
+      "manifest_sha256": "82f521dfa684448df80ca3a90c1250421295b5da1f9f7a7745bd666ec623fc36",
+      "cases": 1,
+      "source_plates": 1,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "field_editions/tianji/manifest.json",
+      "manifest_sha256": "fa0dc52d5dc4fef5b668242f18a5cdfaea981be7f499731f7add341d5fddefdd",
+      "cases": 4,
+      "source_plates": 4,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "field_followups/tianji/edition/manifest.json",
+      "manifest_sha256": "b85e3b0c945bffe14b4ec382233461258d089f9e76ac60e3735641a890670b0c",
+      "cases": 5,
+      "source_plates": 5,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "manifest.json",
+      "manifest_sha256": "575a2ae756b59eabd5d854fdab58fb777c477288b957fce91b865569d7b9bfec",
+      "cases": 65,
+      "source_plates": 65,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "supplements/liuyao-first-question/manifest.json",
+      "manifest_sha256": "317c2ce1d7b227e8eebcfcfb62f217863ad9125507370f424658b3d9ac8b6f31",
+      "cases": 6,
+      "source_plates": 6,
+      "exact_matches": 0
+    },
+    {
+      "manifest": "community_cases/manifest.json",
+      "manifest_sha256": "4135cca80e31915e9cfa2e0cd50c71ffac557a2e0e7d507b370e5d1751d7eca4",
+      "cases": 52,
+      "source_plates": 52,
+      "incomplete_plates": 0,
+      "matches_on_all_available_fields": 0
+    }
+  ],
+  "previous_tianji_whole_source_ids": [
+    "TJL-5977531-2",
+    "TJL-5978057-2",
+    "TJL-5978057-3",
+    "TJL-5978343-2",
+    "TJL-5978631-2",
+    "TJL-5981449-2",
+    "TJL-5982575-2",
+    "TJL-5984567-3",
+    "TJL-5992150-1"
+  ],
+  "prior_exact_source_id_matches": 0,
+  "limitation": "未公开问事人稳定身份，在不同站点另述同一生活事件而换盘的情形不可仅凭卦盘排除。"
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "EU-173",
+  "method": "kipper",
+  "form": {
+    "context": "朋友说会送一件礼物。问事人分别询问礼物是什么，以及多久会收到。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "single_choice",
+        "prompt": "朋友实际送给问事人的礼物是哪类物品？请选择礼物本身。",
+        "options": [
+          "首饰",
+          "容器",
+          "文具",
+          "服装"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Kipper",
+      "layout": "先为“物品”抽一张，再为“时间”抽一张。只对物品计分。",
+      "cards": [
+        {
+          "position": "礼物本身",
+          "source_symbol": "Więzienie",
+          "label_zh": "监狱",
+          "orientation": "未记",
+          "study_note": "禁闭、限制、封闭的场所。",
+          "standard_kipper_number": 29
+        },
+        {
+          "position": "收礼时间",
+          "source_symbol": "Zmiana",
+          "label_zh": "变化",
+          "orientation": "未记",
+          "study_note": "原有安排发生变化；单张未给具体天数。",
+          "standard_kipper_number": 9
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "本盘注明 Kipper。牌号按标准 36 张目录对照，未确认原读者持有的具体印刷版本。"
+      }
+    }
+  }
+}

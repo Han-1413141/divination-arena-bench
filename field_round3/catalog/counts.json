@@ -1,0 +1,104 @@
+{
+  "by_group": {
+    "european-cards": {
+      "distinct_questions": 10,
+      "events": 10,
+      "packets": 10,
+      "question_views": 10
+    },
+    "horary": {
+      "distinct_questions": 5,
+      "events": 5,
+      "packets": 6,
+      "question_views": 6
+    },
+    "japan": {
+      "distinct_questions": 19,
+      "events": 16,
+      "packets": 16,
+      "question_views": 19
+    },
+    "tianji": {
+      "distinct_questions": 2,
+      "events": 2,
+      "packets": 2,
+      "question_views": 2
+    }
+  },
+  "by_group_partition_method": {
+    "european-cards/reader/kipper": {
+      "distinct_questions": 6,
+      "events": 6,
+      "packets": 6,
+      "question_views": 6
+    },
+    "european-cards/reader/tsyganskiy_orakul_unspecified_edition": {
+      "distinct_questions": 4,
+      "events": 4,
+      "packets": 4,
+      "question_views": 4
+    },
+    "horary/indian_native/jyotish_prashna": {
+      "distinct_questions": 1,
+      "events": 1,
+      "packets": 1,
+      "question_views": 1
+    },
+    "horary/prospective/western_horary": {
+      "distinct_questions": 3,
+      "events": 3,
+      "packets": 3,
+      "question_views": 3
+    },
+    "horary/retrospective/western_horary": {
+      "distinct_questions": 2,
+      "events": 2,
+      "packets": 2,
+      "question_views": 2
+    },
+    "japan/daily/yizhan_recorded": {
+      "distinct_questions": 16,
+      "events": 14,
+      "packets": 14,
+      "question_views": 16
+    },
+    "japan/random_draw/yizhan_recorded": {
+      "distinct_questions": 3,
+      "events": 2,
+      "packets": 2,
+      "question_views": 3
+    },
+    "tianji/league/liuyao": {
+      "distinct_questions": 2,
+      "events": 2,
+      "packets": 2,
+      "question_views": 2
+    }
+  },
+  "events_with_multiple_questions": {
+    "japan/JE-4548EF71": [
+      "japan/JE-4548EF71/Q1",
+      "japan/JE-4548EF71/Q2"
+    ],
+    "japan/JE-4D83071F": [
+      "japan/JE-4D83071F/Q1",
+      "japan/JE-4D83071F/Q2"
+    ],
+    "japan/JE-A4827D01": [
+      "japan/JE-A4827D01/Q1",
+      "japan/JE-A4827D01/Q2"
+    ]
+  },
+  "multiple_views_of_one_fact": {
+    "horary/HF18525A385/Q1": [
+      "horary/indian_native/HF18525A385/Q1",
+      "horary/prospective/HF18525A385/Q1"
+    ]
+  },
+  "totals": {
+    "distinct_questions": 36,
+    "events": 33,
+    "packets": 34,
+    "question_views": 37
+  }
+}

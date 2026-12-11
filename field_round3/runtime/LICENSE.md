@@ -1,0 +1,65 @@
+# 权利说明
+
+公开仓库用于披露研究方法与本项目编写的题面、结构化盘和软件。未见原赛事网站就帖子、盘图、排名图或选手作答授予开放内容许可证，本库不发布这些原件。链接保留各来源及原作者权利。
+
+本版未附加 MIT、CC 等开放再许可。仓库可公开浏览、核查和依 GitHub 服务条款使用；其他复制、再分发或商业使用请核对有关权利。涉及当事人的许可只按取得的具体范围处理，不能从匿名化推定授权。
+
+## v1.8 卢恩后续问事
+
+本次沿用俄语论坛原帖中的短符名、已记录序位和必要事实。库内提供自编匿名题面和逐符参考，未取得论坛全文、图标、答卷或其他个人资料的开放转载许可，不发行这些原件。[本次题源范围](docs/RUNES_FOLLOWUP.md)
+
+## v1.7 卢恩实占、卜问档案与天机联赛
+
+卢恩卷仅发行研究团队重写的三个匿名中文问题、符名和位置等观测字段。未取得俄语论坛原帖、图片、账号资料或原答全文的开放再分发许可；这些原件均未随题发行。[来源与权利范围](docs/RUNES_PRACTICE.md)
+
+Astroland 和 AstroWings 的公开材料为项目重写的中文问题、核实的事实字段、自算星盘和来源摘要。原作者保留其帖子、原图和文章的权利；逐文署名与原链接另列。[来源权利及署名](docs/ASTROLAND_RIGHTS.md)
+
+天机联赛第 23 期第三卦的四种同案盘附各自底本、版权与署名。[同案盘权利](paired/RIGHTS_RANKED_V17.md)
+
+该卷发布研究团队重写的匿名问题和自算的六爻盘、日月干支表。天机原帖、赛方盘图和榜单、问事人反馈图及参赛者原答全文由原权利人持有；研究所用原档未取得开放转载许可。研究者公开的材料沿用本库相应许可。[来源和输入说明](docs/LIUYAO_ROUND23.md)
+
+## v1.6 两项新增题源
+
+六爻与俄语论坛材料均以匿名重写题面、原始观测、自产盘面及有据可核的牌名呈现。未获开放转载许可的论坛图像、牌面美术与参赛者原文均由持有侧单独保存。[逐卷资料与权利范围](docs/V16_EVENT_SOURCES.md) · [48 份新增六爻派生视图的署名与许可](paired/RIGHTS_RANKED_V16.md)
+
+## v1.5 两份附卷与独立档案
+
+本版公开匿名中文题面、自算十六宫、传统短名称和校例点数。原论坛未见授予帖子、图像和参与者答卷开放转载许可。[来源、核验和权利范围](docs/WEST_AFRICAN_GEOMANCY.md)
+
+[六爻首问附卷](docs/LIUYAO_FIRST_QUESTION.md)沿用本项目匿名重写、事实字段和自算盘的权利条件。[西洋卜问应期档案](archives/horary-timing/README.md)采用 CC BY 4.0，8 个原问和 1 个改编另列于赛事与附卷之外。
+
+## v1.1 增补材料
+
+周易卦爻辞及转录的署名与具体内容范围见[经文与相关盘](paired/RIGHTS_YI.md)。具体许可标注优先于本页的一般说明，未获开放授权的赛事材料不在经文许可范围内。
+
+焦氏易林校录的录文、栏题和一幅外字图按[汉籍リポジトリ与外字资料的署名和许可](paired/RIGHTS_YILIN.md)分发，各案标注底本与具体位置。
+
+按起卦时间重排的五种盘及构建所用历算库见[时间排盘的权利说明](paired/RIGHTS_TIME.md)。
+
+新增六爻 31 案所用材料另列[周易与小成图来源](paired/RIGHTS_YI_ADDITIONAL.md)和[焦氏易林与梅花来源](paired/RIGHTS_YILIN_ADDITIONAL.md)。
+
+新增六爻案例的五种时间盘另见[增补时间盘权利说明](paired/RIGHTS_TIME_ADDITIONAL.md)。
+
+## v1.3 大六壬、卜问星占与新增程序
+
+v1.3 的西洋卜问与大六壬采用重写的题面、盘面符号和由原始时地重算的星位。[原赛权利说明](docs/V13_EVENT_SOURCES.md)列明可公开的部分。新增占察木轮的经文辞典采用 CBETA 的 CC BY-NC-SA 4.0，仅适用于所指明的经文材料。转载须遵守该部分的署名、非商业及相同方式共享条件。[中国三法及逐项许可](chinese_special_v13/RIGHTS.md) · [印度星盘与七政四余所用软件和对照资料](method_support/indic_charts_sources.md)
+
+## v1.2 国际题源与程序
+
+国际题面使用研究者整理的事实和问题。论坛原帖、牌面美术、参赛者全文答卷与赛题原图的权利由相应权利人保有。各分卷的作者、机构、史料及使用范围见[国际题源说明](docs/INTERNATIONAL_SOURCES.md)。日本射覆附卷的经文和转录分别保留其署名与许可，详见[四法附卷权利说明](jp_views/RIGHTS.md)。
+
+牌义库采用本项目撰写的中文解释；参照的传统及流派见[逐项来源](reference_cards/sources.json)。所附 Astronomy Engine、历算库和 Unicode 字表分别保留[星历软件许可](method_support/world_vendor/ASTRONOMY_ENGINE_LICENSE.txt)、[历算库许可](birth_support/sources/LICENSE-lunar-python.txt)和[字表许可](birth_support/sources/LICENSE-Unicode.txt)。
+
+## v1.4 新增资料
+
+波兰语和西班牙语论坛所涉牌图、帖子及反馈未取得整体再分发的开放许可。公开部分限自行整理的匿名问题、牌名及盘面观测、作答条件与组级人类成绩。逐题来源和揭晓留在隔离评分端。[两份附卷的来源条件](docs/西班牙语及波兰语塔罗论坛附卷.md)
+
+亚洲地区术数、中国简帛写本和器物观察程序各自列出底本、来源定位和可公开内容。表内博物馆编号和规则校例仅作查证输入。[亚洲地方术数](asia_records_next/RIGHTS.md) · [中国简帛及历史术数](chinese_records_next/RIGHTS.md) · [器物观察](object_records_next/RIGHTS.md) · [距骨碑刻](method_support/astragal_sources.md)
+
+海外器物包依各馆的藏品说明保留出处。两河星兆部分基于 ORACC 注释版的两条中文释义，署名和相同方式共享条件见包内说明。[世界器物和铭文的权利](method_support/world_records_next/README.md) · [年度盘、七征象星及 KP 的来源与权利](method_support/indic_next_sources.md)
+
+其余两份地区分包见[相马、太素脉法及身体征兆](chinese_final_observations/RIGHTS.md)和[彝族、伊班与斯高克伦材料](regional_final_observations/RIGHTS.md)。同案印度卜问只由原题的起问时地及已有星历程序重排。[两案重排与来源](prashna_pairs/README.md)
+
+## 数据来源资料包
+
+[原始数据与题源目录](raw_data/README.md)逐卷说明授权。上游原件、字节片段、时区文件依各自所列许可分发，详见[原件列表与具体文件许可](raw_data/upstream/files.json)。匿名观测转录、检索目录和题包继续采用本文件所述范围。没有取得再许可的第三方图片、帖子全文和原答不随 ZIP 分发。

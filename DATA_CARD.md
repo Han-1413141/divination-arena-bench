@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+[第三批原案及来源](docs/FIELD03_SOURCES.md)新增 33 个事件、36 道事实题，涵盖六爻赛事、欧洲牌占、法国卜问与日本射覆。[原始观测](field_round3/catalog/observations.jsonl) · [逐题出处与许可](field_round3/catalog/sources.jsonl) · [下载本批](https://github.com/Han-1413141/divination-arena-bench/releases/tag/field-v0.3.0)
+
 **[查看三版逐案题源和原始数据](raw_data/field_sources/)** · [386 份原始观测](raw_data/field_sources/cases.jsonl) · [赛事百题逐项出处](raw_data/field_sources/contest100.csv) · [早期 Astra 百题的资料和成绩](raw_data/field_sources/legacy_pilot/) · [下载组织者资料包](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-field-v0.2.0)
 
 [新增的真实问事与赛事附卷](field_editions/)收录 43 个事件、45 个不同事实问题，含新取得的冠军原答、跨牌法同案和逐案原始观测。原有 v1.8.0 和固定百题保持冻结。

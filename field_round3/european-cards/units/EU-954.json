@@ -1,0 +1,52 @@
+{
+  "case_id": "EU-954",
+  "method": "tsyganskiy_orakul_unspecified_edition",
+  "form": {
+    "context": "问事人正在等一件外套，希望当天能取到。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "问事人订购的外套当天是否送到？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Цыганский оракул（原读者所用名称）",
+      "layout": "依次三张。",
+      "cards": [
+        {
+          "position": "第1张",
+          "source_symbol": "священник",
+          "label_zh": "神职人员",
+          "orientation": "未记",
+          "study_note": "仪式、制度或援助角色。"
+        },
+        {
+          "position": "第2张",
+          "source_symbol": "сообщение",
+          "label_zh": "消息",
+          "orientation": "未记",
+          "study_note": "通知、交流或传递。"
+        },
+        {
+          "position": "第3张",
+          "source_symbol": "удача",
+          "label_zh": "好运",
+          "orientation": "未记",
+          "study_note": "机会、有利的变化。"
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "保留原帖牌种名。原帖未写出版商、具体版名、牌号或是否使用整套牌，未从其他牌系补充。"
+      }
+    }
+  }
+}

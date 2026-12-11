@@ -1,0 +1,70 @@
+{
+  "daily": {
+    "rounds": 14,
+    "items": 16,
+    "unambiguous_response_items": 57,
+    "correct_response_items": 7,
+    "extra_explicit_multiple": 1,
+    "selected_chart_correct": 3,
+    "selected_chart_items": 16,
+    "separate_by_number_of_choices": {
+      "5": {
+        "items": 1,
+        "unambiguous_response_items": 6,
+        "correct_response_items": 1,
+        "extra_explicit_multiple": 0,
+        "selected_chart_correct": 0,
+        "selected_chart_items": 1
+      },
+      "6": {
+        "items": 15,
+        "unambiguous_response_items": 51,
+        "correct_response_items": 6,
+        "extra_explicit_multiple": 1,
+        "selected_chart_correct": 3,
+        "selected_chart_items": 15
+      }
+    },
+    "manifest_sha256": "8e03bc8a0b7c343fc2e65a48ce6ee90e40a4f9f1810ce541cc626af576558ef9",
+    "official_champion": null,
+    "model_attempts": 0,
+    "excluding_single_candidate_clarification_137_Q1": {
+      "items": 15,
+      "unambiguous_response_items": 53,
+      "correct_response_items": 6,
+      "extra_explicit_multiple": 1,
+      "selected_chart_correct": 3,
+      "selected_chart_items": 15
+    },
+    "excluding_both_pre_reveal_hint_cases": {
+      "items": 14,
+      "unambiguous_response_items": 50,
+      "correct_response_items": 6,
+      "extra_explicit_multiple": 1,
+      "selected_chart_correct": 3,
+      "selected_chart_items": 14
+    }
+  },
+  "random_draw": {
+    "rounds": 2,
+    "items": 3,
+    "unambiguous_response_items": 12,
+    "correct_response_items": 3,
+    "extra_explicit_multiple": 0,
+    "selected_chart_correct": 3,
+    "selected_chart_items": 3,
+    "separate_by_number_of_choices": {
+      "6": {
+        "items": 3,
+        "unambiguous_response_items": 12,
+        "correct_response_items": 3,
+        "extra_explicit_multiple": 0,
+        "selected_chart_correct": 3,
+        "selected_chart_items": 3
+      }
+    },
+    "manifest_sha256": "adc3b13bd0d5d247b1056a5a78d1efa677d830002bfe6e19cf4a2d50aa28c2b1",
+    "official_champion": null,
+    "model_attempts": 0
+  }
+}

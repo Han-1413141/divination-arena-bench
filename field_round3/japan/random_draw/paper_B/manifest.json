@@ -1,0 +1,32 @@
+{
+  "edition": "JP-5ch-field03-random_draw-1-paper_B",
+  "case_count": 2,
+  "question_count": 3,
+  "printed_question_count": 3,
+  "methods": {
+    "yizhan_recorded": 3
+  },
+  "cases": [
+    {
+      "id": "JE-4548EF71",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/JE-4548EF71.json",
+      "sha256": "4e3d9f010ff9226b6ff925b600a2a20ba339c53610d74a64485141b8fc084a09",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2
+    },
+    {
+      "id": "JE-0F628D1B",
+      "method": "yizhan_recorded",
+      "path": "data/yizhan_recorded/JE-0F628D1B.json",
+      "sha256": "96086051bcc6239f5f1e6ced3fa65fe781feaf0545074936013267866e76f603",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    }
+  ]
+}

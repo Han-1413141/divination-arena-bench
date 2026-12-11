@@ -1,0 +1,55 @@
+{
+  "case_id": "EU-849",
+  "method": "kipper",
+  "form": {
+    "context": "问事人预计次日开会，想知道会议会只办手续，还是会有人要求她改变决定。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "工作会谈中，单位是否要求当事人改变原有决定？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Kipper",
+      "layout": "依左至右三张，原读者也按相邻牌对连读。",
+      "cards": [
+        {
+          "position": "第1张",
+          "source_symbol": "Zmiana",
+          "label_zh": "变化",
+          "orientation": "未记",
+          "study_note": "原有安排发生变化；单张未给具体天数。",
+          "standard_kipper_number": 9
+        },
+        {
+          "position": "第2张",
+          "source_symbol": "Ponure Myśli",
+          "label_zh": "阴郁的念头",
+          "orientation": "未记",
+          "study_note": "顾虑、消沉或困难。",
+          "standard_kipper_number": 33
+        },
+        {
+          "position": "第3张",
+          "source_symbol": "Krótkotrwała Choroba",
+          "label_zh": "短期疾病",
+          "orientation": "未记",
+          "study_note": "短期受阻、状态不佳。",
+          "standard_kipper_number": 31
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "本盘注明 Kipper。牌号按标准 36 张目录对照，未确认原读者持有的具体印刷版本。"
+      }
+    }
+  }
+}

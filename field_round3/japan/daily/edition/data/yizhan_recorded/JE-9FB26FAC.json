@@ -1,0 +1,463 @@
+{
+  "case_id": "JE-9FB26FAC",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "出题时间为日本当地时间 2019/06/01(土) 12:14:45.52，预告揭晓时间为6月3日21时以后。每问的预排盘来自普通读者揭晓前作答时记录的卦。",
+    "instructions": "每问选一个选项，提交完整选项文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "出题人最近重新读了哪一部漫画？",
+        "options": [
+          "ARMS／皆川亮二",
+          "うしおととら／藤田和日郎",
+          "静かなるドン／新田たつお",
+          "麻雀飛翔伝 哭きの竜／能條純一",
+          "六三四の剣／村上もとか",
+          "LIAR GAME／甲斐谷忍"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "Q1": {
+        "source_base": "坤为地",
+        "source_changed": null,
+        "source_moving_positions": [
+          5
+        ],
+        "derived_values_bottom_up": [
+          8,
+          8,
+          8,
+          8,
+          6,
+          8
+        ],
+        "calculated_chart": {
+          "version": "yizhan-1.0.0",
+          "method": "yizhan",
+          "input": {
+            "base_hex": "坤",
+            "changed_hex": "比",
+            "moving_lines": [
+              5
+            ]
+          },
+          "base": {
+            "name": "坤",
+            "full_name": "坤为地",
+            "king_wen": 2,
+            "upper": "坤",
+            "upper_image": "地",
+            "lower": "坤",
+            "lower_image": "地",
+            "bits_bottom_up": "000000"
+          },
+          "nuclear": {
+            "name": "坤",
+            "full_name": "坤为地",
+            "king_wen": 2,
+            "upper": "坤",
+            "upper_image": "地",
+            "lower": "坤",
+            "lower_image": "地",
+            "bits_bottom_up": "000000"
+          },
+          "changed": {
+            "name": "比",
+            "full_name": "水地比",
+            "king_wen": 8,
+            "upper": "坎",
+            "upper_image": "水",
+            "lower": "坤",
+            "lower_image": "地",
+            "bits_bottom_up": "000010"
+          },
+          "complement": {
+            "name": "乾",
+            "full_name": "乾为天",
+            "king_wen": 1,
+            "upper": "乾",
+            "upper_image": "天",
+            "lower": "乾",
+            "lower_image": "天",
+            "bits_bottom_up": "111111"
+          },
+          "reversed": {
+            "name": "坤",
+            "full_name": "坤为地",
+            "king_wen": 2,
+            "upper": "坤",
+            "upper_image": "地",
+            "lower": "坤",
+            "lower_image": "地",
+            "bits_bottom_up": "000000"
+          },
+          "moving_positions": [
+            5
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "title": "初六",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "履霜，堅冰至。",
+              "changed_text": "有孚，比之，无咎。有孚盈缶，終來有它，吉。"
+            },
+            {
+              "position": 2,
+              "title": "六二",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "直方大，不習无不利。",
+              "changed_text": "比之自內，貞吉。"
+            },
+            {
+              "position": 3,
+              "title": "六三",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "含章，可貞。或從王事，无成有終。",
+              "changed_text": "比之匪人。"
+            },
+            {
+              "position": 4,
+              "title": "六四",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "括囊，无咎无譽。",
+              "changed_text": "外比之，貞吉。"
+            },
+            {
+              "position": 5,
+              "title": "六五",
+              "polarity": "阴",
+              "moving": true,
+              "usual_6_to_9_value": 6,
+              "changed_polarity": "阳",
+              "base_text": "黃裳，元吉。",
+              "changed_text": "顯比。王用三敺，失前禽，邑人不誡，吉。"
+            },
+            {
+              "position": 6,
+              "title": "上六",
+              "polarity": "阴",
+              "moving": false,
+              "usual_6_to_9_value": 8,
+              "changed_polarity": "阴",
+              "base_text": "龍戰于野，其血玄黃。",
+              "changed_text": "比之无首，凶。"
+            }
+          ],
+          "relations": {
+            "base": [
+              {
+                "position": 1,
+                "matches_position_polarity": false,
+                "central": false,
+                "paired_position": 4,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 2,
+                "matches_position_polarity": true,
+                "central": true,
+                "paired_position": 5,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 1,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 3,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 3,
+                "matches_position_polarity": false,
+                "central": false,
+                "paired_position": 6,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 4,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 4,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 1,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 3,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 5,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 5,
+                "matches_position_polarity": false,
+                "central": true,
+                "paired_position": 2,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 4,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 6,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 6,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 3,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 5,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              }
+            ],
+            "changed": [
+              {
+                "position": 1,
+                "matches_position_polarity": false,
+                "central": false,
+                "paired_position": 4,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 2,
+                "matches_position_polarity": true,
+                "central": true,
+                "paired_position": 5,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 1,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 3,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 3,
+                "matches_position_polarity": false,
+                "central": false,
+                "paired_position": 6,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 2,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 4,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 4,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 1,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 3,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": false,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 5,
+                    "relative": "上邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "承刚"
+                  }
+                ]
+              },
+              {
+                "position": 5,
+                "matches_position_polarity": true,
+                "central": true,
+                "paired_position": 2,
+                "response": true,
+                "neighbours": [
+                  {
+                    "position": 4,
+                    "relative": "下邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  },
+                  {
+                    "position": 6,
+                    "relative": "上邻",
+                    "polarity": "阴",
+                    "opposite_polarities": true,
+                    "soft_against_firm": null
+                  }
+                ]
+              },
+              {
+                "position": 6,
+                "matches_position_polarity": true,
+                "central": false,
+                "paired_position": 3,
+                "response": false,
+                "neighbours": [
+                  {
+                    "position": 5,
+                    "relative": "下邻",
+                    "polarity": "阳",
+                    "opposite_polarities": true,
+                    "soft_against_firm": "乘刚"
+                  }
+                ]
+              }
+            ]
+          },
+          "texts": {
+            "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+            "base_judgment": "元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+            "changed_judgment": "吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+            "base_lines": [
+              "履霜，堅冰至。",
+              "直方大，不習无不利。",
+              "含章，可貞。或從王事，无成有終。",
+              "括囊，无咎无譽。",
+              "黃裳，元吉。",
+              "龍戰于野，其血玄黃。"
+            ],
+            "changed_lines": [
+              "有孚，比之，无咎。有孚盈缶，終來有它，吉。",
+              "比之自內，貞吉。",
+              "比之匪人。",
+              "外比之，貞吉。",
+              "顯比。王用三敺，失前禽，邑人不誡，吉。",
+              "比之无首，凶。"
+            ],
+            "all_moving_special": null
+          }
+        }
+      }
+    }
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》相应页面贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "按卦爻位置编排固定修订的经文。",
+    "sources": [
+      {
+        "title": "周易/坤",
+        "revid": 2404999,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2404999",
+        "sha256_wikitext": "a229442f54886cd2b21b1b6ab19cb377c4c59e5fcd8ac6b75f44b846459ca881"
+      },
+      {
+        "title": "周易/比",
+        "revid": 10645543,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10645543",
+        "sha256_wikitext": "c722de4c7a95194e064b0c39c40c4712af8f007bf2186bc0d4f207e1fb0406e0"
+      }
+    ]
+  }
+}

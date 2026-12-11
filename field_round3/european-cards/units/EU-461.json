@@ -1,0 +1,47 @@
+{
+  "case_id": "EU-461",
+  "method": "kipper",
+  "form": {
+    "context": "问事人提交了一份与自己有关的申请，预计近日审议。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "这份已提交的申请是否获批？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Kipper",
+      "layout": "两张顺序牌。",
+      "cards": [
+        {
+          "position": "第1张",
+          "source_symbol": "Dziecko",
+          "label_zh": "小孩",
+          "orientation": "未记",
+          "study_note": "新事物、开始或新手。",
+          "standard_kipper_number": 18
+        },
+        {
+          "position": "第2张",
+          "source_symbol": "Przypadek Zgonu",
+          "label_zh": "死亡事件",
+          "orientation": "未记",
+          "study_note": "阶段结束、告一段落。",
+          "standard_kipper_number": 19
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "本盘注明 Kipper。牌号按标准 36 张目录对照，未确认原读者持有的具体印刷版本。"
+      }
+    }
+  }
+}

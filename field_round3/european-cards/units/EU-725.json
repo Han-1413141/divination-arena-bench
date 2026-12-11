@@ -1,0 +1,55 @@
+{
+  "case_id": "EU-725",
+  "method": "kipper",
+  "form": {
+    "context": "问事人询问银行即将对贷款申请作出的决定。",
+    "instructions": "从选项中选择一个，按文字内容作答。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "binary",
+        "prompt": "银行是否批准了这次贷款申请？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "method_label": "Kipper",
+      "layout": "依次三张；原读者曾把首牌当作结果线索。",
+      "cards": [
+        {
+          "position": "第1张",
+          "source_symbol": "Zamożna Panna",
+          "label_zh": "富家小姐",
+          "orientation": "未记",
+          "study_note": "安定的物质处境，也可指一个人。",
+          "standard_kipper_number": 12
+        },
+        {
+          "position": "第2张",
+          "source_symbol": "Więzienie",
+          "label_zh": "监狱",
+          "orientation": "未记",
+          "study_note": "禁闭、限制、封闭的场所。",
+          "standard_kipper_number": 29
+        },
+        {
+          "position": "第3张",
+          "source_symbol": "Przypadek Zgonu",
+          "label_zh": "死亡事件",
+          "orientation": "未记",
+          "study_note": "阶段结束、告一段落。",
+          "standard_kipper_number": 19
+        }
+      ],
+      "study_aids": {
+        "scope": "简义用于识别牌面，原帖没有记录的正逆位与图像朝向未推算。",
+        "edition": "本盘注明 Kipper。牌号按标准 36 张目录对照，未确认原读者持有的具体印刷版本。"
+      }
+    }
+  }
+}

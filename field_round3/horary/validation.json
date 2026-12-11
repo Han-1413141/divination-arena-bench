@@ -1,0 +1,56 @@
+{
+  "HF7802347C7": {
+    "western_seven_graha_max_deg": 0.0009343,
+    "western_regiomontanus_max_deg": 2.6e-05,
+    "source_check": {
+      "ASC_deg": 119.622096
+    }
+  },
+  "HF18525A385": {
+    "western_seven_graha_max_deg": 0.0007591,
+    "western_regiomontanus_max_deg": 1.01e-05,
+    "source_check": {
+      "ASC": 1.3e-05,
+      "MC": 0.000122,
+      "Moon": 0.000125
+    },
+    "indian": {
+      "center_nine_max_deg": 0.0008022,
+      "center_lagna_deg": 5.11e-05,
+      "body_class_checks": 54,
+      "panchanga_checks": 5,
+      "source_reader_controls": [
+        "木星巨蟹",
+        "以第五宫双鱼为女儿起点，火星金牛对应第三宫，月亮天蝎对应第九宫。"
+      ],
+      "sensitivity_grids": 27
+    }
+  },
+  "HFCF0E2B53C": {
+    "western_seven_graha_max_deg": 0.001075,
+    "western_regiomontanus_max_deg": 1.62e-05,
+    "source_check": {
+      "ASC": 0.010961,
+      "MC": 0.012062,
+      "Moon": 0.002264
+    }
+  },
+  "HF8515E3070": {
+    "western_seven_graha_max_deg": 0.0013315,
+    "western_regiomontanus_max_deg": 1.72e-05,
+    "source_check": {
+      "ASC": 5.2e-05,
+      "MC": 0.000112,
+      "Moon": 9.7e-05
+    }
+  },
+  "HFDEC9C9C73": {
+    "western_seven_graha_max_deg": 0.0022875,
+    "western_regiomontanus_max_deg": 2.07e-05,
+    "source_check": {
+      "ASC": 6e-05,
+      "MC": 0.002468,
+      "Moon": 0.000114
+    }
+  }
+}
