@@ -1,0 +1,42 @@
+{
+  "case_id": "FC10-13AB88397F",
+  "chart": [
+    {
+      "label_zh": "完成（权杖四）",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Completion",
+      "study_aid": "达成、稳定、阶段完成"
+    },
+    {
+      "label_zh": "毁灭（宝剑十）",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Ruin",
+      "study_aid": "终结、耗尽、计划崩解"
+    },
+    {
+      "label_zh": "谨慎（圆盘八）",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Prudence",
+      "study_aid": "节制投入、审慎、实践"
+    }
+  ],
+  "context": "出题人说明被遮盖的是两到四个球体模型。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "两个",
+      "四个",
+      "三个"
+    ],
+    "prompt": "照片里有几个球体模型？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

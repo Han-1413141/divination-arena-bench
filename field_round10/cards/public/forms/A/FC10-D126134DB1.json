@@ -1,0 +1,43 @@
+{
+  "case_id": "FC10-D126134DB1",
+  "chart": [
+    {
+      "label_zh": "星币三",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Three of Pentacles",
+      "study_aid": "制作、协作、手艺"
+    },
+    {
+      "label_zh": "星币十",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Ten of Pentacles",
+      "study_aid": "家业、资产、稳定结构"
+    },
+    {
+      "label_zh": "权杖侍从",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Page of Wands",
+      "study_aid": "探索、消息、尝试"
+    }
+  ],
+  "context": "主持说明照片中央有一只动物。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "灰色",
+      "白色",
+      "棕色",
+      "黑色"
+    ],
+    "prompt": "主持揭晓这只动物是什么颜色？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

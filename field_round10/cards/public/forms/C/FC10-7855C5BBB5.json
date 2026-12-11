@@ -1,0 +1,43 @@
+{
+  "case_id": "FC10-7855C5BBB5",
+  "chart": [
+    {
+      "label_zh": "圣杯五",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Five of Cups",
+      "study_aid": "损失、遗憾、剩余机会"
+    },
+    {
+      "label_zh": "宝剑八",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Eight of Swords",
+      "study_aid": "受限、犹疑、束缚"
+    },
+    {
+      "label_zh": "权杖七",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Seven of Wands",
+      "study_aid": "防御、挑战、坚持"
+    }
+  ],
+  "context": "主持说明遮盖照片中是节日挂饰。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "细长手杖形",
+      "圆球形",
+      "星形",
+      "圆环形"
+    ],
+    "prompt": "这些挂饰主要是什么形状？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

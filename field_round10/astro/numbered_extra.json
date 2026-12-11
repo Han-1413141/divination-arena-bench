@@ -1,0 +1,74 @@
+{
+  "schema": "field10-kp-numbered-extra-v1",
+  "cases": [
+    {
+      "case_id": "P10A21F",
+      "number": 246,
+      "original_target": "语言考试是否达到当时申请要求",
+      "original_window": {
+        "kind": "scheduled_exam_and_result",
+        "exam_date": "2013-06-29",
+        "scheduled_result_date": "2013-07-05"
+      },
+      "original_rule": "原刊编号 KP；以原载岁差和 Placidus 宫头核盘。",
+      "ask_local_time": "2013-06-25T21:33:00+05:30",
+      "printed_latitude": 30.7,
+      "printed_longitude": 76.8,
+      "ayanamsa_arcsec": 86238,
+      "house_system": "Placidus",
+      "numbered_asc_delta_arcsec": 0.0,
+      "max_cusp_delta_deg": 0.0025062754444604707,
+      "structured_chart_file": "papers/P10A21F.json",
+      "printed_pages": [
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "case_id": "P10B4D6",
+      "number": 139,
+      "original_target": "能否进入所问学校",
+      "original_window": {
+        "kind": "admission_cycle",
+        "calendar_date": null
+      },
+      "original_rule": "原刊编号 KP；以同一轮招生的录取事实计分。",
+      "ask_local_time": "2013-06-21T23:23:41+05:30",
+      "printed_latitude": 21.816666666666666,
+      "printed_longitude": 76.38333333333334,
+      "ayanamsa_arcsec": 86238,
+      "house_system": "Placidus",
+      "numbered_asc_delta_arcsec": 0.0,
+      "max_cusp_delta_deg": 0.0019824713333491673,
+      "structured_chart_file": "papers/P10B4D6.json",
+      "printed_pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "case_id": "P10CF29",
+      "number": 91,
+      "original_target": "团体秘书选举的当选结果",
+      "original_window": {
+        "kind": "the_specific_secretary_election",
+        "calendar_date": null
+      },
+      "original_rule": "原刊编号 KP；组织内部选举为问事对象，原刊标注 geocentric 纬度。",
+      "ask_local_time": "2013-03-15T17:36:00+05:30",
+      "printed_latitude": 23.116666666666667,
+      "printed_longitude": 77.43333333333334,
+      "ayanamsa_arcsec": 86224,
+      "house_system": "Placidus",
+      "numbered_asc_delta_arcsec": 0.0,
+      "max_cusp_delta_deg": 0.0019013589999872238,
+      "structured_chart_file": "papers/P10CF29.json",
+      "printed_pages": [
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "FC10-45530B4B20",
+  "chart": [
+    {
+      "label_zh": "星星",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Star",
+      "study_aid": "希望、恢复、远景"
+    }
+  ],
+  "context": "主持人用遮盖图让答手辨认一组物件的材质。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "塑料",
+      "金属",
+      "木材",
+      "玻璃"
+    ],
+    "prompt": "主持人确认这组物件用的是什么材质？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

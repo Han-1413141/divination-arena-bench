@@ -1,0 +1,43 @@
+{
+  "case_id": "FC10-E7C3D8D683",
+  "chart": [
+    {
+      "label_zh": "圣杯公主",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Princess of Cups",
+      "study_aid": "感受、好奇、早期表达"
+    },
+    {
+      "label_zh": "圣杯九",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Nine of Cups",
+      "study_aid": "满足、成果、享受"
+    },
+    {
+      "label_zh": "圣杯七",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Seven of Cups",
+      "study_aid": "选择、想象、可能性"
+    }
+  ],
+  "context": "遮盖图中有个孩子手拿几个气球。主持给出的范围为两个到五个。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "两个",
+      "五个",
+      "三个",
+      "四个"
+    ],
+    "prompt": "孩子手里拿着几个气球？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

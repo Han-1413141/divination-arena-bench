@@ -1,0 +1,166 @@
+{
+  "sources": [
+    {
+      "version": "Unihan 17.0.0",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+      "license_file": "UNICODE-LICENSE.txt"
+    },
+    {
+      "version": "0a25893fe8ddc56beae72eeebd988a2f20aaf7e0",
+      "url": "https://github.com/hfhchan/ids/tree/0a25893fe8ddc56beae72eeebd988a2f20aaf7e0",
+      "sha256": "7466c8bd9151f1db5ef247fcbf84d7de4b36a6ec741e793c54972aa3dcbc0af4",
+      "license_file": "IDS-LICENSE.txt"
+    }
+  ],
+  "characters": {
+    "力": {
+      "字": "力",
+      "Unicode": "U+529B",
+      "IDS": null,
+      "IDS记法": "本来源以字本身记录，无进一步分解",
+      "kRSUnicode": "19.0",
+      "kTotalStrokes": "2",
+      "kCantonese": "lik6",
+      "kMandarin": "lì"
+    },
+    "加": {
+      "字": "加",
+      "Unicode": "U+52A0",
+      "IDS": [
+        "⿰力口"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "19.3",
+      "kTotalStrokes": "5",
+      "kCantonese": "gaa1",
+      "kMandarin": "jiā"
+    },
+    "卵": {
+      "字": "卵",
+      "Unicode": "U+5375",
+      "IDS": null,
+      "IDS记法": "本来源以字本身记录，无进一步分解",
+      "kRSUnicode": "26.5",
+      "kTotalStrokes": "7",
+      "kCantonese": "leon2",
+      "kMandarin": "luǎn"
+    },
+    "奈": {
+      "字": "奈",
+      "Unicode": "U+5948",
+      "IDS": [
+        "⿱大示"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "37.5",
+      "kTotalStrokes": "8",
+      "kCantonese": "noi6",
+      "kMandarin": "nài"
+    },
+    "慮": {
+      "字": "慮",
+      "Unicode": "U+616E",
+      "IDS": [
+        "⿸虍⿱田心"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "61.11",
+      "kTotalStrokes": "15",
+      "kCantonese": "leoi6",
+      "kMandarin": "lǜ"
+    },
+    "扯": {
+      "字": "扯",
+      "Unicode": "U+626F",
+      "IDS": [
+        "⿰扌止"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "64.4",
+      "kTotalStrokes": "7",
+      "kCantonese": "ce2",
+      "kMandarin": "chě"
+    },
+    "斷": {
+      "字": "斷",
+      "Unicode": "U+65B7",
+      "IDS": [
+        "⿰㡭斤"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "69.14",
+      "kTotalStrokes": "18",
+      "kCantonese": "dyun6",
+      "kMandarin": "duàn"
+    },
+    "歸": {
+      "字": "歸",
+      "Unicode": "U+6B78",
+      "IDS": [
+        "⿰⿱𠂤止帚"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "77.14",
+      "kTotalStrokes": "18",
+      "kCantonese": "gwai1",
+      "kMandarin": "guī"
+    },
+    "潤": {
+      "字": "潤",
+      "Unicode": "U+6F64",
+      "IDS": [
+        "⿰氵閏"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "85.12",
+      "kTotalStrokes": "15",
+      "kCantonese": "jeon6",
+      "kMandarin": "rùn"
+    },
+    "熊": {
+      "字": "熊",
+      "Unicode": "U+718A",
+      "IDS": [
+        "⿱能灬"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "86.10",
+      "kTotalStrokes": "14",
+      "kCantonese": "hung4",
+      "kMandarin": "xióng"
+    },
+    "翁": {
+      "字": "翁",
+      "Unicode": "U+7FC1",
+      "IDS": [
+        "⿱公羽"
+      ],
+      "IDS记法": "按原数据保留构形序列",
+      "kRSUnicode": "124.4",
+      "kTotalStrokes": "10",
+      "kCantonese": "jung1",
+      "kMandarin": "wēng"
+    },
+    "車": {
+      "字": "車",
+      "Unicode": "U+8ECA",
+      "IDS": null,
+      "IDS记法": "本来源以字本身记录，无进一步分解",
+      "kRSUnicode": "159.0",
+      "kTotalStrokes": "7",
+      "kCantonese": "ce1",
+      "kMandarin": "chē"
+    },
+    "金": {
+      "字": "金",
+      "Unicode": "U+91D1",
+      "IDS": null,
+      "IDS记法": "本来源以字本身记录，无进一步分解",
+      "kRSUnicode": "167.0",
+      "kTotalStrokes": "8",
+      "kCantonese": "gam1",
+      "kMandarin": "jīn"
+    }
+  }
+}

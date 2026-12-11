@@ -1,0 +1,28 @@
+{
+  "case_id": "FC10-A03E517A1F",
+  "chart": [
+    {
+      "label_zh": "权杖十",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Ten of Wands",
+      "study_aid": "承担、压力、重负"
+    }
+  ],
+  "context": "出题人问遮盖照片上有几件东西，并限定为一至五件。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "两件",
+      "三件",
+      "五件",
+      "一件",
+      "四件"
+    ],
+    "prompt": "照片中的物件有几件？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

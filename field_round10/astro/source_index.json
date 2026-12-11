@@ -1,0 +1,398 @@
+{
+  "schema": "field10-provenance-v1",
+  "evidence_sha_scope": "SHA-256 of UTF-8 compact key-sorted JSON object containing case_id, source, original_observations, human_answer_timing; excludes the result and original answer text.",
+  "cases": {
+    "H10A182": {
+      "case_id": "H10A182",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 141,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2021-06-03T06:13:31+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 136.03333333333333,
+          "sun": 72.9,
+          "moon": 353.95
+        },
+        "printed_local_clock": "2021-06-03T09:13:31",
+        "printed_clock_precision": "second",
+        "place_label": "Borisoglebsk",
+        "utc_conversion_basis": "IANA Europe/Moscow"
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "archived_retelling",
+        "public_before_outcome_verified": false,
+        "description": "档案转述占者对问事人的当时判断，未核实独立公开时间。"
+      },
+      "anonymous_evidence_sha256": "1505480a6916ed701143747efe28fc5c7c79068dc7af42dc4ebffc1cae56ee47",
+      "structured_chart_file": "papers/H10A182.json",
+      "structured_chart_sha256": "57546e41faded0909bc2aca9d8f5a7596cb3cc37f594e5fa333286e0522513c0",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "H10B392": {
+      "case_id": "H10B392",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 142,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2016-05-02T16:04:00+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 206.95,
+          "sun": 42.666666666666664,
+          "moon": 344.93333333333334
+        },
+        "printed_local_clock": "2016-05-02T19:04:00",
+        "printed_clock_precision": "minute",
+        "place_label": "Minsk",
+        "utc_conversion_basis": "printed offset convention (-3)"
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "unavailable",
+        "public_before_outcome_verified": false,
+        "description": "档案可见现实回报，未复原公开事前原答。"
+      },
+      "anonymous_evidence_sha256": "d751c9c71390f12dccc4506767ed4df935001c3caa896ed88ecf057a67201fca",
+      "structured_chart_file": "papers/H10B392.json",
+      "structured_chart_sha256": "5e547297d432aee8f9ac1e681c9c97cf135cec696235e4d8ddf5f7e5a8c19dde",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "H10C5BA": {
+      "case_id": "H10C5BA",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 145,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2015-11-12T05:24:00+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 227.28333333333333,
+          "sun": 229.5,
+          "moon": 234.95
+        },
+        "printed_local_clock": "2015-11-12T08:24:00",
+        "printed_clock_precision": "minute",
+        "place_label": "Minsk",
+        "utc_conversion_basis": "IANA Europe/Minsk"
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "unavailable",
+        "public_before_outcome_verified": false,
+        "description": "档案可见现实回报，未复原公开事前原答。"
+      },
+      "anonymous_evidence_sha256": "5285ccebee9deb0a8869d160cf8c3372a2e19949042640a018226a53f8ade54b",
+      "structured_chart_file": "papers/H10C5BA.json",
+      "structured_chart_sha256": "dcb7d4ffa0d83d0d9d5602e3d6127622bd796272f9fb76b959b2a2002ac45aa5",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "H10DE91": {
+      "case_id": "H10DE91",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 147,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2014-10-29T13:13:00+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 343.1,
+          "sun": 216.03333333333333,
+          "moon": 285.6333333333333
+        },
+        "printed_local_clock": "2014-10-29T16:13:00",
+        "printed_clock_precision": "minute",
+        "place_label": "Minsk",
+        "utc_conversion_basis": "printed offset convention (-3)"
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "unavailable",
+        "public_before_outcome_verified": false,
+        "description": "档案可见现实回报，未复原公开事前原答。"
+      },
+      "anonymous_evidence_sha256": "9c95aff488750e7e5743661e687ea6e107b11a5ef80886e26bb0fba52be02bd9",
+      "structured_chart_file": "papers/H10DE91.json",
+      "structured_chart_sha256": "108fb6252ee30c15c9676c245983312b6a9167b3916fd32b7fe04367f64f22c4",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "H10EF23": {
+      "case_id": "H10EF23",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 149,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2014-09-08T12:07:00+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 253.68333333333334,
+          "sun": 165.76666666666668,
+          "moon": 337.8
+        },
+        "printed_local_clock": "2014-09-08T15:07:00",
+        "printed_clock_precision": "minute",
+        "place_label": "Minsk",
+        "utc_conversion_basis": "printed offset convention (-3)"
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "unavailable",
+        "public_before_outcome_verified": false,
+        "description": "档案可见现实回报，未复原公开事前原答。"
+      },
+      "anonymous_evidence_sha256": "0ecb35e110154f8be084f166cf7f1aac3274daecbd76a5a5f0192068f3faceae",
+      "structured_chart_file": "papers/H10EF23.json",
+      "structured_chart_sha256": "7a68016f20c78be77a1e769b4c74e49b419c8d699b4c2b6cd3e46d48863553eb",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "H10FC03": {
+      "case_id": "H10FC03",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 151,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2018-05-14T16:07:00+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 224.31666666666666,
+          "sun": 53.81666666666667,
+          "moon": 42.833333333333336
+        },
+        "printed_local_clock": "2018-05-14T19:07:00",
+        "printed_clock_precision": "minute",
+        "place_label": "Voronezh",
+        "utc_conversion_basis": "printed offset convention (-3)"
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "unavailable",
+        "public_before_outcome_verified": false,
+        "description": "档案可见现实回报，未复原公开事前原答。"
+      },
+      "anonymous_evidence_sha256": "59064461c173caa00a9e436d8b28528bfc93b18fa259751bfed886a8f7ee4f35",
+      "structured_chart_file": "papers/H10FC03.json",
+      "structured_chart_sha256": "025db7d84233683613f3ede281cbe821ead8eeb33afd12f9c488146211bd3293",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "H101DF4": {
+      "case_id": "H101DF4",
+      "source": {
+        "archive": "AstroWings",
+        "catalog": "Задачи с 121 по 160",
+        "catalog_case": 155,
+        "locator_type": "catalog_chapter_and_case",
+        "catalog_url": "https://astrowings.ru/horary-s-121-po-140/",
+        "locator_note": "综合问事目录与案号；目录附后续反馈链接。"
+      },
+      "original_observations": {
+        "ask_utc": "2005-07-18T17:00:00+00:00",
+        "printed_anchors_deg": {
+          "ascendant": 197.1,
+          "sun": 116.15,
+          "moon": 257.46666666666664
+        },
+        "printed_local_clock": "2005-07-18T13:00:00",
+        "printed_clock_precision": "minute",
+        "place_label": "Toronto coordinates",
+        "utc_conversion_basis": "printed offset convention (+4)",
+        "printed_latitude_longitude": [
+          43.65,
+          -79.38333333333334
+        ]
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "archived_retelling",
+        "public_before_outcome_verified": false,
+        "description": "档案转述占者对问事人的当时判断，未核实独立公开时间。"
+      },
+      "anonymous_evidence_sha256": "63c0dbeafeb11a22686bb6d5ec1ba93bb23ceb486bf1fcf6e057cdc75efd854b",
+      "structured_chart_file": "papers/H101DF4.json",
+      "structured_chart_sha256": "e50f5da1caf4b4d90a03a677aa4c2d554258ddad6cd6ea48628c5e0bd45d161e",
+      "chart_provenance": "盘由问时地复算，原档未载精确坐标的案例采用城市中心坐标。"
+    },
+    "P10A21F": {
+      "case_id": "P10A21F",
+      "source": {
+        "publication": "KP-Ezine",
+        "issue": "2013-08",
+        "printed_pages": [
+          49,
+          50,
+          51
+        ],
+        "locator_type": "printed_page",
+        "locator_note": "查整期刊物；逐案页面可见反馈，研究运行只读取本卷。"
+      },
+      "original_observations": {
+        "ask_local_time": "2013-06-25T21:33:00+05:30",
+        "printed_latitude": 30.7,
+        "printed_longitude": 76.8,
+        "number": 246,
+        "printed_ayanamsa_arcsec": 86238,
+        "printed_houses_deg": [
+          353.3333333333333,
+          27.863333333333333,
+          53.828611111111115,
+          76.97611111111111,
+          101.66527777777779,
+          132.52944444444447,
+          173.33333333333334,
+          207.86333333333332,
+          233.82861111111112,
+          256.9761111111111,
+          281.66527777777776,
+          312.52944444444444
+        ],
+        "printed_planets_deg": {
+          "Sun": 70.2961111111111,
+          "Moon": 281.42333333333335,
+          "Mercury": 89.12944444444443,
+          "Venus": 93.56527777777778,
+          "Mars": 53.791666666666664,
+          "Jupiter": 65.95333333333333,
+          "Saturn": 190.99166666666665,
+          "Rahu": 200.33972222222224,
+          "Ketu": 20.33972222222222
+        }
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "retrospective_publication",
+        "public_before_outcome_verified": false,
+        "description": "所存公开材料为原占者事后刊载的判断与回报，无独立事前答卷时间。"
+      },
+      "anonymous_evidence_sha256": "f44392512d6cac9a3d6943b95a47ac85b3ad507f5e74c1f88004baf4f589ca88",
+      "structured_chart_file": "papers/P10A21F.json",
+      "structured_chart_sha256": "4f8c6a34d91be3c821b750660a4055c3fb7f2b9dc3ea2b80c5f650eae1c7fd74",
+      "chart_provenance": "源刊天文数值转录；复排结果和角差记录在 chart_check.json。"
+    },
+    "P10B4D6": {
+      "case_id": "P10B4D6",
+      "source": {
+        "publication": "KP-Ezine",
+        "issue": "2013-08",
+        "printed_pages": [
+          15,
+          16
+        ],
+        "locator_type": "printed_page",
+        "locator_note": "查整期刊物；逐案页面可见反馈，研究运行只读取本卷。"
+      },
+      "original_observations": {
+        "ask_local_time": "2013-06-21T23:23:41+05:30",
+        "printed_latitude": 21.816666666666666,
+        "printed_longitude": 76.38333333333334,
+        "number": 139,
+        "printed_ayanamsa_arcsec": 86238,
+        "printed_houses_deg": [
+          200.0,
+          229.23666666666665,
+          259.74861111111113,
+          291.68583333333333,
+          323.8105555555556,
+          353.6647222222222,
+          20.0,
+          49.236666666666665,
+          79.74861111111112,
+          111.68583333333333,
+          143.81055555555557,
+          173.66472222222222
+        ],
+        "printed_planets_deg": {
+          "Sun": 66.55499999999999,
+          "Moon": 221.8777777777778,
+          "Mercury": 88.28,
+          "Venus": 88.79694444444445,
+          "Mars": 51.06861111111112,
+          "Jupiter": 65.05416666666666,
+          "Saturn": 191.0836111111111,
+          "Rahu": 200.54749999999999,
+          "Ketu": 20.547500000000003
+        }
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "retrospective_publication",
+        "public_before_outcome_verified": false,
+        "description": "所存公开材料为原占者事后刊载的判断与回报，无独立事前答卷时间。"
+      },
+      "anonymous_evidence_sha256": "2823fc44c62968af5d69193faaa8c8e1f47c6abc6495ab16b574eb30dde30f47",
+      "structured_chart_file": "papers/P10B4D6.json",
+      "structured_chart_sha256": "a733e919d58dbf34834910af57dba99b28c795d26fba742f1470c1e0be80d8b2",
+      "chart_provenance": "源刊天文数值转录；复排结果和角差记录在 chart_check.json。"
+    },
+    "P10CF29": {
+      "case_id": "P10CF29",
+      "source": {
+        "publication": "KP-Ezine",
+        "issue": "2013-08",
+        "printed_pages": [
+          12,
+          13,
+          14
+        ],
+        "locator_type": "printed_page",
+        "locator_note": "查整期刊物；逐案页面可见反馈，研究运行只读取本卷。"
+      },
+      "original_observations": {
+        "ask_local_time": "2013-03-15T17:36:00+05:30",
+        "printed_latitude": 23.116666666666667,
+        "printed_longitude": 77.43333333333334,
+        "number": 91,
+        "printed_ayanamsa_arcsec": 86224,
+        "printed_houses_deg": [
+          129.33333333333334,
+          156.7925,
+          187.23749999999998,
+          218.86916666666667,
+          250.0052777777778,
+          280.19444444444446,
+          309.3333333333333,
+          336.7925,
+          7.2375,
+          38.869166666666665,
+          70.00527777777778,
+          100.19444444444444
+        ],
+        "printed_planets_deg": {
+          "Sun": 331.11833333333334,
+          "Moon": 14.825277777777778,
+          "Mercury": 311.9613888888889,
+          "Venus": 327.79055555555556,
+          "Mars": 338.56333333333333,
+          "Jupiter": 45.44333333333333,
+          "Saturn": 197.0575,
+          "Rahu": 205.7538888888889,
+          "Ketu": 25.753888888888888
+        }
+      },
+      "human_answer_timing": {
+        "original_answer_timing": "retrospective_publication",
+        "public_before_outcome_verified": false,
+        "description": "所存公开材料为原占者事后刊载的判断与回报，无独立事前答卷时间。"
+      },
+      "anonymous_evidence_sha256": "176ab8cf25f95b51cc0aa48cdb44ca6433b1c64a44eb7fc3c9ba32ec865be7f4",
+      "structured_chart_file": "papers/P10CF29.json",
+      "structured_chart_sha256": "6e3b679b80f678c274d21fdc5ef051ec7d8d69643daba02b62a8b590f6d12bed",
+      "chart_provenance": "源刊天文数值转录；复排结果和角差记录在 chart_check.json。"
+    }
+  }
+}

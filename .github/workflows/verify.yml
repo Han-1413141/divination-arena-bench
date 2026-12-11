@@ -71,6 +71,10 @@ jobs:
           python3 -X utf8 -B field_round9/verify.py
           python3 -X utf8 -B field_round9/wordtell/bench.py verify
           python3 -X utf8 -B field_round9/time/verify_commitment.py
+      - name: Verify modern field v0.10 and the cross-release modern registry
+        run: |
+          python3 -X utf8 -B field_round10/verify.py
+          python3 -X utf8 -B docs/modern100/registry/build.py
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

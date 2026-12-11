@@ -1,0 +1,25 @@
+{
+  "case_id": "FC10-25175E9FDA",
+  "chart": [
+    {
+      "label_zh": "审判",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Judgement",
+      "study_aid": "检视、召唤、转折"
+    }
+  ],
+  "context": "主持人请答手辨认遮盖照片中的物件。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "多件",
+      "一件"
+    ],
+    "prompt": "照片中是一件还是多件？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

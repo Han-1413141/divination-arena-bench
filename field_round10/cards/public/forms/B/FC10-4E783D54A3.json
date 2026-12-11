@@ -1,0 +1,42 @@
+{
+  "case_id": "FC10-4E783D54A3",
+  "chart": [
+    {
+      "label_zh": "孩子",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Child",
+      "study_aid": "开始、小物、新事"
+    },
+    {
+      "label_zh": "女士",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "Woman",
+      "study_aid": "女性或牌阵指定当事人"
+    },
+    {
+      "label_zh": "戒指",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Ring",
+      "study_aid": "联结、约定、循环"
+    }
+  ],
+  "context": "主持说明遮盖照片与新年节庆物品有关。",
+  "method": "petit_lenormand",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "仙女棒包装",
+      "圣诞老人摆件",
+      "圣诞树挂饰"
+    ],
+    "prompt": "照片里是什么？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

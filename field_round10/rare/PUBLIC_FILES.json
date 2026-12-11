@@ -1,0 +1,61 @@
+{
+  "manifest_included": true,
+  "files": [
+    {
+      "sha256": "dfd045cf2ad4589de1e70b3a2c44c987340b72f7311d6bbac399677c3ba99c2d",
+      "source": "bench.py",
+      "destination": "bench.py"
+    },
+    {
+      "sha256": "4821e8574f08012a5c9c0de41249ff447718e2d9f2453697f929a925c4d6780d",
+      "source": "exam.json",
+      "destination": "exam.json"
+    },
+    {
+      "sha256": "616901d4a353133e0761a6830b1316fc6e2c7924575e2e62df5fa8f4906a5677",
+      "source": "exam_swapped.json",
+      "destination": "exam_swapped.json"
+    },
+    {
+      "sha256": "722938d2723b8516d5ed1dfde784eeb7c435dfcc34a750565b94e85fab1c7a2a",
+      "source": "commitment.json",
+      "destination": "commitment.json"
+    },
+    {
+      "sha256": "f42e4f292e61a0c4884f85acea68643935782ac63b76ad7798cde7dc26c44352",
+      "source": "README.md",
+      "destination": "README.md"
+    },
+    {
+      "sha256": "9f896ac3e2ef94dfd453be7a0ab479f6c15964a9ab613ed3220371d26330e273",
+      "source": "glyph_lookup.json",
+      "destination": "glyph_lookup.json"
+    },
+    {
+      "sha256": "a972d970d002811fb835083b2588911ae275c0bf0ada195a34e1a84b3dbff6cf",
+      "source": "IDS-LICENSE.txt",
+      "destination": "IDS-LICENSE.txt"
+    },
+    {
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+      "source": "UNICODE-LICENSE.txt",
+      "destination": "UNICODE-LICENSE.txt"
+    },
+    {
+      "sha256": "9957698b749ddc046ea31c8d0e0a291ab774b93f46f796e68199efa5ad76577e",
+      "source": "source_index.json",
+      "destination": "source_index.json"
+    },
+    {
+      "sha256": "39412c206a72ce542cc574984ea0aed51c4d695540b57ffb35f6d232d0bea823",
+      "source": "jinkou_check.json",
+      "destination": "jinkou_check.json"
+    },
+    {
+      "source": "score.py",
+      "destination": "score.py",
+      "sha256": "4da63c2a0c8d0b9afad62b45367ca78f516c93b7d86e7c12d2045cc36f537728"
+    }
+  ],
+  "destination": "field_round10/rare"
+}

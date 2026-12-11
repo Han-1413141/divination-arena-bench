@@ -1,0 +1,44 @@
+{
+  "case_id": "FC10-570511B53F",
+  "chart": [
+    {
+      "label_zh": "太阳",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "The Sun",
+      "study_aid": "清楚、活力、光照"
+    },
+    {
+      "label_zh": "皇后",
+      "orientation": "not_reported",
+      "position": 2,
+      "position_question": null,
+      "source_name": "The Empress",
+      "study_aid": "滋养、成长、丰足"
+    },
+    {
+      "label_zh": "权杖王后",
+      "orientation": "not_reported",
+      "position": 3,
+      "position_question": null,
+      "source_name": "Queen of Wands",
+      "study_aid": "热情、主动、自信"
+    }
+  ],
+  "context": "主持人遮住一张拍有日常物品的照片。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "五件",
+      "四件",
+      "两件",
+      "三件",
+      "一件"
+    ],
+    "prompt": "照片中共有几件物品？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

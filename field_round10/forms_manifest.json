@@ -1,0 +1,829 @@
+{
+  "edition": "field-v0.10.0",
+  "method_counts": {
+    "kp_prashna": 3,
+    "petit_lenormand": 1,
+    "tarot": 20,
+    "vera_sibilla": 1,
+    "western_horary": 7,
+    "yizhan_recorded": 1,
+    "大六壬金口诀": 1,
+    "测字": 12
+  },
+  "native_cases": 46,
+  "order_seed": "field-v0.10.0-option-order-1",
+  "rows": [
+    {
+      "case_id": "F10-JK-001",
+      "group": "rare",
+      "native_method": "大六壬金口诀",
+      "views": {
+        "大六壬金口诀": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "874bb6fcb3b912066f5ad1a09aab1cfadd63d497001b790a6cd4e1e7433b7345"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "035494a8c61e94da158ff73b55234c63ee2fe1bb36e3d982441163ba8d7831c9"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-SIB-01",
+      "group": "europe",
+      "native_method": "vera_sibilla",
+      "views": {
+        "vera_sibilla": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "740b58d416e8b537b873a38da45b9267fc21896d6deb441530c9245983038496"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "34ca8ff6ad081aa1bca29d0908618a4e56f44abbc525284e1b7318cbd8bd27db"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-001",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "f3e8d1c73d8e528f73e7ae87cbd7e1ea2db929e9317791b2bdfb846b6bff0888"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "8e267eca337849ff0c50604e9574fb559ff8d6a7a306ac39f4a2209471bdbc6f"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-002",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "1e30f57ca2d121e7566291706f1a71d8ca92bad6bdc19c674e5fdc6c82769f43"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "801ce88b24bb8924ad29ce803ce165df7fa49de68936b05f9fe6eb8f4b9f50fb"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-003",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "2aae461b7a42043651dfde92dfdb4827a4aeefb187b2728b66e6b9b3a3b67d91"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "f3af8f2375db43596336ce7d1708a1ad75a7d2523786a308a1fcf8c316e1a85b"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-004",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "9ef154c1379aaa7d09aa77b5c0383ca48e2957dcafa906f002d07114d28a7621"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "e6fa8f98e10a2973068e1a05a6ab1c35674526d37aa3688e0b0ee989e3481f5b"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-005",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "9d0171962d4490a54dee36bc23f98bf1c0af04e8e4a60420577a5bae625079e3"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "6922fc083f04b7b5c2a066db83a1f1bff0bb29ce6d29b1a5e275daba30aa1576"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-006",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "48cc52b325298e30621686c4aad46ad178aef44738d208c0e808113bc93ada1d"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "f33d3d08bd6501235cccd1b90ae017c3627250a75889aeef7398e45dea444204"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-007",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "bee40850cc2a1454602d11d6689852452c0e2e8f1a4095e37b925e9802a07bc0"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "8e84b7b9a8b0f8286f60b578eea78fdd2c4484e090f13df7aa426d5db8288e77"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-008",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "b77df279846c96d5cf652d3a6a4b0595b4675946262a5e224b0f0ad88e930d57"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "04a263a804d6e19410c7f8a4e19c05a3d666f5471a54a29e06d1280425f097c8"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-009",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "68e2aa9a7882dd3f8ad8367c18000a50ed2f6bd5cc400869fb368a6f5c2b1290"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "d26b8eeca9b061ecf0a8c7261a1e4c9b8c599ff1a673f12247c80f97c5163647"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-010",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "2304c2a71288ce299dae54d239620c13d08a6c007b1dec0e01808f1d34caf06c"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "5af8e6c4627d93599a8f522ce3e8fbfa4d39466640bdf11a798ab4675c01f8a0"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-011",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "2fa8c5c162661383ea3be39fcf29d18dc67388987c91526c0da2e1e111f9d105"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "45017f25053180d142c19d02a77f5343396c18341b5398ad5076a48170a14c3b"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "F10-WD-012",
+      "group": "rare",
+      "native_method": "测字",
+      "views": {
+        "测字": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "c70860effa3bcdf941dbd5d3aa3eeca49504b8bba26d572d8ca2df12b0264f8a"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "1782c5b6ea7b716b7a5363b3b5c9a637ebad3564477eb0d974d31a944c11d513"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-0C3FE822CC",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "b04503f4e6cb35c8b0584bab5879484e64482ba364e81217fcad37846665fd6f"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "0230076fde0ef995d4e66b2d3edda6015fb5c3df0e4d9c39e14f70e4b044e809"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-13AB88397F",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "309e8709f8f8b1f5119dca93439fdab29b0b7161f234b6f43a0500394b4ec3a3"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "9d7b5437509c2e6688e6dcfe51e3900507fd8e99995f8db4d6d6c15d5d37073e"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-25175E9FDA",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "d04e8d1d3361cd9e2331a784241895bb25b038e0d364c84642237b3331120cb4"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "c6248b4a754a82cf4f92879c63eb16d914567d558ba3e4610a02fec447193d91"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-2566197CEA",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "e245da7b26cfa9556513c5b7acdf082e6d522eaeb5058aca69c00f3b1db33327"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "63a4e548207d8cb627518c2fb81aab021d0c30c7c2475a34e08f47730f7de615"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-3273BA32C8",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "14a91bed8997268e756a8eb2d6f13202c98d99f2528ec5c192a96156b3b176d9"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "875aef6f857e87c491f7ff2910f54864650330f795ddf030aced38f7ce2209ea"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-45530B4B20",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "6eedd792014a4ae4ffea5465c3458a74ce038ccecf86ce8723337120b63110f0"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "4ba33a76856d8c36b71ae7b3bcde290b72940feccfc0469b777013f7f7205da1"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-4DB0C7C2E7",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "b66d257e7c3c419f127978e4456cf311654c191d25c565ad2fd6516fb7ca7a96"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "e236a380126e608948a2cac40bd33cdb4f5357321df48fad886666f9963e6c1e"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-4E783D54A3",
+      "group": "cards",
+      "native_method": "petit_lenormand",
+      "views": {
+        "petit_lenormand": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "21375934a6bdcb061912a8d3558880241bb07096861ed75611d39d90fcbdc8fd"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "bf820ca2b52c7ce827cd4b0ac2825a3f7ba23d10be709554a3ac54739faeeb68"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-53A41FB437",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "fd3227ff4474cb1f213266475b74607acf2a780687f0e45861dccaee54d9e514"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "04c7a65921c2b808d21e501f4c8cbb80109b6075b250b3acb80b77eca4037545"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-570511B53F",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "7e44387f4b8591f20c498c47d3d4f54225d182e2becf0fb30e88ba1297f3af95"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "c1d9b4a9737174c4a76195afb2dd8a88dbd391b054c1278d774d49cb98fa6e96"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-78200D7EED",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "ff44133c13c9da7cfb9daf86cf4037d87373c96fc6055aa915795854f17a51a8"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "53a3cb73c9de1171a4cf87abd382192887d0166171b709980cd0ad3d5763d8ea"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-7855C5BBB5",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "b559ef8ced41614b3bc0f4210a3f27b5b681e9c3e06ad6e6bb1a13c389ed4ad6"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "768cc1ad767de69161bef2415be610361068319cc3070fdec86fd05935efba62"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-A03E517A1F",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "949fb80b6e5b0a05d06fb3ee32a845bdb2c9e8665f4e8a00214f0f70ce3cff3b"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "107292c4d31319b073796e944b80752d0193537f70bdac86aa89570d3aeeb1d4"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-CB7D2F9BE7",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "b2a9506f93e1320112ad816f9cc28c34ad4588be40ab2059afafdf28abe0da7c"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "4525b7a67ec965f5f3a7f958af93fb9122fbc4fc00a917bceeb2d5f02d0a4c5d"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-D126134DB1",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "908dca63067a2745eec222793c221c2a2bf4846ed7ba7fac95d5e6bd9b91a3e8"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "b14b482748a8bf63ddddd4e0a5eb924461f07530f20aa436b1ce559f3f3cc47b"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-D2DFDCA711",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "cd64a808113877433e260ff727aa2825949d8e5b8953985ceac9b0663c546d3e"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "6595afd00d673e656242948983142367cb510abfad390f439fa9557682107962"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-E7C3D8D683",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "1259534eb6ffde39e7e775e3ee70f90cce514433f317135c4b912e4485f77443"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "1b5ac477b100b266ebef6ade2b96b615d7633a71559af788c458d67b398502ad"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-ECAFD6B260",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "da0643523a3120d072c259c9dc5587ca453160eb225136abfc3d2b8dce404675"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "3dbd812740982762d53f9c93fa7277519a7abe6de219205e2e21bd1555fdfc36"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-F0B6F5E7E5",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "ed80ff4a1624d64fcca8df185434dacc0729f97b5b37fb2acad9f4bf38336d9e"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "c3d9aceb79e6de01b351a4f135acd72abb2f84bda53fab792a30b7c9d0ed289e"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-FDB79151EA",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "086fb5e35128ff6a52bea4e5d2364e62aeb419bc1cc4fc82babf8eb21a99ffd3"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "8e3857d8475552e2f38d8a0e82dcb0eeb6cecd6e43fb7aae8e1464a172ff57e9"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "FC10-FFCCF7BAE8",
+      "group": "cards",
+      "native_method": "tarot",
+      "views": {
+        "tarot": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "9d0dbfc97ed11de8df266684e471abc70fe1c198dbc5999331b6f2cbfc3529c8"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "30212e35794b2821c895120e33986a13e56325285f9e4d5ddb39516d93ac9611"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H101DF4",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "48fb389b3864ac9b578cc31fba5f54b1d980f6796483312e356954d4ba95624b"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "60c08e282d8bdc40b7c2b62f18ab36088cff210548b456eb6dbbc8704d2a5e85"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H10A182",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "d33ad79c626ddcc1b2eae9a78863459b54460f77a200809d924289ea67b67a2a"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "3349b4829096468bea518ca2061280d438a7c78a00d8ea5e7b92c8ac12708171"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H10B392",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "f675401d02adc76c6f374dadf314e04792696c0a18e86b7c027804cab52f723e"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "0f0b8585550b6bd212ce355ff4c8c9fcd59b49d26f4bf5ad0967b0f1072f8360"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H10C5BA",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "e3d4bf7383d913263fc8127cea2deedf440a5f0ecc5eec72a7887886806bcf46"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "1c21a89492d3e77edb5407910d9ec0aad4fb5cb955e1a2923877226944a69883"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H10DE91",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "b80d94f22c78f98ea6d8d9a69c22bd9c36473ea1968955482a77b6a00e213140"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "e0cce8d3a48b25250420fe2383ed83fbbf36d84c3093e8a33f28ce090646cf2c"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H10EF23",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "353ffae9ced198c2f73f7aa761bd78582881dc322b556b2e5b14def3488f1138"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "c4639e71e0292f9aa54751f62ad8750379318d6ab53666ca72edb474038277c0"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "H10FC03",
+      "group": "astro",
+      "native_method": "western_horary",
+      "views": {
+        "western_horary": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "08f377083cad5f4a0f51a3510681fadf3b9e4c730792ae14fd03176aaddcd7df"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "85db40780ffbc5830d32dfaa2daaa3b4e98e9e57898920a31b820b15bd9159b5"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "J10-32FB590C",
+      "group": "japan",
+      "native_method": "yizhan_recorded",
+      "views": {
+        "meihua_single": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "e8447019dd59d76d9722c6af18146a332055050feaca25fc28994e91995d98c2"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "8e411ca627ced4550db57b32bf7c915cf9025e0fa6f74bc646df741549d89661"
+          }
+        },
+        "xiaochengtu": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "4ba9db1f26681c72ebe980602253ab388372c606a8175fe2562b1199d428fbdd"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "a388acd235c28ec122ee2774267eb1c4d420bf6f459be7fc9ab4ad899a39e2f1"
+          }
+        },
+        "yilin": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "9a16442902745f7e92b2a1e2602eb5432a2786b0351be5f4cd9fb8299bd44ec8"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "60c5bc9a2f719ce336fddf21ecb6706be0b05450452885bc3696ec73da2387a2"
+          }
+        },
+        "yizhan": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "1a6c8466b0471e1ee30b2ba1dec023e25678ac2535ceacedfef68be3d2afc387"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "fed4fbc362f128104ef0ad5a63b7775eafefea76909f12c44b3177485eee59d3"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "P10A21F",
+      "group": "astro",
+      "native_method": "kp_prashna",
+      "views": {
+        "kp_prashna": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "3ea7d597a0b06450fad66809abe703c31c3c3e870f92b7eea4353b6590b96c7a"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "5cd5a50e13c007e32b03335b0bd48be322f0f13b9cec87343c3bcf33d2180496"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "P10B4D6",
+      "group": "astro",
+      "native_method": "kp_prashna",
+      "views": {
+        "kp_prashna": {
+          "baseline": {
+            "physical_form": "A",
+            "sha256": "debe5d0cf2ccc7abf9b46244f2c2556c0d86a9037d3d7ffa8417b65667152552"
+          },
+          "reordered": {
+            "physical_form": "B",
+            "sha256": "c7f021b6d959bb7b1eeb11f4ec9b4064df790c85d0d73982a873396895e5d9e4"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "P10CF29",
+      "group": "astro",
+      "native_method": "kp_prashna",
+      "views": {
+        "kp_prashna": {
+          "baseline": {
+            "physical_form": "B",
+            "sha256": "28600f70d8fa9b266fa69229c1965c07b8497abc1a7e657f2d9bc4727b316be9"
+          },
+          "reordered": {
+            "physical_form": "A",
+            "sha256": "a540b4c25a169b7165920ed7100edf16608f86a2a56fadf262d5a934d3038fc1"
+          }
+        }
+      }
+    }
+  ]
+}

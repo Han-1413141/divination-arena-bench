@@ -1,0 +1,132 @@
+{
+  "case_id": "J10-32FB590C",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "射覆，所问类别为土产来源地。记录保留了一位作答者的卦。",
+    "instructions": "从原列选项中选一个，提交其完整文字。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "原列候选中，哪一项是所要辨认的对象？",
+        "options": [
+          "山形县",
+          "福岛县",
+          "栃木县",
+          "茨城县",
+          "秋田县"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "base": {
+      "name": "大畜",
+      "full_name": "山天大畜",
+      "king_wen": 26,
+      "upper": "艮",
+      "upper_image": "山",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111001"
+    },
+    "changed": {
+      "name": "大有",
+      "full_name": "火天大有",
+      "king_wen": 14,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111101"
+    },
+    "nuclear": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "king_wen": 54,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110100"
+    },
+    "complement": {
+      "name": "萃",
+      "full_name": "泽地萃",
+      "king_wen": 45,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000110"
+    },
+    "reversed": {
+      "name": "无妄",
+      "full_name": "天雷无妄",
+      "king_wen": 25,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100111"
+    },
+    "moving_positions": [
+      4
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": true,
+        "changed_polarity": "阳"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": false,
+        "changed_polarity": "阴"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": false,
+        "changed_polarity": "阳"
+      }
+    ],
+    "observation": {
+      "base": "山天大畜",
+      "moving_line": 4,
+      "other_fields": "依据记录中的本卦与唯一动爻推算"
+    },
+    "view": {
+      "original_cast": {
+        "base": "山天大畜",
+        "moving_line": 4,
+        "other_fields": "依据记录中的本卦与唯一动爻推算"
+      }
+    }
+  }
+}

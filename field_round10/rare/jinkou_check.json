@@ -1,0 +1,42 @@
+{
+  "case_id": "F10-JK-001",
+  "implementation": "chart_plugins.three_styles.jinkou",
+  "implementation_sha256": "b75e3d527fd1400421fa8a8721ece031255236dc1e3e4d0ba05ade6a4b9321f6",
+  "inputs_from_transcribed_original": {
+    "day_gz": "戊申",
+    "hour_branch": "亥",
+    "earth_branch": "酉",
+    "month_general": "子",
+    "day_night": "night"
+  },
+  "recomputed": {
+    "人元": "辛",
+    "贵神": "辛酉（太阴）",
+    "将神": "壬戌（河魁）",
+    "地分": "酉",
+    "日空": [
+      "寅",
+      "卯"
+    ],
+    "年空": [
+      "辰",
+      "巳"
+    ]
+  },
+  "matches_original": {
+    "人元": true,
+    "贵神": true,
+    "将神": true,
+    "地分": true,
+    "日空": true,
+    "年空": true
+  },
+  "earth_branch_is_passed_through": true,
+  "checks_civil_datetime": false,
+  "source_check": {
+    "edition": "六壬神课金口诀古本",
+    "matching_original_records": 0,
+    "different_positions": [],
+    "formal_core_chart_blocked": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "FC10-CB7D2F9BE7",
+  "chart": [
+    {
+      "label_zh": "权杖骑士",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Knight of Wands",
+      "study_aid": "行动、冲劲、变动"
+    }
+  ],
+  "context": "出题人说明遮盖图片上摆着汽车。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "三辆",
+      "七辆",
+      "九辆",
+      "五辆"
+    ],
+    "prompt": "图片上有几辆汽车？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "FC10-53A41FB437",
+  "chart": [
+    {
+      "label_zh": "宝剑一",
+      "orientation": "not_reported",
+      "position": 1,
+      "position_question": null,
+      "source_name": "Ace of Swords",
+      "study_aid": "明确、决断、澄清"
+    }
+  ],
+  "context": "遮盖照片显示用来写小抄的物件，主持限定数量为十到十五。",
+  "method": "tarot",
+  "question": {
+    "id": "Q1",
+    "options": [
+      "十二件",
+      "十件",
+      "十一件",
+      "十三件",
+      "十五件",
+      "十四件"
+    ],
+    "prompt": "主持揭晓有几件？",
+    "response": "逐字选择一个选项；无法判断可作答弃答。"
+  },
+  "source_limits": "遮盖图省略。提供匿名题面与原答明记的目标属性牌组。所有题按选项文字计分。"
+}
