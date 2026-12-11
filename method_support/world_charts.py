@@ -254,8 +254,15 @@ def build(method:str,inputs:dict)->dict:
     return {"method":method,"edition":"world-charts-1","chart":result}
 
 def explain_unit(unit:dict)->dict:
-    """从比赛公开单元生成查符表。非符文单元返回空表。"""
+    """按公开单元生成符文对照或西洋卜问原盘的查阅说明。"""
     if type(unit) is not dict:raise ValueError("unit须为对象")
+    if (unit.get("method") == "western_horary" and isinstance(unit.get("chart"), dict)
+            and "起盘依据" in unit["chart"]):
+        if __package__:
+            from .native_horary import explain
+        else:
+            from native_horary import explain
+        return explain(unit)
     if unit.get("method")!="runes":return {}
     records=unit.get("chart")
     if not isinstance(records,dict):raise ValueError("缺少符文分题投符记录")
@@ -278,6 +285,12 @@ def explain_unit(unit:dict)->dict:
 def lookup(packet:dict,section:str,selector=None):
     """对一个已排盘的已公开字段作本地查询。selector 可给星体、两星、宫号、图号、牌号、候选标签。"""
     chart=packet["chart"]
+    if packet.get("method") == "western_horary" and "起盘依据" in chart:
+        if __package__:
+            from .native_horary import lookup as native_lookup
+        else:
+            from native_horary import lookup as native_lookup
+        return native_lookup(packet, section, selector)
     allowed={"positions","angles","house_cusps","aspect_pairs","figures","draws"}
     if section not in allowed or section not in chart:raise ValueError("此盘无该查询项目")
     rows=chart[section]

@@ -11,7 +11,8 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
-METHODS = ("liuyao", "qimen", "astrology", "petit_lenormand", "tarot", "yizhan_recorded", "runes", "oracle_cards")
+METHODS = ("liuyao", "qimen", "astrology", "petit_lenormand", "tarot", "yizhan_recorded", "runes", "oracle_cards",
+           "daliuren_recorded", "western_horary")
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 PRIVATE_FIELDS = {"gold", "official_key", "official_answer", "correct_answer", "champion_answer",
                   "champion_hit", "answer_key", "required_route", "answer_field", "key_commitment_private",
@@ -162,6 +163,14 @@ def lookup(doc,section,value=None):
         chart=chart[0]["chart"]
     if section=="all" and value is None:return chart
     check(isinstance(chart,dict), "此盘仅支持 all 查询")
+    if doc["method"] == "daliuren_recorded":
+        from method_support.event_family import RECORDED_LIUREN, explain_unit
+        if section == "index" or section in RECORDED_LIUREN:
+            return explain_unit(doc, doc["method"], doc["case_id"], section, value)["facts"]
+    if doc["method"] == "western_horary":
+        from method_support.native_horary import TOPICS, lookup as horary_lookup
+        if section == "index" or section in TOPICS:
+            return horary_lookup(doc, section, value)
     if section=="card" and doc["method"] in ("petit_lenormand","tarot"):
         cards=chart.get("cards",[])
         check(isinstance(cards,list) and bool(cards),"本盘未提供单一线性牌列，请按原题分组读取")

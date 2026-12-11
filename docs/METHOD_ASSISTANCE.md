@@ -13,8 +13,12 @@ python -B assist.py paper --case XB3F536A6C8 --method liuyao
 python -B assist.py paper --case XB3F536A6C8 --method meihua_single
 python -B assist.py paper --case SF-0468F3B28119 --method yilin
 python -B assist.py digest --case LC12 --method qimen
+python -B assist.py paper --case HR2105EFE9968 --method daliuren_recorded
+python -B assist.py paper --case AH8A50D28C --method western_horary
 python -B method_intake.py describe 铁板神数
 ~~~
+
+大六壬原课支持按地支、课序和初中末传查询。西洋卜问支持查询具体天体、所选宫制的宫头、行星相位等。字段示例与两类输入的限制见[原生实录分卷](V13_RELEASE.md)。
 
 卡牌题按实际抽牌次序、题号和原记位置提供参考义，同时保留加抽牌及底牌的角色。原答未记正逆时，会给出牌义和记录状态。不同牌系保留各自名称和图像差异。六爻和奇门提供已排好的逐爻或逐宫数据、可查询的字段及各字段含义。具备可信四柱的事件还会给出藏干、十神和四柱所代表的时刻。
 

@@ -15,7 +15,10 @@ def resolve(term, catalog):
     entries = {item["id"]: item for item in catalog["entries"]}
     if term in entries:
         return entries[term]
-    matches = {row["id"] for row in catalog["name_index"] if row["name"].casefold() == term.casefold()}
+    lookup = term.casefold()
+    matches = {row["id"] for row in catalog["name_index"] if row["name"].casefold() == lookup}
+    matches.update(row["id"] for row in entries.values()
+                   if any(s["method"].casefold() == lookup for s in row["scored_sets"]))
     bench.check(bool(matches), "目录中未登记此名称")
     bench.check(len(matches) == 1, "这个名称涉及多个流派，请指定目录 ID：" + "、".join(sorted(matches)))
     return entries[matches.pop()]
@@ -86,6 +89,10 @@ def main():
             result["interfaces"] = {key: catalog["published_interfaces"][key]
                                     for key in item["public_interface_ids"]}
             result["scored_sets"] = item["scored_sets"]
+            result["case_view_routes"] = item["case_view_routes"]
+            result["matching_scored_sets"] = [
+                group for group in item["scored_sets"] if group["method"].casefold() == args.method.casefold()
+            ]
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 
 

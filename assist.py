@@ -49,6 +49,10 @@ def case_material(case, method):
     bench.check(edition is not None, "案号没有登记")
     original = edition.index[case]["method"]
 
+    native_event_methods = ("daliuren_recorded", "western_horary")
+    if original in native_event_methods or method in native_event_methods:
+        bench.check(method == original, "该原生盘方法与当前案例不符")
+
     if original == "yizhan_recorded":
         if method in JP_MEANINGS:
             return japanese_view(case, method)
@@ -68,7 +72,7 @@ def case_material(case, method):
         from reference_cards import explain_unit
         return unit, explain_unit(unit)
 
-    if method == "runes":
+    if method in ("runes", "western_horary"):
         from method_support.world_charts import explain_unit
         return unit, explain_unit(unit)
 

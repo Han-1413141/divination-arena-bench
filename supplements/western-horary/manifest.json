@@ -1,0 +1,31 @@
+{
+  "edition": "western-horary",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "western_horary": 2
+  },
+  "cases": [
+    {
+      "id": "AH8A50D28C",
+      "method": "western_horary",
+      "path": "data/western_horary/AH8A50D28C.json",
+      "sha256": "bf4acaef67a1450ba1c125561bc3e3ef11d7f3873e3ed118fae96125339c0163",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "AH47DC9E12",
+      "method": "western_horary",
+      "path": "data/western_horary/AH47DC9E12.json",
+      "sha256": "3dfb3ae5df265aa713a05cfe914159d72f315b51a286e3302380e70320494d65",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    }
+  ]
+}

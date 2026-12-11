@@ -23,6 +23,7 @@ jobs:
       - name: Verify international editions and source-event groups
         run: |
           python3 -B verify_supplements.py
+          python3 -B verify_native_annexes.py
           python3 -B jp_views/verify.py
       - name: Check method coverage and every assisted paper
         run: |

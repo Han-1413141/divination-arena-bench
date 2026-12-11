@@ -1,6 +1,6 @@
 # Divination Arena Bench · 赛事断事基准
 
-v1.2.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、奇门遁甲和小雷诺曼。另有 **51 个附卷案例、64 个计分项**，来自俄语及英语论坛、日本实物射覆活动。分卷保留了人类当时所用的牌阵或卦象，注明哪些人看过原图、能申请额外提示或使用了不同的自抽牌。
+v1.3.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、奇门遁甲和小雷诺曼。另有 **62 个附卷案例、75 个计分项**。本版新收 9 次大六壬射覆和 2 道西洋卜问赛事题。读者能直接查询题主刊出的六壬原课，或按原问时地重建的两种宫制星盘。[新增分卷及使用方法](docs/V13_RELEASE.md)
 
 [各术数的单案自动辅助](docs/METHOD_ASSISTANCE.md) · [术数目录](method_support/catalog.json) · [牌义资料](reference_cards/README.md) · [已验证的排盘程序](chart_plugins/public_registry.json)
 
@@ -12,7 +12,7 @@ v1.2.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、
 | 奇门遁甲 | 6 | 29 | 13/29（44.83%） | 6/11 |
 | 小雷诺曼 | 1 | 1 | 1/1 | 未纳入 |
 
-[固定首测](forms/pilot100.json)仍是 91 案、100 个计分项。本版新增的小雷诺曼赛事题由题主明确点名第一名；另有一名答者同样命中。1/1 只描述这一题。奇门有两道印出的后续问题择一计分，所以全套赛事卷印出 163 问、计 162 项。[赛事清单](editions.json) · [赛事人类成绩](results/human_reference.json)
+[固定首测](forms/pilot100.json)仍是 91 案、100 个计分项。v1.2.0 新增的小雷诺曼赛事题由题主明确点名第一名；另有一名答者同样命中。1/1 只描述这一题。奇门有两道印出的后续问题择一计分，所以全套赛事卷印出 163 问、计 162 项。[赛事清单](editions.json) · [赛事人类成绩](results/human_reference.json)
 
 ### 按历史作答条件分别使用附卷
 
@@ -28,10 +28,12 @@ v1.2.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、
 | 俄语实物比赛，当轮获杯或最接近者 | 5 / 5 | 获杯者 3/4，被评为描述最接近者 0/1 |
 | 俄语生活与实物练习，普通参与者 | 4 / 4 | 原场有图 0/2，文字题 0/2。含一份满月神谕卡原牌 |
 | 日本周易实物射覆 | 9 / 9 | 三名普通参与者，每场取一份原答，5/9 |
+| 元亨利贞大六壬射覆 | 9 / 9 | 每帖首份可判定的揭晓前回答合计 3/9，来自 6 个账号 |
+| 莫斯科西洋卜问赛事 | 2 / 2 | 第一名空缺，第二名和第三名各自 1/2。按结局与应期等事实重新判分 |
 
-按保守划分，51 份附卷题包归入 48 个事件组。后期雷诺曼中同一出题者的房产题或汇款题分别合组。日本九次活动另有[同案四法视图](jp_views/README.md)，不会增加事件数。附卷分别记录普通答者、赛方点名者和赛后按明确事实重评的优胜者，不能把各行加成一项冠军正确率。本版新增题没有随包发布模型成绩。
+按保守划分，62 份附卷题包归入 59 个事件组。新收的大六壬九案分属三位题主（7、1、1案），两道西洋卜问题来自同届赛事；可按[案源分组](forms/v13_source_blocks.json)复核。后期雷诺曼中同一出题者的房产题或汇款题分别合组。日本九次活动另有[同案四法视图](jp_views/README.md)，不会增加事件数。附卷分别记录普通答者、赛方点名者和赛后按明确事实重评的优胜者，不能把各行加成一项冠军正确率。本版新增题没有随包发布模型成绩。
 
-[附卷清单](supplements.json) · [国际档案与比较条件](docs/INTERNATIONAL_SOURCES.md) · [附卷人类分子和分母](results/international_human_reference.json)
+[附卷清单](supplements.json) · [大六壬与西洋卜问的题源及条件](docs/V13_EVENT_SOURCES.md) · [国际档案与比较条件](docs/INTERNATIONAL_SOURCES.md) · [附卷人类分子和分母](results/international_human_reference.json)
 
 ## 相同事件可以怎样换盘
 
@@ -58,6 +60,8 @@ v1.2.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、
 ```sh
 python -B verify_suite.py
 python -B verify_supplements.py
+python -B bench.py --root supplements/daliuren-recorded list
+python -B assist.py paper --method western_horary --case AH8A50D28C
 python -B bench.py --root supplements/lenormand-late list
 python -B bench.py --root supplements/jp-shooting verify
 python -B rules/rebuild.py verify

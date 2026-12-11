@@ -81,6 +81,17 @@ SECTIONS = {
         "source_check":part("逐局检查列出与当前底本核对的字段数、差异、缺载字段和使用限制。","source_check")}
 }
 
+# The native discussion cases retain the archived four lessons and three transmissions.
+# A computed paired view is a separate method and does not supply missing fields here.
+RECORDED_LIUREN = {
+    **SECTIONS["daliuren"],
+    "transmission": part("按原盘次序读取初、中、末传。每传只返回该盘已有的支、天将、六亲等字段。",
+                         "transmissions", "初/中/末 或 1–3", "初"),
+    "calendar": part("逐案保留原记公历当地时刻、四柱、月将和旬空。", "公历当地时刻 原记四柱 原记月将 原记旬空"),
+    "record": part("列出原盘转录范围、复算相合的规则组合及参赛时可见资料与本卷的差异。",
+                   "版本说明 可复算组合 输入条件"),
+}
+
 ELEMENTS = {"木":("火","土"),"火":("土","金"),"土":("金","水"),"金":("水","木"),"水":("木","火")}
 QI_NAMES = "坎坤震巽中乾兑艮离"
 
@@ -193,7 +204,8 @@ def select(method,topic,chart,spec,value):
 
 
 def explain_unit(unit, method, case_id, topic="index", value=None):
-    if method not in SECTIONS or unit.get("method")!=method or unit.get("case_id")!=case_id:
+    topics = RECORDED_LIUREN if method == "daliuren_recorded" else SECTIONS.get(method)
+    if topics is None or unit.get("method")!=method or unit.get("case_id")!=case_id:
         raise ValueError("方法与事件必须对应当前已核验题包")
     chart=unit["chart"]
     if isinstance(chart,list):
@@ -201,7 +213,7 @@ def explain_unit(unit, method, case_id, topic="index", value=None):
             raise ValueError("题包未确定唯一盘面")
         chart=chart[0]["chart"]
     if not isinstance(chart,dict):raise ValueError("盘面须为对象")
-    specs={k:v for k,v in SECTIONS[method].items() if any(f in chart for f in v.fields)}
+    specs={k:v for k,v in topics.items() if any(f in chart for f in v.fields)}
     if method=="taiyi" and chart.get("source_check",{}).get("formal_core_chart_blocked"):
         specs={"source_check":specs["source_check"]}
         if topic not in ("index","source_check"):
@@ -237,9 +249,9 @@ def explain_unit(unit, method, case_id, topic="index", value=None):
     else:raise ValueError("本方法与本案没有该分区")
     fields=existing_fields(facts)
     definitions={k:v for k,v in FIELD_MEANINGS.items() if k in fields}
-    if method=="daliuren" and "hidden_stem" in fields:definitions["hidden_stem"]="所在支的旬遁干"
+    if method in ("daliuren","daliuren_recorded") and "hidden_stem" in fields:definitions["hidden_stem"]="所在支的旬遁干"
     if method.startswith("qimen") and "hidden_stem" in fields:definitions["hidden_stem"]="该宫原盘所标暗干"
-    if method=="daliuren":
+    if method in ("daliuren","daliuren_recorded"):
         for k,v in (("lower","本课下位的干或支"),("upper","本课上神的地支")):
             if k in fields:definitions[k]=v
     result=dict(method=method,case_id=case_id,topic=topic,meaning=meaning,facts=facts,field_meanings=definitions)
@@ -248,6 +260,12 @@ def explain_unit(unit, method, case_id, topic="index", value=None):
 
 
 def guide(method, case_id, topic="index", value=None):
+    if method == "daliuren_recorded":
+        from assist import editions
+        edition = editions().get(case_id)
+        if edition is None or edition.index[case_id]["method"] != method:
+            raise ValueError("当前案号没有大六壬原盘")
+        return explain_unit(edition.unit(case_id), method, case_id, topic, value)
     if method not in SECTIONS or not isinstance(case_id,str) or not bench.ID.fullmatch(case_id):
         raise ValueError("方法或案例编号无效")
     if method not in ("liuyao","qimen"):
@@ -267,7 +285,7 @@ def guide(method, case_id, topic="index", value=None):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--method",choices=tuple(SECTIONS),required=True)
+    p.add_argument("--method",choices=(*SECTIONS, "daliuren_recorded"),required=True)
     p.add_argument("--case",required=True)
     p.add_argument("--topic",default="index")
     p.add_argument("--value")

@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import sys
 
-from catalog_contracts import (ADDITIONAL_SOURCES, EXPLICIT_ALIASES, MINIMUM_INPUTS, NAME_ROLES, PROFILES,
+from catalog_contracts import (ADDITIONAL_SOURCES, EXPLICIT_ALIASES, MINIMUM_INPUTS, NAME_ROLES, NATIVE_EVENT_SUPPLEMENTS, PROFILES,
                                PUBLISHED_TO_ENTRY, REGIONAL_ENTRIES, SPECIALIST_REFERENCES, TASK_SOURCES)
 
 HERE = Path(__file__).resolve().parent
@@ -169,7 +169,7 @@ def build_base(root):
             "source_section": row["source_section"], "sources": deduplicate(refs, "url"),
         })
     return {
-        "schema": "divination.method-support/1.0", "version": "1.2", "classification_sources": CLASSIFICATION,
+        "schema": "divination.method-support/1.0", "version": "1.3", "classification_sources": CLASSIFICATION,
         "classification_crosswalk": taxonomy["source_class_crosswalk"], "prior_taxonomy_sha256": sha(taxonomy_file),
         "source_scope": SCOPE, "interfaces": cards, "entries": entries,
     }
@@ -233,15 +233,21 @@ def compile_facts():
     supplements = read(RELEASE / files[2])["editions"]
     for spec in supplements:
         location = Path(spec["root"]) / "manifest.json"
+        evidence = NATIVE_EVENT_SUPPLEMENTS.get(spec["root"])
         grouped = defaultdict(list)
         for r in read(RELEASE / location)["cases"]:
             grouped[r["method"]].append(r)
+        if evidence and set(grouped) != {evidence["method"]}:
+            raise ValueError(f"{location} 分卷方法与登记的盘面条件不符")
         for key, rows in grouped.items():
-            sets[PUBLISHED_TO_ENTRY[key]].append({
+            group = {
                 "layer": "supplement", "method": key, "manifest": location.as_posix(),
                 "case_packets": len(rows), "scored_slots": sum(len(r["qids"]) for r in rows),
                 "human_condition": spec["level"], "human": None,
-            })
+            }
+            if evidence:
+                group["event_evidence"] = {k: v for k, v in evidence.items() if k != "method"}
+            sets[PUBLISHED_TO_ENTRY[key]].append(group)
     jp = read(RELEASE / files[3])
     for method, count in jp["method_views"].items():
         sets[PUBLISHED_TO_ENTRY[method]].append({
@@ -319,6 +325,7 @@ def build_public_registry():
     return public
 
 def refresh(base):
+    base["version"] = "1.3"
     facts, stamps = compile_facts()
     public = build_public_registry()
     new = regional_rows()
@@ -343,12 +350,17 @@ def refresh(base):
             for route in [public[code], *public[code].get("additional_routes", [])]
         ]
         entry["scored_sets"] = facts.get(entry["id"], [])
-        entry["case_view_routes"] = [
-            {"method": s["method"], "layer": s["layer"],
-             "entry_point": "jp_views/query.py" if s["layer"] == "jp_views" else "assist.py",
-             "ability": "仅查公开单案的预排盘及已提供资料"}
-            for s in entry["scored_sets"]
-        ]
+        entry["case_view_routes"] = []
+        for group in entry["scored_sets"]:
+            route = {
+                "method": group["method"], "layer": group["layer"],
+                "entry_point": "jp_views/query.py" if group["layer"] == "jp_views" else "assist.py",
+                "ability": "仅查公开单案的预排盘及已提供资料",
+            }
+            if "event_evidence" in group:
+                route["manifest"] = group["manifest"]
+                route["reading_program"] = group["event_evidence"]["reading_program"]
+            entry["case_view_routes"].append(route)
         entry["support_level"] = (
             "public_interface" if entry["public_interface_ids"] else
             "published_cases" if entry["scored_sets"] else
@@ -462,6 +474,10 @@ def make_directory(catalog):
                 else:
                     status = "仅登记"
             observed = "、".join(dict.fromkeys(names[s["layer"]] for s in row["scored_sets"])) or "无发行题"
+            if any("event_evidence" in s for s in row["scored_sets"]):
+                observed = "、".join(
+                    f"[{names[s['layer']]} {s.get('cases', s.get('case_packets'))} 案 "
+                    f"{s['scored_slots']} 项](../{s['manifest']})" for s in row["scored_sets"])
             lines.append(f"| {row['name']} | {row['kind']} | {status} | {observed} |")
     return "\n".join(lines) + "\n"
 

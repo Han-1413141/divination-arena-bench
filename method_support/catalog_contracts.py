@@ -56,6 +56,26 @@ PUBLISHED_TO_ENTRY = {
     "xiaoliuren": "cn.xiaoliuren", "taiyi": "cn.taiyi", "petit_lenormand": "eu.lenormand",
     "tarot": "eu.tarot", "tarot_rws": "eu.tarot", "runes": "eu.runes", "yizhan_recorded": "cn.yizhan",
     "oracle_cards": "eu.oraclecards",
+    "daliuren_recorded": "cn.liuren", "western_horary": "eu.horary",
+}
+
+# These notes describe the input and the human comparison of the released
+# historical rounds. Actual packet and question counts come from their manifests.
+NATIVE_EVENT_SUPPLEMENTS = {
+    "supplements/daliuren-recorded": {
+        "method": "daliuren_recorded",
+        "source_family": "元亨利贞国际站大六壬射覆，三位题主公开揭晓",
+        "chart_condition": "题主所刊天地盘、十二天将、四课、三传。个别三传与程序复算不同，采用原刊。题面不含原帖附件。",
+        "human_reference_scope": "每案首份事前可判的普通回答。原赛未设冠军，部分答者未说明使用大六壬。",
+        "reading_program": "method_support/event_family.py",
+    },
+    "supplements/western-horary": {
+        "method": "western_horary",
+        "source_family": "AstroPro 与 Mark Rusborn 工作室的莫斯科卜问占星赛，主办方公布结局",
+        "chart_condition": "按原赛公布的问事时刻及城市中心近似坐标重建，提供 Regiomontanus 与 Placidus 两种宫制。原赛所用宫制未公布。",
+        "human_reference_scope": "同一届实际第二、第三名均有这两项事实的原答。第一名空缺。",
+        "reading_program": "method_support/world_charts.py",
+    },
 }
 
 # These words occur as search terms but describe a different level than the main name.

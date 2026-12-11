@@ -26,6 +26,21 @@
 
 总目录供编题者和研究者查阅，包含馆藏链接与汇总信息。组织者向模型提供已绑定方法和案号的题包，冻结资料由单案查询入口读取。目录中的原书校例、藏品、测试夹具及全部可能组合仅用作规则依据。实际准确率只从已判分的真人或模型作答产生。
 
+## 查大六壬与西洋卜问的实题
+
+| 发行方法 ID | 题源及盘面 | 用于比较的人答 |
+|---|---|---|
+| [`daliuren_recorded`](../supplements/daliuren-recorded/manifest.json) | 元亨利贞国际站 9 案 9 项。使用题主刊出的四课、三传、天盘、地盘和十二天将，保留与复排程序不同的原盘记录。原附件未随卷发行。 | 每案第一份可以判定且早于揭晓的回答，合计 3/9。论坛未设冠军，答者使用何种方法也未全部说明。 |
+| [`daliuren`](../paired/daliuren/manifest.json) | 51 案 51 项，从其他赛事的同一事件按指定时刻重排大六壬盘。 | 原赛事未提供这些大六壬盘对应的冠军答卷。 |
+| [`western_horary`](../supplements/western-horary/manifest.json) | 莫斯科同一届 AstroPro 卜问赛的 2 案 2 项。按原问时刻、市中心位置重建。赛方没有公布宫制，卷内并列 Regiomontanus 和 Placidus 两盘。 | 第二名和第三名各答中 1/2。第一名空缺。 |
+
+用下列命令查询。输目录编号 `cn.liuren` 或中文“大六壬”可看这一术法的全部条件。输发行方法 ID 时，`matching_scored_sets` 另列这个 ID 的题量和盘面来源。程序生成新盘的范围见 `interfaces`，只查已冻结题盘的入口见 `case_view_routes`。目录供组织者查看，正式答题只向受试开放指定单案。
+
+```console
+python method_intake.py describe daliuren_recorded
+python method_intake.py describe western_horary
+```
+
 ## 编目依据与适用边界
 
 中国部分逐门对照《汉书·艺文志》六门、《四库全书总目》正文及存目七属和台湾国图分类法290至299十类。按传统另登记东巴、水书、蒙古、藏地、日本、朝鲜半岛、南亚、西亚、欧洲、美洲、非洲及太平洋地区的方法。本次能逐项确认的是已登记的文献、流派和实物记录；地方口传、新发现文献以及同名异法仍可增订。[《汉书》术数略](https://zh.wikisource.org/wiki/漢書/卷030) · [《四库全书》子部](https://zh.wikisource.org/zh-hant/四庫全書/子部) · [台湾国图分类法](https://catweb.ncl.edu.tw/class2007/b10_200.pdf#page=28)
