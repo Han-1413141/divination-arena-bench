@@ -59,3 +59,7 @@ v1.3 的西洋卜问与大六壬采用重写的题面、盘面符号和由原始
 海外器物包依各馆的藏品说明保留出处。两河星兆部分基于 ORACC 注释版的两条中文释义，署名和相同方式共享条件见包内说明。[世界器物和铭文的权利](method_support/world_records_next/README.md) · [年度盘、七征象星及 KP 的来源与权利](method_support/indic_next_sources.md)
 
 其余两份地区分包见[相马、太素脉法及身体征兆](chinese_final_observations/RIGHTS.md)和[彝族、伊班与斯高克伦材料](regional_final_observations/RIGHTS.md)。同案印度卜问只由原题的起问时地及已有星历程序重排。[两案重排与来源](prashna_pairs/README.md)
+
+## 数据来源资料包
+
+[原始数据与题源目录](raw_data/README.md)逐卷说明授权。上游原件、字节片段、时区文件依各自所列许可分发，详见[原件列表与具体文件许可](raw_data/upstream/files.json)。匿名观测转录、检索目录和题包继续采用本文件所述范围。没有取得再许可的第三方图片、帖子全文和原答不随 ZIP 分发。

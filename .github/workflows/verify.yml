@@ -16,6 +16,10 @@ jobs:
         run: python3 -m pip install -r chart_plugins/requirements.txt
       - name: Test scoring and input isolation on synthetic cases
         run: python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Verify original observation sources and upstream file bytes
+        run: |
+          python3 -B raw_data/verify.py
+          python3 -B -m unittest discover -s raw_data/observations -p 'test_*.py'
       - name: Verify public case hashes and group counts
         run: python3 -B bench.py verify
       - name: Verify all editions and distinct event counts

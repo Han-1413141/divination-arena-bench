@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+**[原始数据与题源](raw_data/README.md)** · [32 个分卷逐组出处](raw_data/catalog/README.md) · [249 案原始观测](raw_data/observations/cases.jsonl) · [上游原件和许可](raw_data/upstream/README.md) · [下载完整数据](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-v1.8.0-r1)
+
 [赛事原卷](editions.json)含 142 案、165 个计分项，印出 166 问。原赛人类参照按同题事实计，六爻为 90/135，奇门遁甲为 13/29，小雷诺曼为 1/1。[固定百题](forms/pilot100.json)保持原有 91 案、100 个计分项，分卷升级未改写首测题面或历史答卷。
 
 [24 份附卷](supplements.json)含 107 案、125 个计分项。反复询问的相关房产、汇款及旅行与求职事项合组后为 103 组。[逐卷人类统计](results/international_human_reference.json)明确区分一名参赛者答多个问项、同一问有多人回答、同一人先后修订答案等口径。尤其是后期小雷诺曼，15 案中两案各问两件事，21/55 描述整案，24/64 描述单问。缺少唯一结论的回答保留在这两个分母内。只取结论完整的回答，分别为 21/43、24/50。样本来自自愿参与的公开论坛，回复可能互相可见，不能估计一般人群的准确率。
