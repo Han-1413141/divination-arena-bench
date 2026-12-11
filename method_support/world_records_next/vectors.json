@@ -1,0 +1,663 @@
+[
+  {
+    "id": "HKT-01",
+    "method": "af.hakata",
+    "kind": "published_rule",
+    "source_ids": [
+      "hakata-tables"
+    ],
+    "locator": "第7页比较表 I–IV，Shona 行第1列",
+    "inputs": {
+      "edition": "shona_table",
+      "tablets": {
+        "senior_female": "open",
+        "senior_male": "closed",
+        "junior_female": "closed",
+        "junior_male": "closed"
+      }
+    },
+    "expected": {
+      "table_attested_names": [
+        "Kwami"
+      ],
+      "open_roles": [
+        "senior_female"
+      ]
+    }
+  },
+  {
+    "id": "HKT-02",
+    "method": "af.hakata",
+    "kind": "published_rule",
+    "source_ids": [
+      "hakata-tables"
+    ],
+    "locator": "第7页比较表 I–IV，Shona 行第2列",
+    "inputs": {
+      "edition": "shona_table",
+      "tablets": {
+        "senior_female": "closed",
+        "senior_male": "open",
+        "junior_female": "closed",
+        "junior_male": "closed"
+      }
+    },
+    "expected": {
+      "table_attested_names": [
+        "Tokwadzima"
+      ],
+      "open_roles": [
+        "senior_male"
+      ]
+    }
+  },
+  {
+    "id": "HKT-03",
+    "method": "af.hakata",
+    "kind": "published_rule",
+    "source_ids": [
+      "hakata-tables"
+    ],
+    "locator": "第7页比较表 I–IV，Shona 行第3列",
+    "inputs": {
+      "edition": "shona_table",
+      "tablets": {
+        "senior_female": "closed",
+        "senior_male": "closed",
+        "junior_female": "open",
+        "junior_male": "closed"
+      }
+    },
+    "expected": {
+      "table_attested_names": [
+        "Nhokwara"
+      ],
+      "open_roles": [
+        "junior_female"
+      ]
+    }
+  },
+  {
+    "id": "HKT-04",
+    "method": "af.hakata",
+    "kind": "published_rule",
+    "source_ids": [
+      "hakata-tables"
+    ],
+    "locator": "第7页比较表 I–IV，Shona 行第4列",
+    "inputs": {
+      "edition": "shona_table",
+      "tablets": {
+        "senior_female": "closed",
+        "senior_male": "closed",
+        "junior_female": "closed",
+        "junior_male": "open"
+      }
+    },
+    "expected": {
+      "table_attested_names": [
+        "Chirume",
+        "Mashungara"
+      ],
+      "open_roles": [
+        "junior_male"
+      ]
+    }
+  },
+  {
+    "id": "HKT-05",
+    "method": "af.hakata",
+    "kind": "firsthand_observation",
+    "source_ids": [
+      "hakata-tables",
+      "geom-calculation"
+    ],
+    "locator": "1991年 Francistown 亲历记录，第3页脚注6明确首投仅年长男性面朝上。仅保留四枚面向；参与者隐去。",
+    "inputs": {
+      "edition": "francistown_table",
+      "tablets": {
+        "senior_female": "closed",
+        "senior_male": "open",
+        "junior_female": "closed",
+        "junior_male": "closed"
+      }
+    },
+    "expected": {
+      "table_attested_names": [
+        "Chilume"
+      ],
+      "figure_key": "0100"
+    }
+  },
+  {
+    "id": "BSK-01",
+    "method": "af.basket",
+    "kind": "museum_object",
+    "source_ids": [
+      "basket-nd",
+      "basket-morton"
+    ],
+    "locator": "2011.036.009；图录印刷页60，单件藏品清点",
+    "inputs": {
+      "inventory_size": 61
+    },
+    "expected": {
+      "inventory_size": 61,
+      "observed_pieces": null,
+      "upper_rim_or_upright_ids": null
+    }
+  },
+  {
+    "id": "BSK-02",
+    "method": "af.basket",
+    "kind": "museum_object",
+    "source_ids": [
+      "basket-nmafa"
+    ],
+    "locator": "86-12-17.1；Description 明确154件",
+    "inputs": {
+      "inventory_size": 154
+    },
+    "expected": {
+      "inventory_size": 154,
+      "observed_pieces": null
+    }
+  },
+  {
+    "id": "KUB-01",
+    "method": "kuba.itombwa",
+    "kind": "museum_object",
+    "source_ids": [
+      "kuba-umma"
+    ],
+    "locator": "1988/1.131；Physical Description",
+    "inputs": {
+      "object_id": "UMMA 1988/1.131"
+    },
+    "expected": {
+      "form": "鳄鱼形",
+      "material": "木",
+      "recorded_surface": "微凹平背",
+      "trials": null
+    }
+  },
+  {
+    "id": "KUB-02",
+    "method": "kuba.itombwa",
+    "kind": "museum_object",
+    "source_ids": [
+      "kuba-lowe"
+    ],
+    "locator": "89.0125；Medium",
+    "inputs": {
+      "object_id": "Lowe 89.0125"
+    },
+    "expected": {
+      "material": "木、植物纤维、拉菲草、贝壳和颜料",
+      "trials": null
+    }
+  },
+  {
+    "id": "MIX-01",
+    "method": "mixe.maize",
+    "kind": "firsthand_redrawing",
+    "source_ids": [
+      "mixe-rojas"
+    ],
+    "locator": "第57页图1b；作者标注为本人求问的重绘。只录可见的外围种粒和相对位置。",
+    "inputs": {
+      "observations": [
+        {
+          "id": "peripheral",
+          "side": "unknown",
+          "zone": "图左上",
+          "relation": "与聚集种粒分开"
+        }
+      ]
+    },
+    "expected": {
+      "original_total": null,
+      "querent_id": null,
+      "kernels.0.zone": "图左上",
+      "kernels.0.edition_side_association": null
+    }
+  },
+  {
+    "id": "RAM-01",
+    "method": "is.raml",
+    "kind": "instrument_inscription",
+    "source_ids": [
+      "geom-bm"
+    ],
+    "locator": "1888,0526.1正面铭文4，末四宫",
+    "inputs": {
+      "houses": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "expected": {
+      "inscribed_house_labels.0.label": "问事人",
+      "inscribed_house_labels.1.label": "所问之事",
+      "inscribed_house_labels.2.label": "结果",
+      "inscribed_house_labels.3.label": "结果之结果"
+    }
+  },
+  {
+    "id": "RAM-02",
+    "method": "is.raml",
+    "kind": "published_worked_example",
+    "source_ids": [
+      "geom-calculation"
+    ],
+    "locator": "第9页图1，双点为2、单点为1。逐列由上至下目视录入四母图和例图其余十二列。",
+    "inputs": {
+      "mothers": [
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "expected": {
+      "figures.0.marks": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "figures.1.marks": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "figures.2.marks": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "figures.3.marks": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "figures.4.marks": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "figures.5.marks": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "figures.6.marks": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "figures.7.marks": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "figures.8.marks": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "figures.9.marks": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "figures.10.marks": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "figures.11.marks": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "figures.12.marks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "figures.13.marks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "figures.14.marks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "figures.15.marks": [
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "SRT-01",
+    "method": "rom.lots",
+    "kind": "published_inscription",
+    "source_ids": [
+      "rom-lots-egbert"
+    ],
+    "locator": "印刷页393–394，Sortes 项1及脚注；编目 CIL I 1438",
+    "inputs": {
+      "cil_i": 1438
+    },
+    "expected": {
+      "witness": "CIL I 1438",
+      "latin_anchor": "corrigi"
+    }
+  },
+  {
+    "id": "SRT-02",
+    "method": "rom.lots",
+    "kind": "published_inscription",
+    "source_ids": [
+      "rom-lots-egbert"
+    ],
+    "locator": "印刷页393–394，Sortes 项2及脚注；编目 CIL I 1439",
+    "inputs": {
+      "cil_i": 1439
+    },
+    "expected": {
+      "witness": "CIL I 1439",
+      "latin_anchor": "credis"
+    }
+  },
+  {
+    "id": "SRT-03",
+    "method": "rom.lots",
+    "kind": "published_inscription",
+    "source_ids": [
+      "rom-lots-egbert"
+    ],
+    "locator": "印刷页393–394，Sortes 项3及脚注；编目 CIL I 1440",
+    "inputs": {
+      "cil_i": 1440
+    },
+    "expected": {
+      "witness": "CIL I 1440",
+      "latin_anchor": "incerto"
+    }
+  },
+  {
+    "id": "SRT-04",
+    "method": "rom.lots",
+    "kind": "published_inscription",
+    "source_ids": [
+      "rom-lots-egbert"
+    ],
+    "locator": "印刷页393–394，Sortes 项4及脚注；编目 CIL I 1442",
+    "inputs": {
+      "cil_i": 1442
+    },
+    "expected": {
+      "witness": "CIL I 1442",
+      "latin_anchor": "equos"
+    }
+  },
+  {
+    "id": "SRT-05",
+    "method": "rom.lots",
+    "kind": "published_inscription",
+    "source_ids": [
+      "rom-lots-egbert"
+    ],
+    "locator": "印刷页393–394，Sortes 项5及脚注；编目 CIL I 1444",
+    "inputs": {
+      "cil_i": 1444
+    },
+    "expected": {
+      "witness": "CIL I 1444",
+      "latin_anchor": "formidat"
+    }
+  },
+  {
+    "id": "SRT-06",
+    "method": "rom.lots",
+    "kind": "published_inscription",
+    "source_ids": [
+      "rom-lots-egbert"
+    ],
+    "locator": "印刷页393–394，Sortes 项6及脚注；编目 CIL I 1454",
+    "inputs": {
+      "cil_i": 1454
+    },
+    "expected": {
+      "witness": "CIL I 1454",
+      "latin_anchor": "consilium"
+    }
+  },
+  {
+    "id": "BRD-01",
+    "method": "rom.bird",
+    "kind": "published_rule",
+    "source_ids": [
+      "rom-cicero"
+    ],
+    "locator": "第二卷第72节对从鸡喙落食至地的条件句",
+    "inputs": {
+      "observation": "food_drops_from_beak_to_ground"
+    },
+    "expected": {
+      "recorded_technical_term": "tripudium solistimum"
+    }
+  },
+  {
+    "id": "LVR-01",
+    "method": "mes.extispicy",
+    "kind": "museum_object",
+    "source_ids": [
+      "mes-liver-bm",
+      "mes-liver-paper",
+      "mes-liver-boxes"
+    ],
+    "locator": "ME 92668；图1–2及部位对照说明",
+    "inputs": {
+      "landmarks": [
+        "left_lobe",
+        "right_lobe",
+        "gallbladder_fossa",
+        "umbilical_fissure"
+      ]
+    },
+    "expected": {
+      "surface": "脏面",
+      "inscribed_compartments": 55,
+      "landmarks.0.catalogued_gloss": "肝左翼",
+      "landmarks.1.catalogued_gloss": "肝右翼",
+      "landmarks.2.catalogued_gloss": "肝的河岸",
+      "landmarks.3.catalogued_gloss": "肝之河／宫门",
+      "observed_marks": null
+    }
+  },
+  {
+    "id": "AST-01",
+    "method": "mes.stars",
+    "kind": "published_omen",
+    "source_ids": [
+      "mes-stars-093"
+    ],
+    "locator": "SAA 8 006 正面第1–3行，引文条款",
+    "inputs": {
+      "witness": "P336420",
+      "body": "Jupiter",
+      "reference": "lunar_halo",
+      "relation": "inside"
+    },
+    "expected": {
+      "edition_consequence": "阿卡德王受困",
+      "report_application": null
+    }
+  },
+  {
+    "id": "AST-02",
+    "method": "mes.stars",
+    "kind": "published_report_observation",
+    "source_ids": [
+      "mes-stars-095"
+    ],
+    "locator": "SAA 8 370 正面第1–4行，同时区分引用的征兆及作者对未闭月晕的应用",
+    "inputs": {
+      "witness": "P237883",
+      "body": "Jupiter",
+      "reference": "lunar_halo",
+      "relation": "inside",
+      "halo_closure": "open"
+    },
+    "expected": {
+      "edition_consequence": "国王受困",
+      "report_application": "作者据月晕未闭合，判此兆不示凶"
+    }
+  },
+  {
+    "id": "MDM-01",
+    "method": "mes.dream",
+    "kind": "published_omen",
+    "source_ids": [
+      "mes-dream-edition"
+    ],
+    "locator": "附录11.2第1行，两种英译并列",
+    "inputs": {
+      "manual_work": "make_door"
+    },
+    "expected": {
+      "line": 1,
+      "edition_consequence": "恶灵来临",
+      "object_translation_disputed": false
+    }
+  },
+  {
+    "id": "MDM-02",
+    "method": "mes.dream",
+    "kind": "published_omen",
+    "source_ids": [
+      "mes-dream-edition"
+    ],
+    "locator": "附录11.2第2行，两种英译并列",
+    "inputs": {
+      "manual_work": "make_chair"
+    },
+    "expected": {
+      "line": 2,
+      "edition_consequence": "恶灵来临",
+      "object_translation_disputed": false
+    }
+  },
+  {
+    "id": "MDM-03",
+    "method": "mes.dream",
+    "kind": "published_omen",
+    "source_ids": [
+      "mes-dream-edition"
+    ],
+    "locator": "附录11.2第3行，两种英译并列",
+    "inputs": {
+      "manual_work": "make_bed_or_table"
+    },
+    "expected": {
+      "line": 3,
+      "edition_consequence": "恶灵来临",
+      "object_translation_disputed": true
+    }
+  },
+  {
+    "id": "MDM-04",
+    "method": "mes.dream",
+    "kind": "published_omen",
+    "source_ids": [
+      "mes-dream-edition"
+    ],
+    "locator": "附录11.2第8行，两种英译并列",
+    "inputs": {
+      "manual_work": "do_leatherwork"
+    },
+    "expected": {
+      "line": 8,
+      "edition_consequence": "损失财产",
+      "object_translation_disputed": false
+    }
+  },
+  {
+    "id": "EDM-01",
+    "method": "eg.dream",
+    "kind": "published_omen",
+    "source_ids": [
+      "eg-dream-bm"
+    ],
+    "locator": "馆方举例1，望向窗外",
+    "inputs": {
+      "motif": "look_out_window"
+    },
+    "expected": {
+      "edition_verdict": "好",
+      "edition_consequence": "呼声被听见",
+      "negative_in_red": false
+    }
+  },
+  {
+    "id": "EDM-02",
+    "method": "eg.dream",
+    "kind": "published_omen",
+    "source_ids": [
+      "eg-dream-bm"
+    ],
+    "locator": "馆方举例2，床着火",
+    "inputs": {
+      "motif": "bed_on_fire"
+    },
+    "expected": {
+      "edition_verdict": "坏",
+      "edition_consequence": "妻子被赶走",
+      "negative_in_red": true
+    }
+  }
+]

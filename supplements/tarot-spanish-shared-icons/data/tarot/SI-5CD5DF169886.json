@@ -1,0 +1,129 @@
+{
+  "case_id": "SI-5CD5DF169886",
+  "method": "tarot",
+  "form": {
+    "instructions": "选择一个与判断相符的选项，写出选项内容。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "这名男子后来离开了当时的工作吗？发题人使用马赛塔罗的大阿尔卡那，排出七张牌，表示有结果可供核对。",
+        "options": [
+          "离开了",
+          "留在原工作岗位"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "deck": "马赛塔罗",
+    "source_representation": "原帖使用论坛标准牌图。以下还原牌名、图示方向和顺序；未附原图。",
+    "positions": [
+      {
+        "position": "七张牌",
+        "cards": [
+          {
+            "position": 1,
+            "name": "太阳",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 2,
+            "name": "命运之轮",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 3,
+            "name": "战车",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 4,
+            "name": "恋人",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 5,
+            "name": "皇后",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 6,
+            "name": "教皇",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 7,
+            "name": "女祭司",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          }
+        ]
+      }
+    ],
+    "orientation_as_published": "位置中的正向指原帖显示的牌图方向。发题人实体牌的摆向另无记录。"
+  },
+  "lookup": {
+    "question_chart": {
+      "Q1": {
+        "deck": "马赛塔罗",
+        "source_representation": "原帖使用论坛标准牌图。以下还原牌名、图示方向和顺序；未附原图。",
+        "positions": [
+          {
+            "position": "七张牌",
+            "cards": [
+              {
+                "position": 1,
+                "name": "太阳",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 2,
+                "name": "命运之轮",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 3,
+                "name": "战车",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 4,
+                "name": "恋人",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 5,
+                "name": "皇后",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 6,
+                "name": "教皇",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 7,
+                "name": "女祭司",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              }
+            ]
+          }
+        ],
+        "orientation_as_published": "位置中的正向指原帖显示的牌图方向。发题人实体牌的摆向另无记录。"
+      }
+    }
+  }
+}

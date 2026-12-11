@@ -15,6 +15,7 @@ HERE = Path(__file__).resolve().parent
 RELEASE = HERE.parent
 CATALOG = HERE / "catalog.json"
 DIRECTORY = HERE / "术数分组目录.md"
+EXTENSIONS = HERE / "extensions.json"
 sys.path.insert(0, str(RELEASE))
 RESEARCH_TAXONOMY = Path("docs/术数目录/术数登记表.json")
 CLASSIFICATION = [
@@ -27,6 +28,7 @@ SCOPE = {
     "paired": "已公开赛事原案的同案重排，不增加独立事件或目标方法的冠军答卷。",
     "supplement": "按附卷登记的人类条件处理，同一目标或同一轮的多个题包按原簇划分。",
     "jp_views": "日本实物射覆的同一批九案四套盘。普通参赛者使用易占；其余方法由原卦推导。",
+    "prashna_pairs": "以西洋卜问赛原始起问时地重排印度卜问，保留原问与相同事实项。",
 }
 EXCLUDED_STANDALONE = {
     "名称待考", "步骤、输入或共用规则", "其他研究负责", "应用、任务或相邻类型", "书目或文献"
@@ -169,7 +171,7 @@ def build_base(root):
             "source_section": row["source_section"], "sources": deduplicate(refs, "url"),
         })
     return {
-        "schema": "divination.method-support/1.0", "version": "1.3", "classification_sources": CLASSIFICATION,
+        "schema": "divination.method-support/1.0", "version": "1.4", "classification_sources": CLASSIFICATION,
         "classification_crosswalk": taxonomy["source_class_crosswalk"], "prior_taxonomy_sha256": sha(taxonomy_file),
         "source_scope": SCOPE, "interfaces": cards, "entries": entries,
     }
@@ -264,7 +266,17 @@ def compile_facts():
             "scored_slots": sum(len(row["qids"]) for row in jp["pairs"] if method in row["derived"]),
             "human_condition": "普通参赛者使用易占，其余三法由同卦重排", "human": None,
         })
-    return sets, {f: sha(RELEASE / f) for f in files + ["results/human_reference.json", historic_path]}
+    prashna = "prashna_pairs/manifest.json"
+    registry = read(RELEASE / prashna)
+    pairs = registry["pairs"]
+    if not pairs or any(row["method"] != "jyotish_prashna" for row in pairs):
+        raise ValueError("跨术数卜问清单没有可用的印度卜问分盘")
+    sets["in.prasna"].append({
+        "layer": "prashna_pairs", "method": "jyotish_prashna", "manifest": prashna,
+        "cases": len(pairs), "scored_slots": sum(len(row["qids"]) for row in pairs), "human": None,
+        "human_condition": "由原赛问事时地按印度卜问规则重排，无印度卜问读者同盘作答。",
+    })
+    return sets, {f: sha(RELEASE / f) for f in files + [prashna, "results/human_reference.json", historic_path]}
 
 def build_public_registry():
     locator = RELEASE / "chart_plugins/public_registry.json"
@@ -343,10 +355,24 @@ def build_public_registry():
                                ("moon_oracle", "满月神谕卡原例5个牌题的本义，缺少整副牌的原手册")):
             register(code, "reference_cards", "reference", "reference_cards/validation.json",
                      ["method", "原牌名", "原记朝向及牌位"], coverage)
+    for code, card in read(EXTENSIONS).items():
+        if code in public or card["level"] not in {"computed", "partial", "recorded", "reference"}:
+            raise ValueError("扩展程序编号或能力标注有误 " + code)
+        for field in ("implementation", "verification", "guide"):
+            path = (RELEASE / card[field]).resolve()
+            if not path.is_relative_to(RELEASE) or not path.is_file():
+                raise ValueError("扩展程序所登记的文件缺失 " + code + " " + field)
+        if not card["requirements"] or not card["source_links"]:
+            raise ValueError("扩展程序缺少原始输入或可核出处 " + code)
+        public[code] = {k: card[k] for k in ("entry_point", "level", "requirements", "scope",
+                                              "implementation", "verification", "guide")}
+        for field in ("builder_module", "builder_function"):
+            if field in card:
+                public[code][field] = card[field]
     return public
 
 def refresh(base):
-    base["version"] = "1.3"
+    base["version"] = "1.4"
     facts, stamps = compile_facts()
     public = build_public_registry()
     new = regional_rows()
@@ -359,7 +385,30 @@ def refresh(base):
              "innu_scapulimancy": "innu.scapula", "andean_coca_qhaway": "ande.coca",
              "maori_niu": "maori.niu", "yap_palm_knots": "caroline.knots",
              **{code: data[0] for code, data in REGIONAL_ENTRIES.items()}}
+    extensions = read(EXTENSIONS)
+    extra.update({code: card["entry_id"] for code, card in extensions.items()})
     for entry in base["entries"]:
+        added_sources = [
+            {**source, "scope": "该程序所据版本"}
+            for card in extensions.values() if card["entry_id"] == entry["id"]
+            for source in card["source_links"]
+        ]
+        if entry["id"] in {"eu.runes", "eu.oraclecards"}:
+            # Both have native contemporary contest records. Separate those records
+            # from the historical background and from any other oracle decks.
+            source = {"title": "СПАСАТЕЛИ 实物练习及赛事原记录", "url": "https://spasateli.ucoz.ru/",
+                      "scope": "本卷所用现代参赛者的原投符或原抽牌，分卷详见附卷登记"}
+            entry["sources"] = [source]
+            entry["bibliographic_evidence"] = "specific_source"
+        if entry["id"] == "eu.runes":
+            entry["kind"] = "现代占法"
+            entry["entry_class"] = "具体方法、观测法或历史类型"
+            entry["sources"].append({"title": "丹麦国家博物馆的符文史料",
+                                     "url": "https://en.natmus.dk/historical-knowledge/historical-themes/runes/",
+                                     "scope": "历史文字背景。现代投符释义和史前占法的连续性未证。"})
+        if added_sources:
+            entry["sources"] = deduplicate(added_sources + entry["sources"], "url")
+            entry["bibliographic_evidence"] = "specific_source"
         for term in dict.fromkeys([entry["name"], *entry["search_terms"]]):
             name_index.append({"name": term, "id": entry["id"], "role": term_role(entry, term)})
         matches = set(entry["local_interface_ids"]) | {k for k, owner in extra.items() if owner == entry["id"]}
@@ -456,6 +505,17 @@ def make_directory(catalog):
         f"另有 {coverage['by_support_level'].get('local_version', 0)} 条只有研究环境的程序，"
         f"{coverage['by_support_level'].get('external_project', 0)} 条归其他研究。书名、流派、步骤、用途均可检索，不能相加为全球术数门数。",
         "",
+        "### 各类条目的实际覆盖", "",
+        "| 条目类型 | 目录数 | 有本类公开程序 | 有断事题（含同案迁移） |",
+        "|---|---:|---:|---:|",
+    ]
+    for entry_class, total in coverage["by_entry_class"].items():
+        entries = [row for row in catalog["entries"] if row["entry_class"] == entry_class]
+        supported = sum(bool(row["public_interface_ids"]) for row in entries)
+        scorable = sum(bool(row["scored_sets"]) for row in entries)
+        lines.append(f"| {entry_class} | {total} | {supported} | {scorable} |")
+    lines += ["", "一个门类有公开程序，只表示该版本能提供表中标明的计算、查表或观测整理。"
+              "断事题还需要赛前原盘和事后可核的事实答案。", "",
         "### 按资料与程序划分", "",
         "| 程序入口 | 所列规则可计算 | 部分字段或查表 | 整理实有观测 | 资料查阅 |",
         "|---|---:|---:|---:|---:|",
@@ -468,7 +528,8 @@ def make_directory(catalog):
               "", "### 可计算断事准确率的题卷", "",
               "| 题卷层次 | 有题目录条目 | 分卷方法条件 | 各条件的计分项合计 |",
               "|---|---:|---:|---:|"]
-    names = {"original": "原赛事冠军层", "paired": "原案跨术法重排", "supplement": "分级赛事附卷", "jp_views": "日本射覆同案四盘"}
+    names = {"original": "原赛事冠军层", "paired": "原案跨术法重排", "supplement": "分级赛事附卷",
+             "jp_views": "日本射覆同案四盘", "prashna_pairs": "西洋与印度卜问同案"}
     for layer, display in names.items():
         c = coverage["layer_counts"][layer]
         lines.append(f"| {display} | {coverage['entries_by_scored_layer'][layer]} | {c['method_conditions']} | {c['scored_slots_across_methods']} |")

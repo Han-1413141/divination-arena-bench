@@ -16,7 +16,12 @@ def resolve(term, catalog):
     if term in entries:
         return entries[term]
     lookup = term.casefold()
+    interface_owners = [row for row in entries.values()
+                        if any(key.casefold() == lookup for key in row["public_interface_ids"])]
+    if len(interface_owners) == 1:
+        return interface_owners[0]
     matches = {row["id"] for row in catalog["name_index"] if row["name"].casefold() == lookup}
+    matches.update(row["id"] for row in interface_owners)
     matches.update(row["id"] for row in entries.values()
                    if any(s["method"].casefold() == lookup for s in row["scored_sets"]))
     bench.check(bool(matches), "目录中未登记此名称")
@@ -90,6 +95,9 @@ def main():
                                     for key in item["public_interface_ids"]}
             result["scored_sets"] = item["scored_sets"]
             result["case_view_routes"] = item["case_view_routes"]
+            result["selected_interface"] = next(
+                ({"id": key, **details} for key, details in result["interfaces"].items()
+                 if key.casefold() == args.method.casefold()), None)
             result["matching_scored_sets"] = [
                 group for group in item["scored_sets"] if group["method"].casefold() == args.method.casefold()
             ]

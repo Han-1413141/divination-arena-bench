@@ -1,0 +1,56 @@
+{
+  "edition": "tarot-polish-shared-text",
+  "case_count": 4,
+  "question_count": 5,
+  "printed_question_count": 5,
+  "methods": {
+    "tarot": 5
+  },
+  "cases": [
+    {
+      "id": "SI-ED5110659456",
+      "method": "tarot",
+      "subset": "ordinary_first_reader_shared_text_cards",
+      "path": "data/tarot/SI-ED5110659456.json",
+      "sha256": "5745dbec07c36756c2d2c42a8ee7ff9b2b361e53f2d6eced64eec52f09b085da",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "SI-190236CD7686",
+      "method": "tarot",
+      "subset": "ordinary_first_reader_shared_text_cards",
+      "path": "data/tarot/SI-190236CD7686.json",
+      "sha256": "0946381278e40e5dc2b19f59b43e6a99cbf6082830b58fe9905a78480b579fb5",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "SI-00366AFD2E16",
+      "method": "tarot",
+      "subset": "ordinary_first_reader_shared_text_cards",
+      "path": "data/tarot/SI-00366AFD2E16.json",
+      "sha256": "c1707aafc5767c73c2d41dbd0821a47c63e561421334257dcd4ea2cb43e7f98e",
+      "qids": [
+        "Q1"
+      ],
+      "question_count": 1
+    },
+    {
+      "id": "SI-D7C5FB4CEFDF",
+      "method": "tarot",
+      "subset": "ordinary_first_reader_shared_text_cards",
+      "path": "data/tarot/SI-D7C5FB4CEFDF.json",
+      "sha256": "311918701d22144f4fe85343799c4343e42554fa32b9ab493e34614c014871ca",
+      "qids": [
+        "Q1",
+        "Q2"
+      ],
+      "question_count": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "tarot-spanish-shared-icons": {
+    "manifest_sha256": "081ff0fa995e12ab2d3c54f76083e0531d692f026b5a4a09163cf4c58e2cfef2",
+    "cases": 6,
+    "questions": 6,
+    "distinct_positions_within_cases": 27,
+    "deck_family_by_case": {
+      "rws": 4,
+      "marseille": 2
+    },
+    "orientation_by_position": {
+      "图标正向": 27
+    }
+  },
+  "tarot-polish-shared-text": {
+    "manifest_sha256": "8fd626a3d993986c19e82bc8c3c399c55c10b65dd7b0db0fbf6420097b492ec2",
+    "cases": 4,
+    "questions": 5,
+    "distinct_positions_within_cases": 13,
+    "deck_family_by_case": {
+      "pictorial_key_named": 1,
+      "rws": 1,
+      "unknown": 1,
+      "golden_dawn_named": 1
+    },
+    "orientation_by_position": {
+      "未记正逆": 13
+    }
+  },
+  "checks": {
+    "marseille_catalogue": 78,
+    "numbering": {
+      "marseille_VIII": "正义",
+      "marseille_XI": "力量",
+      "rws_VIII": "力量",
+      "rws_XI": "正义"
+    },
+    "cold_read_allowed_files": [
+      "tarot_zh.tsv",
+      "lenormand_zh.tsv",
+      "marseille_majors.tsv"
+    ],
+    "frozen_assisted_input_file_sha256": "08a061d304e8b6836f3b5d0be06b6288700ac1f75c6ff6691649ef24b27856bb",
+    "unchanged_assisted_event_digests": 91,
+    "frozen_questions": 100,
+    "unittest_count": 5,
+    "status": "passed",
+    "model_submissions": 0
+  }
+}

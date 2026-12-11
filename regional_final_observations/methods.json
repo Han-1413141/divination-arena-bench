@@ -1,0 +1,126 @@
+{
+  "yi.bone": {
+    "name": "彝族骨卜（宁蒗与甘洛的独立见证）",
+    "level": "partial",
+    "editions": {
+      "nuosu_ninglang_swancutt": {
+        "name": "宁蒗诺苏鸡股骨／舌骨",
+        "region": "中国云南宁蒗",
+        "input": "指定物件。双股骨录占者左右两点间距的观察结论，或两边毫米数及每段误差；舌骨分鸡头朝己和背己两次原物观察。",
+        "output": "左右内外角色、相对间距和传统判词；舌骨的长骨弯向与转面后的短骨读法分别给出。",
+        "help": "双股骨看每股的两处暗点。占者左方属内、右方属外。舌骨长端与中间短端各在不同视角读取。",
+        "gap": "没有个人后续结果。测量误差只是输入质量处理，不是传统吉凶阈值。",
+        "sources": [
+          {
+            "id": "SWANCUTT",
+            "title": "Katherine Swancutt，《The Chicken and the Egg》，Social Analysis 65(2)，2021，正文29–31页、图3和图4",
+            "url": "https://kclpure.kcl.ac.uk/portal/files/159874783/The_Chicken_andThe_egg_SWANCUTT_Publishedonline21Sepetember2021_GOLD_VoR_CC_BY_ND_.pdf#page=12",
+            "tier": "研究者田野观察和当地讲解",
+            "rights": "仅采用可核实的物件、方位和关系事实；不分发文章文本、译文或照片。"
+          },
+          {
+            "id": "BL",
+            "title": "British Library EAP081/6/7，云南彝文手稿鸡股骨占笔记",
+            "url": "https://searcharchives.bl.uk/catalog/040-001617072",
+            "tier": "独立的实物馆藏目录；未将该抄本视为宁蒗或甘洛传本的对应页",
+            "rights": "仅引用目录，不复制影像或声称已译读手稿。"
+          }
+        ]
+      },
+      "nuosu_ganluo_mandible_fieldnote": {
+        "name": "甘洛村毕摩所读的下颌三软骨",
+        "region": "中国四川凉山甘洛",
+        "input": "原记录左右两根的相对长短、中骨是平伸、向外或卷曲；未载的项明写 unrecorded。",
+        "output": "左为主、右为客；原案左短右长对应主弱于客。只有原文记录的中骨形状会给出相应传统类别。",
+        "help": "当地实际一场仪式可核左短右长。报道没有写当场中骨形态，保持未录。",
+        "gap": "不把一次案例的反面推作本地通则。所载是毕摩解释，无独立结局。",
+        "sources": [
+          {
+            "id": "XIAO",
+            "title": "萧亮中《毕摩、德古：凉山的民间姿态》，彝族人网“田野工作与彝学记录”，2005，甘洛段",
+            "url": "https://www.yizuren.com/yistudy/tygzykc/20404.html",
+            "tier": "作者亲历的甘洛村仪式，有可识别的原始观察「左短右长」",
+            "rights": "保留来源和事实，不复制文章、家庭身份和私人画面。"
+          }
+        ]
+      }
+    }
+  },
+  "sea.bird": {
+    "name": "砂拉越伊班鸟兆（稻作和巴勒河行路）",
+    "level": "partial",
+    "editions": {
+      "iban_gomes_rice": {
+        "name": "Gomes记录的稻作鸟兆",
+        "region": "马来西亚砂拉越",
+        "input": "阶段、当地鸟名、听到或看到、观察者一侧。往田途中听 beragai 可附当事人记录的频次。",
+        "output": "候首兆、听各鸟方向或往农田途中应停工的日数，按具体阶段分别返回。",
+        "help": "年初候首兆须先在左侧听见 nendak；事后日常往田时，同鸟左右均可。正文还给出右侧 embuas 时停工五日。",
+        "gap": "原书未列全年所需七鸟的每一步顺序，遇混合兆时不作总断。katupong 在稻作一章内有相异说法。",
+        "sources": [
+          {
+            "id": "GOMES",
+            "title": "Edwin H. Gomes, Seventeen Years Among the Sea Dyaks of Borneo，1911，章内印本153–156页，年度稻作与往田途中二段",
+            "url": "https://www.gutenberg.org/files/57201/57201-h/57201-h.htm#Page_153",
+            "tier": "作者在砂拉越的民族志记载",
+            "rights": "仅保留地方鸟名、场景、方向等事实及自写助读，无原书长引或图片。"
+          }
+        ]
+      },
+      "iban_baleh_freeman": {
+        "name": "巴勒河地方鸟兆",
+        "region": "马来西亚砂拉越巴勒河",
+        "input": "鸟的本地名称、飞行路径或鸟鸣相对观察者的一侧。",
+        "output": "横过观察者视线时的本地术语及相对强弱，顺行逆行的本地读法，鸟鸣左右的名称。",
+        "help": "从观察者右至左为 mimpin，反向为 raup；它们表示相对程度。与行者同向和逆向是另一个判断。",
+        "gap": "有些当地名的拼法和另一传本不同。不把七鸟之外的鸟或未知方向纳入已知规则。",
+        "sources": [
+          {
+            "id": "FREEMAN",
+            "title": "J. D. Freeman, Iban Augury，1961，141–167页，尤见151–154页及脚注26；1949–1951、1957–1958巴勒河田野",
+            "url": "https://brill.com/view/journals/bki/117/1/article-p141_8.pdf#page=14",
+            "tier": "作者在砂拉越巴勒河的田野和当地占者说明；另见 https://www.jstor.org/stable/27860287",
+            "rights": "仅用鸟名、运动方向及本地术语关系，无原文表格、图片或长译文。"
+          }
+        ]
+      }
+    }
+  },
+  "sea.bone": {
+    "name": "缅甸斯高克伦鸡股骨占",
+    "level": "partial",
+    "editions": {
+      "sgaw_tharrawaddy_marshall": {
+        "name": "Tharrawaddy 地区斯高克伦六示例",
+        "region": "缅甸 Tharrawaddy 地区",
+        "input": "frame 指动物解剖侧或占者侧；各骨逐孔记录头、足、中部、位置未录。null 表示未观察，空数组才表示无孔。",
+        "output": "依该地区当地术语还原 mi、hsa 骨，给出孔数、原书能匹配的示例号与传统读法。",
+        "help": "解剖左股为 mi、代表林地；解剖右股为 hsa、代表家。持骨时左右与占者相反，倒持后的上端称足、另一端称头。",
+        "gap": "这六项是长者举的局部读法。超出所载的组合保留未定；若不同条目描述同时符合且读法冲突则并列。不借用其他克伦支系的斜签规则。",
+        "sources": [
+          {
+            "id": "MARSHALL",
+            "title": "Harry I. Marshall，The Karen People of Burma，1922，第27章鸡骨实例1–6，Tharrawaddy地区斯高克伦长者口述",
+            "url": "https://gutenberg.net.au/ebooks08/0800061h.html",
+            "tier": "访谈者亲自记录的六个示例，不是六个已揭晓的人生事件",
+            "rights": "保留六例的客观形态和简短术语，不分发全文或原版图片。"
+          },
+          {
+            "id": "PLATE",
+            "title": "Marshall 所刊图版 Chicken Bones Used in Divinations（核查配对和方向）",
+            "url": "https://gutenberg.net.au/ebooks08/0800061h-images/0800061h-102.jpg",
+            "tier": "同书原图；并见 PDF 印刷版编排",
+            "rights": "只给链接，原图不随包发布。"
+          },
+          {
+            "id": "PDF",
+            "title": "Drum Publication Group 收录的 Marshall 书，PDF 159–160页",
+            "url": "https://drumpublications.org/download/karenpeopleburma.pdf#page=159",
+            "tier": "同一史料的另一电子载体，非独立案例",
+            "rights": "本包不重新发布该版。"
+          }
+        ]
+      }
+    }
+  }
+}

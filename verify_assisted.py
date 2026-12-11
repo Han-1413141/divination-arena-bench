@@ -35,6 +35,8 @@ def all_cases():
     for case in bench.read(ROOT / "jp_views/manifest.json")["pairs"]:
         for method in case["derived"]:
             yield "jp_views", method, case["event_id"]
+    for row in bench.read(ROOT / "prashna_pairs/manifest.json")["pairs"]:
+        yield "prashna_pairs", row["method"], row["event_id"]
 
 
 def verify_all():

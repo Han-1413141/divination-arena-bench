@@ -1,0 +1,28 @@
+{
+  "case_id": "SI-00366AFD2E16",
+  "language": "pl",
+  "form": {
+    "context": "Znajoma autorki z Niemiec pracowała w pobliżu i bywała u niej na obiadach. Tego dnia czytała też karty innej osobie. Teraz przedmiotem pytania był przyjemny, lecz bardzo silny zapach w sypialni autorki. Początkowo autorka podejrzewała, że pies coś przyniósł. Uznała Kochanków za wskazanie sypialni, a dwie pozostałe karty za dość dosłowną wskazówkę, szczególnie Siódemkę Buław. Przed pierwszą odpowiedzią dodała, że jej mąż nic nie czuje. Ona sama wyczuwa nawet trawę w ogródku i perfumy z daleka, a śmieci muszą być wynoszone dwa razy dziennie.",
+    "instructions": "Zinterpretuj podane karty. Podaj po jednej ostatecznej odpowiedzi na każde pytanie. Nie dobieraj nowych kart.",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "Skąd pochodził zapach? Podaj ostateczną odpowiedź."
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Nie podano wersji talii.",
+    "spread": [
+      {
+        "role": "Źródło zapachu; kolejność kart wylosowanych przez znajomą",
+        "cards": [
+          "Kochankowie",
+          "Dziesiątka Kielichów",
+          "Siódemka Buław"
+        ]
+      }
+    ],
+    "orientation": "W poście nie podano, czy karty były odwrócone."
+  }
+}

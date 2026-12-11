@@ -21,3 +21,17 @@ Python 调用 `from reference_cards import explain_unit` 后将已核过的单�
 **满月神谕卡。** 该原例三张主牌另有底牌、综合牌。提供俄文牌题及中文本义。现有材料能定位独立神谕卡体系，原占使用的印次、五张牌的原手册解释及综合牌的计算规则缺少直接记录。这组独立使用 `moon_oracle`，也兼容原数据中的 `oracle_cards`。[作者资料](https://www.youtube.com/watch?v=h7nCQFsF4wA)
 
 本目录没有收录第三方牌图、书页或现代解说原文。释义选择不依据真实问事情境、选项或事后结局。[来源索引](sources.json) · [覆盖检查程序](verify.py)
+## v1.4 马赛、韦特与有名牌组的公开盘
+
+西语分卷的六个事件共 27 张牌，四场采用韦特、两场采用马赛。朝向记录是论坛发布时的图标方向。每张牌独立保留原图标方向和实体牌朝向的记录状态。本卷的马赛实题恰好全用大牌，工具另支持完整 22 张大牌、40 张点数牌、16 张宫廷牌。马赛 VIII 对应正义，XI 对应力量，Le Mat 通常没有编号；韦特的力量为 VIII、正义为 XI。
+
+马赛大牌提供法文通称、牌号、图像依据及读法。中文图像说明参考 Dodal 与 Conver 系统的存本，不据此推定题主所用作坊或印次。点数牌按杯、杖、剑、钱币和点数观察图案的重复、中心、空隙及对称；宫廷牌观察人物所持花色标志、动作与目光。数字关系部分为项目自撰的可选构图读法。马赛牌义与图像表由单独的文件提供。[法国国家图书馆的 Dodal 存本](https://catalogue.bnf.fr/ark:/12148/cb40918567t) · [法国文化部所录 Conver 存本](https://pop.culture.gouv.fr/notice/joconde/M0277000850) · [Yoav Ben-Dov 的开放读法](https://cbdtarot.com/the-book/whats-book/)
+
+波兰分卷四个事件、五问，共 13 个原始牌位。四帖分别记 RW、Golden Dawn Tarot、Pictorial Key Tarot 或未注明版本，均未报正逆。资料以原牌名标明版型和图像参照。Golden Dawn Tarot 的具体作者与印次未见原帖记载；Pictorial Key Tarot 是有独立绘者的作品。一个双问题先切出三张共同牌，再按原问顺序为两问各取一张，单问查盘会得到共同切牌及本问专用牌。[Pictorial Key 出版资料](https://www.loscarabeo.com/en/products/i-tarocchi-della-chiave-pittorica)
+
+```powershell
+python -X utf8 -B -m reference_cards card tarot VIII --deck "Tarot de Marseille"
+python -X utf8 -B -m reference_cards card tarot 宝剑九 --deck 马赛
+python -X utf8 -B -m unittest discover -s tests -p test_tarot_new_decks.py
+```
+

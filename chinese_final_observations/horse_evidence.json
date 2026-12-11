@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "language": "zh-CN",
+  "sources": {
+    "QIMIN": {
+      "tier": "古籍正文选定录本",
+      "title": "贾思勰《齐民要术》卷六《养牛、马、驴、骡第五十六》，识典古籍 SBCK071",
+      "url": "https://www.shidianguji.com/book/SBCK071/chapter/SBCK071_63",
+      "locator": "章首“凡相马之法”，三羸五驽段。第四驽“髂”后夹音注，规则只取髂大与胁短；第五驽取“浅髋薄体”。",
+      "use": "采用此电子录本的八个双条件组合。同段中关于马力、速度及吉凶的断语未采入。"
+    },
+    "QIMIN-CHECK": {
+      "tier": "平行古籍转录",
+      "title": "中国哲学书电子化计划《齐民要术》卷第六",
+      "url": "https://ctext.org/wiki.pl?chapter=202616&if=en",
+      "locator": "数字化转录第11段",
+      "use": "八个条目按序可对照；所见转录第五驽“薄”后一字留空，主录字据识典本。"
+    },
+    "ERYA": {
+      "tier": "古籍经注疏指定版本",
+      "title": "《尔雅注疏》阮元校刻本，卷十《释畜第十九》",
+      "url": "https://zh.wikisource.org/wiki/爾雅注疏_(阮元校刻本)/卷十",
+      "locator": "“前足皆白”至“面顙皆白”及邢昺等疏；另见同段“四蹢皆白”。",
+      "use": "取前、后、左、右足的六个名目，蹄角质加四足全白的一条和三种额面白毛特征。经文为“馰顙”，释文写“的顙”，表示额有白毛。只以该本经文用字作为程序展示名。"
+    },
+    "MV": {
+      "tier": "馆藏原始登记证及铭文著录",
+      "title": "Museums Victoria, Certificate of Registration – Phar Lap, 03 Dec 1928, HT 13264",
+      "url": "https://collections.museumsvictoria.com.au/items/1234588",
+      "locator": "Inscriptions，纸本登记号 B179。",
+      "use": "抽取登记日期、栗毛、性别、额及后足标记。两前足没有明记，保留未知。原证影像标为 All Rights Reserved，未收图或整段铭文。"
+    },
+    "RA": {
+      "tier": "注册机构形态记录用语",
+      "title": "Racing Australia, Identification of a Horse",
+      "url": "https://www.racingnsw.com.au/wp-content/uploads/Identification-of-a-Horse-PDF.pdf#page=2",
+      "locator": "马体图的 left (near)、right (off) 标注",
+      "use": "登记证 near hind 按马匹自身左后方记录，off hind 按右后方记录。"
+    },
+    "VA": {
+      "tier": "地方政府事后资料",
+      "title": "Caroline County, Virginia, Secretariat – Caroline's Native Son",
+      "url": "https://www.co.caroline.va.us/310/Secretariat",
+      "locator": "His Name 下第二段",
+      "use": "农场出生簿内容由网页转述，只给白足数目。左前足无白及其余三足袜状白毛据县政府的叙述。页面提到赛果，程序只提供手工摘出的外观事实，不向受试者返回网页或赛事信息。没有出生簿影像，也未证此页发布日期。"
+    }
+  },
+  "external_records": {
+    "MV-B179-1928": {
+      "subject": "Phar Lap",
+      "kind": "馆藏原始赛马登记证",
+      "source_ids": [
+        "MV",
+        "RA"
+      ],
+      "document_date": "1928-12-03",
+      "physical_description": {
+        "毛色": "栗色",
+        "性别": "骟马",
+        "额": "白星",
+        "左后": "腿及球节有白毛",
+        "右后": "蹄冠有白毛",
+        "两前足": "原证未记"
+      },
+      "markings": {
+        "左后": "是",
+        "右后": "是",
+        "额有白毛": "是"
+      }
+    },
+    "VA-CC-SECRETARIAT": {
+      "subject": "Secretariat",
+      "kind": "郡政府回顾文章，正文引述农场出生簿",
+      "source_ids": [
+        "VA"
+      ],
+      "document_date": null,
+      "physical_description": {
+        "左前": "毛色与躯体相同，无白袜",
+        "其余三足": "膝下袜状白毛",
+        "额斑": "所用段落未记"
+      },
+      "markings": {
+        "左前": "否",
+        "右前": "是",
+        "左后": "是",
+        "右后": "是"
+      }
+    }
+  },
+  "methods": {
+    "cn.horse": {
+      "level": "partial",
+      "inputs": [
+        "mode=qimin，observations 对象接收原记录明确说明的头颈、腹脊、胫蹄、耳、上下长短、髂胁、髋体等15项，可缺项。确切字段和取值见 horse.BODY_VALUES。",
+        "mode=erya，observations 中左前、右前、左后、右后按马自身左右记录下肢有无白毛；额有白毛、额白下达鼻梁、面额皆白、四蹄角质皆白分别观察，取 是／否／未记。",
+        "mode=archive，record_id 选择两条外部记录之一，可用 documented_at_or_before 限定原始文件形成日期。"
+      ],
+      "fields": [
+        "qimin 返回 8 项需有的外观、逐项符合状态、缺项及不符项。",
+        "erya 返回已记白足、缺记位置、六个命名位置组合或空值，另列额、鼻梁、面和四蹄的对应名词。",
+        "archive 返回档案分级、原始日期、摘录的外观事实和独立的《尔雅》部位对照。"
+      ],
+      "sources": [
+        "QIMIN",
+        "QIMIN-CHECK",
+        "ERYA",
+        "MV",
+        "RA",
+        "VA"
+      ],
+      "source_vectors": [
+        {
+          "id": "QM-1",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "头大小": "大",
+              "颈大小": "小"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "一羸"
+            ]
+          }
+        },
+        {
+          "id": "QM-2",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "脊强弱": "弱",
+              "腹大小": "大"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "二羸"
+            ]
+          }
+        },
+        {
+          "id": "QM-3",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "胫大小": "小",
+              "蹄大小": "大"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "三羸"
+            ]
+          }
+        },
+        {
+          "id": "QM-4",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "头大小": "大",
+              "耳是否缓": "缓"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "一驽"
+            ]
+          }
+        },
+        {
+          "id": "QM-5",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "颈长短": "长",
+              "颈是否折": "不折"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "二驽"
+            ]
+          }
+        },
+        {
+          "id": "QM-6",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "上部长短": "短",
+              "下部长短": "长"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "三驽"
+            ]
+          }
+        },
+        {
+          "id": "QM-7",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "髂大小": "大",
+              "胁长短": "短"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "四驽"
+            ]
+          }
+        },
+        {
+          "id": "QM-8",
+          "kind": "古籍规则复核，无个体",
+          "source": "QIMIN",
+          "inputs": {
+            "mode": "qimin",
+            "observations": {
+              "髋深浅": "浅",
+              "体厚薄": "薄"
+            }
+          },
+          "expected": {
+            "classical_labels_matched": [
+              "五驽"
+            ]
+          }
+        },
+        {
+          "id": "EY-1",
+          "kind": "古籍位置词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "左前": "是",
+              "右前": "否",
+              "左后": "否",
+              "右后": "否"
+            }
+          },
+          "expected": {
+            "leg_pattern_name": "踦"
+          }
+        },
+        {
+          "id": "EY-2",
+          "kind": "古籍位置词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "左前": "否",
+              "右前": "是",
+              "左后": "否",
+              "右后": "否"
+            }
+          },
+          "expected": {
+            "leg_pattern_name": "啟"
+          }
+        },
+        {
+          "id": "EY-3",
+          "kind": "古籍位置词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "左前": "否",
+              "右前": "否",
+              "左后": "是",
+              "右后": "否"
+            }
+          },
+          "expected": {
+            "leg_pattern_name": "馵"
+          }
+        },
+        {
+          "id": "EY-4",
+          "kind": "古籍位置词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "左前": "否",
+              "右前": "否",
+              "左后": "否",
+              "右后": "是"
+            }
+          },
+          "expected": {
+            "leg_pattern_name": "驤"
+          }
+        },
+        {
+          "id": "EY-5",
+          "kind": "古籍位置词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "左前": "是",
+              "右前": "是",
+              "左后": "否",
+              "右后": "否"
+            }
+          },
+          "expected": {
+            "leg_pattern_name": "騱"
+          }
+        },
+        {
+          "id": "EY-6",
+          "kind": "古籍位置词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "左前": "否",
+              "右前": "否",
+              "左后": "是",
+              "右后": "是"
+            }
+          },
+          "expected": {
+            "leg_pattern_name": "翑"
+          }
+        },
+        {
+          "id": "EY-7",
+          "kind": "古籍部位词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "额有白毛": "是"
+            }
+          },
+          "expected": {
+            "other_markings": [
+              {
+                "部位条件": "额有白毛",
+                "原书名": "馰顙"
+              }
+            ]
+          }
+        },
+        {
+          "id": "EY-8",
+          "kind": "古籍部位词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "额白下达鼻梁": "是"
+            }
+          },
+          "expected": {
+            "other_markings": [
+              {
+                "部位条件": "额白下达鼻梁",
+                "原书名": "縣"
+              }
+            ]
+          }
+        },
+        {
+          "id": "EY-9",
+          "kind": "古籍部位词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "面额皆白": "是"
+            }
+          },
+          "expected": {
+            "other_markings": [
+              {
+                "部位条件": "面额皆白",
+                "原书名": "駹"
+              }
+            ]
+          }
+        },
+        {
+          "id": "EY-10",
+          "kind": "古籍部位词复核，无个体",
+          "source": "ERYA",
+          "inputs": {
+            "mode": "erya",
+            "observations": {
+              "四蹄角质皆白": "是"
+            }
+          },
+          "expected": {
+            "other_markings": [
+              {
+                "部位条件": "四蹄角质皆白",
+                "原书名": "首"
+              }
+            ]
+          }
+        },
+        {
+          "id": "OBS-MV",
+          "kind": "独立的原始登记文件",
+          "source": "MV",
+          "inputs": {
+            "mode": "archive",
+            "record_id": "MV-B179-1928",
+            "documented_at_or_before": "1928-12-03"
+          },
+          "expected": {
+            "subject": "Phar Lap",
+            "document_date": "1928-12-03",
+            "erya_comparison": {
+              "legs_unrecorded": [
+                "左前",
+                "右前"
+              ],
+              "leg_pattern_name": null,
+              "white_legs_recorded": [
+                "左后",
+                "右后"
+              ],
+              "other_markings": [
+                {
+                  "部位条件": "额有白毛",
+                  "原书名": "馰顙"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "OBS-VA",
+          "kind": "独立外观描述，回顾材料",
+          "source": "VA",
+          "inputs": {
+            "mode": "archive",
+            "record_id": "VA-CC-SECRETARIAT"
+          },
+          "expected": {
+            "subject": "Secretariat",
+            "document_date": null,
+            "erya_comparison": {
+              "legs_unrecorded": [],
+              "leg_pattern_name": null,
+              "white_legs_recorded": [
+                "右前",
+                "左后",
+                "右后"
+              ]
+            }
+          }
+        }
+      ],
+      "limits": "三羸五驽是书中八个首选排除条件，各自有两个特征。原书没有提供大小长短的量化界值，输入只接收明确观察；短上长下按原书词保留，不代定解剖界线。白足匹配只在四足记载齐全且组合与六个位置模式相同才给名称，这是本包的限定条件；各足白毛高度仍保存在档案说明里。文字命名只作对照，不生成速度、寿命、脾性、伤病或赛事表现。"
+    }
+  },
+  "rights": "包内仅有自编程序、事实字段和古籍术语，无现代翻译或整理者整段文字，无外部网页、登记证影印或素材。第三方仍保有原件、网页及图像各自的权利。",
+  "scope": "2份具名实马外观资料、8种相马组合、10个额面蹄足位置名目。只有1份资料有可核的原始文件日期。新增比赛题0，已证独立的赛前相马断语0，人类冠军答卷0，本次模型调用0。复核向量不计作预测命中或准确率。两个知名个体不能构成无偏的预测样本。",
+  "application": "新材料应先固定观察标准、记录人与时间；匿名化并剥离赛后叙述后，调用 qimin 或 erya 的结构化观察模式。archive 用于核对已知史料；不把带马名档案放入预测赛果的盲卷。"
+}

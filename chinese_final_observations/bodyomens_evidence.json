@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "sources": {
+    "YUXIA": {
+      "tier": "古书数字本，核对版本尾所记修订号",
+      "title": "《玉匣记》杂占篇七节，维基文库固定修订 2637999",
+      "url": "https://zh.wikisource.org/zh-hant/玉匣記",
+      "version_url": "https://zh.wikisource.org/w/index.php?title=玉匣記&oldid=2637999",
+      "use": "据各节十二时表整理。此数字本未指明所据刊本。眼跳子时左条词义不明，喷嚏丑、卯、午等疑文另标。",
+      "rights": "古籍公版；本包独立编写名物、结构与简短中文提要。未附数字本全文、现代网站释读或书影。"
+    },
+    "YUXIA-NCL": {
+      "tier": "独立书影定位，仅作篇目与分卷佐证",
+      "title": "《增广万宝玉匣记全书》卷下，国家图书馆藏本（扫描文件 NCL-9910006988，PDF 页67、68）",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/NCL-9910006988_增廣玉匣記.pdf#page=67",
+      "use": "并见耳鸣、眼跳、面热、耳热、喷嚏等相类条目。未用图像转写或 OCR 补数字本疑字，不声称逐字校本同源。",
+      "rights": "仅链接，不分发书影。"
+    },
+    "MAOSHI": {
+      "tier": "古书注疏阮元校刻本",
+      "title": "《毛诗注疏》卷二之一《邶风·终风》第三章毛传、郑笺及孔疏",
+      "url": "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一",
+      "use": "郑笺记录喷嚏与他人谈及自己相联系的习俗。传与笺的解释分别标识。没有时支或次数。",
+      "rights": "自撰短述，古籍正文不随附。"
+    },
+    "MAOSHI-COLL": {
+      "tier": "同版校勘记",
+      "title": "《毛诗注疏》卷二之一校勘记",
+      "url": "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一校勘記",
+      "use": "可核诸本在嚏字及其解读上的分歧。",
+      "rights": "仅链接。"
+    },
+    "MAOSHI-FAC": {
+      "tier": "《毛诗》卷二版面定位",
+      "title": "《毛诗》卷二，《终风》经、注",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/SSID-12479779_毛詩_一.pdf#page=53",
+      "use": "对读郑注所记的喷嚏俗语。",
+      "rights": "仅链接。"
+    },
+    "LOC": {
+      "tier": "独立实录机构一手馆藏目录",
+      "title": "Library of Congress, Edison kinetoscopic record of a sneeze, January 7, 1894, control number 00694192",
+      "url": "https://www.loc.gov/item/00694192/",
+      "use": "目录记 Fred Ott 喷嚏影像拍摄于 1894-01-07，新泽西 West Orange。未记当地时分。登记日与拍摄日有别。",
+      "rights": "仅用题名、编号、日期和事件类别。未下载或收入影片、照片或录音。"
+    },
+    "LOC-NFR": {
+      "tier": "同馆 National Film Registry 说明",
+      "title": "2015 National Film Registry, entry Edison Kinetoscopic Record of a Sneeze",
+      "url": "https://www.loc.gov/item/prn-15-216/",
+      "use": "该片为摄影机前以鼻烟诱发的表演。它不是民间实占或预测事件的结果。",
+      "rights": "仅引用书目及事实。"
+    }
+  },
+  "methods": {
+    "cn.bodyomens": {
+      "title": "身体征兆占",
+      "level": "partial",
+      "inputs": [
+        "版别与已有征兆类别",
+        "《玉匣记》用原录时支或带时差的当地钟时；耳鸣、眼跳还需左或右。可明确双侧，未记留空。郑笺现象不取时支。"
+      ],
+      "fields": [
+        "部位、侧别、钟时口径与时支、原书对应的判语类别、读法存疑说明、原录条件是否充分"
+      ],
+      "sources": [
+        "YUXIA",
+        "YUXIA-NCL",
+        "MAOSHI",
+        "MAOSHI-COLL",
+        "MAOSHI-FAC",
+        "LOC",
+        "LOC-NFR"
+      ],
+      "limits": "七法108个时支侧别位置（其中1个词义未定）。另列郑笺所记一项喷嚏民俗。两种古书不合断。现代钟时和双侧拆查属本包的程序约定；历史条目不作为现实结局。",
+      "source_vectors": [
+        {
+          "id": "BO-LOC-1894",
+          "source": "LOC、LOC-NFR",
+          "kind": "馆藏影像有事件，时辰未记，不套古书作断案。",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "喷嚏"
+          },
+          "expected": {
+            "status": "缺少原记条件",
+            "missing_fields": [
+              "时支"
+            ],
+            "historical_entries": [],
+            "independent_outcome": null
+          },
+          "observed_facts": {
+            "library_catalog": "00694192",
+            "subject": "Fred Ott",
+            "filmed_on": "1894-01-07",
+            "place": "West Orange, New Jersey",
+            "local_clock_time": null,
+            "occasion": "摄影机前表演，鼻烟诱发",
+            "observed_outcome_for_the_omen": null
+          }
+        },
+        {
+          "id": "BO-EAR-ZI-L",
+          "source": "YUXIA 占耳鸣法子时左",
+          "kind": "原书索引",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "耳鸣",
+            "hour_branch": "子",
+            "side": "左"
+          },
+          "expected": {
+            "association": "友人挂念"
+          }
+        },
+        {
+          "id": "BO-EAR-ZI-R",
+          "source": "YUXIA 占耳鸣法子时右",
+          "kind": "原书索引",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "耳鸣",
+            "hour_branch": "子",
+            "side": "右"
+          },
+          "expected": {
+            "association": "财物损失"
+          }
+        },
+        {
+          "id": "BO-SNEEZE-MAO",
+          "source": "YUXIA 占嚏喷法卯时",
+          "kind": "疑读说明",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "喷嚏",
+            "hour_branch": "卯"
+          },
+          "expected": {
+            "association": "财喜、客至，末语断句存疑"
+          }
+        },
+        {
+          "id": "BO-EYE-ZI-L",
+          "source": "YUXIA 占眼跳法子时左",
+          "kind": "受疑字影响留空",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "眼跳",
+            "hour_branch": "子",
+            "side": "左"
+          },
+          "expected": {
+            "association": null
+          }
+        },
+        {
+          "id": "BO-EARHOT-WEI",
+          "source": "YUXIA 占耳热法未时",
+          "kind": "原书索引",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "耳热",
+            "hour_branch": "未"
+          },
+          "expected": {
+            "association": "客来请托"
+          }
+        },
+        {
+          "id": "BO-FACEHAI",
+          "source": "YUXIA 占面热法亥时",
+          "kind": "原书索引",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "面热",
+            "hour_branch": "亥"
+          },
+          "expected": {
+            "association": "诉讼和不安"
+          }
+        },
+        {
+          "id": "BO-TWITCH-CHEN",
+          "source": "YUXIA 占肉颤法辰时",
+          "kind": "原书索引",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "肉颤",
+            "hour_branch": "辰"
+          },
+          "expected": {
+            "association": "有凶事"
+          }
+        },
+        {
+          "id": "BO-STARTLE-YOU",
+          "source": "YUXIA 占心惊法酉时",
+          "kind": "原书索引",
+          "inputs": {
+            "edition": "yuxia_2637999",
+            "sign": "心惊",
+            "hour_branch": "酉"
+          },
+          "expected": {
+            "association": "收到喜讯"
+          }
+        },
+        {
+          "id": "BO-ZHENG-VERSE3",
+          "source": "MAOSHI 郑笺、MAOSHI-FAC",
+          "kind": "注家所记习俗",
+          "inputs": {
+            "edition": "maoshi_ruan_zhengjian",
+            "sign": "喷嚏"
+          },
+          "expected": {
+            "association": "喷嚏与他人谈及自己相联系"
+          }
+        }
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    }
+  },
+  "scope": "每项是文献索引或可核的现象记录，不作医疗说明。",
+  "rights": "第三方原件未随附，见 RIGHTS.md。"
+}

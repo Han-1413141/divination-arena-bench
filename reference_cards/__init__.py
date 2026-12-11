@@ -6,6 +6,7 @@ from functools import lru_cache
 from pathlib import Path
 import re
 import unicodedata
+from . import marseille
 
 HERE=Path(__file__).resolve().parent
 TAROT=("tarot","tarot_rws")
@@ -83,6 +84,8 @@ def inventory():
 def orientation(mark,raw=""):
     full=normalized(raw)
     value=normalized(mark).replace("_","") if mark is not None else ""
+    if value in {"图标正向","图示正向"}:return "图标正向"
+    if value in {"图标倒置","图标逆向","图示逆向"}:return "图标倒置"
     if value in {"notmarkedreversed","未标逆位"}:return "未标逆位"
     if any(fragment in full for fragment in ("逆位","reversed")) and not any(fragment in full for fragment in ("未","not")):return "逆位"
     if "正位" in full or value in {"upright","直立","正位"}:return "正位"
@@ -125,11 +128,33 @@ def card_entry(method,name,mark=None,deck=None):
         else:
             return dict(**base,scope="保留版本专用花色名称；牌组未定。",resolution="specific_suit_unresolved")
     key=alias[system].get(normalized(stripped))
+    rws_numeral=None
+    if system=="tarot" and marseille.deck_family(deck)=="rws":
+        roman=re.fullmatch(r"[IVX]+",stripped,re.I)
+        if roman:
+            rws_numeral=marseille.ROMAN.get(stripped.upper())
+            if rws_numeral is not None:key=str(rws_numeral)
+    if system=="tarot" and marseille.deck_family(deck)=="marseille":
+        key=marseille.resolve_number_or_french(stripped,key)
+        if key is not None:
+            result=dict(**base,key=key,name_zh=records[system][key]["name_zh"],
+                name_en=records[system][key]["name_en"],deck_family="marseille",deck_as_recorded=deck,
+                source_ids=marseille.SOURCES.copy(),resolution="identified",**marseille.explanation(key))
+            if "trump_number" in result:
+                result["key"]="mat" if result["trump_number"] is None else str(result["trump_number"])
+            result["orientation_scope"]={"图标正向":"以公布的牌图正向读图。实体牌摆向未另记。",
+                "图标倒置":"公布的牌图倒置，实体牌摆向未另记。",
+                "逆位":"原记倒置。开放图像读法按与周边牌的相对方向理解。",
+                "正位":"按原记正位读图。"}.get(state,"朝向依原盘记录，图像读法保留原位和相邻关系。")
+            return result
     if key is None:return dict(**base,resolution="unresolved",scope="该名称未能与本牌系核对。")
     ref=records[system][key]
     base.update(key=key,name_zh=ref["name_zh"],name_en=ref["name_en"],core_meaning=ref["theme"],extended_meaning=ref["extended_reading"],
                 source_ids=ref["source_ids"],resolution="identified")
     if system=="tarot":
+        if rws_numeral is not None:
+            base["trump_number"]=rws_numeral
+            base["deck_family"]="rws"
         if state=="逆位":base["reading_for_orientation"]=ref["reversed_reading"]
         elif state in ("正位","原例不分正逆"):base["reading_for_orientation"]=ref["theme"]
         else:base["orientation_alternatives"]={"正向参考":ref["theme"],"逆向参考":ref["reversed_reading"]}
@@ -144,6 +169,7 @@ def card_entry(method,name,mark=None,deck=None):
 def deck_notes(method,deck):
     if method=="moon_oracle":return "按原答牌名说明。此为独立神谕卡体系，出版版次须按原证据确定。"
     if method=="petit_lenormand":return "小雷诺曼36张图符法，鸟类、人物、朝向及扑克牌角标在各版本有差异。只按原记可辨细节使用。"
+    if marseille.deck_family(deck)=="marseille":return "依马赛图式和通行牌序。VIII 为正义，XI 为力量；Le Mat 通常无编号。这里未指定某一副历史印本。"
     if not deck:return "原盘未登记牌组。采用韦特–史密斯通行牌名作参考，图像描述指该参考版。"
     text=str(deck)
     if "Pagan Cats" in text or "黑猫" in text:return "原牌组采用猫的图像；此处象征按对应韦特–史密斯牌作比较，原图的人物、动作、服饰和方向须另核。"
@@ -169,7 +195,63 @@ def position_meaning(role):
     return "仅沿用原记次序或原位，逐张的具体职责以出题记录为准。"
 
 
+def published_spread(system,chart):
+    """按公开图标或同帖文字记录排成组。只读该盘的发题字段。"""
+    deck=chart.get("deck")
+    family=marseille.deck_family(deck)
+    if "positions" in chart:groups=chart["positions"]
+    elif isinstance(chart.get("spread"),list):groups=chart["spread"]
+    else:groups=chart["groups"]
+    distinctions={"unknown":"实际版本未注明。下列花色与牌名以现代通行语义为参照。",
+        "golden_dawn_named":"原帖记 Golden Dawn Tarot。保留原记阶级和牌名，未把该名称扩展为某一作者、印次或宫廷制度。",
+        "pictorial_key_named":"原帖记 Pictorial Key Tarot。出版社将这一作品列为 Davide Corsi 绘制的独立牌组，牌义按所记名称对读。",
+        "rws":"原帖明记韦特或 RW，牌义采用韦特–史密斯参考体系。",
+        "marseille":"按马赛系统解释。牌号与图式以历史存本和现代马赛参考图为据，论坛没有指定该副牌的印次。"}
+    result=[]
+    offset=0
+    for group in groups:
+        role=group.get("position",group.get("label",group.get("role")))
+        if not role or not isinstance(group.get("cards"),list):
+            raise ValueError("共用牌组缺原位名称或牌名列表")
+        entries=[]
+        for i,item in enumerate(group["cards"],1):
+            if isinstance(item,dict):
+                name=item["name"]
+                mark=item.get("orientation") or item.get("orientation_as_reported")
+                original_pos=item.get("position",i)
+            else:
+                name=item
+                mark=chart.get("orientation")
+                original_pos=i
+            entry=card_entry(system,name,mark,deck)
+            if entry.get("resolution")!="identified":raise ValueError("共用牌阵存在未识别的牌名 "+str(name))
+            key=entry["key"]
+            category="大阿尔卡那" if key.isdigit() else ("小阿尔卡那·点数牌" if key[1:].isdigit() else "小阿尔卡那·宫廷牌")
+            entry.update(card_category=entry.get("card_category",category),deck_family=family,deck_as_recorded=deck,
+                group_position=i,position_as_recorded=original_pos,sequence_in_record=offset+i,role_as_recorded=role)
+            if entry["orientation"] in ("图标正向","图标倒置"):
+                entry.update(orientation_source="论坛公开图标",physical_orientation="未另记")
+                if family!="marseille":
+                    ref=inventory()[0]["tarot"][key]
+                    entry.pop("orientation_alternatives",None)
+                    entry["reading_for_shown_icon"]=ref["theme"] if entry["orientation"]=="图标正向" else ref["reversed_reading"]
+            else:entry.update(orientation_source="发题文字",physical_orientation=entry["orientation"])
+            if family=="pictorial_key_named":entry["source_ids"]=[*entry["source_ids"],"CORSI_DECK"]
+            if family=="rws" and key.isdigit():
+                entry["trump_number"]=int(key)
+            if family in ("unknown","golden_dawn_named","pictorial_key_named","other_named"):
+                entry["reference_image_context"]="图像延伸所据为韦特–史密斯同名参考牌；原帖只提供本牌组的牌名。"
+            entries.append(entry)
+        result.append(dict(role_as_recorded=role,position_meaning=position_meaning(role),deck_as_recorded=deck,
+            deck_family=family,deck_note=distinctions.get(family,deck_notes(system,deck)),cards=entries))
+        offset+=len(entries)
+    return result
+
+
 def explain_chart(system,chart):
+    if system=="tarot" and ("orientation_as_published" in chart or isinstance(chart.get("spread"),list)
+            or any(isinstance(g,dict) and "label" in g for g in chart.get("groups",[]))):
+        return published_spread(system,chart)
     output=[]
     def add(role,value,deck=None,global_mark=None):
         values=value if isinstance(value,list) else [value]
@@ -239,6 +321,13 @@ def explain_unit(unit):
         mapping={key:raw_chart[key] for key in question_ids}
     else:
         mapping={qid:raw_chart for qid in (question_ids or ["shared"])}
+    per_question = {qid:explain_chart(system,c) for qid,c in mapping.items()}
+    # 本卷两问同时出示：共同切牌，后两组依次为两道原问各自的牌。
+    labels = raw_chart.get("positions",raw_chart.get("spread"))
+    if system=="tarot" and len(question_ids)>1 and isinstance(labels,list) and len(labels)==len(question_ids)+1:
+        first_label=labels[0].get("position",labels[0].get("role",""))
+        if first_label.startswith("切牌时看到") and all(len(v)==len(labels) for v in per_question.values()):
+            per_question={qid:[per_question[qid][0],per_question[qid][i+1]] for i,qid in enumerate(question_ids)}
     return dict(version="card-reference-1.0.0",method=system,position_guide=
         "原记牌位决定解释对象；顺序号只表示先后。没有指定过去、现在、未来等位置时，保留原始顺序。",
-        combination_rules=READING[system],by_question={qid:explain_chart(system,c) for qid,c in mapping.items()})
+        combination_rules=READING[system],by_question=per_question)

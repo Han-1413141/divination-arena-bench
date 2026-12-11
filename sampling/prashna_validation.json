@@ -1,0 +1,69 @@
+{
+  "admissible_subset_sizes": [
+    0,
+    2
+  ],
+  "available_native_or_derived_total_slots": 248,
+  "mixed_method_draw": {
+    "by_method": {
+      "jyotish_prashna": 1,
+      "western_horary": 1
+    },
+    "independent_event_clusters": 2,
+    "packet_count": 2,
+    "printed_questions": 2,
+    "sampling_blocks": 1,
+    "scored_slots": 2
+  },
+  "model_requests": 0,
+  "native_and_derived_share_events_and_questions": true,
+  "new_independent_events": 0,
+  "new_independent_score_slots": 0,
+  "private_answers_read": 0,
+  "source_block": "WH-01",
+  "source_manifest_sha256": "4f112ddd61c43ea4f261de9c51416e8c118b842c79e2d48f186252df623ed463",
+  "v13_original_example": {
+    "by_method": {
+      "daliuren_recorded": 9,
+      "liuyao": 43,
+      "oracle_cards": 1,
+      "petit_lenormand": 6,
+      "qimen": 18,
+      "runes": 3,
+      "tarot": 10,
+      "western_horary": 2,
+      "yizhan_recorded": 8
+    },
+    "independent_event_clusters": 81,
+    "packet_count": 81,
+    "paper_sha256": "460cce57a71ddaf0ec419d166853575028518577a41e8ccc5f3a4dcff7a7e230",
+    "printed_questions": 100,
+    "sampling_blocks": 74,
+    "scored_slots": 100,
+    "verified": true
+  },
+  "v14_original_example": {
+    "by_method": {
+      "tarot": 11
+    },
+    "independent_event_clusters": 10,
+    "packet_count": 10,
+    "paper_sha256": "48851512e4f56f9815e0bfe6521668f5374ef5a2577fb0c211b8b360afb8159a",
+    "printed_questions": 11,
+    "sampling_blocks": 7,
+    "scored_slots": 11,
+    "verified": true
+  },
+  "variant_example": {
+    "by_method": {
+      "jyotish_prashna": 2
+    },
+    "independent_event_clusters": 2,
+    "packet_count": 2,
+    "paper_sha256": "e434f902658c732fc83e61c5a1a51e5245e257bef3fa25e90005a3510edf6441",
+    "printed_questions": 2,
+    "sampling_blocks": 1,
+    "scored_slots": 2,
+    "verified": true
+  }
+}

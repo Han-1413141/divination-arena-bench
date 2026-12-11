@@ -1,0 +1,264 @@
+{
+  "version": "0.1.0",
+  "methods": {
+    "af.hakata": {
+      "method_key": "af.hakata",
+      "entry_id": "af.hakata",
+      "title": "绍纳与 Francistown 的四片占板",
+      "level": "partial",
+      "scope": "按版本编码四枚的开闭、记录未知面，查询单开枚组合的版本名。",
+      "inputs": {
+        "edition": "shona_table 或 francistown_table；必须指定",
+        "tablets": "四个命名键 senior_female、senior_male、junior_female、junior_male，值 open、closed 或 unknown"
+      },
+      "queryable_fields": [
+        "edition",
+        "role_order",
+        "role_names",
+        "figure_key",
+        "open_roles",
+        "complete",
+        "table_attested_names"
+      ],
+      "source_ids": [
+        "hakata-tables",
+        "hakata-manchester",
+        "geom-calculation"
+      ],
+      "gap": "四种单开枚以外的组合只编码。亲历首投资料缺独立结局核验和冠军计分。",
+      "eligible_outcome_questions": 0
+    },
+    "af.basket": {
+      "method_key": "af.basket",
+      "entry_id": "af.basket",
+      "title": "Chokwe 的 ngombo ya cisuka 篮占",
+      "level": "partial",
+      "scope": "保存器物总数和同一篮同一轮的位置观察，标出在上缘或表面直立的物件。",
+      "inputs": {
+        "inventory_size": "此篮的器物数（正整数）",
+        "pieces": "可选；每件给唯一 id、object、position 及 upright（布尔值或 null）"
+      },
+      "queryable_fields": [
+        "inventory_size",
+        "observed_pieces",
+        "upper_rim_or_upright_ids"
+      ],
+      "source_ids": [
+        "basket-nd",
+        "basket-morton",
+        "basket-nmafa"
+      ],
+      "gap": "两件藏品有数量，无原场投出位置。位置与姿态相符只说明该物件受关注。",
+      "eligible_outcome_questions": 0
+    },
+    "kuba.itombwa": {
+      "method_key": "kuba.itombwa",
+      "entry_id": "kuba.itombwa",
+      "title": "Kuba 摩擦器 itombwa",
+      "level": "partial",
+      "scope": "按馆藏号提取器形与材质；同一轮若有候选词与摩擦实测，可依次列出黏滞与滑动。",
+      "inputs": {
+        "object_id": "UMMA 1988/1.131 或 Lowe 89.0125",
+        "trials": "可选；按原始顺序给 spoken_candidate 与 motion（sticks、slides、unreadable）"
+      },
+      "queryable_fields": [
+        "object_id",
+        "form",
+        "material",
+        "recorded_surface",
+        "trials",
+        "candidates_at_adhesion"
+      ],
+      "source_ids": [
+        "kuba-umma",
+        "kuba-lowe"
+      ],
+      "gap": "实物来源没有逐次试验。黏滞只记录物理现象，不能据器物照片补出人名或结论。",
+      "eligible_outcome_questions": 0
+    },
+    "mixe.maize": {
+      "method_key": "mixe.maize",
+      "entry_id": "mixe.maize",
+      "title": "Ayöök 玉米粒占 möök pajk wëjwë",
+      "level": "partial",
+      "scope": "记录种面、尖端方向和种粒间位置。原图能辨认的部分可以单独录入。",
+      "inputs": {
+        "observations": "每粒给唯一 id 和 side（flat、concave、unknown）；可附 zone、relation、平面中心 center 和尖端 tip [x,y]",
+        "original_total": "可选；该田野版本的13、16或18",
+        "querent_id": "可选；原记录明定的问者种粒 id"
+      },
+      "queryable_fields": [
+        "original_total",
+        "observed_count",
+        "querent_id",
+        "kernels"
+      ],
+      "source_ids": [
+        "mixe-rojas",
+        "mixe-cambridge"
+      ],
+      "gap": "田野例图是当事研究者重绘。坐标如录入需同一比例尺、原点左上，距离为图上单位，角度从图上方顺时针。未见同案冠军和结局。",
+      "eligible_outcome_questions": 0
+    },
+    "is.raml": {
+      "method_key": "is.raml",
+      "entry_id": "is.raml",
+      "title": "阿拉伯地占 ʿilm al-raml 十六位",
+      "level": "computed",
+      "scope": "依刊行算式由四母推出十六图。宫位名称取自指定地占器的铭文，最后一位合第一与第十五图。",
+      "inputs": {
+        "mothers": "四个母图按 I–IV，每图四个分量，1=单点、2=双点；次序见 README",
+        "houses": "按请求顺序列出1至16的原器宫号；mothers与houses至少给一种"
+      },
+      "queryable_fields": [
+        "figures",
+        "inscribed_house_labels"
+      ],
+      "source_ids": [
+        "geom-calculation",
+        "geom-bm"
+      ],
+      "gap": "仅十六图及器上铭文；不读取盘外历史、不生成所问者事件结论。宫名不是算式的证明。",
+      "eligible_outcome_questions": 0
+    },
+    "rom.lots": {
+      "method_key": "rom.lots",
+      "entry_id": "rom.lots",
+      "title": "罗马 Barbarano 铜签 sortes",
+      "level": "recorded",
+      "scope": "从六个已刊 CIL I 铭文编号查询该签的语义、词例及编辑异读。",
+      "inputs": {
+        "cil_i": "1438、1439、1440、1442、1444或1454，编目号"
+      },
+      "queryable_fields": [
+        "witness",
+        "material",
+        "latin_anchor",
+        "inscription_summary",
+        "variant"
+      ],
+      "source_ids": [
+        "rom-lots-egbert"
+      ],
+      "gap": "原物已失，使用早期拓抄的刊本。没有某人在某次事件抽到哪根签的记录。",
+      "eligible_outcome_questions": 0
+    },
+    "rom.bird": {
+      "method_key": "rom.bird",
+      "entry_id": "rom.bird",
+      "title": "罗马鸡食征兆 tripudium",
+      "level": "partial",
+      "scope": "查询西塞罗所释的由鸡喙落食至地这一特定条件。",
+      "inputs": {
+        "observation": "food_drops_from_beak_to_ground、eats_only、refuses、unrecorded"
+      },
+      "queryable_fields": [
+        "observed_condition",
+        "recorded_technical_term",
+        "tradition"
+      ],
+      "source_ids": [
+        "rom-cicero"
+      ],
+      "gap": "军旅鸡食一支，未适配野鸟来向、鸟鸣或各祭司流派的其他判法。",
+      "eligible_outcome_questions": 0
+    },
+    "mes.extispicy": {
+      "method_key": "mes.extispicy",
+      "entry_id": "mes.extispicy",
+      "title": "两河流域肝占模型的部位",
+      "level": "partial",
+      "scope": "按已刊博物馆模型及部位对照记录解剖名称、旧称，允许把已知观察附在指明部位。",
+      "inputs": {
+        "landmarks": "非空列表，在 left_lobe、right_lobe、gallbladder_fossa、umbilical_fissure 中选择",
+        "observed_marks": "可选；每项 landmark 须已在本次列表，另给 description"
+      },
+      "queryable_fields": [
+        "specimen",
+        "surface",
+        "inscribed_compartments",
+        "landmarks",
+        "observed_marks"
+      ],
+      "source_ids": [
+        "mes-liver-bm",
+        "mes-liver-paper",
+        "mes-liver-boxes"
+      ],
+      "gap": "四处术语是研究者对照。对55个分区没有逐格转写，未据模型用途推定单次事件。",
+      "eligible_outcome_questions": 0
+    },
+    "mes.stars": {
+      "method_key": "mes.stars",
+      "entry_id": "mes.stars",
+      "title": "新亚述宫廷星兆报告",
+      "level": "partial",
+      "scope": "区分泥版中援引的星兆与作者对本次天象的应用；保留月晕闭合状态。",
+      "inputs": {
+        "witness": "P336420 或 P237883；须固定版本",
+        "body": "天体；本版已录 Jupiter",
+        "reference": "参照物；已录 lunar_halo",
+        "relation": "位置；已录 inside",
+        "halo_closure": "可选；open、closed 或 unrecorded"
+      },
+      "queryable_fields": [
+        "witness",
+        "relation",
+        "halo_closure",
+        "parallel_obverse_line",
+        "edition_consequence",
+        "report_application"
+      ],
+      "source_ids": [
+        "mes-stars-093",
+        "mes-stars-095"
+      ],
+      "gap": "仅两版首条及一版对月晕缺口的现场判断。星兆辞或报告作者的判词不能作为后来实际结局。",
+      "eligible_outcome_questions": 0
+    },
+    "mes.dream": {
+      "method_key": "mes.dream",
+      "entry_id": "mes.dream",
+      "title": "两河流域梦兆手册的工作类梦",
+      "level": "recorded",
+      "scope": "按逐行对勘的动作查询原书词义，其中一处分列床、桌两译。",
+      "inputs": {
+        "manual_work": "make_door、make_chair、make_bed_or_table 或 do_leatherwork"
+      },
+      "queryable_fields": [
+        "edition",
+        "line",
+        "dreamed_work",
+        "edition_consequence",
+        "object_translation_disputed"
+      ],
+      "source_ids": [
+        "mes-dream-edition"
+      ],
+      "gap": "梦书条件句没有具名个案后续核实。译词异读保留在记录中。",
+      "eligible_outcome_questions": 0
+    },
+    "eg.dream": {
+      "method_key": "eg.dream",
+      "entry_id": "eg.dream",
+      "title": "埃及 Papyrus Chester Beatty III 梦书",
+      "level": "recorded",
+      "scope": "查询馆方可对读的两个梦象，将写本的好坏词和后文释辞分开。",
+      "inputs": {
+        "motif": "look_out_window 或 bed_on_fire"
+      },
+      "queryable_fields": [
+        "witness",
+        "motif",
+        "edition_verdict",
+        "edition_consequence",
+        "negative_in_red"
+      ],
+      "source_ids": [
+        "eg-dream-bm"
+      ],
+      "gap": "negative_in_red标记坏兆的判词用红字，不指整句颜色。没有实际梦者或可评分的结局。",
+      "eligible_outcome_questions": 0
+    }
+  }
+}

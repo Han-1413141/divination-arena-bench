@@ -1,0 +1,44 @@
+{
+  "case_id": "SI-190236CD7686",
+  "method": "tarot",
+  "form": {
+    "context": "发题人说自己夜里梦见丢了钱，当天确实有一笔开支。她在首位答者回答前补充，韦特牌上的画面很贴切；她即将出发去华沙，到周六才能再次上网说出答案。",
+    "instructions": "用给出的牌回答每个问题。每问给出一种最终判断，不要另抽牌。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "她付的是什么费用？请尽量说清具体用途。"
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Rider–Waite（原帖记作 RW）",
+    "orientation": "原帖没有注明正逆位。",
+    "positions": [
+      {
+        "position": "她得支付的这笔费用",
+        "cards": [
+          "魔术师"
+        ]
+      }
+    ],
+    "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+  },
+  "lookup": {
+    "question_chart": {
+      "Q1": {
+        "deck": "Rider–Waite（原帖记作 RW）",
+        "orientation": "原帖没有注明正逆位。",
+        "positions": [
+          {
+            "position": "她得支付的这笔费用",
+            "cards": [
+              "魔术师"
+            ]
+          }
+        ],
+        "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+      }
+    }
+  }
+}

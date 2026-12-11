@@ -1,0 +1,375 @@
+[
+  {
+    "id": "MUSASHI-S49",
+    "method": "jp.futomani",
+    "tier": "source_artifact",
+    "sources": [
+      "MITAKE"
+    ],
+    "inputs": {
+      "period": "昭和49年度",
+      "side": "not_recorded",
+      "forecast_marks": [
+        {
+          "crop": "早稲",
+          "printed_scale": 10
+        },
+        {
+          "crop": "小麦",
+          "printed_scale": 6
+        },
+        {
+          "crop": "そば",
+          "printed_scale": 9
+        },
+        {
+          "crop": "ねぎ",
+          "printed_scale": 7
+        },
+        {
+          "crop": "牛蒡",
+          "printed_scale": 6
+        }
+      ]
+    },
+    "expected": {
+      "recorded_forecast_scale_by_crop": {
+        "早稲": 10,
+        "小麦": 6,
+        "そば": 9,
+        "ねぎ": 7,
+        "牛蒡": 6
+      }
+    },
+    "note": "原文图二及紧接的逐项文字记录。取五项核对；刻度为仪式预测。"
+  },
+  {
+    "id": "AKS-FIVE-ALL",
+    "method": "kr.five",
+    "tier": "published_rule_example",
+    "sources": [
+      "FIVE"
+    ],
+    "inputs": {
+      "marked_faces_up": {
+        "金": true,
+        "木": true,
+        "水": true,
+        "火": true,
+        "土": true
+      }
+    },
+    "expected": {
+      "subset_size": 5,
+      "attested_local_example": "五字皆见"
+    },
+    "note": "原资料举的全显组合。无对应事件结局。"
+  },
+  {
+    "id": "AKS-FIVE-METAL",
+    "method": "kr.five",
+    "tier": "published_rule_example",
+    "sources": [
+      "FIVE"
+    ],
+    "inputs": {
+      "marked_faces_up": {
+        "金": true,
+        "木": false,
+        "水": false,
+        "火": false,
+        "土": false
+      }
+    },
+    "expected": {
+      "visible_characters": [
+        "金"
+      ],
+      "attested_local_example": "仅见金字"
+    },
+    "note": "原资料举的只显金字。"
+  },
+  {
+    "id": "TOJEONG-2026-AGE25-01-01",
+    "method": "kr.tojeong",
+    "tier": "published_table_intersection",
+    "sources": [
+      "NFM_TOJEONG",
+      "KOREAN_TABLE",
+      "KASI_2026"
+    ],
+    "inputs": {
+      "target_lunar_year": 2026,
+      "birth_lunar_year": 2002,
+      "birth_lunar_month": 1,
+      "birth_lunar_day": 1
+    },
+    "expected": {
+      "book_entry": "133",
+      "upper_middle_lower": [
+        1,
+        3,
+        3
+      ],
+      "first_day_solar": "2026-02-17"
+    },
+    "note": "韩国天文研究院给出正月大、庚寅月、壬戌日，当代数表的25岁、正月、初一三格分别为1、3、3。年龄用于定位公开行列，无受试人。"
+  },
+  {
+    "id": "KIEU-RECALLED-1506",
+    "method": "vn.kieu",
+    "tier": "reported_draw",
+    "sources": [
+      "KIEU_EX"
+    ],
+    "inputs": {
+      "reported_line_number": 1506
+    },
+    "expected": {
+      "line_number": 1506,
+      "passage": [
+        "Sao cho trong ấm, thì ngoài mới êm"
+      ],
+      "pagination": null
+    },
+    "note": "作者记自己为亲属所取的一句。未报页码、版次或可验证预测结果。"
+  },
+  {
+    "id": "HOIAN-NAMTON-01",
+    "method": "vn.lots",
+    "tier": "editor_witness",
+    "sources": [
+      "HOIAN"
+    ],
+    "inputs": {
+      "stick_number": 1
+    },
+    "expected": {
+      "checked_printed_fields": {
+        "stem_pair": "Giáp–Giáp",
+        "grade_as_printed": "Đại Kiết",
+        "story": "Hán Cao Tổ nhập Quan"
+      }
+    },
+    "note": "整理者所述会安南宗寺原签有该签号、天干、等第及典故；未虚构抽签者。"
+  },
+  {
+    "id": "MAASS-XIII-02",
+    "method": "id.batak",
+    "tier": "source_artifact",
+    "sources": [
+      "MAASS"
+    ],
+    "inputs": {
+      "month": 13,
+      "day": 2
+    },
+    "expected": {
+      "observed_marks": [
+        "cross"
+      ],
+      "grid_dimensions": {
+        "months": 13,
+        "days": 30
+      }
+    },
+    "note": "观看原图，第十三月第二格有叉号。"
+  },
+  {
+    "id": "MAASS-I-03",
+    "method": "id.batak",
+    "tier": "source_artifact",
+    "sources": [
+      "MAASS"
+    ],
+    "inputs": {
+      "month": 1,
+      "day": 3
+    },
+    "expected": {
+      "observed_marks": [],
+      "cell_transcribed": true
+    },
+    "note": "原图首行第三格为空白，和没有转录不同。"
+  },
+  {
+    "id": "SANDU-2014-DUAN",
+    "method": "sui.shuishu",
+    "tier": "documented_calendar_event",
+    "sources": [
+      "SHUI_DUAN",
+      "SHUI"
+    ],
+    "inputs": {
+      "chinese_lunar_month": 9,
+      "lunar_day": 2
+    },
+    "expected": {
+      "shui_month": 1,
+      "month_branch": "戌",
+      "shui_season": "春",
+      "recorded_lunar_day": 2
+    },
+    "note": "三都廷牌高峰端坡第三批过端，原报告2014-09-25，农历九月初二、水历正月初二、己亥日。此例只校月号。"
+  },
+  {
+    "id": "TSUSHIMA-DIRECTION-DEFINITION",
+    "method": "jp.kiboku",
+    "tier": "source_rule_reconstruction",
+    "sources": [
+      "TSUSHIMA_STUDY"
+    ],
+    "inputs": {
+      "machi": [
+        {
+          "id": "m1",
+          "recorded_heating_directions": [
+            "ホ",
+            "ホ",
+            "ホ",
+            "カミ",
+            "カミ",
+            "カミ",
+            "エミ",
+            "エミ",
+            "エミ"
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "first_motion_origin": "ト"
+    },
+    "note": "复现文献的程序次序。m1是测试位置号，不是某次实物。"
+  },
+  {
+    "id": "PHAN-FOUR-CAST-NAMES",
+    "method": "vn.yi",
+    "tier": "source_rule_reconstruction",
+    "sources": [
+      "PHAN"
+    ],
+    "inputs": {
+      "casts_first_is_bottom": [
+        [
+          "sấp",
+          "sấp",
+          "sấp"
+        ],
+        [
+          "ngửa",
+          "sấp",
+          "sấp"
+        ],
+        [
+          "ngửa",
+          "ngửa",
+          "sấp"
+        ],
+        [
+          "ngửa",
+          "ngửa",
+          "ngửa"
+        ],
+        [
+          "sấp",
+          "ngửa",
+          "sấp"
+        ],
+        [
+          "sấp",
+          "ngửa",
+          "ngửa"
+        ]
+      ]
+    },
+    "expected": {
+      "moving_lines": [
+        1,
+        4
+      ]
+    },
+    "note": "将书中四种实载掷面组合排成六投来测试，非已发生的六投个案。"
+  },
+  {
+    "id": "NORBU-ENDPOINT-DEFINITION",
+    "method": "ti.knot",
+    "tier": "structural_example",
+    "sources": [
+      "NORBU"
+    ],
+    "inputs": {
+      "long_cord": "A",
+      "throws": [
+        {
+          "four_knots": [
+            [
+              "A1",
+              "B1"
+            ],
+            [
+              "C1",
+              "D1"
+            ],
+            [
+              "E1",
+              "F1"
+            ],
+            [
+              "A2",
+              "B2"
+            ]
+          ],
+          "left_hand": [
+            "C2",
+            "D2"
+          ],
+          "right_hand": [
+            "E2",
+            "F2"
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "long_cord": "A",
+      "named_knot_identification": null
+    },
+    "note": "六绳、四结、双手各两端有原文。具体端点排列是结构测试。"
+  },
+  {
+    "id": "JIUSHEN-THREE-DIVISIONS",
+    "method": "lisu.lots",
+    "tier": "structural_example",
+    "sources": [
+      "LISU_PLANTS"
+    ],
+    "inputs": {
+      "three_divisions": [
+        [
+          9,
+          9,
+          9
+        ],
+        [
+          8,
+          8,
+          8
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ]
+    },
+    "expected": {
+      "retained_by_position": {
+        "枯娃": 5,
+        "尼玛": 5,
+        "尼划": 5
+      }
+    },
+    "note": "公开资料记27签起始，但未提供个人原始三轮分堆。本例专测数量守恒。"
+  }
+]

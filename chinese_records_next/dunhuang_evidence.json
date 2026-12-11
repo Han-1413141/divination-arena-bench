@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0",
+  "language": "zh-CN",
+  "sources": {
+    "P2859": {
+      "tier": "原写卷、法国国家图书馆藏",
+      "title": "Pelliot chinois 2859",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+      "use": "P.2859原件入口。此次能打开馆藏目录；数表依据以下刘永明据卷引文，未称已逐行目验写本。"
+    },
+    "BNF-CAT": {
+      "tier": "馆藏书目",
+      "title": "法国国家图书馆编目资料，Pelliot chinois 2859，B.2 Ni ci zhan",
+      "url": "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+      "use": "B.1为五兆；B.2为逆刺占，页22–27。第26页末有缺。题记归于904年。书志、抄者与章目资料。"
+    },
+    "LIU": {
+      "tier": "据原卷的学术引文",
+      "title": "刘永明《敦煌占卜文书中的鬼神信仰研究》，《敦煌写本研究年报》第5号，2011年，47–48页",
+      "url": "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+      "use": "直接读取京都大学作者论文PDF，第47页为本卷首段日禁、五帝法，第48页列七座位与十二时来全部十二条。依版面解析，酉时非西时；戌条术语作外亡；亥条见厕上神与日煞上土公。"
+    },
+    "LIU-PDF": {
+      "tier": "上述论文馆方原始PDF",
+      "title": "京都大学学术资料库 ORIGINAL bitstream，PDF内页33、34 / 印刷47、48",
+      "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content",
+      "use": "精确定位与对照入口，无附图、无完整引文。"
+    },
+    "HAN-MONO": {
+      "tier": "正史书目影印",
+      "title": "《汉书》卷三十《艺文志》，五行家书目末",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999022570-4549_漢書_第15冊.pdf",
+      "use": "题名五音定名，十五卷；这里只证明书目存在。"
+    },
+    "HAN-WANG": {
+      "tier": "正史传世文本",
+      "title": "《汉书·王莽传》王况谓李焉段",
+      "url": "https://dudianji.com/book/汉书/王莽传第六十九",
+      "use": "李焉的李姓被王况归为徵；未给焉字的音类。"
+    },
+    "NANQI": {
+      "tier": "正史传世文本",
+      "title": "《南齐书》卷十八《祥瑞志》引苏侃，尚书中候仪明篇段",
+      "url": "https://www.donglishuzhai.net/chapter/1380.html",
+      "use": "苏侃称萧属角，史文申明不详其推据。本例只记姓氏。"
+    },
+    "SUI-SHAO": {
+      "tier": "正史传世文本及影印",
+      "title": "《隋书·王劭传》上表言符命，引《坤灵图》段",
+      "url": "https://zh.wikisource.org/zh-hant/隋書_(四庫全書本)/全覽3",
+      "use": "王劭分别把皇家杨姓及武元皇帝名讳归入商、宫。"
+    },
+    "SUI-GAOZU": {
+      "tier": "正史影印",
+      "title": "《隋书》卷一《高祖纪》，皇考讳忠条",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/NAJDA-282-0002_十七史183.pdf#page=19",
+      "use": "释武元帝所指，对应杨忠，非隋文帝杨坚。"
+    },
+    "LUNHENG": {
+      "tier": "古籍所载方法讨论",
+      "title": "王充《论衡·诘术篇》",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/SSID-11241312_王充論衡_下.pdf#page=179",
+      "use": "记当时术者以姓定名、以名正字，看口的张歙及声音内外；王充质疑。不是存世的十五卷算法。"
+    },
+    "ZHENG": {
+      "tier": "学术交叉核对",
+      "title": "郑伟《试释宋本〈玉篇·五音之图〉与“宫商”“五姓”之名》，2017年，末节文献举例(1)–(3)",
+      "url": "https://xbzs.ecnu.edu.cn/CN/html/20170112.htm",
+      "use": "交叉定位三则史例，不采用该文的现代重建作为汉代复原。"
+    },
+    "LOST": {
+      "tier": "学术书目研究",
+      "title": "钟翠琴《董仲舒声名观念的思想史意义——以〈深察名号〉为中心》，《华南师范大学学报（社会科学版）》2025年，注④论《五音定名》十五卷已失传",
+      "url": "https://journal-s.scnu.edu.cn/cn/article/pdf/preview/ac8e718d-d2f2-4bfd-8222-2c72c0d4762f.pdf#page=10",
+      "use": "仅旁证佚书。"
+    }
+  },
+  "methods": {
+    "cn.nici": {
+      "level": "partial",
+      "inputs": [
+        "lunar_taboo 为原历日序和日支",
+        "five_colours 为来占时所记向色",
+        "guest_seat 为来人实际所坐的支位"
+      ],
+      "fields": [
+        "原卷所列日禁是否命中及依据",
+        "五色对应的方向和所问门类",
+        "七个有学术引文的支位及其候选户口数，含待校数位"
+      ],
+      "sources": [
+        "P2859",
+        "BNF-CAT",
+        "LIU",
+        "LIU-PDF"
+      ],
+      "source_vectors": [
+        {
+          "id": "P2859-SEAT-子",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "子"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              9,
+              6
+            ]
+          }
+        },
+        {
+          "id": "P2859-SEAT-辰",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "辰"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              10,
+              9,
+              6
+            ]
+          }
+        },
+        {
+          "id": "P2859-SEAT-午",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "午"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              8,
+              7
+            ]
+          }
+        },
+        {
+          "id": "P2859-SEAT-未",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "未"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              null,
+              9
+            ]
+          }
+        },
+        {
+          "id": "P2859-SEAT-申",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "申"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              13,
+              7,
+              5
+            ]
+          }
+        },
+        {
+          "id": "P2859-SEAT-酉",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "酉"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              6,
+              5,
+              4
+            ]
+          }
+        },
+        {
+          "id": "P2859-SEAT-亥",
+          "source": "LIU印刷48页，支位占法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "guest_seat",
+            "seat_branch": "亥"
+          },
+          "expected": {
+            "textual_household_count_options": [
+              5,
+              4
+            ]
+          }
+        },
+        {
+          "id": "P2859-COLOUR-青",
+          "source": "LIU印刷47页，五帝法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "five_colours",
+            "observed_colour": "青"
+          },
+          "expected": {
+            "textual_topic": "财物"
+          }
+        },
+        {
+          "id": "P2859-COLOUR-赤",
+          "source": "LIU印刷47页，五帝法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "five_colours",
+            "observed_colour": "赤"
+          },
+          "expected": {
+            "textual_topic": "官府事务"
+          }
+        },
+        {
+          "id": "P2859-COLOUR-白",
+          "source": "LIU印刷47页，五帝法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "five_colours",
+            "observed_colour": "白"
+          },
+          "expected": {
+            "textual_topic": null
+          }
+        },
+        {
+          "id": "P2859-COLOUR-黑",
+          "source": "LIU印刷47页，五帝法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "five_colours",
+            "observed_colour": "黑"
+          },
+          "expected": {
+            "textual_topic": "言语争执"
+          }
+        },
+        {
+          "id": "P2859-COLOUR-黄",
+          "source": "LIU印刷47页，五帝法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "mode": "five_colours",
+            "observed_colour": "黄"
+          },
+          "expected": {
+            "textual_topic": "田地和房宅"
+          }
+        }
+      ],
+      "scope": "P.2859 B2首段与支位占法；子段十二时来另列；不从方位猜时间，也不把多候选整数化为一个答案。其余五个坐位未依网络整理本补入。",
+      "score_cluster_family": "P2859-B2",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    },
+    "cn.lai": {
+      "level": "partial",
+      "inputs": [
+        "实际来问时支与占病题型"
+      ],
+      "fields": [
+        "所对应的十二时来占病条目，分别记身体主题与写本信仰名目"
+      ],
+      "sources": [
+        "P2859",
+        "BNF-CAT",
+        "LIU",
+        "LIU-PDF"
+      ],
+      "source_vectors": [
+        {
+          "id": "P2859-LAI-子",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "子",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "腹部胀热",
+            "belief_in": "丈人"
+          }
+        },
+        {
+          "id": "P2859-LAI-丑",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "丑",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "腹胀",
+            "belief_in": "死者之鬼"
+          }
+        },
+        {
+          "id": "P2859-LAI-寅",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "寅",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "头痛",
+            "belief_in": "土公"
+          }
+        },
+        {
+          "id": "P2859-LAI-卯",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "卯",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "胸肠不适",
+            "belief_in": "丈人"
+          }
+        },
+        {
+          "id": "P2859-LAI-辰",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "辰",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "胸中闷",
+            "belief_in": "东南土公"
+          }
+        },
+        {
+          "id": "P2859-LAI-巳",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "巳",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "吞咽困难",
+            "belief_in": "司命"
+          }
+        },
+        {
+          "id": "P2859-LAI-午",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "午",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "心口痛",
+            "belief_in": "司命"
+          }
+        },
+        {
+          "id": "P2859-LAI-未",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "未",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "四肢拘紧",
+            "belief_in": "司命"
+          }
+        },
+        {
+          "id": "P2859-LAI-申",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "申",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "睡不安稳",
+            "belief_in": "太岁上土公"
+          }
+        },
+        {
+          "id": "P2859-LAI-酉",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "酉",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "四肢举动困难",
+            "belief_in": "大神"
+          }
+        },
+        {
+          "id": "P2859-LAI-戌",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "戌",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "腹部疼痛",
+            "belief_in": "外亡"
+          }
+        },
+        {
+          "id": "P2859-LAI-亥",
+          "source": "LIU印刷48页，占十二时来法",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "arrival_hour_branch": "亥",
+            "topic": "占病"
+          },
+          "expected": {
+            "symptom_in": "病情重，未细列症候",
+            "belief_in": "厕上神"
+          }
+        }
+      ],
+      "scope": "P.2859 B2内的子段；保留一套文本的十二条历史描述，不提供病例分析、预后、治疗或仪式指导。相同案例不因父篇与子段并列而重复计算。",
+      "score_cluster_family": "P2859-B2",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    },
+    "cn.wuyin": {
+      "level": "recorded",
+      "inputs": [
+        "三则已经定位的史料标识；不接受任意姓名、拼音或笔画"
+      ],
+      "fields": [
+        "史料与叙述人、所指姓和名、各自的原载音类及缺项"
+      ],
+      "sources": [
+        "HAN-MONO",
+        "HAN-WANG",
+        "NANQI",
+        "SUI-SHAO",
+        "SUI-GAOZU",
+        "LUNHENG",
+        "ZHENG",
+        "LOST"
+      ],
+      "source_vectors": [
+        {
+          "id": "han_li_yan",
+          "source": "HAN-WANG",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "record_id": "han_li_yan"
+          },
+          "expected": {
+            "surname_tone": "徵",
+            "given_name_tone": null
+          }
+        },
+        {
+          "id": "nanqi_xiao",
+          "source": "NANQI",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "record_id": "nanqi_xiao"
+          },
+          "expected": {
+            "surname_tone": "角",
+            "given_name_tone": null
+          }
+        },
+        {
+          "id": "sui_yang_zhong",
+          "source": "SUI-SHAO、SUI-GAOZU",
+          "kind": "传统文献校核，不含当事人独立结果",
+          "inputs": {
+            "record_id": "sui_yang_zhong"
+          },
+          "expected": {
+            "surname_tone": "商",
+            "given_name_tone": "宫"
+          }
+        }
+      ],
+      "scope": "三则见证只提供定项查询。汉代《五音定名》算法仍属缺证，不据后世五姓宅法推宅或推名。史官记录他人所言，不据政治预言定真值。",
+      "general_han_algorithm_available": false,
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    }
+  },
+  "rights": "仅分发本项目自撰的程序、有限事实字段及定位。未转录整段论文、现代校注、写本影像；链接不授予访问站点资料的再许可。",
+  "scope": "上述资料均为史料或归音记录。本模块新收入有独立结果的比赛题为0，无冠军准确率或模型答卷。"
+}

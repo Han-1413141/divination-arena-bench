@@ -1,0 +1,60 @@
+{
+  "case_id": "SI-ED5110659456",
+  "method": "tarot",
+  "form": {
+    "context": "一位女士早晨用新牌问，当天会遇到什么让她高兴的事。她说牌一出来自己就想到了答案，事情在下午四点左右发生。",
+    "instructions": "用给出的牌回答每个问题。每问给出一种最终判断，不要另抽牌。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "她遇到了什么事？请说出一个具体事件。"
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Pictorial Key Tarot",
+    "orientation": "原帖没有注明正逆位。",
+    "positions": [
+      {
+        "position": "当天让她高兴的事，依次三张",
+        "cards": [
+          "太阳",
+          "权杖十",
+          "恶魔"
+        ]
+      },
+      {
+        "position": "为恶魔补抽",
+        "cards": [
+          "圣杯四"
+        ]
+      }
+    ],
+    "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+  },
+  "lookup": {
+    "question_chart": {
+      "Q1": {
+        "deck": "Pictorial Key Tarot",
+        "orientation": "原帖没有注明正逆位。",
+        "positions": [
+          {
+            "position": "当天让她高兴的事，依次三张",
+            "cards": [
+              "太阳",
+              "权杖十",
+              "恶魔"
+            ]
+          },
+          {
+            "position": "为恶魔补抽",
+            "cards": [
+              "圣杯四"
+            ]
+          }
+        ],
+        "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+      }
+    }
+  }
+}

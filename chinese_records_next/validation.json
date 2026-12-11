@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "status": "passed",
+  "methods": 12,
+  "source_vectors": 67,
+  "input_examples_checked": 12,
+  "methods_rejecting_extra_outcome_field": 12,
+  "formal_event_questions": 0,
+  "human_champion_accuracy": null,
+  "model_requests": 0,
+  "checks": {
+    "bamboo": {
+      "ok": true,
+      "status": "passed",
+      "shuzi_section_2_source_examples": 4,
+      "xingde_a_sourced_year_records": 4,
+      "yinyang_wuxing_b_chart_rows_verified": 60,
+      "xingde_b_solstice_boundary_tests": 120,
+      "table_field_sha256": "550871d90e6b510725c808ee15960b9c4ff4fdc91fd1602acdd64c3f1c2bb580",
+      "new_scored_event_questions": 0,
+      "model_requests": 0
+    },
+    "dunhuang": {
+      "ok": true,
+      "status": "passed",
+      "source_vectors": {
+        "cn.nici": 12,
+        "cn.lai": 12,
+        "cn.wuyin": 3
+      },
+      "taboo_combinations": 360,
+      "invalid_inputs_rejected": 9,
+      "new_scored_event_questions": 0,
+      "paid_model_calls": 0
+    },
+    "bone_cal": {
+      "ok": true,
+      "status": "passed",
+      "source_vectors": {
+        "cn.bahui": 4,
+        "cn.congchen": 4,
+        "cn.chickenbone": 3,
+        "cn.scapula": 11
+      },
+      "total_source_vectors": 22,
+      "calendar_month_table_cells": 48,
+      "congchen_month_branch_rows": 144,
+      "invalid_inputs_rejected": 10,
+      "new_scored_event_questions": 0,
+      "paid_model_calls": 0
+    },
+    "weather": {
+      "ok": true,
+      "distinct_observation_clusters": 2,
+      "observation_replays": 3,
+      "wind_directions": 8,
+      "historical_watches": 5,
+      "animal_hour_slots": 24,
+      "phenology_slots": 72,
+      "incomplete_association_slots": 7,
+      "invalid_inputs_rejected": 9,
+      "new_scored_event_questions": 0
+    }
+  },
+  "sha256_convention": "UTF-8 file bytes, CRLF normalized to LF",
+  "file_sha256": {
+    "README.md": "2f4b98ccb4cbd09c5e68378e3613c9d7ee78789f315c2b89e56fb36d50173ba8",
+    "RIGHTS.md": "6454d66499e91116ad76181279c9810bd1517da8c9149266c1bc4be97e0a456b",
+    "__init__.py": "562d766388579bd9781ec05d56a6ec698c39f3e2bebca7c48f9d0fa7e4d37983",
+    "__main__.py": "d2e306ed6a1810c8860f4c3940cde3842b3998bee760035915454849907a138c",
+    "bamboo.py": "534d3d0c0d1120d8e65a0764733a66d63ccb0ea8a1f2b4f84de0453212bf83e3",
+    "bamboo_evidence.json": "dbf5d20bbb7de3a77927465dce8a534a4f8be716759368143dccf58fcaf76fae",
+    "bamboo_verify.py": "3680050b785ffc7d3ceadbdc31e5e0ca7a5f6e7950d4fabdfe77d9bea8200010",
+    "bone_cal.py": "16a5d70546a28675dc2e806cc3ed78b4fc2197454e4ea09987d5db32c5678b51",
+    "bone_cal_evidence.json": "6ecd0d170b31ece7f562a8bf701c9553446f1ae9997886abc08e2664c22357d9",
+    "bone_cal_verify.py": "b28398556359ae4c41e8ba6b696c237c86ca1e1a2893c6bcb1b97f4ae393f5f7",
+    "dunhuang.py": "d221ed3a5b112e3b3508a6087c78d0c7aa315ee479517e323c966b3540509e43",
+    "dunhuang_evidence.json": "b9b9b447428ae0c535363cdc2d6c7af67c95612fd270c3340aeffb502c8fd5ee",
+    "dunhuang_verify.py": "0d4ce06651d4e9c5d8f25ff1796f933ce351af9ccd9550ad49d1011b916f7e6a",
+    "examples.json": "eefdabd31725eb810576b334bdbc5c35941830094ec7e0f520c5ae00ef0e98ec",
+    "integration.json": "a63e0049f2725651cc52453fcc939a0657c18aa1f6fcf16d41244fa9859420b8",
+    "phenology.json": "e31393d211f41d8140f9e4c2575687496107e7b8f9e85a52a2750556e6d227c0",
+    "verify.py": "6909d428f1fa2015df0fa91bac51c33b7b533e22be42aab6dbfc14e6cc84727c",
+    "weather_animals.py": "668d4a25d2f9c9ecf75e6a6dfc1b52a38aced20cfcf88a02097dc928f636182c",
+    "weather_evidence.json": "318f80bbc01e76f653d3a6a1ce9f3ead813216e20b272da742f1d790f67b80d7",
+    "weather_verify.py": "0df31c9062b630723c06705aeceedd963d8314ff817fba1856af608f4afa9dee"
+  }
+}

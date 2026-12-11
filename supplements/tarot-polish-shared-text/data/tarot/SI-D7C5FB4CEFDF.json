@@ -1,0 +1,103 @@
+{
+  "case_id": "SI-D7C5FB4CEFDF",
+  "method": "tarot",
+  "form": {
+    "context": "一位女士的姐妹，请她猜自己最近对一盆常春藤做了什么，以及植物后来怎样了。发题人觉得这件事很有趣，也认为切牌时出现的三张牌已经给出了重要线索。",
+    "instructions": "用给出的牌回答每个问题。每问给出一种最终判断，不要另抽牌。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "她对这盆常春藤做了什么？"
+      },
+      {
+        "id": "Q2",
+        "prompt": "这盆常春藤后来怎样了？"
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Golden Dawn Tarot",
+    "orientation": "原帖没有注明正逆位。",
+    "positions": [
+      {
+        "position": "切牌时看到的三张牌，按原顺序",
+        "cards": [
+          "圣杯七",
+          "恶魔",
+          "星币骑士"
+        ]
+      },
+      {
+        "position": "姐妹对这盆常春藤做了什么",
+        "cards": [
+          "圣杯六"
+        ]
+      },
+      {
+        "position": "常春藤随后怎样了",
+        "cards": [
+          "权杖骑士"
+        ]
+      }
+    ],
+    "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+  },
+  "lookup": {
+    "question_chart": {
+      "Q1": {
+        "deck": "Golden Dawn Tarot",
+        "orientation": "原帖没有注明正逆位。",
+        "positions": [
+          {
+            "position": "切牌时看到的三张牌，按原顺序",
+            "cards": [
+              "圣杯七",
+              "恶魔",
+              "星币骑士"
+            ]
+          },
+          {
+            "position": "姐妹对这盆常春藤做了什么",
+            "cards": [
+              "圣杯六"
+            ]
+          },
+          {
+            "position": "常春藤随后怎样了",
+            "cards": [
+              "权杖骑士"
+            ]
+          }
+        ],
+        "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+      },
+      "Q2": {
+        "deck": "Golden Dawn Tarot",
+        "orientation": "原帖没有注明正逆位。",
+        "positions": [
+          {
+            "position": "切牌时看到的三张牌，按原顺序",
+            "cards": [
+              "圣杯七",
+              "恶魔",
+              "星币骑士"
+            ]
+          },
+          {
+            "position": "姐妹对这盆常春藤做了什么",
+            "cards": [
+              "圣杯六"
+            ]
+          },
+          {
+            "position": "常春藤随后怎样了",
+            "cards": [
+              "权杖骑士"
+            ]
+          }
+        ],
+        "orientation_as_published": "原帖只列牌名，没有报告各张牌的正逆位。"
+      }
+    }
+  }
+}

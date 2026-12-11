@@ -1,0 +1,26 @@
+{
+  "case_id": "SI-190236CD7686",
+  "language": "pl",
+  "form": {
+    "context": "Autorce śniło się, że zgubiła pieniądze. Tego dnia miała wydatek. Przed pierwszą odpowiedzią dodała, że ilustracja z talii RW bardzo pasuje. Wybierała się do Warszawy i dopiero w sobotę miała znów mieć dostęp do internetu, żeby podać rozwiązanie.",
+    "instructions": "Zinterpretuj podane karty. Podaj po jednej ostatecznej odpowiedzi na każde pytanie. Nie dobieraj nowych kart.",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "Za co zapłaciła? Opisz możliwie konkretnie ten wydatek."
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Rider–Waite (RW)",
+    "spread": [
+      {
+        "role": "Za co trzeba zapłacić",
+        "cards": [
+          "Mag"
+        ]
+      }
+    ],
+    "orientation": "W poście nie podano, czy karty były odwrócone."
+  }
+}

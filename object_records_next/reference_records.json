@@ -1,0 +1,267 @@
+[
+  {
+    "id": "mucem-16079",
+    "method": "eu.pendulum",
+    "source": "pend",
+    "locator": "馆藏目录 1977.81.14.1-2",
+    "material": "Mermet 式灵摆",
+    "catalogued_mass_g": 20,
+    "observed_trials": null
+  },
+  {
+    "id": "powerhouse-71301",
+    "method": "eu.pendulum",
+    "source": "pow",
+    "locator": "馆号 87/1192",
+    "material": "灵摆",
+    "observed_trials": null
+  },
+  {
+    "id": "tea2",
+    "method": "eu.tea",
+    "source": "tea",
+    "locator": "第 V 章图2",
+    "marks": [
+      {
+        "symbol": "沙漏",
+        "zone": "rim"
+      },
+      {
+        "symbol": "字母E",
+        "zone": "unrecorded",
+        "relation": "与马蹄形相邻"
+      },
+      {
+        "symbol": "包裹",
+        "zone": "unrecorded",
+        "relation": "与数字4相邻"
+      }
+    ]
+  },
+  {
+    "id": "tea4",
+    "method": "eu.tea",
+    "source": "tea",
+    "locator": "第 V 章图4",
+    "marks": [
+      {
+        "symbol": "树",
+        "zone": "bottom"
+      },
+      {
+        "symbol": "蝴蝶",
+        "zone": "side",
+        "relation": "接近杯柄"
+      }
+    ]
+  },
+  {
+    "id": "tea6",
+    "method": "eu.tea",
+    "source": "tea",
+    "locator": "第 V 章图6",
+    "marks": [
+      {
+        "symbol": "树",
+        "zone": "side"
+      },
+      {
+        "symbol": "锚",
+        "zone": "side"
+      }
+    ]
+  },
+  {
+    "id": "cup1398",
+    "method": "eu.tea",
+    "source": "teacup",
+    "locator": "馆号1398",
+    "material": "带印刷图符的杯、碟",
+    "individual_residue_patterns": null
+  },
+  {
+    "id": "coffee00645",
+    "method": "eu.tea",
+    "source": "coffee",
+    "locator": "项目00645定期报告",
+    "protocol": [
+      "饮用",
+      "杯倒置于碟",
+      "冷却",
+      "观察杯中残渣"
+    ],
+    "individual_residue_patterns": null
+  },
+  {
+    "id": "crystal-a127915",
+    "method": "eu.scry",
+    "source": "crystal",
+    "locator": "Science Museum Group A127915",
+    "museum_object": "水晶",
+    "catalogue_location": "欧洲",
+    "catalogue_date": "1582",
+    "individual_session": null
+  },
+  {
+    "id": "dee-1582-11-21",
+    "method": "eu.scry",
+    "source": "dee",
+    "locator": "Sloane MS 3188，1582-11-21；Whitby 卷一引原记",
+    "episode": "观察者报告向西窗看见明亮的蛋状物。",
+    "setting": "涉及新石的记载，所见位于窗侧，未写为石内的形象。",
+    "museum_object_identity": null
+  },
+  {
+    "id": "sam48157",
+    "method": "cn.object",
+    "source": "mirror",
+    "locator": "西雅图艺术博物馆 48.157",
+    "observations": [
+      {
+        "part": "镜背方框周围",
+        "feature": "T、L、V形纹"
+      }
+    ],
+    "dimensions": [
+      {
+        "axis": "直径",
+        "unit": "in",
+        "value": 6.1875
+      },
+      {
+        "axis": "厚度",
+        "unit": "in",
+        "value": 0.25
+      }
+    ],
+    "material": "青铜"
+  },
+  {
+    "id": "gjt635",
+    "method": "cn.body",
+    "source": "xiang635",
+    "locator": "艺术典卷635",
+    "headings": [
+      "相行论",
+      "相坐",
+      "论卧"
+    ],
+    "subject_type": "古籍篇目"
+  },
+  {
+    "id": "gjt642-bone",
+    "method": "cn.boneface",
+    "source": "xiang642",
+    "locator": "艺术典卷642",
+    "headings": [
+      "枕骨部相",
+      "玉枕图",
+      "枕骨图式"
+    ],
+    "subject_type": "古籍图目"
+  },
+  {
+    "id": "gjt642-mole",
+    "method": "cn.mole",
+    "source": "xiang642",
+    "locator": "艺术典卷642",
+    "headings": [
+      "论头面黑子",
+      "面痣吉凶图",
+      "论黑子"
+    ],
+    "subject_type": "古籍图目"
+  },
+  {
+    "id": "nlc-voice",
+    "method": "cn.voice",
+    "source": "xiang",
+    "locator": "文明书局本卷二",
+    "headings": [
+      "论五音",
+      "论声",
+      "许负听声篇"
+    ],
+    "subject_type": "古籍篇目"
+  },
+  {
+    "id": "commons-example",
+    "method": "cn.voice",
+    "source": "voice",
+    "locator": "Commons原件录音时长与结构化数据",
+    "duration_seconds": 0.615328798185941,
+    "original_sha1": "6f9638bde94c3d63d98ff7f15e9b139171cd8046",
+    "bytes": 11016,
+    "clinical_or_personal_labels": null
+  },
+  {
+    "id": "nmth-wood",
+    "method": "cn.medicine_lot",
+    "source": "lot",
+    "locator": "木刻印版部件目录",
+    "parent_id": "2003.008.0758",
+    "plate_faces": 25,
+    "catalogued_impressions": 149
+  },
+  {
+    "id": "bird2005",
+    "method": "cn.birdlot",
+    "source": "bird",
+    "locator": "金灵子，进源，2005年版",
+    "isbn": "9789867864321",
+    "pack_size": 24,
+    "observed_picks": null
+  },
+  {
+    "id": "bird-press",
+    "method": "cn.birdlot",
+    "source": "bird_field",
+    "locator": "现场摄影图录的鸟取签说明",
+    "selection_material": "文鸟衔牌",
+    "observed_picks": null
+  },
+  {
+    "id": "rice-kunde",
+    "method": "cn.rice",
+    "source": "kunde",
+    "locator": "实务规则与完整算例",
+    "counts": [
+      7,
+      13,
+      9
+    ],
+    "expected": {
+      "lower": "艮",
+      "upper": "震",
+      "base": "小过",
+      "changing_line": 3,
+      "changed": "豫"
+    }
+  },
+  {
+    "id": "rice-living",
+    "method": "cn.rice",
+    "source": "living_yi",
+    "locator": "原书「米卦法」算例",
+    "counts": [
+      15,
+      13,
+      9
+    ],
+    "expected": {
+      "lower": "艮",
+      "upper": "巽",
+      "base": "渐",
+      "changing_line": 3
+    }
+  },
+  {
+    "id": "rice892",
+    "method": "cn.rice",
+    "source": "rice892",
+    "locator": "条目892",
+    "starting_grains": 1080,
+    "pinches": 3,
+    "plates": 3
+  }
+]

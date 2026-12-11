@@ -1,0 +1,432 @@
+{
+  "package_version": "0.1.0",
+  "directory_in_repository": "method_support/world_records_next",
+  "copy_files": [
+    "world_records.py",
+    "methods.json",
+    "sources.json",
+    "vectors.json",
+    "verify.py",
+    "README.md",
+    "integration.json",
+    "manifest.json"
+  ],
+  "python_requirement": "Python 3.9+，标准库",
+  "api": {
+    "build": "method_support.world_records_next.world_records.build(method, inputs)",
+    "describe": "method_support.world_records_next.world_records.describe(method)",
+    "list": "method_support.world_records_next.world_records.METHODS"
+  },
+  "verification_command": "python -B method_support/world_records_next/verify.py",
+  "list_command": "python -B method_support/world_records_next/world_records.py list",
+  "source_vector_count": 28,
+  "outcome_questions": 0,
+  "human_champion_attempts": 0,
+  "model_attempts": 0,
+  "methods": {
+    "af.hakata": {
+      "entry_id": "af.hakata",
+      "level": "partial",
+      "scope": "按版本编码四枚的开闭、记录未知面，查询单开枚组合的版本名。",
+      "inputs": {
+        "edition": "shona_table 或 francistown_table；必须指定",
+        "tablets": "四个命名键 senior_female、senior_male、junior_female、junior_male，值 open、closed 或 unknown"
+      },
+      "queryable_fields": [
+        "edition",
+        "role_order",
+        "role_names",
+        "figure_key",
+        "open_roles",
+        "complete",
+        "table_attested_names"
+      ],
+      "source_pages": [
+        {
+          "source_id": "hakata-tables",
+          "url": "https://www.quest-journal.net/shikanda/publications/durban%20paper%201992.pdf",
+          "locator": "1992年会议稿，第4页表1及第7页图表中 Shona 与 Francistown 各行"
+        },
+        {
+          "source_id": "hakata-manchester",
+          "url": "https://www.digitalcollections.manchester.ac.uk/view/MH-02008-00112/1",
+          "locator": "馆藏号 MMH.2008.112"
+        },
+        {
+          "source_id": "geom-calculation",
+          "url": "https://www.labirintoermetico.com/07Geomanzia/Binsbergen_van_W_The_astrological_origin_of_Islamic_Geomancy.pdf",
+          "locator": "第3页及脚注6为 Francistown 首投，第6–8页为地占公式，第9页图1列完整算例"
+        }
+      ],
+      "vector_ids": [
+        "HKT-01",
+        "HKT-02",
+        "HKT-03",
+        "HKT-04",
+        "HKT-05"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "四种单开枚以外的组合只编码。亲历首投资料缺独立结局核验和冠军计分。"
+    },
+    "af.basket": {
+      "entry_id": "af.basket",
+      "level": "partial",
+      "scope": "保存器物总数和同一篮同一轮的位置观察，标出在上缘或表面直立的物件。",
+      "inputs": {
+        "inventory_size": "此篮的器物数（正整数）",
+        "pieces": "可选；每件给唯一 id、object、position 及 upright（布尔值或 null）"
+      },
+      "queryable_fields": [
+        "inventory_size",
+        "observed_pieces",
+        "upper_rim_or_upright_ids"
+      ],
+      "source_pages": [
+        {
+          "source_id": "basket-nd",
+          "url": "https://marble.nd.edu/item/c7056376-21d8-47cb-9dec-fce6aa874e3e",
+          "locator": "2011.036.009，Chokwe，20世纪中期"
+        },
+        {
+          "source_id": "basket-morton",
+          "url": "https://raclinmurphymuseum.nd.edu/assets/516573/dimensions_of_power_spreads_bh.pdf#page=33",
+          "locator": "馆藏图录印刷页60，PDF第33页"
+        },
+        {
+          "source_id": "basket-nmafa",
+          "url": "https://africa.si.edu/collection/object/nmafa_86-12-17.1",
+          "locator": "86-12-17.1，Description段"
+        }
+      ],
+      "vector_ids": [
+        "BSK-01",
+        "BSK-02"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "两件藏品有数量，无原场投出位置。位置与姿态相符只说明该物件受关注。"
+    },
+    "kuba.itombwa": {
+      "entry_id": "kuba.itombwa",
+      "level": "partial",
+      "scope": "按馆藏号提取器形与材质；同一轮若有候选词与摩擦实测，可依次列出黏滞与滑动。",
+      "inputs": {
+        "object_id": "UMMA 1988/1.131 或 Lowe 89.0125",
+        "trials": "可选；按原始顺序给 spoken_candidate 与 motion（sticks、slides、unreadable）"
+      },
+      "queryable_fields": [
+        "object_id",
+        "form",
+        "material",
+        "recorded_surface",
+        "trials",
+        "candidates_at_adhesion"
+      ],
+      "source_pages": [
+        {
+          "source_id": "kuba-umma",
+          "url": "https://umma.umich.edu/objects/rubbing-oracle-1988-1-131/",
+          "locator": "1988/1.131，Physical Description及Primary Object Classification"
+        },
+        {
+          "source_id": "kuba-lowe",
+          "url": "https://emuseum.as.miami.edu/objects/7140/friction-oracle-itombwa",
+          "locator": "89.0125，Medium及Description"
+        }
+      ],
+      "vector_ids": [
+        "KUB-01",
+        "KUB-02"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "实物来源没有逐次试验。黏滞只记录物理现象，不能据器物照片补出人名或结论。"
+    },
+    "mixe.maize": {
+      "entry_id": "mixe.maize",
+      "level": "partial",
+      "scope": "记录种面、尖端方向和种粒间位置。原图能辨认的部分可以单独录入。",
+      "inputs": {
+        "observations": "每粒给唯一 id 和 side（flat、concave、unknown）；可附 zone、relation、平面中心 center 和尖端 tip [x,y]",
+        "original_total": "可选；该田野版本的13、16或18",
+        "querent_id": "可选；原记录明定的问者种粒 id"
+      },
+      "queryable_fields": [
+        "original_total",
+        "observed_count",
+        "querent_id",
+        "kernels"
+      ],
+      "source_pages": [
+        {
+          "source_id": "mixe-rojas",
+          "url": "https://files.eric.ed.gov/fulltext/EJ1462836.pdf",
+          "locator": "2024，期刊第57页，图1b及同页文字"
+        },
+        {
+          "source_id": "mixe-cambridge",
+          "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/casting-maize-seeds-in-an-ayook-community-an-approach-to-the-study-of-divination-in-mesoamerica/C2570B61D01C6485E53B49594F2CC0B2",
+          "locator": "题名及摘要；具体输入据 Rojas 2024"
+        }
+      ],
+      "vector_ids": [
+        "MIX-01"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "田野例图是当事研究者重绘。坐标如录入需同一比例尺、原点左上，距离为图上单位，角度从图上方顺时针。未见同案冠军和结局。"
+    },
+    "is.raml": {
+      "entry_id": "is.raml",
+      "level": "computed",
+      "scope": "依刊行算式由四母推出十六图。宫位名称取自指定地占器的铭文，最后一位合第一与第十五图。",
+      "inputs": {
+        "mothers": "四个母图按 I–IV，每图四个分量，1=单点、2=双点；次序见 README",
+        "houses": "按请求顺序列出1至16的原器宫号；mothers与houses至少给一种"
+      },
+      "queryable_fields": [
+        "figures",
+        "inscribed_house_labels"
+      ],
+      "source_pages": [
+        {
+          "source_id": "geom-calculation",
+          "url": "https://www.labirintoermetico.com/07Geomanzia/Binsbergen_van_W_The_astrological_origin_of_Islamic_Geomancy.pdf",
+          "locator": "第3页及脚注6为 Francistown 首投，第6–8页为地占公式，第9页图1列完整算例"
+        },
+        {
+          "source_id": "geom-bm",
+          "url": "https://islamicworld.britishmuseum.org/collection/RRM10451",
+          "locator": "1888,0526.1，正面铭文编号4"
+        }
+      ],
+      "vector_ids": [
+        "RAM-01",
+        "RAM-02"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "仅十六图及器上铭文；不读取盘外历史、不生成所问者事件结论。宫名不是算式的证明。"
+    },
+    "rom.lots": {
+      "entry_id": "rom.lots",
+      "level": "recorded",
+      "scope": "从六个已刊 CIL I 铭文编号查询该签的语义、词例及编辑异读。",
+      "inputs": {
+        "cil_i": "1438、1439、1440、1442、1444或1454，编目号"
+      },
+      "queryable_fields": [
+        "witness",
+        "material",
+        "latin_anchor",
+        "inscription_summary",
+        "variant"
+      ],
+      "source_pages": [
+        {
+          "source_id": "rom-lots-egbert",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Introduction_to_the_study_of_Latin_inscriptions_%28IA_cu31924075494371%29.pdf#page=408",
+          "locator": "印刷页393–394，Sortes，CIL I 1438、1439、1440、1442、1444、1454"
+        }
+      ],
+      "vector_ids": [
+        "SRT-01",
+        "SRT-02",
+        "SRT-03",
+        "SRT-04",
+        "SRT-05",
+        "SRT-06"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "原物已失，使用早期拓抄的刊本。没有某人在某次事件抽到哪根签的记录。"
+    },
+    "rom.bird": {
+      "entry_id": "rom.bird",
+      "level": "partial",
+      "scope": "查询西塞罗所释的由鸡喙落食至地这一特定条件。",
+      "inputs": {
+        "observation": "food_drops_from_beak_to_ground、eats_only、refuses、unrecorded"
+      },
+      "queryable_fields": [
+        "observed_condition",
+        "recorded_technical_term",
+        "tradition"
+      ],
+      "source_pages": [
+        {
+          "source_id": "rom-cicero",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Divinatione/2%2A.html#72",
+          "locator": "第二卷第72节"
+        }
+      ],
+      "vector_ids": [
+        "BRD-01"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "军旅鸡食一支，未适配野鸟来向、鸟鸣或各祭司流派的其他判法。"
+    },
+    "mes.extispicy": {
+      "entry_id": "mes.extispicy",
+      "level": "partial",
+      "scope": "按已刊博物馆模型及部位对照记录解剖名称、旧称，允许把已知观察附在指明部位。",
+      "inputs": {
+        "landmarks": "非空列表，在 left_lobe、right_lobe、gallbladder_fossa、umbilical_fissure 中选择",
+        "observed_marks": "可选；每项 landmark 须已在本次列表，另给 description"
+      },
+      "queryable_fields": [
+        "specimen",
+        "surface",
+        "inscribed_compartments",
+        "landmarks",
+        "observed_marks"
+      ],
+      "source_pages": [
+        {
+          "source_id": "mes-liver-bm",
+          "url": "https://www.britishmuseum.org/collection/object/W_1889-0426-238",
+          "locator": "1889,0426.238 / ME 92668"
+        },
+        {
+          "source_id": "mes-liver-paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3608988/",
+          "locator": "图1–2和正文，标本 ME92668"
+        },
+        {
+          "source_id": "mes-liver-boxes",
+          "url": "https://hbsn.amegroups.org/article/view/108352/html",
+          "locator": "2023，第一图及图前正文"
+        }
+      ],
+      "vector_ids": [
+        "LVR-01"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "四处术语是研究者对照。对55个分区没有逐格转写，未据模型用途推定单次事件。"
+    },
+    "mes.stars": {
+      "entry_id": "mes.stars",
+      "level": "partial",
+      "scope": "区分泥版中援引的星兆与作者对本次天象的应用；保留月晕闭合状态。",
+      "inputs": {
+        "witness": "P336420 或 P237883；须固定版本",
+        "body": "天体；本版已录 Jupiter",
+        "reference": "参照物；已录 lunar_halo",
+        "relation": "位置；已录 inside",
+        "halo_closure": "可选；open、closed 或 unrecorded"
+      },
+      "queryable_fields": [
+        "witness",
+        "relation",
+        "halo_closure",
+        "parallel_obverse_line",
+        "edition_consequence",
+        "report_application"
+      ],
+      "source_pages": [
+        {
+          "source_id": "mes-stars-093",
+          "url": "https://oracc.museum.upenn.edu/saao/saa08//P336420/html",
+          "locator": "P336420，正面第1行"
+        },
+        {
+          "source_id": "mes-stars-095",
+          "url": "https://oracc.museum.upenn.edu/saao/saa08//P237883/html",
+          "locator": "P237883，正面第1–4行"
+        }
+      ],
+      "vector_ids": [
+        "AST-01",
+        "AST-02"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "仅两版首条及一版对月晕缺口的现场判断。星兆辞或报告作者的判词不能作为后来实际结局。"
+    },
+    "mes.dream": {
+      "entry_id": "mes.dream",
+      "level": "recorded",
+      "scope": "按逐行对勘的动作查询原书词义，其中一处分列床、桌两译。",
+      "inputs": {
+        "manual_work": "make_door、make_chair、make_bed_or_table 或 do_leatherwork"
+      },
+      "queryable_fields": [
+        "edition",
+        "line",
+        "dreamed_work",
+        "edition_consequence",
+        "object_translation_disputed"
+      ],
+      "source_pages": [
+        {
+          "source_id": "mes-dream-edition",
+          "url": "https://4banks.net/Mes-rel/sources/appendices_mDP.htm",
+          "locator": "附录11.2，逐行对照 Oppenheim 1956 第263、308页及图版1"
+        }
+      ],
+      "vector_ids": [
+        "MDM-01",
+        "MDM-02",
+        "MDM-03",
+        "MDM-04"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "梦书条件句没有具名个案后续核实。译词异读保留在记录中。"
+    },
+    "eg.dream": {
+      "entry_id": "eg.dream",
+      "level": "recorded",
+      "scope": "查询馆方可对读的两个梦象，将写本的好坏词和后文释辞分开。",
+      "inputs": {
+        "motif": "look_out_window 或 bed_on_fire"
+      },
+      "queryable_fields": [
+        "witness",
+        "motif",
+        "edition_verdict",
+        "edition_consequence",
+        "negative_in_red"
+      ],
+      "source_pages": [
+        {
+          "source_id": "eg-dream-bm",
+          "url": "https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug?hl=en",
+          "locator": "Papyrus Chester Beatty III 正面，馆方介绍列举的两个条目"
+        }
+      ],
+      "vector_ids": [
+        "EDM-01",
+        "EDM-02"
+      ],
+      "verification_files": [
+        "verify.py",
+        "vectors.json"
+      ],
+      "gap": "negative_in_red标记坏兆的判词用红字，不指整句颜色。没有实际梦者或可评分的结局。"
+    }
+  }
+}

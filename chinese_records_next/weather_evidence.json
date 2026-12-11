@@ -1,0 +1,203 @@
+{
+  "sources": {
+    "S27": {
+      "title": "《史记》卷二十七《天官书》，岁始占",
+      "url": "https://zh.wikisource.org/wiki/史記/卷027",
+      "scope": "正旦来风八向和一日五个时段所配谷物。",
+      "rights": "古籍事实，本包自写提要。"
+    },
+    "S27VAR": {
+      "title": "《史记旧注平议》，西北条",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NLC416-02jh004413-14566_史記舊注平議.pdf#page=138",
+      "scope": "西北条的戎菽及小雨异文，不擅自择定。",
+      "rights": "只提供影像链接。"
+    },
+    "F4": {
+      "title": "《风角书》卷四《京房八风占》",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01026813/chapter/1lb9j6tpdbkzu",
+      "scope": "风名、方位、八卦及对应节气；校读本未见的风声频率不推算。",
+      "rights": "古籍事实，自编索引；页面及现代译注不再分发。"
+    },
+    "F4SCAN": {
+      "title": "《武备志》卷163–167，日本国立公文书馆藏影像",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/NAJDA-299-0239_武備志_卷163-167.pdf#page=56",
+      "scope": "所收八方风名、时段的一份异载。",
+      "rights": "仅链接，无书影。"
+    },
+    "YUXIA": {
+      "title": "《玉匣记》杂占篇固定修订，鹊噪法、犬嚎法及鸦鸣鹊噪方向",
+      "url": "https://zh.wikisource.org/w/index.php?title=玉匣記&oldid=2637999",
+      "scope": "十二时辰的书面类别；犬嚎的寅卯两项另明仰天。",
+      "rights": "原书于该页标公有领域；程序仅提供自行编写的类别说明，不复制网站标点、整表或版面。"
+    },
+    "WYG6": {
+      "title": "《逸周书》文渊阁四库全书本卷六，时训解第五十二；汉籍リポジトリ固定提交",
+      "url": "https://github.com/kanripo/KR2d0001/blob/3777512ddcd7fdbc2c06d4b986ea5ac105e98836/KR2d0001_006.txt",
+      "scope": "影像叶码2a至5b。依本版的源次序、特有名物与缺文写出24组、72个候位；没有移入其他本子不同的候序或补字。",
+      "rights": "仅分发本包自撰的中文摘要、名物和定位。未分发上游转写文件、现代校注或书影。"
+    },
+    "SHIXUN2": {
+      "title": "《逸周书》卷六《时训解》另一刊本影像",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/SSID-10483103_二十五別史_1_逸周書.pdf#page=68",
+      "scope": "用于异本对读，本版计算一律固定WYG6。",
+      "rights": "仅链接。"
+    },
+    "IEM": {
+      "title": "Iowa Environmental Mesonet，VHHH 的机场例行天气报告存档",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=VHHH&data=drct&data=metar&year1=2024&month1=2&day1=10&year2=2024&month2=2&day2=11&tz=Asia%2FHong_Kong&format=onlycomma&report_type=3&report_type=4",
+      "scope": "香港国际机场VHHH，2024-02-10 07:00 当地（前日23:00 UTC），风向020°。",
+      "rights": "仅列实测风向、时间、站号和必要的报文组，不转发整库。"
+    },
+    "HKO": {
+      "title": "香港天文台2024公历与农历日期对照表",
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt",
+      "scope": "2月4日立春；2月10日为农历正月初一。",
+      "rights": "仅用两个历日事实。"
+    },
+    "INAT": {
+      "title": "胡正恆（Jackson Hu）iNaturalist 观测 352732108",
+      "url": "https://www.inaturalist.org/observations/352732108",
+      "scope": "2026-04-24 台北时区15:12，Pica serica，音档编号1880739。",
+      "rights": "记录及音档原标 CC BY 4.0。本包仅列时间、物种、编号、署名，不分发或处理音频。"
+    },
+    "INATAPI": {
+      "title": "iNaturalist 观测元数据 JSON",
+      "url": "https://api.inaturalist.org/v1/observations/352732108",
+      "scope": "原记录 observed_time_zone、time_observed_at、taxon.name、sounds 及授权。",
+      "rights": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "methods": {
+    "cn.fengjiao": {
+      "title": "风角占",
+      "level": "partial",
+      "required_inputs": [
+        "固定版别",
+        "原录风的来向或实测真方位角",
+        "《天官书》法另需正月初一；可选原记日段"
+      ],
+      "fields": [
+        "八方风名、方向、卦与对应节气（风角书）",
+        "正旦古代关联、五时所配谷物（史记）"
+      ],
+      "limits": "两份传统分别出盘；不由事件结果反推风向，未模拟风角其他五音气色体系。",
+      "sources": [
+        "S27",
+        "S27VAR",
+        "F4",
+        "F4SCAN",
+        "IEM",
+        "HKO"
+      ]
+    },
+    "cn.birdcall": {
+      "title": "鸟鸣与禽兽征兆占",
+      "level": "partial",
+      "required_inputs": [
+        "《玉匣记》观测类型、原记时支或带时差的本地钟时；犬嚎寅卯另需仰天记录"
+      ],
+      "fields": [
+        "时支、时刻口径、古籍时辰索引、原书所列的观察条件"
+      ],
+      "limits": "限鹊噪、犬嚎两法；鸦鸣、鸟飞方向和一般动物异象不混入这两张时表。",
+      "sources": [
+        "YUXIA",
+        "INAT",
+        "INATAPI"
+      ]
+    },
+    "cn.phenology": {
+      "title": "物候征应",
+      "level": "partial",
+      "required_inputs": [
+        "《逸周书·时训解》节气、候序或节内日序；也可给同一历法下的节气首日和观察日；可选实际观测状态"
+      ],
+      "fields": [
+        "三候日序、候应名物、原书失候之说、实际观察是否匹配、原书残字"
+      ],
+      "limits": "采用每候五日的该书模型。无资料不得记为未出现，缺字输出空，古人所言动物转化为古代观念。",
+      "sources": [
+        "WYG6",
+        "SHIXUN2",
+        "HKO"
+      ]
+    }
+  },
+  "source_vectors": [
+    {
+      "id": "HK20240210-0700-WIND",
+      "kind": "实测气象记录回放",
+      "cluster": "HK20240210",
+      "method": "cn.fengjiao",
+      "source_ids": [
+        "IEM",
+        "HKO"
+      ],
+      "observed_facts": {
+        "station": "VHHH",
+        "observed_time": "2024-02-10T07:00:00+08:00",
+        "metar_time_group": "092300Z",
+        "metar_wind_group": "02010KT"
+      },
+      "inputs": {
+        "edition": "shiji_zhengdan",
+        "lunar_month": 1,
+        "lunar_day": 1,
+        "from_bearing": 20
+      },
+      "expected_fields": {
+        "wind_from": "北",
+        "traditional_association": "中等年成"
+      },
+      "note": "风的20°是实测。八方映射是本程序按最近45°的约定，古籍所说年成未以实测验证。"
+    },
+    {
+      "id": "INAT352732108-CALL",
+      "kind": "实有物种及录音时刻回放",
+      "cluster": "INAT352732108",
+      "method": "cn.birdcall",
+      "source_ids": [
+        "INAT",
+        "INATAPI"
+      ],
+      "observed_facts": {
+        "taxon": "Pica serica",
+        "source_observation_id": 352732108,
+        "source_sound_id": 1880739,
+        "local_time": "2026-04-24T15:12:00+08:00"
+      },
+      "inputs": {
+        "edition": "yuxia_magpie",
+        "observed_kind": "鹊噪",
+        "civil_datetime": "2026-04-24T15:12:00+08:00"
+      },
+      "expected_fields": {
+        "hour_branch": "申",
+        "traditional_association": "喜庆"
+      },
+      "note": "来源确认有喜鹊记录、声音和时间，未提供后来是否有喜事；未取声学细节或判断为何而鸣。"
+    },
+    {
+      "id": "HK20240210-TERM",
+      "kind": "历日计算，同日另一个方法的规则检查",
+      "cluster": "HK20240210",
+      "method": "cn.phenology",
+      "source_ids": [
+        "HKO",
+        "WYG6"
+      ],
+      "inputs": {
+        "term": "立春",
+        "term_start_date": "2024-02-04",
+        "observation_date": "2024-02-10",
+        "observation": "not_recorded"
+      },
+      "expected_fields": {
+        "ordinal": 2,
+        "expected_phenomenon_in_source": "蛰虫开始活动",
+        "applied_to_observation": null
+      },
+      "note": "天文台历日核对的是候序；当日该处昆虫活动未经记录。"
+    }
+  ]
+}

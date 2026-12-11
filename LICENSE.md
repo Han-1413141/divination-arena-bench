@@ -25,3 +25,13 @@ v1.3 的西洋卜问与大六壬采用重写的题面、盘面符号和由原始
 国际题面使用研究者整理的事实和问题。论坛原帖、牌面美术、参赛者全文答卷与赛题原图的权利由相应权利人保有。各分卷的作者、机构、史料及使用范围见[国际题源说明](docs/INTERNATIONAL_SOURCES.md)。日本射覆附卷的经文和转录分别保留其署名与许可，详见[四法附卷权利说明](jp_views/RIGHTS.md)。
 
 牌义库采用本项目撰写的中文解释；参照的传统及流派见[逐项来源](reference_cards/sources.json)。所附 Astronomy Engine、历算库和 Unicode 字表分别保留[星历软件许可](method_support/world_vendor/ASTRONOMY_ENGINE_LICENSE.txt)、[历算库许可](birth_support/sources/LICENSE-lunar-python.txt)和[字表许可](birth_support/sources/LICENSE-Unicode.txt)。
+
+## v1.4 新增资料
+
+波兰语和西班牙语论坛所涉牌图、帖子及反馈未取得整体再分发的开放许可。公开部分限自行整理的匿名问题、牌名及盘面观测、作答条件与组级人类成绩。逐题来源和揭晓留在隔离评分端。[两份附卷的来源条件](docs/西班牙语及波兰语塔罗论坛附卷.md)
+
+亚洲地区术数、中国简帛写本和器物观察程序各自列出底本、来源定位和可公开内容。表内博物馆编号和规则校例仅作查证输入。[亚洲地方术数](asia_records_next/RIGHTS.md) · [中国简帛及历史术数](chinese_records_next/RIGHTS.md) · [器物观察](object_records_next/RIGHTS.md) · [距骨碑刻](method_support/astragal_sources.md)
+
+海外器物包依各馆的藏品说明保留出处。两河星兆部分基于 ORACC 注释版的两条中文释义，署名和相同方式共享条件见包内说明。[世界器物和铭文的权利](method_support/world_records_next/README.md) · [年度盘、七征象星及 KP 的来源与权利](method_support/indic_next_sources.md)
+
+其余两份地区分包见[相马、太素脉法及身体征兆](chinese_final_observations/RIGHTS.md)和[彝族、伊班与斯高克伦材料](regional_final_observations/RIGHTS.md)。同案印度卜问只由原题的起问时地及已有星历程序重排。[两案重排与来源](prashna_pairs/README.md)

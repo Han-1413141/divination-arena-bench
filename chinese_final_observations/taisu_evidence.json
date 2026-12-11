@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "language": "zh-CN",
+  "sources": {
+    "SBB": {
+      "tier": "原刻本影像与馆藏编目",
+      "title": "柏林国立图书馆藏《家傳太素脉秘訣》二卷，Libri sin. 79，PPN3303598452",
+      "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0017",
+      "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN3303598452/manifest",
+      "use": "按馆方IIIF清单读取实物编号、卷次和叶码。九至十六帧为序，十七至一百一十四为上卷，一百一十五至二百一十七为下卷。第17帧题张太素述、刘伯详注。目录另记大业堂周如山、醉耕堂藏版。该本材料不确标年份。"
+    },
+    "SBB-THREE": {
+      "tier": "该原刻本逐叶定位及馆方OCR",
+      "title": "《家傳太素脉秘訣》上卷第五叶背、第六叶正（第26–27帧）",
+      "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0026",
+      "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN3303598452-00000026.ocr.xml",
+      "use": "实读馆方随原叶所附ALTO及下一叶，寸、关、尺三部见正文；关的若干字在OCR被错作闋，同页另有辨认无歧义的關。图中文字与正文交错，仅索引三部名称，不由OCR重建手别、脏腑对应或操作方法。"
+    },
+    "SBB-FOUR": {
+      "tier": "该原刻本逐叶定位及馆方OCR",
+      "title": "《家傳太素脉秘訣》上卷第八叶正背、第九叶正（第31–33帧）",
+      "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0031",
+      "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN3303598452-00000031.ocr.xml",
+      "use": "已读三帧馆方ALTO。第31帧列轻、重、清、浊及阴阳分组；第32帧分别释清、轻、浊，第33帧续释重。仅转写检索词和分组，不转录吉凶、疾病或疗法。"
+    },
+    "HUANG": {
+      "tier": "独立现代研究，用于分组佐证",
+      "title": "黄振海等《太素脉法源流与理论探微》，《中华中医药杂志》40卷9期",
+      "url": "https://www.sinomed.ac.cn/article.do?ui=2026105974",
+      "use": "论文区分以浮、沉、迟、数为名的四总，与以轻、清、重、浊为名的四营；后者与命理传统相关。只取其分类佐证，不作现实效验依据。"
+    },
+    "KYOTO": {
+      "tier": "馆藏实物目录",
+      "title": "京都大学附属图书馆，CiNii Books BB1917593X，万历二十七年安正堂本七卷四册",
+      "url": "https://ci.nii.ac.jp/ncid/BB1917593X",
+      "use": "逐册记录卷1–2、3–4、5–6、7的登录号和藏书号。七卷本与柏林二卷本分别查录；1599仅用于京都本。"
+    },
+    "NPM-SURVEY": {
+      "tier": "其他藏本的独立实物调查",
+      "title": "《故宮博物院所蔵の医薬古典籍》所列故观03455、03456",
+      "url": "https://square.umin.ac.jp/mayanagi/paper01/TaiwanKokyu.html",
+      "use": "调查记录同题七卷本卷首与万历己亥孟秋安正堂刘双松梓刊记，对京都本的题名、七卷与年份有旁证。故宫本为两册，故宫分册不移植到京都本。"
+    },
+    "NEIJING": {
+      "tier": "排除用的官方文化财目录",
+      "title": "日本文化厅《黄帝内経太素》卷二十一、二十七",
+      "url": "https://online.bunka.go.jp/heritages/detail/214199",
+      "use": "杨上善注《黄帝内经》的医学文献，原书三十卷。其书名与命理脉书不同，不作本术数原典。"
+    }
+  },
+  "methods": {
+    "cn.taisu": {
+      "level": "recorded",
+      "inputs": [
+        "edition、entry。柏林本可选卷次、寸关尺或四营名称；京都本可选四册的卷号区间。"
+      ],
+      "fields": [
+        "版本、所藏、卷数、影像起迄或释词位置、历史部位或阴阳组别；京都本另列该册登录号。"
+      ],
+      "sources": [
+        "SBB",
+        "SBB-THREE",
+        "SBB-FOUR",
+        "HUANG",
+        "KYOTO",
+        "NPM-SURVEY",
+        "NEIJING"
+      ],
+      "source_vectors": [
+        {
+          "id": "sbb-preface",
+          "source": "SBB",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "序"
+          },
+          "expected": {
+            "scan_range": [
+              9,
+              16
+            ]
+          }
+        },
+        {
+          "id": "sbb-upper",
+          "source": "SBB",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "上卷"
+          },
+          "expected": {
+            "scan_range": [
+              17,
+              114
+            ]
+          }
+        },
+        {
+          "id": "sbb-lower",
+          "source": "SBB",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "下卷"
+          },
+          "expected": {
+            "scan_range": [
+              115,
+              217
+            ]
+          }
+        },
+        {
+          "id": "sbb-cun",
+          "source": "SBB-THREE",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "寸"
+          },
+          "expected": {
+            "historical_position": "寸",
+            "scan_range": [
+              26,
+              27
+            ]
+          }
+        },
+        {
+          "id": "sbb-guan",
+          "source": "SBB-THREE",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "关"
+          },
+          "expected": {
+            "historical_position": "关",
+            "scan_range": [
+              26,
+              27
+            ]
+          }
+        },
+        {
+          "id": "sbb-chi",
+          "source": "SBB-THREE",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "尺"
+          },
+          "expected": {
+            "historical_position": "尺",
+            "scan_range": [
+              26,
+              27
+            ]
+          }
+        },
+        {
+          "id": "sbb-light",
+          "source": "SBB-FOUR",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "轻"
+          },
+          "expected": {
+            "traditional_yinyang": "阳",
+            "group_scan": 31,
+            "gloss_scan": 32
+          }
+        },
+        {
+          "id": "sbb-clear",
+          "source": "SBB-FOUR",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "清"
+          },
+          "expected": {
+            "traditional_yinyang": "阳",
+            "group_scan": 31,
+            "gloss_scan": 32
+          }
+        },
+        {
+          "id": "sbb-heavy",
+          "source": "SBB-FOUR",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "重"
+          },
+          "expected": {
+            "traditional_yinyang": "阴",
+            "group_scan": 31,
+            "gloss_scan": 33
+          }
+        },
+        {
+          "id": "sbb-turbid",
+          "source": "SBB-FOUR",
+          "inputs": {
+            "edition": "berlin_libri_sin_79",
+            "entry": "浊"
+          },
+          "expected": {
+            "traditional_yinyang": "阴",
+            "group_scan": 31,
+            "gloss_scan": 32
+          }
+        },
+        {
+          "id": "kyoto-1",
+          "source": "KYOTO",
+          "inputs": {
+            "edition": "kyoto_bb1917593x",
+            "entry": "卷一至二"
+          },
+          "expected": {
+            "juan": [
+              1,
+              2
+            ],
+            "accession": "48275"
+          }
+        },
+        {
+          "id": "kyoto-2",
+          "source": "KYOTO",
+          "inputs": {
+            "edition": "kyoto_bb1917593x",
+            "entry": "卷三至四"
+          },
+          "expected": {
+            "juan": [
+              3,
+              4
+            ],
+            "accession": "48275A"
+          }
+        },
+        {
+          "id": "kyoto-3",
+          "source": "KYOTO",
+          "inputs": {
+            "edition": "kyoto_bb1917593x",
+            "entry": "卷五至六"
+          },
+          "expected": {
+            "juan": [
+              5,
+              6
+            ],
+            "accession": "48275B"
+          }
+        },
+        {
+          "id": "kyoto-4",
+          "source": "KYOTO",
+          "inputs": {
+            "edition": "kyoto_bb1917593x",
+            "entry": "卷七"
+          },
+          "expected": {
+            "juan": [
+              7
+            ],
+            "accession": "48275C"
+          }
+        }
+      ],
+      "scope": "纯文献功能。版本在查询前固定，不接受病例、人口资料、脉搏数值、症状、疾病或发生结果。现未发现能同时给出事前观察、校验结果和比赛冠军成绩的同批题目。原书预言不作客观答案。",
+      "independent_observation_records": 0,
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    }
+  },
+  "rights": "仅发布自撰程序、书目事实、传统名词和逐叶定位。无整页影像、连续正文、馆方OCR文件、现代校注或论文转载。馆藏与论文链接只供核对。",
+  "scope": "文献层计十四次复核，按版本聚合为两部书。无独立结果、无冠军分数，不计模型准确率。"
+}

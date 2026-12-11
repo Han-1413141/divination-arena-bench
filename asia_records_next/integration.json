@@ -1,0 +1,205 @@
+{
+  "package": "asia_records_next",
+  "status": "verified_tools_only",
+  "public_allowlist": [
+    "__init__.py",
+    "__main__.py",
+    "asia_records.py",
+    "methods.json",
+    "fixtures.json",
+    "verify.py",
+    "validation.json",
+    "README.md",
+    "RIGHTS.md",
+    "integration.json"
+  ],
+  "offline_commands": [
+    "python asia_records.py list",
+    "python asia_records.py describe kr.tojeong",
+    "python verify.py"
+  ],
+  "python_api": "from asia_records_next import METHODS, describe, build",
+  "source_catalog": "methods.json",
+  "test_file": "verify.py",
+  "fixtures": "fixtures.json",
+  "formal_event_count": 0,
+  "adapters": [
+    {
+      "key": "jp.kiboku",
+      "entry_id": "jp.kiboku",
+      "level": "recorded",
+      "input": "每处町的编号、实际施灼方向，可附龟甲表面裂痕坐标",
+      "output": "各町方向序列、次数和三方向参照顺序",
+      "sources": [
+        "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1392/",
+        "https://opac.ll.chiba-u.jp/da/curator/100266/BA31027730_290_p099_KOK.pdf#page=7"
+      ],
+      "tests": "verify.py",
+      "edition": "tsushima_1696_compared",
+      "fixture_ids": [
+        "TSUSHIMA-DIRECTION-DEFINITION"
+      ]
+    },
+    {
+      "key": "jp.futomani",
+      "entry_id": "jp.futomani",
+      "level": "recorded",
+      "input": "原期次、肩胛侧、当年太占札或骨图标注的作物及刻度，可附裂痕坐标",
+      "output": "该期各作物的仪式预测刻度，原物侧别及有记录的裂纹",
+      "sources": [
+        "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93985501_08.pdf#page=59",
+        "https://musashimitakejinja.jp/wp-content/uploads/2025/12/48.pdf#page=8"
+      ],
+      "tests": "verify.py",
+      "edition": "musashi_mitake_1974_witness",
+      "fixture_ids": [
+        "MUSASHI-S49"
+      ]
+    },
+    {
+      "key": "kr.tojeong",
+      "entry_id": "kr.tojeong",
+      "level": "partial",
+      "input": "传统年龄、占年干支、与生日对应的月干支和日干支、该历月天数及出生农历日数；另支持2026年，仅给原载出生农历年、月、日即可",
+      "output": "查六十甲子三数表，得上中下数与144条的索引",
+      "sources": [
+        "https://folkency.nfm.go.kr/topic/detail/5167",
+        "https://sajusulsa.com/free/tojeong/table",
+        "https://www.isi.or.kr/data/b_data/%ED%95%AD%ED%86%A0%EC%82%AC%ED%95%98%ED%8E%B8.pdf#page=282",
+        "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026"
+      ],
+      "tests": "verify.py",
+      "edition": "sajusulsa_60_863",
+      "fixture_ids": [
+        "TOJEONG-2026-AGE25-01-01"
+      ]
+    },
+    {
+      "key": "kr.five",
+      "entry_id": "kr.five",
+      "level": "partial",
+      "input": "金木水火土五件中各自写字面的朝向，签木或钱币",
+      "output": "外露、隐藏的五行和目前核有的两种原例",
+      "sources": [
+        "https://encykorea.aks.ac.kr/Article/E0038604",
+        "https://www.nfm.go.kr/_Upload/BALGANBOOK/817/sesi01.pdf#page=39"
+      ],
+      "tests": "verify.py",
+      "edition": "nfm_aks_five_marked_faces",
+      "fixture_ids": [
+        "AKS-FIVE-ALL",
+        "AKS-FIVE-METAL"
+      ]
+    },
+    {
+      "key": "vn.yi",
+      "entry_id": "vn.yi",
+      "level": "computed",
+      "input": "每投三枚、连投六次，逐枚 ghi sấp/ngửa；输入契约明示首投初爻",
+      "output": "四类越南术语、本变爻、上下卦、变爻位置及文王卦序",
+      "sources": [
+        "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.21"
+      ],
+      "tests": "verify.py",
+      "edition": "phan_ke_binh_iii21_kim_tien",
+      "fixture_ids": [
+        "PHAN-FOUR-CAST-NAMES"
+      ]
+    },
+    {
+      "key": "vn.kieu",
+      "entry_id": "vn.kieu",
+      "level": "partial",
+      "input": "实用印本标识、打开页、该页分行、事前指定的行序与条数；或公开实录的行号",
+      "output": "返回所选页中的原句；出处确给绝对行号时才出行号",
+      "sources": [
+        "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.21",
+        "https://tuoitre.vn/giaoduc/boi-kieu-net-dep-van-hoa-cua-tet-viet-xua-108890760.htm"
+      ],
+      "tests": "verify.py",
+      "edition": "phan_ke_binh_requested_page_lines",
+      "fixture_ids": [
+        "KIEU-RECALLED-1506"
+      ]
+    },
+    {
+      "key": "vn.lots",
+      "entry_id": "vn.lots",
+      "level": "partial",
+      "input": "签棒号码，可附签纸号码",
+      "output": "在该寺100签本内核号，第一签可查见证本所录的两个天干、等第及典故",
+      "sources": [
+        "https://hoianheritage.net/uploads/download/files/ban-tin-2-2018.pdf#page=42"
+      ],
+      "tests": "verify.py",
+      "edition": "hoi_an_nam_ton_2018",
+      "fixture_ids": [
+        "HOIAN-NAMTON-01"
+      ]
+    },
+    {
+      "key": "ti.knot",
+      "entry_id": "ti.knot",
+      "level": "recorded",
+      "input": "实际六绳、一根较长绳的编号，每投四个两绳端结和左右手各两端，可附扭向和落向",
+      "output": "每投端点配对、手中绳端、次序；校验十二端排他且完备",
+      "sources": [
+        "https://pahar.in/pahar/Books%20and%20Articles/Tibet%20and%20China/1995%20Drung%2C%20Deu%20and%20Bon--Narrations%2C%20symbolic%20languages%20and%20the%20Bon%20tradition%20in%20ancient%20Tibet%20by%20Norbu%20s.pdf#page=213"
+      ],
+      "tests": "verify.py",
+      "edition": "norbu_shar_bu_rkya_drug",
+      "fixture_ids": [
+        "NORBU-ENDPOINT-DEFINITION"
+      ]
+    },
+    {
+      "key": "id.batak",
+      "entry_id": "id.batak",
+      "level": "partial",
+      "input": "Maass 图9原表月号1–13、日号1–30，可附逐格转录",
+      "output": "按原图13月行×30日列定位；已校读的格原样给出，区分空格、未录及有纹格。第15日为图式望日。",
+      "sources": [
+        "https://files.sciengine.com/pdfs/1440-2807/549053B3B7374930992BA5B7DBB6E27D.pdf#page=4",
+        "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc14-2-written-artefacts.pdf#page=29"
+      ],
+      "tests": "verify.py",
+      "edition": "maass_1924_fig1_via_gislen_fig9",
+      "fixture_ids": [
+        "MAASS-XIII-02",
+        "MAASS-I-03"
+      ]
+    },
+    {
+      "key": "lisu.lots",
+      "entry_id": "lisu.lots",
+      "level": "partial",
+      "input": "三轮实际分堆数，均依枯娃、尼玛、尼划排列",
+      "output": "检查自27签起始的取数，各列保留1或2签、手中可再分的签数与累计",
+      "sources": [
+        "https://journals.caf.ac.cn/data/article/sjzttx/preview/pdf/sjzttx_287.pdf#page=3",
+        "https://mzzj.yn.gov.cn/html/2015/minjianxinyang_0626/9650.html"
+      ],
+      "tests": "verify.py",
+      "edition": "jiushen_27_three_divisions",
+      "fixture_ids": [
+        "JIUSHEN-THREE-DIVISIONS"
+      ]
+    },
+    {
+      "key": "sui.shuishu",
+      "entry_id": "sui.shuishu",
+      "level": "partial",
+      "input": "中国农历常月，可附原历日",
+      "output": "贵州水书申报材料中的水历月、季节、月建、表列节名",
+      "sources": [
+        "https://www.saac.gov.cn/mowcn/cn/c100513/202312/bd7f23c06c8040babd1f4e379613dd6e/files/c583dc2b63444218851bab6f8d00d1cb.pdf#page=31",
+        "https://www.yuncunzhai.com/book/221359.jhtml"
+      ],
+      "tests": "verify.py",
+      "edition": "mowcap_shui_2022_months",
+      "fixture_ids": [
+        "SANDU-2014-DUAN"
+      ]
+    }
+  ]
+}

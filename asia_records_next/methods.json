@@ -1,0 +1,207 @@
+{
+  "jp.kiboku": {
+    "name": "对马龟卜",
+    "edition": "tsushima_1696_compared",
+    "mode": "recorded",
+    "input": "每处町的编号、实际施灼方向，可附龟甲表面裂痕坐标",
+    "output": "各町方向序列、次数和三方向参照顺序",
+    "help": "对马版的第一段从ト向ホ，随后向カミ、エミ，各三次。烧灼位置、对面的裂痕分别记录。",
+    "gap": "未取得一套可对照揭晓事实的龟甲、兆竹读数及判例。顺序栏是所据版本说明，不替原物补画裂纹。",
+    "sources": [
+      {
+        "id": "TSUSHIMA",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1392/"
+      },
+      {
+        "id": "TSUSHIMA_STUDY",
+        "url": "https://opac.ll.chiba-u.jp/da/curator/100266/BA31027730_290_p099_KOK.pdf#page=7"
+      }
+    ]
+  },
+  "jp.futomani": {
+    "name": "武藏御岳神社太占",
+    "edition": "musashi_mitake_1974_witness",
+    "mode": "recorded",
+    "input": "原期次、肩胛侧、当年太占札或骨图标注的作物及刻度，可附裂痕坐标",
+    "output": "该期各作物的仪式预测刻度，原物侧别及有记录的裂纹",
+    "help": "刻度是仪式在收获前公示的预测。昭和四十九年原案图二有当年分项刻度。",
+    "gap": "历史考察说左肩，神社另一篇说明说右肩，原物未标明时保留未记。没有从裂纹自动推断刻度的传承规则，也无相同地块的收成核对。",
+    "sources": [
+      {
+        "id": "MITAKE",
+        "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93985501_08.pdf#page=59"
+      },
+      {
+        "id": "MITAKE_RIGHT",
+        "url": "https://musashimitakejinja.jp/wp-content/uploads/2025/12/48.pdf#page=8"
+      }
+    ]
+  },
+  "kr.tojeong": {
+    "name": "韩国土亭秘诀",
+    "edition": "sajusulsa_60_863",
+    "mode": "partial",
+    "input": "传统年龄、占年干支、与生日对应的月干支和日干支、该历月天数及出生农历日数；另支持2026年，仅给原载出生农历年、月、日即可",
+    "output": "查六十甲子三数表，得上中下数与144条的索引",
+    "help": "太岁加岁数除八，月建加当月日数除六，日辰加生日日数除三。余零分别计八、六、三。",
+    "gap": "固定使用所列韩文六十行表。仁川地方志丙子日数十七，所用表为十六。不得混表；2026年另内置韩历十二个朔日与干支；未收异年闰月或出生公历时刻的对换，也未收144条全文。",
+    "sources": [
+      {
+        "id": "NFM_TOJEONG",
+        "url": "https://folkency.nfm.go.kr/topic/detail/5167"
+      },
+      {
+        "id": "KOREAN_TABLE",
+        "url": "https://sajusulsa.com/free/tojeong/table"
+      },
+      {
+        "id": "INCHEON",
+        "url": "https://www.isi.or.kr/data/b_data/%ED%95%AD%ED%86%A0%EC%82%AC%ED%95%98%ED%8E%B8.pdf#page=282"
+      },
+      {
+        "id": "KASI_2026",
+        "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026"
+      }
+    ]
+  },
+  "kr.five": {
+    "name": "韩国岁时五行占",
+    "edition": "nfm_aks_five_marked_faces",
+    "mode": "partial",
+    "input": "金木水火土五件中各自写字面的朝向，签木或钱币",
+    "output": "外露、隐藏的五行和目前核有的两种原例",
+    "help": "当地将五字分别书在五枚木片的内面，亦有五枚钱的方法，掷后按显字组合查例。",
+    "gap": "已见31种非空组合的记述，释例只核到全现与独金。五字皆不显保留为无释例，不借用柶占。",
+    "sources": [
+      {
+        "id": "FIVE",
+        "url": "https://encykorea.aks.ac.kr/Article/E0038604"
+      },
+      {
+        "id": "NFM_FIVE",
+        "url": "https://www.nfm.go.kr/_Upload/BALGANBOOK/817/sesi01.pdf#page=39"
+      }
+    ]
+  },
+  "vn.yi": {
+    "name": "越南金钱卜",
+    "edition": "phan_ke_binh_iii21_kim_tien",
+    "mode": "computed",
+    "input": "每投三枚、连投六次，逐枚 ghi sấp/ngửa；输入契约明示首投初爻",
+    "output": "四类越南术语、本变爻、上下卦、变爻位置及文王卦序",
+    "help": "按潘继炳《越南风俗》三枚同仰为 trùng，同覆为 giao，两仰为 đơn，一仰为 sách。接口保留当地掷面名，不把英美硬币的 heads/tails 等同字面。",
+    "gap": "只处理书中的金钱卜。该书的蓍草占、拆字与此分开。本卦变卦的后续占辞尚未收录。",
+    "sources": [
+      {
+        "id": "PHAN",
+        "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.21"
+      }
+    ]
+  },
+  "vn.kieu": {
+    "name": "越南《翘传》书占",
+    "edition": "phan_ke_binh_requested_page_lines",
+    "mode": "partial",
+    "input": "实用印本标识、打开页、该页分行、事前指定的行序与条数；或公开实录的行号",
+    "output": "返回所选页中的原句；出处确给绝对行号时才出行号",
+    "help": "按潘继炳所记先定读哪行、读几句，再按实际打开那一页取文。可查2025年报道里作者亲历的第1506行。",
+    "gap": "实录未给版次及页码，不替作者补页。换版本时必须提供新页的分行，不使用随机抽诗。",
+    "sources": [
+      {
+        "id": "PHAN",
+        "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.21"
+      },
+      {
+        "id": "KIEU_EX",
+        "url": "https://tuoitre.vn/giaoduc/boi-kieu-net-dep-van-hoa-cua-tet-viet-xua-108890760.htm"
+      }
+    ]
+  },
+  "vn.lots": {
+    "name": "会安南宗寺关圣签",
+    "edition": "hoi_an_nam_ton_2018",
+    "mode": "partial",
+    "input": "签棒号码，可附签纸号码",
+    "output": "在该寺100签本内核号，第一签可查见证本所录的两个天干、等第及典故",
+    "help": "现场签本整理者在会安文化遗产管理保护中心刊物中记载第一签与百签体例。",
+    "gap": "只校到第一签印刷字段，其余99号不自动补签文。不是台湾、香港关帝签的通行对照。",
+    "sources": [
+      {
+        "id": "HOIAN",
+        "url": "https://hoianheritage.net/uploads/download/files/ban-tin-2-2018.pdf#page=42"
+      }
+    ]
+  },
+  "ti.knot": {
+    "name": "藏地六绳绳卜",
+    "edition": "norbu_shar_bu_rkya_drug",
+    "mode": "recorded",
+    "input": "实际六绳、一根较长绳的编号，每投四个两绳端结和左右手各两端，可附扭向和落向",
+    "output": "每投端点配对、手中绳端、次序；校验十二端排他且完备",
+    "help": "南喀诺布记六绳法，各绳两端，四结共八端，左右手各持两端，可连记至十三投。A至F为录入时分配的物件号。",
+    "gap": "只有六绳规则见证及部分结名描述，未取得有授权的全结型图、某场真实端点或所有占辞。不根据连接图猜传统结名。",
+    "sources": [
+      {
+        "id": "NORBU",
+        "url": "https://pahar.in/pahar/Books%20and%20Articles/Tibet%20and%20China/1995%20Drung%2C%20Deu%20and%20Bon--Narrations%2C%20symbolic%20languages%20and%20the%20Bon%20tradition%20in%20ancient%20Tibet%20by%20Norbu%20s.pdf#page=213"
+      }
+    ]
+  },
+  "id.batak": {
+    "name": "巴塔克 porhalaan 历占",
+    "edition": "maass_1924_fig1_via_gislen_fig9",
+    "mode": "partial",
+    "input": "Maass 图9原表月号1–13、日号1–30，可附逐格转录",
+    "output": "按原图13月行×30日列定位；已校读的格原样给出，区分空格、未录及有纹格。第15日为图式望日。",
+    "help": "本版图9的底行明确写XIII，顶部编号止于30；参照藏品另有12行版本，不能覆盖这张图。以图上标记定位，不把望日解释成现代天文精确月相。",
+    "gap": "仅对照原图转录少量清楚的格纹，未逐格校到全图或获得传统全套释义。",
+    "sources": [
+      {
+        "id": "MAASS",
+        "url": "https://files.sciengine.com/pdfs/1440-2807/549053B3B7374930992BA5B7DBB6E27D.pdf#page=4"
+      },
+      {
+        "id": "ZOLLO",
+        "url": "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc14-2-written-artefacts.pdf#page=29"
+      }
+    ]
+  },
+  "lisu.lots": {
+    "name": "傈僳族酒申竹签卦",
+    "edition": "jiushen_27_three_divisions",
+    "mode": "partial",
+    "input": "三轮实际分堆数，均依枯娃、尼玛、尼划排列",
+    "output": "检查自27签起始的取数，各列保留1或2签、手中可再分的签数与累计",
+    "help": "枯娃为问者、尼玛居中、尼划为所问对象。成对移入手中，留一或二，持手中签重分。各次实分须来自原案。",
+    "gap": "民族志综述未刊完整一次的三轮分堆数和相应结果。单测分堆专供查错，不作为真实占卦。",
+    "sources": [
+      {
+        "id": "LISU_PLANTS",
+        "url": "https://journals.caf.ac.cn/data/article/sjzttx/preview/pdf/sjzttx_287.pdf#page=3"
+      },
+      {
+        "id": "LISU_YN",
+        "url": "https://mzzj.yn.gov.cn/html/2015/minjianxinyang_0626/9650.html"
+      }
+    ]
+  },
+  "sui.shuishu": {
+    "name": "贵州水书历表",
+    "edition": "mowcap_shui_2022_months",
+    "mode": "partial",
+    "input": "中国农历常月，可附原历日",
+    "output": "贵州水书申报材料中的水历月、季节、月建、表列节名",
+    "help": "表中农历九月对应水历正月，两套月序相差八个月。按原表计算十二个常月。",
+    "gap": "表只说明常月映射。村寨过端分批，系统不据某个亥日猜村寨节日，不补闰月或替水书先生选日。",
+    "sources": [
+      {
+        "id": "SHUI",
+        "url": "https://www.saac.gov.cn/mowcn/cn/c100513/202312/bd7f23c06c8040babd1f4e379613dd6e/files/c583dc2b63444218851bab6f8d00d1cb.pdf#page=31"
+      },
+      {
+        "id": "SHUI_DUAN",
+        "url": "https://www.yuncunzhai.com/book/221359.jhtml"
+      }
+    ]
+  }
+}

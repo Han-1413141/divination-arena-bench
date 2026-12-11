@@ -1,0 +1,1437 @@
+{
+  "kremna_five_astragals": {
+    "entry_id": "gr.lots",
+    "entry_point": "method_support.astragal",
+    "level": "partial",
+    "requirements": [
+      "witness",
+      "faces"
+    ],
+    "scope": "克雷姆纳五距骨法的56种点数组合，本版已核9条碑文，可查神名及传统含义。",
+    "implementation": "method_support/astragal.py",
+    "verification": "tests/test_astragal.py",
+    "guide": "method_support/astragal_sources.md",
+    "source_links": [
+      {
+        "title": "克雷姆纳原碑 IK Central Pisidia 5",
+        "url": "https://inscriptions.packhum.org/text/345301"
+      }
+    ]
+  },
+  "jp.kiboku": {
+    "entry_id": "jp.kiboku",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "recorded",
+    "requirements": [
+      "每处町的编号、实际施灼方向，可附龟甲表面裂痕坐标"
+    ],
+    "scope": "各町方向序列、次数和三方向参照顺序",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1392/",
+        "title": "jp.kiboku 版本来源 1"
+      },
+      {
+        "url": "https://opac.ll.chiba-u.jp/da/curator/100266/BA31027730_290_p099_KOK.pdf#page=7",
+        "title": "jp.kiboku 版本来源 2"
+      }
+    ]
+  },
+  "jp.futomani": {
+    "entry_id": "jp.futomani",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "recorded",
+    "requirements": [
+      "原期次、肩胛侧、当年太占札或骨图标注的作物及刻度，可附裂痕坐标"
+    ],
+    "scope": "该期各作物的仪式预测刻度，原物侧别及有记录的裂纹",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93985501_08.pdf#page=59",
+        "title": "jp.futomani 版本来源 1"
+      },
+      {
+        "url": "https://musashimitakejinja.jp/wp-content/uploads/2025/12/48.pdf#page=8",
+        "title": "jp.futomani 版本来源 2"
+      }
+    ]
+  },
+  "kr.tojeong": {
+    "entry_id": "kr.tojeong",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "传统年龄、占年干支、与生日对应的月干支和日干支、该历月天数及出生农历日数；另支持2026年，仅给原载出生农历年、月、日即可"
+    ],
+    "scope": "查六十甲子三数表，得上中下数与144条的索引",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://folkency.nfm.go.kr/topic/detail/5167",
+        "title": "kr.tojeong 版本来源 1"
+      },
+      {
+        "url": "https://sajusulsa.com/free/tojeong/table",
+        "title": "kr.tojeong 版本来源 2"
+      },
+      {
+        "url": "https://www.isi.or.kr/data/b_data/%ED%95%AD%ED%86%A0%EC%82%AC%ED%95%98%ED%8E%B8.pdf#page=282",
+        "title": "kr.tojeong 版本来源 3"
+      },
+      {
+        "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026",
+        "title": "kr.tojeong 版本来源 4"
+      }
+    ]
+  },
+  "kr.five": {
+    "entry_id": "kr.five",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "金木水火土五件中各自写字面的朝向，签木或钱币"
+    ],
+    "scope": "外露、隐藏的五行和目前核有的两种原例",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://encykorea.aks.ac.kr/Article/E0038604",
+        "title": "kr.five 版本来源 1"
+      },
+      {
+        "url": "https://www.nfm.go.kr/_Upload/BALGANBOOK/817/sesi01.pdf#page=39",
+        "title": "kr.five 版本来源 2"
+      }
+    ]
+  },
+  "vn.yi": {
+    "entry_id": "vn.yi",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "computed",
+    "requirements": [
+      "每投三枚、连投六次，逐枚 ghi sấp/ngửa；输入契约明示首投初爻"
+    ],
+    "scope": "四类越南术语、本变爻、上下卦、变爻位置及文王卦序",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.21",
+        "title": "vn.yi 版本来源 1"
+      }
+    ]
+  },
+  "vn.kieu": {
+    "entry_id": "vn.kieu",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "实用印本标识、打开页、该页分行、事前指定的行序与条数；或公开实录的行号"
+    ],
+    "scope": "返回所选页中的原句；出处确给绝对行号时才出行号",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.21",
+        "title": "vn.kieu 版本来源 1"
+      },
+      {
+        "url": "https://tuoitre.vn/giaoduc/boi-kieu-net-dep-van-hoa-cua-tet-viet-xua-108890760.htm",
+        "title": "vn.kieu 版本来源 2"
+      }
+    ]
+  },
+  "vn.lots": {
+    "entry_id": "vn.lots",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "签棒号码，可附签纸号码"
+    ],
+    "scope": "在该寺100签本内核号，第一签可查见证本所录的两个天干、等第及典故",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://hoianheritage.net/uploads/download/files/ban-tin-2-2018.pdf#page=42",
+        "title": "vn.lots 版本来源 1"
+      }
+    ]
+  },
+  "ti.knot": {
+    "entry_id": "ti.knot",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "recorded",
+    "requirements": [
+      "实际六绳、一根较长绳的编号，每投四个两绳端结和左右手各两端，可附扭向和落向"
+    ],
+    "scope": "每投端点配对、手中绳端、次序；校验十二端排他且完备",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://pahar.in/pahar/Books%20and%20Articles/Tibet%20and%20China/1995%20Drung%2C%20Deu%20and%20Bon--Narrations%2C%20symbolic%20languages%20and%20the%20Bon%20tradition%20in%20ancient%20Tibet%20by%20Norbu%20s.pdf#page=213",
+        "title": "ti.knot 版本来源 1"
+      }
+    ]
+  },
+  "id.batak": {
+    "entry_id": "id.batak",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "Maass 图9原表月号1–13、日号1–30，可附逐格转录"
+    ],
+    "scope": "按原图13月行×30日列定位；已校读的格原样给出，区分空格、未录及有纹格。第15日为图式望日。",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://files.sciengine.com/pdfs/1440-2807/549053B3B7374930992BA5B7DBB6E27D.pdf#page=4",
+        "title": "id.batak 版本来源 1"
+      },
+      {
+        "url": "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc14-2-written-artefacts.pdf#page=29",
+        "title": "id.batak 版本来源 2"
+      }
+    ]
+  },
+  "lisu.lots": {
+    "entry_id": "lisu.lots",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "三轮实际分堆数，均依枯娃、尼玛、尼划排列"
+    ],
+    "scope": "检查自27签起始的取数，各列保留1或2签、手中可再分的签数与累计",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://journals.caf.ac.cn/data/article/sjzttx/preview/pdf/sjzttx_287.pdf#page=3",
+        "title": "lisu.lots 版本来源 1"
+      },
+      {
+        "url": "https://mzzj.yn.gov.cn/html/2015/minjianxinyang_0626/9650.html",
+        "title": "lisu.lots 版本来源 2"
+      }
+    ]
+  },
+  "sui.shuishu": {
+    "entry_id": "sui.shuishu",
+    "entry_point": "asia_records_next",
+    "builder_module": "asia_records_next",
+    "level": "partial",
+    "requirements": [
+      "中国农历常月，可附原历日"
+    ],
+    "scope": "贵州水书申报材料中的水历月、季节、月建、表列节名",
+    "implementation": "asia_records_next/__init__.py",
+    "verification": "asia_records_next/verify.py",
+    "guide": "asia_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.saac.gov.cn/mowcn/cn/c100513/202312/bd7f23c06c8040babd1f4e379613dd6e/files/c583dc2b63444218851bab6f8d00d1cb.pdf#page=31",
+        "title": "sui.shuishu 版本来源 1"
+      },
+      {
+        "url": "https://www.yuncunzhai.com/book/221359.jhtml",
+        "title": "sui.shuishu 版本来源 2"
+      }
+    ]
+  },
+  "eu.pendulum": {
+    "entry_id": "eu.pendulum",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "器物",
+      "动向",
+      "可选校准和原始轨迹"
+    ],
+    "scope": "按实测摆动、事前编码和闭合轨迹的带符号面积整理结果。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://mucem.org/notice/c/16079/",
+        "title": "eu.pendulum 版本来源 1"
+      },
+      {
+        "url": "https://collection.powerhouse.com.au/object/71301",
+        "title": "eu.pendulum 版本来源 2"
+      }
+    ]
+  },
+  "eu.tea": {
+    "entry_id": "eu.tea",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "partial",
+    "requirements": [
+      "饮料及版本",
+      "杯/碟",
+      "痕迹与部位",
+      "可选照片钟向和杯柄钟向"
+    ],
+    "scope": "按传本分别整理杯底、杯壁、杯沿或杯碟的残渣标注。高地占者本还支持杯柄基准方位。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241-images.html",
+        "title": "eu.tea 版本来源 1"
+      },
+      {
+        "url": "https://museumofwitchcraftandmagic.co.uk/object/cup-amp-saucer-2/",
+        "title": "eu.tea 版本来源 2"
+      },
+      {
+        "url": "https://ich.unesco.org/doc/src/Signed%20periodic%20report%20-%20Periodic%20report-53872.pdf#page=204",
+        "title": "eu.tea 版本来源 3"
+      },
+      {
+        "url": "https://teda.ktb.gov.tr/Eklenti/6594%2Cturkishcoffeeculturepdf.pdf#page=101",
+        "title": "eu.tea 版本来源 4"
+      }
+    ]
+  },
+  "eu.scry": {
+    "entry_id": "eu.scry",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "介质",
+      "场景",
+      "有序所见"
+    ],
+    "scope": "实录观察者报告的先后、位置与经过时间，可登记没有形象报告的器物。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co104490/john-dees-crystal-europe-1582-amulet",
+        "title": "eu.scry 版本来源 1"
+      },
+      {
+        "url": "https://etheses.bham.ac.uk/id/eprint/3149/1/Whitby82PhD1.pdf#page=150",
+        "title": "eu.scry 版本来源 2"
+      }
+    ]
+  },
+  "cn.object": {
+    "entry_id": "cn.object",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "器物编号",
+      "材质",
+      "部位与特征",
+      "可选带单位尺寸"
+    ],
+    "scope": "材质、可见特征与位置；将实测尺寸换算为毫米。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://ctext.org/han-shu/yi-wen-zhi/zh",
+        "title": "cn.object 版本来源 1"
+      },
+      {
+        "url": "https://art.seattleartmuseum.org/objects/15205/mirror",
+        "title": "cn.object 版本来源 2"
+      }
+    ]
+  },
+  "cn.body": {
+    "entry_id": "cn.body",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "视角",
+      "部位",
+      "姿态标记",
+      "可选图像相对坐标"
+    ],
+    "scope": "按有权材料中的姿势、视角、区域和位置登记。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NLC416-13jh001662-59167_神相全編.pdf",
+        "title": "cn.body 版本来源 1"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第635卷",
+        "title": "cn.body 版本来源 2"
+      }
+    ]
+  },
+  "cn.boneface": {
+    "entry_id": "cn.boneface",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "视角",
+      "部位",
+      "所见或图题",
+      "可选坐标"
+    ],
+    "scope": "登记古图或获准材料中所标骨部与视角。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NLC416-13jh001662-59167_神相全編.pdf",
+        "title": "cn.boneface 版本来源 1"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第642卷",
+        "title": "cn.boneface 版本来源 2"
+      }
+    ]
+  },
+  "cn.mole": {
+    "entry_id": "cn.mole",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "视角",
+      "区域",
+      "点位标注"
+    ],
+    "scope": "逐点登记已标明的区域、位置与同区数量。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第642卷",
+        "title": "cn.mole 版本来源 1"
+      }
+    ]
+  },
+  "cn.voice": {
+    "entry_id": "cn.voice",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "声音材料标识",
+      "起止毫秒",
+      "声音/停顿或已标升降"
+    ],
+    "scope": "登记声源时段与人工标注，计算时长。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NLC416-13jh001662-59167_神相全編.pdf",
+        "title": "cn.voice 版本来源 1"
+      },
+      {
+        "url": "https://commons.wikimedia.org/w/index.php?title=File:En-us-example.ogg&oldid=1229130917",
+        "title": "cn.voice 版本来源 2"
+      }
+    ]
+  },
+  "cn.medicine_lot": {
+    "entry_id": "cn.medicine_lot",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "partial",
+    "requirements": [
+      "典藏版号",
+      "签号"
+    ],
+    "scope": "广济宫25面印版的馆藏版号和签号双向索引。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.008.0758.0001",
+        "title": "cn.medicine_lot 版本来源 1"
+      }
+    ]
+  },
+  "cn.birdlot": {
+    "entry_id": "cn.birdlot",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "recorded",
+    "requirements": [
+      "牌组版本",
+      "实取牌序",
+      "可选有无放回"
+    ],
+    "scope": "金灵子24牌本，登记鸟实际取出的各牌号、先后与是否放回。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.ncc.com.tw/books/goods.php?id=327",
+        "title": "cn.birdlot 版本来源 1"
+      },
+      {
+        "url": "https://udn.com/news/story/7272/8608550",
+        "title": "cn.birdlot 版本来源 2"
+      }
+    ]
+  },
+  "cn.rice": {
+    "entry_id": "cn.rice",
+    "entry_point": "object_records_next",
+    "builder_module": "object_records_next",
+    "level": "partial",
+    "requirements": [
+      "版本",
+      "依序三把粒数",
+      "可选盘位"
+    ],
+    "scope": "三种具名取数法复算本卦、变爻和之卦。文物辞典所记1080粒三盘本仅保存取米量与盘位。",
+    "implementation": "object_records_next/__init__.py",
+    "verification": "object_records_next/verify.py",
+    "guide": "object_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://kunde.org.tw/talk-01.htm",
+        "title": "cn.rice 版本来源 1"
+      },
+      {
+        "url": "https://www.kingstone.com.tw/basic/2800000094239/",
+        "title": "cn.rice 版本来源 2"
+      },
+      {
+        "url": "https://blog.udn.com/hark6510/4367880",
+        "title": "cn.rice 版本来源 3"
+      },
+      {
+        "url": "https://dict.th.gov.tw/detailPage.aspx?Ca=115&ID=892",
+        "title": "cn.rice 版本来源 4"
+      }
+    ]
+  },
+  "cn.bahui": {
+    "entry_id": "cn.bahui",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "edition 取 beida_han_suiwei、kanyujing_lishimingyuan 或 qian_daxin；month 常月序数1–12；day_ganzhi 可选，须为有效六十甲子"
+    ],
+    "scope": "汉简当月原载会名、干支或单支；两家推法的阴建、阳建、取干支位置、大会日；《堪舆经》另给小会日；可选事前日干支与列日比对",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/bone_cal_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://ccsndb.ncl.edu.tw/nclccs/pdf/01_041_004_01_10.pdf",
+        "title": "cn.bahui 版本来源 1"
+      }
+    ]
+  },
+  "cn.birdcall": {
+    "entry_id": "cn.birdcall",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "《玉匣记》观测类型、原记时支或带时差的本地钟时；犬嚎寅卯另需仰天记录"
+    ],
+    "scope": "时支、时刻口径、古籍时辰索引、原书所列的观察条件",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/weather_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://zh.wikisource.org/w/index.php?title=玉匣記&oldid=2637999",
+        "title": "cn.birdcall 版本来源 1"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/352732108",
+        "title": "cn.birdcall 版本来源 2"
+      },
+      {
+        "url": "https://api.inaturalist.org/v1/observations/352732108",
+        "title": "cn.birdcall 版本来源 3"
+      }
+    ]
+  },
+  "cn.chickenbone": {
+    "entry_id": "cn.chickenbone",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "lingwai：left/right 为每侧签形观察数组，缺失为 null；每项含 shape、alignment、distance；dazhai_tao：left_holes/right_holes 为已观察的主客两骨签孔数；symmetric 表示数相同且位置对称，未知为 null；topic 为原记事项；reported_excessive 可为 true、false 或 null"
+    ],
+    "scope": "左右骨角色、逐签原记倾向；大寨本显示数量关系、对称情况及原调查所记的事项差异",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/bone_cal_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.shidianguji.com/book/SK1079/chapter/1lxud5ul37rwq",
+        "title": "cn.chickenbone 版本来源 1"
+      },
+      {
+        "url": "https://html.rhhz.net/society/html/2013-2-03.htm",
+        "title": "cn.chickenbone 版本来源 2"
+      }
+    ]
+  },
+  "cn.congchen": {
+    "entry_id": "cn.congchen",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "edition = jiudian_lijiahao；xia_month 为夏历常月1–12；day_branch 可选，给单个值日地支"
+    ],
+    "scope": "月建、十二值日顺序、当日支名、缺字和补字状态",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/bone_cal_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/3149UTxdruk.pdf#page=4",
+        "title": "cn.congchen 版本来源 1"
+      },
+      {
+        "url": "https://fdgwz.org.cn/Web/Show/862",
+        "title": "cn.congchen 版本来源 2"
+      }
+    ]
+  },
+  "cn.fengjiao": {
+    "entry_id": "cn.fengjiao",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "固定版别；原录风的来向或实测真方位角；《天官书》法另需正月初一；可选原记日段"
+    ],
+    "scope": "八方风名、方向、卦与对应节气（风角书）；正旦古代关联、五时所配谷物（史记）",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/weather_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷027",
+        "title": "cn.fengjiao 版本来源 1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NLC416-02jh004413-14566_史記舊注平議.pdf#page=138",
+        "title": "cn.fengjiao 版本来源 2"
+      },
+      {
+        "url": "https://www.shidianguji.com/zh/book/CADAL01026813/chapter/1lb9j6tpdbkzu",
+        "title": "cn.fengjiao 版本来源 3"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/NAJDA-299-0239_武備志_卷163-167.pdf#page=56",
+        "title": "cn.fengjiao 版本来源 4"
+      },
+      {
+        "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=VHHH&data=drct&data=metar&year1=2024&month1=2&day1=10&year2=2024&month2=2&day2=11&tz=Asia%2FHong_Kong&format=onlycomma&report_type=3&report_type=4",
+        "title": "cn.fengjiao 版本来源 5"
+      },
+      {
+        "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt",
+        "title": "cn.fengjiao 版本来源 6"
+      }
+    ]
+  },
+  "cn.lai": {
+    "entry_id": "cn.lai",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "实际来问时支与占病题型"
+    ],
+    "scope": "所对应的十二时来占病条目，分别记身体主题与写本信仰名目",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/dunhuang_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "title": "cn.lai 版本来源 1"
+      },
+      {
+        "url": "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+        "title": "cn.lai 版本来源 2"
+      },
+      {
+        "url": "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+        "title": "cn.lai 版本来源 3"
+      },
+      {
+        "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content",
+        "title": "cn.lai 版本来源 4"
+      }
+    ]
+  },
+  "cn.nici": {
+    "entry_id": "cn.nici",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "lunar_taboo 为原历日序和日支；five_colours 为来占时所记向色；guest_seat 为来人实际所坐的支位"
+    ],
+    "scope": "原卷所列日禁是否命中及依据；五色对应的方向和所问门类；七个有学术引文的支位及其候选户口数，含待校数位",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/dunhuang_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "title": "cn.nici 版本来源 1"
+      },
+      {
+        "url": "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+        "title": "cn.nici 版本来源 2"
+      },
+      {
+        "url": "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+        "title": "cn.nici 版本来源 3"
+      },
+      {
+        "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content",
+        "title": "cn.nici 版本来源 4"
+      }
+    ]
+  },
+  "cn.phenology": {
+    "entry_id": "cn.phenology",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "《逸周书·时训解》节气、候序或节内日序；也可给同一历法下的节气首日和观察日；可选实际观测状态"
+    ],
+    "scope": "三候日序、候应名物、原书失候之说、实际观察是否匹配、原书残字",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/weather_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://github.com/kanripo/KR2d0001/blob/3777512ddcd7fdbc2c06d4b986ea5ac105e98836/KR2d0001_006.txt",
+        "title": "cn.phenology 版本来源 1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/SSID-10483103_二十五別史_1_逸周書.pdf#page=68",
+        "title": "cn.phenology 版本来源 2"
+      },
+      {
+        "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt",
+        "title": "cn.phenology 版本来源 3"
+      }
+    ]
+  },
+  "cn.scapula": {
+    "entry_id": "cn.scapula",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "recorded",
+    "requirements": [
+      "edition = miran_nishida，record_id 为下列7件木简之一或 73 RMF 25:16；edition = padma_fig2 或 padma_fig3，mark 为原图可定位的事前观察，简称按 bone_cal.PADMA"
+    ],
+    "scope": "实物材质、铭文字数以行计、原记事项与季时、所指骨面部位、拟补状态；按口述图号分开的部位/裂向和传统解释",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/bone_cal_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_37_15.pdf#page=6",
+        "title": "cn.scapula 版本来源 1"
+      },
+      {
+        "url": "https://doi.org/10.1553/978OEAW50671s235",
+        "title": "cn.scapula 版本来源 2"
+      }
+    ]
+  },
+  "cn.shuzi": {
+    "entry_id": "cn.shuzi",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "两列实际录得的数字，各从图上向下六位。缺数用null；季节可选"
+    ],
+    "scope": "四个三画卦、原始数字和阴阳；按第二十四节的卦位；四季对应特数的实际位置与缺数标记",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/bamboo_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.ctwx.tsinghua.edu.cn/info/1012/1385.htm",
+        "title": "cn.shuzi 版本来源 1"
+      },
+      {
+        "url": "https://www.tsinghua.edu.cn/info/1182/37325.htm",
+        "title": "cn.shuzi 版本来源 2"
+      },
+      {
+        "url": "https://wxs.swu.edu.cn/info/1025/1487.htm",
+        "title": "cn.shuzi 版本来源 3"
+      },
+      {
+        "url": "https://chinese.nccu.edu.tw/upload/35/doc/3651/清華大學藏戰國竹簡《筮法》論譚.pdf",
+        "title": "cn.shuzi 版本来源 4"
+      }
+    ]
+  },
+  "cn.wuyin": {
+    "entry_id": "cn.wuyin",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "recorded",
+    "requirements": [
+      "三则已经定位的史料标识；不接受任意姓名、拼音或笔画"
+    ],
+    "scope": "史料与叙述人、所指姓和名、各自的原载音类及缺项",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/dunhuang_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999022570-4549_漢書_第15冊.pdf",
+        "title": "cn.wuyin 版本来源 1"
+      },
+      {
+        "url": "https://dudianji.com/book/汉书/王莽传第六十九",
+        "title": "cn.wuyin 版本来源 2"
+      },
+      {
+        "url": "https://www.donglishuzhai.net/chapter/1380.html",
+        "title": "cn.wuyin 版本来源 3"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hant/隋書_(四庫全書本)/全覽3",
+        "title": "cn.wuyin 版本来源 4"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/NAJDA-282-0002_十七史183.pdf#page=19",
+        "title": "cn.wuyin 版本来源 5"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/SSID-11241312_王充論衡_下.pdf#page=179",
+        "title": "cn.wuyin 版本来源 6"
+      },
+      {
+        "url": "https://xbzs.ecnu.edu.cn/CN/html/20170112.htm",
+        "title": "cn.wuyin 版本来源 7"
+      },
+      {
+        "url": "https://journal-s.scnu.edu.cn/cn/article/pdf/preview/ac8e718d-d2f2-4bfd-8222-2c72c0d4762f.pdf#page=10",
+        "title": "cn.wuyin 版本来源 8"
+      }
+    ]
+  },
+  "cn.xingde": {
+    "entry_id": "cn.xingde",
+    "entry_point": "chinese_records_next",
+    "builder_module": "chinese_records_next",
+    "level": "partial",
+    "requirements": [
+      "篇本选择；太阴纪年、甲篇原写年数或原历的二至日干支"
+    ],
+    "scope": "乙种校图的刑德方位与子午日标；甲篇原文有载的四组刑德位置；按高、程所解的乙篇岁徙日支及距二至天数",
+    "implementation": "chinese_records_next/__init__.py",
+    "verification": "chinese_records_next/bamboo_verify.py",
+    "guide": "chinese_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/1161/Article/2093",
+        "title": "cn.xingde 版本来源 1"
+      },
+      {
+        "url": "https://waseda.repo.nii.ac.jp/record/1328/files/BungakuKenkyukaKiyo4_58_Ogura.pdf",
+        "title": "cn.xingde 版本来源 2"
+      }
+    ]
+  },
+  "af.hakata": {
+    "entry_id": "af.hakata",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "edition",
+      "tablets"
+    ],
+    "scope": "按版本编码四枚的开闭、记录未知面，查询单开枚组合的版本名。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.quest-journal.net/shikanda/publications/durban%20paper%201992.pdf",
+        "title": "1992年会议稿，第4页表1及第7页图表中 Shona 与 Francistown 各行"
+      },
+      {
+        "url": "https://www.digitalcollections.manchester.ac.uk/view/MH-02008-00112/1",
+        "title": "馆藏号 MMH.2008.112"
+      },
+      {
+        "url": "https://www.labirintoermetico.com/07Geomanzia/Binsbergen_van_W_The_astrological_origin_of_Islamic_Geomancy.pdf",
+        "title": "第3页及脚注6为 Francistown 首投，第6–8页为地占公式，第9页图1列完整算例"
+      }
+    ]
+  },
+  "af.basket": {
+    "entry_id": "af.basket",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "inventory_size",
+      "pieces"
+    ],
+    "scope": "保存器物总数和同一篮同一轮的位置观察，标出在上缘或表面直立的物件。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://marble.nd.edu/item/c7056376-21d8-47cb-9dec-fce6aa874e3e",
+        "title": "2011.036.009，Chokwe，20世纪中期"
+      },
+      {
+        "url": "https://raclinmurphymuseum.nd.edu/assets/516573/dimensions_of_power_spreads_bh.pdf#page=33",
+        "title": "馆藏图录印刷页60，PDF第33页"
+      },
+      {
+        "url": "https://africa.si.edu/collection/object/nmafa_86-12-17.1",
+        "title": "86-12-17.1，Description段"
+      }
+    ]
+  },
+  "kuba.itombwa": {
+    "entry_id": "kuba.itombwa",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "object_id",
+      "trials"
+    ],
+    "scope": "按馆藏号提取器形与材质；同一轮若有候选词与摩擦实测，可依次列出黏滞与滑动。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://umma.umich.edu/objects/rubbing-oracle-1988-1-131/",
+        "title": "1988/1.131，Physical Description及Primary Object Classification"
+      },
+      {
+        "url": "https://emuseum.as.miami.edu/objects/7140/friction-oracle-itombwa",
+        "title": "89.0125，Medium及Description"
+      }
+    ]
+  },
+  "mixe.maize": {
+    "entry_id": "mixe.maize",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "observations",
+      "original_total",
+      "querent_id"
+    ],
+    "scope": "记录种面、尖端方向和种粒间位置。原图能辨认的部分可以单独录入。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://files.eric.ed.gov/fulltext/EJ1462836.pdf",
+        "title": "2024，期刊第57页，图1b及同页文字"
+      },
+      {
+        "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/casting-maize-seeds-in-an-ayook-community-an-approach-to-the-study-of-divination-in-mesoamerica/C2570B61D01C6485E53B49594F2CC0B2",
+        "title": "题名及摘要；具体输入据 Rojas 2024"
+      }
+    ]
+  },
+  "is.raml": {
+    "entry_id": "is.raml",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "computed",
+    "requirements": [
+      "mothers",
+      "houses"
+    ],
+    "scope": "依刊行算式由四母推出十六图。宫位名称取自指定地占器的铭文，最后一位合第一与第十五图。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.labirintoermetico.com/07Geomanzia/Binsbergen_van_W_The_astrological_origin_of_Islamic_Geomancy.pdf",
+        "title": "第3页及脚注6为 Francistown 首投，第6–8页为地占公式，第9页图1列完整算例"
+      },
+      {
+        "url": "https://islamicworld.britishmuseum.org/collection/RRM10451",
+        "title": "1888,0526.1，正面铭文编号4"
+      }
+    ]
+  },
+  "rom.lots": {
+    "entry_id": "rom.lots",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "recorded",
+    "requirements": [
+      "cil_i"
+    ],
+    "scope": "从六个已刊 CIL I 铭文编号查询该签的语义、词例及编辑异读。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Introduction_to_the_study_of_Latin_inscriptions_%28IA_cu31924075494371%29.pdf#page=408",
+        "title": "印刷页393–394，Sortes，CIL I 1438、1439、1440、1442、1444、1454"
+      }
+    ]
+  },
+  "rom.bird": {
+    "entry_id": "rom.bird",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "observation"
+    ],
+    "scope": "查询西塞罗所释的由鸡喙落食至地这一特定条件。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Divinatione/2%2A.html#72",
+        "title": "第二卷第72节"
+      }
+    ]
+  },
+  "mes.extispicy": {
+    "entry_id": "mes.extispicy",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "landmarks",
+      "observed_marks"
+    ],
+    "scope": "按已刊博物馆模型及部位对照记录解剖名称、旧称，允许把已知观察附在指明部位。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://www.britishmuseum.org/collection/object/W_1889-0426-238",
+        "title": "1889,0426.238 / ME 92668"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3608988/",
+        "title": "图1–2和正文，标本 ME92668"
+      },
+      {
+        "url": "https://hbsn.amegroups.org/article/view/108352/html",
+        "title": "2023，第一图及图前正文"
+      }
+    ]
+  },
+  "mes.stars": {
+    "entry_id": "mes.stars",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "partial",
+    "requirements": [
+      "witness",
+      "body",
+      "reference",
+      "relation",
+      "halo_closure"
+    ],
+    "scope": "区分泥版中援引的星兆与作者对本次天象的应用；保留月晕闭合状态。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://oracc.museum.upenn.edu/saao/saa08//P336420/html",
+        "title": "P336420，正面第1行"
+      },
+      {
+        "url": "https://oracc.museum.upenn.edu/saao/saa08//P237883/html",
+        "title": "P237883，正面第1–4行"
+      }
+    ]
+  },
+  "mes.dream": {
+    "entry_id": "mes.dream",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "recorded",
+    "requirements": [
+      "manual_work"
+    ],
+    "scope": "按逐行对勘的动作查询原书词义，其中一处分列床、桌两译。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://4banks.net/Mes-rel/sources/appendices_mDP.htm",
+        "title": "附录11.2，逐行对照 Oppenheim 1956 第263、308页及图版1"
+      }
+    ]
+  },
+  "eg.dream": {
+    "entry_id": "eg.dream",
+    "entry_point": "method_support.world_records_next.world_records",
+    "builder_module": "method_support.world_records_next.world_records",
+    "level": "recorded",
+    "requirements": [
+      "motif"
+    ],
+    "scope": "查询馆方可对读的两个梦象，将写本的好坏词和后文释辞分开。",
+    "implementation": "method_support/world_records_next/world_records.py",
+    "verification": "method_support/world_records_next/verify.py",
+    "guide": "method_support/world_records_next/README.md",
+    "source_links": [
+      {
+        "url": "https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug?hl=en",
+        "title": "Papyrus Chester Beatty III 正面，馆方介绍列举的两个条目"
+      }
+    ]
+  },
+  "tajika_annual": {
+    "entry_id": "in.tajika",
+    "entry_point": "method_support.indic_next",
+    "builder_module": "method_support.indic_next",
+    "level": "partial",
+    "requirements": [
+      "mode",
+      "birth",
+      "completed_years",
+      "return_site；实录年入时另给 return_datetime"
+    ],
+    "scope": "恒星太阳返照时地、返照星位与十二整宫、Muntha 所在星座/宫及其主星；原载年入时单独处理。",
+    "implementation": "method_support/indic_next.py",
+    "verification": "tests/test_indic_next.py",
+    "guide": "method_support/indic_next_sources.md",
+    "source_links": [
+      {
+        "url": "https://www.wisdomlib.org/hinduism/book/hayanaratna-the-jewel-of-annual-astrology/d/doc1500929.html",
+        "title": "tajika_annual 规则或对照来源 1"
+      },
+      {
+        "url": "https://storage.yandexcloud.net/j108/library/l2nnkwz1/K.S._Charak_-_A_Textbook_of_Varshaphala.pdf#page=21",
+        "title": "tajika_annual 规则或对照来源 2"
+      }
+    ]
+  },
+  "jaimini_chara_karaka7": {
+    "entry_id": "in.jaimini",
+    "entry_point": "method_support.indic_next",
+    "builder_module": "method_support.indic_next",
+    "level": "partial",
+    "requirements": [
+      "mode",
+      "time_role=birth",
+      "birth 时地，或原盘七曜恒星黄经整数角秒及 ayanamsa"
+    ],
+    "scope": "七曜宫内度数与排名、七种征象星职、最高者在九分盘的星座；精度相同时拒绝强排。",
+    "implementation": "method_support/indic_next.py",
+    "verification": "tests/test_indic_next.py",
+    "guide": "method_support/indic_next_sources.md",
+    "source_links": [
+      {
+        "url": "https://www.vedische-astrologie-schule.de/index_htm_files/Jaimini%20Sutras%20gegliedert.pdf#page=8",
+        "title": "jaimini_chara_karaka7 规则或对照来源 1"
+      },
+      {
+        "url": "https://nakshtratak.com/en/calculators/jaimini",
+        "title": "jaimini_chara_karaka7 规则或对照来源 2"
+      }
+    ]
+  },
+  "kp_star_sub": {
+    "entry_id": "in.kp",
+    "entry_point": "method_support.indic_next",
+    "builder_module": "method_support.indic_next",
+    "level": "partial",
+    "requirements": [
+      "mode",
+      "原盘的恒星黄经整数角秒、原问报数，或时地 + 当次有据的 KP 岁差角秒与交点类型"
+    ],
+    "scope": "逐星和逐宫头的星座主、星宿主、子主、243子区与249报数段的精确界线；报数可反查起点。",
+    "implementation": "method_support/indic_next.py",
+    "verification": "tests/test_indic_next.py",
+    "guide": "method_support/indic_next_sources.md",
+    "source_links": [
+      {
+        "url": "https://storage.yandexcloud.net/j108/library/3sf9ydin/K.S._Krishnamurti_-_Horary_Astrology_Krishnamurti_Padhdhati_Advanced_Stellar_System.pdf#page=53",
+        "title": "kp_star_sub 规则或对照来源 1"
+      },
+      {
+        "url": "https://kpastrology.com/Dasha%20Degrees%20table%201-249.pdf",
+        "title": "kp_star_sub 规则或对照来源 2"
+      }
+    ]
+  },
+  "yi.bone": {
+    "entry_id": "yi.bone",
+    "entry_point": "regional_final_observations",
+    "builder_module": "regional_final_observations",
+    "level": "partial",
+    "requirements": [
+      "指定物件。双股骨录占者左右两点间距的观察结论，或两边毫米数及每段误差；舌骨分鸡头朝己和背己两次原物观察。 / 原记录左右两根的相对长短、中骨是平伸、向外或卷曲；未载的项明写 unrecorded。"
+    ],
+    "scope": "左右内外角色、相对间距和传统判词；舌骨的长骨弯向与转面后的短骨读法分别给出。 / 左为主、右为客；原案左短右长对应主弱于客。只有原文记录的中骨形状会给出相应传统类别。",
+    "implementation": "regional_final_observations/__init__.py",
+    "verification": "regional_final_observations/verify.py",
+    "guide": "regional_final_observations/README.md",
+    "source_links": [
+      {
+        "url": "https://kclpure.kcl.ac.uk/portal/files/159874783/The_Chicken_andThe_egg_SWANCUTT_Publishedonline21Sepetember2021_GOLD_VoR_CC_BY_ND_.pdf#page=12",
+        "title": "yi.bone 版本来源 1"
+      },
+      {
+        "url": "https://searcharchives.bl.uk/catalog/040-001617072",
+        "title": "yi.bone 版本来源 2"
+      },
+      {
+        "url": "https://www.yizuren.com/yistudy/tygzykc/20404.html",
+        "title": "yi.bone 版本来源 3"
+      }
+    ]
+  },
+  "sea.bird": {
+    "entry_id": "sea.bird",
+    "entry_point": "regional_final_observations",
+    "builder_module": "regional_final_observations",
+    "level": "partial",
+    "requirements": [
+      "阶段、当地鸟名、听到或看到、观察者一侧。往田途中听 beragai 可附当事人记录的频次。 / 鸟的本地名称、飞行路径或鸟鸣相对观察者的一侧。"
+    ],
+    "scope": "候首兆、听各鸟方向或往农田途中应停工的日数，按具体阶段分别返回。 / 横过观察者视线时的本地术语及相对强弱，顺行逆行的本地读法，鸟鸣左右的名称。",
+    "implementation": "regional_final_observations/__init__.py",
+    "verification": "regional_final_observations/verify.py",
+    "guide": "regional_final_observations/README.md",
+    "source_links": [
+      {
+        "url": "https://www.gutenberg.org/files/57201/57201-h/57201-h.htm#Page_153",
+        "title": "sea.bird 版本来源 1"
+      },
+      {
+        "url": "https://brill.com/view/journals/bki/117/1/article-p141_8.pdf#page=14",
+        "title": "sea.bird 版本来源 2"
+      }
+    ]
+  },
+  "sea.bone": {
+    "entry_id": "sea.bone",
+    "entry_point": "regional_final_observations",
+    "builder_module": "regional_final_observations",
+    "level": "partial",
+    "requirements": [
+      "frame 指动物解剖侧或占者侧；各骨逐孔记录头、足、中部、位置未录。null 表示未观察，空数组才表示无孔。"
+    ],
+    "scope": "依该地区当地术语还原 mi、hsa 骨，给出孔数、原书能匹配的示例号与传统读法。",
+    "implementation": "regional_final_observations/__init__.py",
+    "verification": "regional_final_observations/verify.py",
+    "guide": "regional_final_observations/README.md",
+    "source_links": [
+      {
+        "url": "https://gutenberg.net.au/ebooks08/0800061h.html",
+        "title": "sea.bone 版本来源 1"
+      },
+      {
+        "url": "https://gutenberg.net.au/ebooks08/0800061h-images/0800061h-102.jpg",
+        "title": "sea.bone 版本来源 2"
+      },
+      {
+        "url": "https://drumpublications.org/download/karenpeopleburma.pdf#page=159",
+        "title": "sea.bone 版本来源 3"
+      }
+    ]
+  },
+  "cn.bodyomens": {
+    "entry_id": "cn.bodyomens",
+    "entry_point": "chinese_final_observations",
+    "builder_module": "chinese_final_observations",
+    "level": "partial",
+    "requirements": [
+      "版别与已有征兆类别；《玉匣记》用原录时支或带时差的当地钟时；耳鸣、眼跳还需左或右。可明确双侧，未记留空。郑笺现象不取时支。"
+    ],
+    "scope": "部位、侧别、钟时口径与时支、原书对应的判语类别、读法存疑说明、原录条件是否充分",
+    "implementation": "chinese_final_observations/__init__.py",
+    "verification": "chinese_final_observations/bodyomens_verify.py",
+    "guide": "chinese_final_observations/README.md",
+    "source_links": [
+      {
+        "url": "https://zh.wikisource.org/zh-hant/玉匣記",
+        "title": "cn.bodyomens 版本来源 1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/NCL-9910006988_增廣玉匣記.pdf#page=67",
+        "title": "cn.bodyomens 版本来源 2"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一",
+        "title": "cn.bodyomens 版本来源 3"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一校勘記",
+        "title": "cn.bodyomens 版本来源 4"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/SSID-12479779_毛詩_一.pdf#page=53",
+        "title": "cn.bodyomens 版本来源 5"
+      },
+      {
+        "url": "https://www.loc.gov/item/00694192/",
+        "title": "cn.bodyomens 版本来源 6"
+      },
+      {
+        "url": "https://www.loc.gov/item/prn-15-216/",
+        "title": "cn.bodyomens 版本来源 7"
+      }
+    ]
+  },
+  "cn.horse": {
+    "entry_id": "cn.horse",
+    "entry_point": "chinese_final_observations",
+    "builder_module": "chinese_final_observations",
+    "level": "partial",
+    "requirements": [
+      "mode=qimin，observations 对象接收原记录明确说明的头颈、腹脊、胫蹄、耳、上下长短、髂胁、髋体等15项，可缺项。确切字段和取值见 horse.BODY_VALUES。；mode=erya，observations 中左前、右前、左后、右后按马自身左右记录下肢有无白毛；额有白毛、额白下达鼻梁、面额皆白、四蹄角质皆白分别观察，取 是／否／未记。；mode=archive，record_id 选择两条外部记录之一，可用 documented_at_or_before 限定原始文件形成日期。"
+    ],
+    "scope": "qimin 返回 8 项需有的外观、逐项符合状态、缺项及不符项。；erya 返回已记白足、缺记位置、六个命名位置组合或空值，另列额、鼻梁、面和四蹄的对应名词。；archive 返回档案分级、原始日期、摘录的外观事实和独立的《尔雅》部位对照。",
+    "implementation": "chinese_final_observations/__init__.py",
+    "verification": "chinese_final_observations/horse_verify.py",
+    "guide": "chinese_final_observations/README.md",
+    "source_links": [
+      {
+        "url": "https://www.shidianguji.com/book/SBCK071/chapter/SBCK071_63",
+        "title": "cn.horse 版本来源 1"
+      },
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=202616&if=en",
+        "title": "cn.horse 版本来源 2"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/爾雅注疏_(阮元校刻本)/卷十",
+        "title": "cn.horse 版本来源 3"
+      },
+      {
+        "url": "https://collections.museumsvictoria.com.au/items/1234588",
+        "title": "cn.horse 版本来源 4"
+      },
+      {
+        "url": "https://www.racingnsw.com.au/wp-content/uploads/Identification-of-a-Horse-PDF.pdf#page=2",
+        "title": "cn.horse 版本来源 5"
+      },
+      {
+        "url": "https://www.co.caroline.va.us/310/Secretariat",
+        "title": "cn.horse 版本来源 6"
+      }
+    ]
+  },
+  "cn.taisu": {
+    "entry_id": "cn.taisu",
+    "entry_point": "chinese_final_observations",
+    "builder_module": "chinese_final_observations",
+    "level": "recorded",
+    "requirements": [
+      "edition、entry。柏林本可选卷次、寸关尺或四营名称；京都本可选四册的卷号区间。"
+    ],
+    "scope": "版本、所藏、卷数、影像起迄或释词位置、历史部位或阴阳组别；京都本另列该册登录号。",
+    "implementation": "chinese_final_observations/__init__.py",
+    "verification": "chinese_final_observations/taisu_verify.py",
+    "guide": "chinese_final_observations/README.md",
+    "source_links": [
+      {
+        "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0017",
+        "title": "cn.taisu 版本来源 1"
+      },
+      {
+        "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0026",
+        "title": "cn.taisu 版本来源 2"
+      },
+      {
+        "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0031",
+        "title": "cn.taisu 版本来源 3"
+      },
+      {
+        "url": "https://www.sinomed.ac.cn/article.do?ui=2026105974",
+        "title": "cn.taisu 版本来源 4"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BB1917593X",
+        "title": "cn.taisu 版本来源 5"
+      },
+      {
+        "url": "https://square.umin.ac.jp/mayanagi/paper01/TaiwanKokyu.html",
+        "title": "cn.taisu 版本来源 6"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/214199",
+        "title": "cn.taisu 版本来源 7"
+      }
+    ]
+  }
+}

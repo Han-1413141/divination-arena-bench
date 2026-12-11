@@ -1,0 +1,44 @@
+{
+  "case_id": "SI-D7C5FB4CEFDF",
+  "language": "pl",
+  "form": {
+    "context": "Siostra autorki poprosiła ją o odgadnięcie, co ostatnio zrobiła ze swoim bluszczem w doniczce i co potem stało się z rośliną. Autorkę rozbawiła ta historia. Uznała też karty z przełożenia za ważną wskazówkę.",
+    "instructions": "Zinterpretuj podane karty. Podaj po jednej ostatecznej odpowiedzi na każde pytanie. Nie dobieraj nowych kart.",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "Co siostra zrobiła ze swoim bluszczem?"
+      },
+      {
+        "id": "Q2",
+        "prompt": "Co potem stało się z rośliną?"
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Golden Dawn Tarot",
+    "spread": [
+      {
+        "role": "Karty z przełożenia, w podanej kolejności",
+        "cards": [
+          "Siódemka Kielichów",
+          "Diabeł",
+          "Rycerz Monet"
+        ]
+      },
+      {
+        "role": "Co siostra zrobiła z bluszczem",
+        "cards": [
+          "Szóstka Kielichów"
+        ]
+      },
+      {
+        "role": "Co następnie stało się z bluszczem",
+        "cards": [
+          "Rycerz Buław"
+        ]
+      }
+    ],
+    "orientation": "W poście nie podano, czy karty były odwrócone."
+  }
+}

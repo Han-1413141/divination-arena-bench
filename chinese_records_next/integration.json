@@ -1,0 +1,762 @@
+{
+  "package": "chinese_records_next",
+  "package_version": "1.0.0",
+  "status": "verified_tools_only",
+  "python_min": "3.10",
+  "dependencies": [],
+  "public_allowlist": [
+    "__init__.py",
+    "__main__.py",
+    "bamboo.py",
+    "bamboo_evidence.json",
+    "bamboo_verify.py",
+    "dunhuang.py",
+    "dunhuang_evidence.json",
+    "dunhuang_verify.py",
+    "bone_cal.py",
+    "bone_cal_evidence.json",
+    "bone_cal_verify.py",
+    "weather_animals.py",
+    "phenology.json",
+    "weather_evidence.json",
+    "weather_verify.py",
+    "examples.json",
+    "verify.py",
+    "validation.json",
+    "integration.json",
+    "README.md",
+    "RIGHTS.md"
+  ],
+  "offline_commands": [
+    "python -B __main__.py list",
+    "python -B __main__.py list --method cn.shuzi",
+    "python -B __main__.py build --method cn.phenology --example",
+    "python -B __main__.py build --method cn.wuyin --input INPUT.json",
+    "python -B __main__.py verify"
+  ],
+  "python_api": "from chinese_records_next import METHODS, describe, build",
+  "test_file": "verify.py",
+  "validation_receipt": "validation.json",
+  "rights_file": "RIGHTS.md",
+  "evidence_files": [
+    "bamboo_evidence.json",
+    "dunhuang_evidence.json",
+    "bone_cal_evidence.json",
+    "weather_evidence.json"
+  ],
+  "methods": {
+    "cn.bahui": {
+      "key": "cn.bahui",
+      "entry_id": "cn.bahui",
+      "title": "堪舆八会",
+      "level": "partial",
+      "inputs": [
+        "edition 取 beida_han_suiwei、kanyujing_lishimingyuan 或 qian_daxin",
+        "month 常月序数1–12；day_ganzhi 可选，须为有效六十甲子"
+      ],
+      "fields": [
+        "汉简当月原载会名、干支或单支",
+        "两家推法的阴建、阳建、取干支位置、大会日；《堪舆经》另给小会日",
+        "可选事前日干支与列日比对"
+      ],
+      "scope": "月份从原资料取得。不转公历，不排闰月；汉简不分大小会。钱大昕的解释列作后代复原异说，其小会无逐月定位。",
+      "source_pages": [
+        "https://ccsndb.ncl.edu.tw/nclccs/pdf/01_041_004_01_10.pdf"
+      ],
+      "source_records": "bone_cal_evidence.json",
+      "source_ids": [
+        "bahui_zhang_cheng"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "BH-HAN-JUL",
+        "BH-HAN-MAR",
+        "BH-KY-MAY",
+        "BH-QIAN-MAY"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.birdcall": {
+      "key": "cn.birdcall",
+      "entry_id": "cn.birdcall",
+      "title": "鸣声占",
+      "level": "partial",
+      "inputs": [
+        "《玉匣记》观测类型、原记时支或带时差的本地钟时；犬嚎寅卯另需仰天记录"
+      ],
+      "fields": [
+        "时支、时刻口径、古籍时辰索引、原书所列的观察条件"
+      ],
+      "scope": "限鹊噪、犬嚎两法；鸦鸣、鸟飞方向和一般动物异象不混入这两张时表。",
+      "source_pages": [
+        "https://zh.wikisource.org/w/index.php?title=玉匣記&oldid=2637999",
+        "https://www.inaturalist.org/observations/352732108",
+        "https://api.inaturalist.org/v1/observations/352732108"
+      ],
+      "source_records": "weather_evidence.json",
+      "source_ids": [
+        "YUXIA",
+        "INAT",
+        "INATAPI"
+      ],
+      "tests": "weather_verify.py",
+      "fixture_ids": [
+        "INAT352732108-CALL"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.chickenbone": {
+      "key": "cn.chickenbone",
+      "entry_id": "cn.chickenbone",
+      "title": "鸡骨卜",
+      "level": "partial",
+      "inputs": [
+        "lingwai：left/right 为每侧签形观察数组，缺失为 null；每项含 shape、alignment、distance",
+        "dazhai_tao：left_holes/right_holes 为已观察的主客两骨签孔数；symmetric 表示数相同且位置对称，未知为 null；topic 为原记事项；reported_excessive 可为 true、false 或 null"
+      ],
+      "fields": [
+        "左右骨角色、逐签原记倾向；大寨本显示数量关系、对称情况及原调查所记的事项差异"
+      ],
+      "scope": "只处理既有观测。宋本未逐列十八变，大寨本不复原二十六卦。未定孔数过多阈值，保留字段与条件。资料没有这些规则命中的可核现实结果。",
+      "source_pages": [
+        "https://www.shidianguji.com/book/SK1079/chapter/1lxud5ul37rwq",
+        "https://html.rhhz.net/society/html/2013-2-03.htm"
+      ],
+      "source_records": "bone_cal_evidence.json",
+      "source_ids": [
+        "chicken_lingwai",
+        "chicken_dazhai"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "CB-LW-STRAIGHT",
+        "CB-DZ-EQUAL-MARRIAGE",
+        "CB-DZ-EQUAL-ILLNESS"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.congchen": {
+      "key": "cn.congchen",
+      "entry_id": "cn.congchen",
+      "title": "九店楚简丛辰",
+      "level": "partial",
+      "inputs": [
+        "edition = jiudian_lijiahao；xia_month 为夏历常月1–12",
+        "day_branch 可选，给单个值日地支"
+      ],
+      "fields": [
+        "月建、十二值日顺序、当日支名、缺字和补字状态"
+      ],
+      "scope": "据李家浩对丛辰的考释。十二位中两名残缺、另有一名补首字，均在输出逐项标记；未移用《秦除》名或其他释本作占辞。",
+      "source_pages": [
+        "https://www11.ihp.sinica.edu.tw/storage/w2_file/3149UTxdruk.pdf#page=4",
+        "https://fdgwz.org.cn/Web/Show/862"
+      ],
+      "source_records": "bone_cal_evidence.json",
+      "source_ids": [
+        "congchen_lijiahao",
+        "congchen_shan"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "CC-M1-JIE",
+        "CC-M1-WAIYANG",
+        "CC-M1-WAIHAI",
+        "CC-M1-LACUNA"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.fengjiao": {
+      "key": "cn.fengjiao",
+      "entry_id": "cn.fengjiao",
+      "title": "风角占",
+      "level": "partial",
+      "inputs": [
+        "固定版别",
+        "原录风的来向或实测真方位角",
+        "《天官书》法另需正月初一；可选原记日段"
+      ],
+      "fields": [
+        "八方风名、方向、卦与对应节气（风角书）",
+        "正旦古代关联、五时所配谷物（史记）"
+      ],
+      "scope": "两份传统分别出盘；不由事件结果反推风向，未模拟风角其他五音气色体系。",
+      "source_pages": [
+        "https://zh.wikisource.org/wiki/史記/卷027",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2c/NLC416-02jh004413-14566_史記舊注平議.pdf#page=138",
+        "https://www.shidianguji.com/zh/book/CADAL01026813/chapter/1lb9j6tpdbkzu",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8f/NAJDA-299-0239_武備志_卷163-167.pdf#page=56",
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=VHHH&data=drct&data=metar&year1=2024&month1=2&day1=10&year2=2024&month2=2&day2=11&tz=Asia%2FHong_Kong&format=onlycomma&report_type=3&report_type=4",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt"
+      ],
+      "source_records": "weather_evidence.json",
+      "source_ids": [
+        "S27",
+        "S27VAR",
+        "F4",
+        "F4SCAN",
+        "IEM",
+        "HKO"
+      ],
+      "tests": "weather_verify.py",
+      "fixture_ids": [
+        "HK20240210-0700-WIND"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.lai": {
+      "key": "cn.lai",
+      "entry_id": "cn.lai",
+      "title": "十二时来占",
+      "level": "partial",
+      "inputs": [
+        "实际来问时支与占病题型"
+      ],
+      "fields": [
+        "所对应的十二时来占病条目，分别记身体主题与写本信仰名目"
+      ],
+      "scope": "P.2859 B2内的子段；保留一套文本的十二条历史描述，不提供病例分析、预后、治疗或仪式指导。相同案例不因父篇与子段并列而重复计算。",
+      "source_pages": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+        "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+        "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content"
+      ],
+      "source_records": "dunhuang_evidence.json",
+      "source_ids": [
+        "P2859",
+        "BNF-CAT",
+        "LIU",
+        "LIU-PDF"
+      ],
+      "tests": "dunhuang_verify.py",
+      "fixture_ids": [
+        "P2859-LAI-子",
+        "P2859-LAI-丑",
+        "P2859-LAI-寅",
+        "P2859-LAI-卯",
+        "P2859-LAI-辰",
+        "P2859-LAI-巳",
+        "P2859-LAI-午",
+        "P2859-LAI-未",
+        "P2859-LAI-申",
+        "P2859-LAI-酉",
+        "P2859-LAI-戌",
+        "P2859-LAI-亥"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.nici": {
+      "key": "cn.nici",
+      "entry_id": "cn.nici",
+      "title": "敦煌逆刺占",
+      "level": "partial",
+      "inputs": [
+        "lunar_taboo 为原历日序和日支",
+        "five_colours 为来占时所记向色",
+        "guest_seat 为来人实际所坐的支位"
+      ],
+      "fields": [
+        "原卷所列日禁是否命中及依据",
+        "五色对应的方向和所问门类",
+        "七个有学术引文的支位及其候选户口数，含待校数位"
+      ],
+      "scope": "P.2859 B2首段与支位占法；子段十二时来另列；不从方位猜时间，也不把多候选整数化为一个答案。其余五个坐位未依网络整理本补入。",
+      "source_pages": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+        "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+        "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content"
+      ],
+      "source_records": "dunhuang_evidence.json",
+      "source_ids": [
+        "P2859",
+        "BNF-CAT",
+        "LIU",
+        "LIU-PDF"
+      ],
+      "tests": "dunhuang_verify.py",
+      "fixture_ids": [
+        "P2859-SEAT-子",
+        "P2859-SEAT-辰",
+        "P2859-SEAT-午",
+        "P2859-SEAT-未",
+        "P2859-SEAT-申",
+        "P2859-SEAT-酉",
+        "P2859-SEAT-亥",
+        "P2859-COLOUR-青",
+        "P2859-COLOUR-赤",
+        "P2859-COLOUR-白",
+        "P2859-COLOUR-黑",
+        "P2859-COLOUR-黄"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.phenology": {
+      "key": "cn.phenology",
+      "entry_id": "cn.phenology",
+      "title": "物候征应",
+      "level": "partial",
+      "inputs": [
+        "《逸周书·时训解》节气、候序或节内日序；也可给同一历法下的节气首日和观察日；可选实际观测状态"
+      ],
+      "fields": [
+        "三候日序、候应名物、原书失候之说、实际观察是否匹配、原书残字"
+      ],
+      "scope": "采用每候五日的该书模型。无资料不得记为未出现，缺字输出空，古人所言动物转化为古代观念。",
+      "source_pages": [
+        "https://github.com/kanripo/KR2d0001/blob/3777512ddcd7fdbc2c06d4b986ea5ac105e98836/KR2d0001_006.txt",
+        "https://upload.wikimedia.org/wikipedia/commons/f/ff/SSID-10483103_二十五別史_1_逸周書.pdf#page=68",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt"
+      ],
+      "source_records": "weather_evidence.json",
+      "source_ids": [
+        "WYG6",
+        "SHIXUN2",
+        "HKO"
+      ],
+      "tests": "weather_verify.py",
+      "fixture_ids": [
+        "HK20240210-TERM"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.scapula": {
+      "key": "cn.scapula",
+      "entry_id": "cn.scapula",
+      "title": "肩胛卜",
+      "level": "recorded",
+      "inputs": [
+        "edition = miran_nishida，record_id 为下列7件木简之一或 73 RMF 25:16",
+        "edition = padma_fig2 或 padma_fig3，mark 为原图可定位的事前观察，简称按 bone_cal.PADMA"
+      ],
+      "fields": [
+        "实物材质、铭文字数以行计、原记事项与季时、所指骨面部位、拟补状态",
+        "按口述图号分开的部位/裂向和传统解释"
+      ],
+      "scope": "不推测木简涉及的骨是否取自羊。利害、降雨是口述传统的解释。两个原占者判断只标其有无，不用作事件结果。",
+      "source_pages": [
+        "https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_37_15.pdf#page=6",
+        "https://doi.org/10.1553/978OEAW50671s235"
+      ],
+      "source_records": "bone_cal_evidence.json",
+      "source_ids": [
+        "scapula_nishida",
+        "scapula_huber"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "SC-RMF",
+        "SC-N58",
+        "SC-N137",
+        "SC-N161",
+        "SC-N266",
+        "SC-N744",
+        "SC-N189",
+        "SC-N225",
+        "SC-F2-HANDLE",
+        "SC-F3-HANDLE",
+        "SC-F3-HOLE"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.shuzi": {
+      "key": "cn.shuzi",
+      "entry_id": "cn.shuzi",
+      "title": "清华简筮法数卦",
+      "level": "partial",
+      "inputs": [
+        "两列实际录得的数字，各从图上向下六位。缺数用null；季节可选"
+      ],
+      "fields": [
+        "四个三画卦、原始数字和阴阳",
+        "按第二十四节的卦位",
+        "四季对应特数的实际位置与缺数标记"
+      ],
+      "scope": "按六种可见字数排图。未实现揲筮重建、全部35节占辞或由一列推另一列。不把四季特数是否出现判成事情得失。",
+      "source_pages": [
+        "https://www.ctwx.tsinghua.edu.cn/info/1012/1385.htm",
+        "https://www.tsinghua.edu.cn/info/1182/37325.htm",
+        "https://wxs.swu.edu.cn/info/1025/1487.htm",
+        "https://chinese.nccu.edu.tw/upload/35/doc/3651/清華大學藏戰國竹簡《筮法》論譚.pdf"
+      ],
+      "source_records": "bamboo_evidence.json",
+      "source_ids": [
+        "T4",
+        "LI",
+        "WANG",
+        "CHEN"
+      ],
+      "tests": "bamboo_verify.py",
+      "fixture_ids": [
+        "T4-DE-春",
+        "T4-DE-夏",
+        "T4-DE-秋",
+        "T4-DE-冬"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.wuyin": {
+      "key": "cn.wuyin",
+      "entry_id": "cn.wuyin",
+      "title": "五音名法",
+      "level": "recorded",
+      "inputs": [
+        "三则已经定位的史料标识；不接受任意姓名、拼音或笔画"
+      ],
+      "fields": [
+        "史料与叙述人、所指姓和名、各自的原载音类及缺项"
+      ],
+      "scope": "三则见证只提供定项查询。汉代《五音定名》算法仍属缺证，不据后世五姓宅法推宅或推名。史官记录他人所言，不据政治预言定真值。",
+      "source_pages": [
+        "https://commons.wikimedia.org/wiki/File:NLC892-411999022570-4549_漢書_第15冊.pdf",
+        "https://dudianji.com/book/汉书/王莽传第六十九",
+        "https://www.donglishuzhai.net/chapter/1380.html",
+        "https://zh.wikisource.org/zh-hant/隋書_(四庫全書本)/全覽3",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f2/NAJDA-282-0002_十七史183.pdf#page=19",
+        "https://upload.wikimedia.org/wikipedia/commons/8/83/SSID-11241312_王充論衡_下.pdf#page=179",
+        "https://xbzs.ecnu.edu.cn/CN/html/20170112.htm",
+        "https://journal-s.scnu.edu.cn/cn/article/pdf/preview/ac8e718d-d2f2-4bfd-8222-2c72c0d4762f.pdf#page=10"
+      ],
+      "source_records": "dunhuang_evidence.json",
+      "source_ids": [
+        "HAN-MONO",
+        "HAN-WANG",
+        "NANQI",
+        "SUI-SHAO",
+        "SUI-GAOZU",
+        "LUNHENG",
+        "ZHENG",
+        "LOST"
+      ],
+      "tests": "dunhuang_verify.py",
+      "fixture_ids": [
+        "han_li_yan",
+        "nanqi_xiao",
+        "sui_yang_zhong"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.xingde": {
+      "key": "cn.xingde",
+      "entry_id": "cn.xingde",
+      "title": "马王堆刑德",
+      "level": "partial",
+      "inputs": [
+        "篇本选择",
+        "太阴纪年、甲篇原写年数或原历的二至日干支"
+      ],
+      "fields": [
+        "乙种校图的刑德方位与子午日标",
+        "甲篇原文有载的四组刑德位置",
+        "按高、程所解的乙篇岁徙日支及距二至天数"
+      ],
+      "scope": "乙种校图指《阴阳五行》乙篇。不能当作另一帛书《刑德》乙篇的原图。岁徙取日指《刑德》乙篇的一种学术校读。甲篇只按已载年数查，不反查公历日期。",
+      "source_pages": [
+        "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/1161/Article/2093",
+        "https://waseda.repo.nii.ac.jp/record/1328/files/BungakuKenkyukaKiyo4_58_Ogura.pdf"
+      ],
+      "source_records": "bamboo_evidence.json",
+      "source_ids": [
+        "GAO_CHENG",
+        "OGURA"
+      ],
+      "tests": "bamboo_verify.py",
+      "fixture_ids": [
+        "MWD-YB-01",
+        "MWD-YB-06",
+        "MWD-YB-11",
+        "MWD-YB-16",
+        "MWD-YB-14",
+        "MWD-YB-42",
+        "MWD-YB-60",
+        "MWD-XA-11",
+        "MWD-XA-14",
+        "MWD-XA-15",
+        "MWD-XA-16"
+      ],
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    }
+  },
+  "adapters": [
+    {
+      "key": "cn.bahui",
+      "entry_id": "cn.bahui",
+      "level": "partial",
+      "input": "edition 取 beida_han_suiwei、kanyujing_lishimingyuan 或 qian_daxin；month 常月序数1–12；day_ganzhi 可选，须为有效六十甲子",
+      "output": "汉简当月原载会名、干支或单支；两家推法的阴建、阳建、取干支位置、大会日；《堪舆经》另给小会日；可选事前日干支与列日比对",
+      "sources": [
+        "https://ccsndb.ncl.edu.tw/nclccs/pdf/01_041_004_01_10.pdf"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "BH-HAN-JUL",
+        "BH-HAN-MAR",
+        "BH-KY-MAY",
+        "BH-QIAN-MAY"
+      ]
+    },
+    {
+      "key": "cn.birdcall",
+      "entry_id": "cn.birdcall",
+      "level": "partial",
+      "input": "《玉匣记》观测类型、原记时支或带时差的本地钟时；犬嚎寅卯另需仰天记录",
+      "output": "时支、时刻口径、古籍时辰索引、原书所列的观察条件",
+      "sources": [
+        "https://zh.wikisource.org/w/index.php?title=玉匣記&oldid=2637999",
+        "https://www.inaturalist.org/observations/352732108",
+        "https://api.inaturalist.org/v1/observations/352732108"
+      ],
+      "tests": "weather_verify.py",
+      "fixture_ids": [
+        "INAT352732108-CALL"
+      ]
+    },
+    {
+      "key": "cn.chickenbone",
+      "entry_id": "cn.chickenbone",
+      "level": "partial",
+      "input": "lingwai：left/right 为每侧签形观察数组，缺失为 null；每项含 shape、alignment、distance；dazhai_tao：left_holes/right_holes 为已观察的主客两骨签孔数；symmetric 表示数相同且位置对称，未知为 null；topic 为原记事项；reported_excessive 可为 true、false 或 null",
+      "output": "左右骨角色、逐签原记倾向；大寨本显示数量关系、对称情况及原调查所记的事项差异",
+      "sources": [
+        "https://www.shidianguji.com/book/SK1079/chapter/1lxud5ul37rwq",
+        "https://html.rhhz.net/society/html/2013-2-03.htm"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "CB-LW-STRAIGHT",
+        "CB-DZ-EQUAL-MARRIAGE",
+        "CB-DZ-EQUAL-ILLNESS"
+      ]
+    },
+    {
+      "key": "cn.congchen",
+      "entry_id": "cn.congchen",
+      "level": "partial",
+      "input": "edition = jiudian_lijiahao；xia_month 为夏历常月1–12；day_branch 可选，给单个值日地支",
+      "output": "月建、十二值日顺序、当日支名、缺字和补字状态",
+      "sources": [
+        "https://www11.ihp.sinica.edu.tw/storage/w2_file/3149UTxdruk.pdf#page=4",
+        "https://fdgwz.org.cn/Web/Show/862"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "CC-M1-JIE",
+        "CC-M1-WAIYANG",
+        "CC-M1-WAIHAI",
+        "CC-M1-LACUNA"
+      ]
+    },
+    {
+      "key": "cn.fengjiao",
+      "entry_id": "cn.fengjiao",
+      "level": "partial",
+      "input": "固定版别；原录风的来向或实测真方位角；《天官书》法另需正月初一；可选原记日段",
+      "output": "八方风名、方向、卦与对应节气（风角书）；正旦古代关联、五时所配谷物（史记）",
+      "sources": [
+        "https://zh.wikisource.org/wiki/史記/卷027",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2c/NLC416-02jh004413-14566_史記舊注平議.pdf#page=138",
+        "https://www.shidianguji.com/zh/book/CADAL01026813/chapter/1lb9j6tpdbkzu",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8f/NAJDA-299-0239_武備志_卷163-167.pdf#page=56",
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=VHHH&data=drct&data=metar&year1=2024&month1=2&day1=10&year2=2024&month2=2&day2=11&tz=Asia%2FHong_Kong&format=onlycomma&report_type=3&report_type=4",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt"
+      ],
+      "tests": "weather_verify.py",
+      "fixture_ids": [
+        "HK20240210-0700-WIND"
+      ]
+    },
+    {
+      "key": "cn.lai",
+      "entry_id": "cn.lai",
+      "level": "partial",
+      "input": "实际来问时支与占病题型",
+      "output": "所对应的十二时来占病条目，分别记身体主题与写本信仰名目",
+      "sources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+        "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+        "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content"
+      ],
+      "tests": "dunhuang_verify.py",
+      "fixture_ids": [
+        "P2859-LAI-子",
+        "P2859-LAI-丑",
+        "P2859-LAI-寅",
+        "P2859-LAI-卯",
+        "P2859-LAI-辰",
+        "P2859-LAI-巳",
+        "P2859-LAI-午",
+        "P2859-LAI-未",
+        "P2859-LAI-申",
+        "P2859-LAI-酉",
+        "P2859-LAI-戌",
+        "P2859-LAI-亥"
+      ]
+    },
+    {
+      "key": "cn.nici",
+      "entry_id": "cn.nici",
+      "level": "partial",
+      "input": "lunar_taboo 为原历日序和日支；five_colours 为来占时所记向色；guest_seat 为来人实际所坐的支位",
+      "output": "原卷所列日禁是否命中及依据；五色对应的方向和所问门类；七个有学术引文的支位及其候选户口数，含待校数位",
+      "sources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "https://iiif.biblissima.fr/collections/manifest/fed10cdc4ffefc184352ea5348ec21910e819371",
+        "https://repository.kulib.kyoto-u.ac.jp/items/78b7102b-60fd-4435-9fbc-cf62dd326a88",
+        "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/ae6e42c4-754c-4d63-b5da-644d71c6ddca/content"
+      ],
+      "tests": "dunhuang_verify.py",
+      "fixture_ids": [
+        "P2859-SEAT-子",
+        "P2859-SEAT-辰",
+        "P2859-SEAT-午",
+        "P2859-SEAT-未",
+        "P2859-SEAT-申",
+        "P2859-SEAT-酉",
+        "P2859-SEAT-亥",
+        "P2859-COLOUR-青",
+        "P2859-COLOUR-赤",
+        "P2859-COLOUR-白",
+        "P2859-COLOUR-黑",
+        "P2859-COLOUR-黄"
+      ]
+    },
+    {
+      "key": "cn.phenology",
+      "entry_id": "cn.phenology",
+      "level": "partial",
+      "input": "《逸周书·时训解》节气、候序或节内日序；也可给同一历法下的节气首日和观察日；可选实际观测状态",
+      "output": "三候日序、候应名物、原书失候之说、实际观察是否匹配、原书残字",
+      "sources": [
+        "https://github.com/kanripo/KR2d0001/blob/3777512ddcd7fdbc2c06d4b986ea5ac105e98836/KR2d0001_006.txt",
+        "https://upload.wikimedia.org/wikipedia/commons/f/ff/SSID-10483103_二十五別史_1_逸周書.pdf#page=68",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2024e.txt"
+      ],
+      "tests": "weather_verify.py",
+      "fixture_ids": [
+        "HK20240210-TERM"
+      ]
+    },
+    {
+      "key": "cn.scapula",
+      "entry_id": "cn.scapula",
+      "level": "recorded",
+      "input": "edition = miran_nishida，record_id 为下列7件木简之一或 73 RMF 25:16；edition = padma_fig2 或 padma_fig3，mark 为原图可定位的事前观察，简称按 bone_cal.PADMA",
+      "output": "实物材质、铭文字数以行计、原记事项与季时、所指骨面部位、拟补状态；按口述图号分开的部位/裂向和传统解释",
+      "sources": [
+        "https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_37_15.pdf#page=6",
+        "https://doi.org/10.1553/978OEAW50671s235"
+      ],
+      "tests": "bone_cal_verify.py",
+      "fixture_ids": [
+        "SC-RMF",
+        "SC-N58",
+        "SC-N137",
+        "SC-N161",
+        "SC-N266",
+        "SC-N744",
+        "SC-N189",
+        "SC-N225",
+        "SC-F2-HANDLE",
+        "SC-F3-HANDLE",
+        "SC-F3-HOLE"
+      ]
+    },
+    {
+      "key": "cn.shuzi",
+      "entry_id": "cn.shuzi",
+      "level": "partial",
+      "input": "两列实际录得的数字，各从图上向下六位。缺数用null；季节可选",
+      "output": "四个三画卦、原始数字和阴阳；按第二十四节的卦位；四季对应特数的实际位置与缺数标记",
+      "sources": [
+        "https://www.ctwx.tsinghua.edu.cn/info/1012/1385.htm",
+        "https://www.tsinghua.edu.cn/info/1182/37325.htm",
+        "https://wxs.swu.edu.cn/info/1025/1487.htm",
+        "https://chinese.nccu.edu.tw/upload/35/doc/3651/清華大學藏戰國竹簡《筮法》論譚.pdf"
+      ],
+      "tests": "bamboo_verify.py",
+      "fixture_ids": [
+        "T4-DE-春",
+        "T4-DE-夏",
+        "T4-DE-秋",
+        "T4-DE-冬"
+      ]
+    },
+    {
+      "key": "cn.wuyin",
+      "entry_id": "cn.wuyin",
+      "level": "recorded",
+      "input": "三则已经定位的史料标识；不接受任意姓名、拼音或笔画",
+      "output": "史料与叙述人、所指姓和名、各自的原载音类及缺项",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:NLC892-411999022570-4549_漢書_第15冊.pdf",
+        "https://dudianji.com/book/汉书/王莽传第六十九",
+        "https://www.donglishuzhai.net/chapter/1380.html",
+        "https://zh.wikisource.org/zh-hant/隋書_(四庫全書本)/全覽3",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f2/NAJDA-282-0002_十七史183.pdf#page=19",
+        "https://upload.wikimedia.org/wikipedia/commons/8/83/SSID-11241312_王充論衡_下.pdf#page=179",
+        "https://xbzs.ecnu.edu.cn/CN/html/20170112.htm",
+        "https://journal-s.scnu.edu.cn/cn/article/pdf/preview/ac8e718d-d2f2-4bfd-8222-2c72c0d4762f.pdf#page=10"
+      ],
+      "tests": "dunhuang_verify.py",
+      "fixture_ids": [
+        "han_li_yan",
+        "nanqi_xiao",
+        "sui_yang_zhong"
+      ]
+    },
+    {
+      "key": "cn.xingde",
+      "entry_id": "cn.xingde",
+      "level": "partial",
+      "input": "篇本选择；太阴纪年、甲篇原写年数或原历的二至日干支",
+      "output": "乙种校图的刑德方位与子午日标；甲篇原文有载的四组刑德位置；按高、程所解的乙篇岁徙日支及距二至天数",
+      "sources": [
+        "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/1161/Article/2093",
+        "https://waseda.repo.nii.ac.jp/record/1328/files/BungakuKenkyukaKiyo4_58_Ogura.pdf"
+      ],
+      "tests": "bamboo_verify.py",
+      "fixture_ids": [
+        "MWD-YB-01",
+        "MWD-YB-06",
+        "MWD-YB-11",
+        "MWD-YB-16",
+        "MWD-YB-14",
+        "MWD-YB-42",
+        "MWD-YB-60",
+        "MWD-XA-11",
+        "MWD-XA-14",
+        "MWD-XA-15",
+        "MWD-XA-16"
+      ]
+    }
+  ],
+  "formal_event_count": 0,
+  "human_champion_accuracy": null,
+  "model_requests": 0
+}

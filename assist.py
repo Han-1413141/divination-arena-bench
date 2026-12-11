@@ -49,6 +49,10 @@ def case_material(case, method):
     bench.check(edition is not None, "案号没有登记")
     original = edition.index[case]["method"]
 
+    if original == "western_horary" and method == "jyotish_prashna":
+        from prashna_pairs import case_material as prashna_material
+        return prashna_material(case)
+
     native_event_methods = ("daliuren_recorded", "western_horary")
     if original in native_event_methods or method in native_event_methods:
         bench.check(method == original, "该原生盘方法与当前案例不符")

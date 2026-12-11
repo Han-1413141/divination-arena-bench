@@ -1,0 +1,372 @@
+{
+  "schema": "divination-observations-integration-1",
+  "version": "object-records-1.0.0",
+  "module": "object_records_next",
+  "python_min": "3.10",
+  "runtime_dependencies": [],
+  "optional_maintenance_dependencies": {
+    "refresh_plates.py": [
+      "requests"
+    ]
+  },
+  "public_file_allowlist": [
+    "__init__.py",
+    "__main__.py",
+    "records.py",
+    "methods.json",
+    "sources.json",
+    "medicine_plates.json",
+    "reference_records.json",
+    "verify.py",
+    "validation.json",
+    "README.md",
+    "RIGHTS.md",
+    "refresh_plates.py",
+    "examples/bird_example.json",
+    "examples/body_sections.json",
+    "examples/bone_diagram.json",
+    "examples/coffee_catalogue.json",
+    "examples/crystal_catalogue.json",
+    "examples/mole_sections.json",
+    "examples/mucem_catalogue.json",
+    "examples/museum_mirror.json",
+    "examples/rice_kunde.json",
+    "examples/rice_living.json",
+    "examples/tea_figure2.json",
+    "examples/voice_clip.json",
+    "examples/woodblock_13.json",
+    "integration.json"
+  ],
+  "public_file_sha256": {
+    "__init__.py": "a06aab2efc2dbfce62539b079cf47666778427a0fd14808d868677a9215a2fb3",
+    "__main__.py": "a871e7b5e50fa3672ab375914db60efda9371f39adfa1db7f4c51c20f74d89e0",
+    "records.py": "929320ae5ef71e5bae950e87a8f121c663a60eae4595dd9c4750bb19e511b6b3",
+    "methods.json": "7c1b8b068c1c054c82653920b699b04835481a15325bd5eed30984f4ddd7293d",
+    "sources.json": "901d713b7f1e9ee4776ec1b5c18c5b4c847313c6f0b766209ad122926de5acf9",
+    "medicine_plates.json": "348bf3a57a478665b10bd3e0d5b5aef65d879838fb91ff5b7f455cf76f0f62ce",
+    "reference_records.json": "52819c56ce0631d42149230730698ca2879884446efc18400a194329bab10f56",
+    "verify.py": "c3f7d65ff0a54ffa964b49151b67be44bac8e6a25daeaa012f17bb5dfd97ffb4",
+    "validation.json": "1a6c30b6ca37df5176767ae528c63823023c136076f56b610eeff3f39c30c59b",
+    "README.md": "dd5dd6861e3361a30d2e7f552429795ece1b3a79b0ce2748e0a644577263890a",
+    "RIGHTS.md": "99581c26a127e53076e6f35e088fd0a07e47e317bfe8cd8a8edab019aa39fe46",
+    "refresh_plates.py": "ce6664c307ce3a5290358850a44e187222bb20cf66b967c477c0a858eac2e296",
+    "examples/bird_example.json": "12c308b91f3408ce7f813d1e9895553411a555560756cbf126e001b1e38ec08a",
+    "examples/body_sections.json": "c8fa20ab157ff0be8abdf6078939564f17b7a28f9755807ab3932a61606fb444",
+    "examples/bone_diagram.json": "a9f05bed9db84accf7f2ecc355cc0669aded0feb41c966b4c5fadbc35418ac97",
+    "examples/coffee_catalogue.json": "3f503f54885cbb4ab838601d89f55007597f7fe469275c570919ec4404c3e349",
+    "examples/crystal_catalogue.json": "b601f5db8986f9a63535bb002c49ec7df638f9ca57d726ea9a1958c78599b244",
+    "examples/mole_sections.json": "ffa6a4b4944967f42164b03bddb2bc00393926ed2a3bca0bbe11837123103940",
+    "examples/mucem_catalogue.json": "e8d85018187eccd82b04975b2451202afeb03e7c8672a8e113b3ebb307f74bd2",
+    "examples/museum_mirror.json": "592ce8fdefbc3dc05f6ffa67475a4b0c06bede82d8fb1e54973655cbed860e3d",
+    "examples/rice_kunde.json": "347d262c4468a3fc416bd9b65f3c403d16266b96b623322924234ccabf9f53f5",
+    "examples/rice_living.json": "bd986edc529c11cc338e2ed4e60e3104bc834d0e5383bc75e3efa11940265cab",
+    "examples/tea_figure2.json": "4d4e2d5cf8e7735ad04f04e071d9206161b5b1daee03fc45f2a3254ec91f6824",
+    "examples/voice_clip.json": "46c709ebc2edc5a2a3dbd2fb3dc8b4f0dca128a01226366a9f8edfdf3e4a8d01",
+    "examples/woodblock_13.json": "cf4c62860bac497467c70e938f38a4725769b6a1ca397c5bb223112d4d94774c"
+  },
+  "methods": {
+    "eu.pendulum": {
+      "entry_id": "eu.pendulum",
+      "name": "灵摆占",
+      "level": "recorded",
+      "scope": "按实测摆动、事前编码和闭合轨迹的带符号面积整理结果。",
+      "inputs": [
+        "器物",
+        "动向",
+        "可选校准和原始轨迹"
+      ],
+      "query_fields": [
+        "trials",
+        "net_orientation_y_down",
+        "predeclared_labels"
+      ],
+      "sources": [
+        "pend",
+        "pow"
+      ],
+      "method_key": "eu.pendulum",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://mucem.org/notice/c/16079/",
+        "https://collection.powerhouse.com.au/object/71301"
+      ]
+    },
+    "eu.tea": {
+      "entry_id": "eu.tea",
+      "name": "茶叶、咖啡渣占",
+      "level": "partial",
+      "scope": "按传本分别整理杯底、杯壁、杯沿或杯碟的残渣标注。高地占者本还支持杯柄基准方位。",
+      "inputs": [
+        "饮料及版本",
+        "杯/碟",
+        "痕迹与部位",
+        "可选照片钟向和杯柄钟向"
+      ],
+      "query_fields": [
+        "marks",
+        "surface",
+        "book_compass_bearing_deg",
+        "book_relative_time"
+      ],
+      "sources": [
+        "tea",
+        "teacup",
+        "coffee",
+        "coffee_book"
+      ],
+      "method_key": "eu.tea",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://www.gutenberg.org/cache/epub/18241/pg18241-images.html",
+        "https://museumofwitchcraftandmagic.co.uk/object/cup-amp-saucer-2/",
+        "https://ich.unesco.org/doc/src/Signed%20periodic%20report%20-%20Periodic%20report-53872.pdf#page=204",
+        "https://teda.ktb.gov.tr/Eklenti/6594%2Cturkishcoffeeculturepdf.pdf#page=101"
+      ]
+    },
+    "eu.scry": {
+      "entry_id": "eu.scry",
+      "name": "水晶凝视",
+      "level": "recorded",
+      "scope": "实录观察者报告的先后、位置与经过时间，可登记没有形象报告的器物。",
+      "inputs": [
+        "介质",
+        "场景",
+        "有序所见"
+      ],
+      "query_fields": [
+        "material",
+        "reports"
+      ],
+      "sources": [
+        "crystal",
+        "dee"
+      ],
+      "method_key": "eu.scry",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://collection.sciencemuseumgroup.org.uk/objects/co104490/john-dees-crystal-europe-1582-amulet",
+        "https://etheses.bham.ac.uk/id/eprint/3149/1/Whitby82PhD1.pdf#page=150"
+      ]
+    },
+    "cn.object": {
+      "entry_id": "cn.object",
+      "name": "器物相法",
+      "level": "recorded",
+      "scope": "材质、可见特征与位置；将实测尺寸换算为毫米。",
+      "inputs": [
+        "器物编号",
+        "材质",
+        "部位与特征",
+        "可选带单位尺寸"
+      ],
+      "query_fields": [
+        "observations",
+        "dimensions"
+      ],
+      "sources": [
+        "han",
+        "mirror"
+      ],
+      "method_key": "cn.object",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://ctext.org/han-shu/yi-wen-zhi/zh",
+        "https://art.seattleartmuseum.org/objects/15205/mirror"
+      ]
+    },
+    "cn.body": {
+      "entry_id": "cn.body",
+      "name": "体相",
+      "level": "recorded",
+      "scope": "按有权材料中的姿势、视角、区域和位置登记。",
+      "inputs": [
+        "视角",
+        "部位",
+        "姿态标记",
+        "可选图像相对坐标"
+      ],
+      "query_fields": [
+        "annotations",
+        "region_counts"
+      ],
+      "sources": [
+        "xiang",
+        "xiang635"
+      ],
+      "method_key": "cn.body",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://commons.wikimedia.org/wiki/File:NLC416-13jh001662-59167_神相全編.pdf",
+        "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第635卷"
+      ]
+    },
+    "cn.boneface": {
+      "entry_id": "cn.boneface",
+      "name": "骨相",
+      "level": "recorded",
+      "scope": "登记古图或获准材料中所标骨部与视角。",
+      "inputs": [
+        "视角",
+        "部位",
+        "所见或图题",
+        "可选坐标"
+      ],
+      "query_fields": [
+        "annotations",
+        "region_counts"
+      ],
+      "sources": [
+        "xiang",
+        "xiang642"
+      ],
+      "method_key": "cn.boneface",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://commons.wikimedia.org/wiki/File:NLC416-13jh001662-59167_神相全編.pdf",
+        "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第642卷"
+      ]
+    },
+    "cn.mole": {
+      "entry_id": "cn.mole",
+      "name": "痣相",
+      "level": "recorded",
+      "scope": "逐点登记已标明的区域、位置与同区数量。",
+      "inputs": [
+        "视角",
+        "区域",
+        "点位标注"
+      ],
+      "query_fields": [
+        "annotations",
+        "region_counts"
+      ],
+      "sources": [
+        "xiang642"
+      ],
+      "method_key": "cn.mole",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第642卷"
+      ]
+    },
+    "cn.voice": {
+      "entry_id": "cn.voice",
+      "name": "声相",
+      "level": "recorded",
+      "scope": "登记声源时段与人工标注，计算时长。",
+      "inputs": [
+        "声音材料标识",
+        "起止毫秒",
+        "声音/停顿或已标升降"
+      ],
+      "query_fields": [
+        "segments",
+        "annotated_duration_ms"
+      ],
+      "sources": [
+        "xiang",
+        "voice"
+      ],
+      "method_key": "cn.voice",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://commons.wikimedia.org/wiki/File:NLC416-13jh001662-59167_神相全編.pdf",
+        "https://commons.wikimedia.org/w/index.php?title=File:En-us-example.ogg&oldid=1229130917"
+      ]
+    },
+    "cn.medicine_lot": {
+      "entry_id": "cn.medicine_lot",
+      "name": "药签",
+      "level": "partial",
+      "scope": "广济宫25面印版的馆藏版号和签号双向索引。",
+      "inputs": [
+        "典藏版号",
+        "签号"
+      ],
+      "query_fields": [
+        "plate",
+        "number"
+      ],
+      "sources": [
+        "lot"
+      ],
+      "method_key": "cn.medicine_lot",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.008.0758.0001"
+      ]
+    },
+    "cn.birdlot": {
+      "entry_id": "cn.birdlot",
+      "name": "鸟取签",
+      "level": "recorded",
+      "scope": "金灵子24牌本，登记鸟实际取出的各牌号、先后与是否放回。",
+      "inputs": [
+        "牌组版本",
+        "实取牌序",
+        "可选有无放回"
+      ],
+      "query_fields": [
+        "draws",
+        "replacement"
+      ],
+      "sources": [
+        "bird",
+        "bird_field"
+      ],
+      "method_key": "cn.birdlot",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://www.ncc.com.tw/books/goods.php?id=327",
+        "https://udn.com/news/story/7272/8608550"
+      ]
+    },
+    "cn.rice": {
+      "entry_id": "cn.rice",
+      "name": "米卦",
+      "level": "partial",
+      "scope": "三种具名取数法复算本卦、变爻和之卦。文物辞典所记1080粒三盘本仅保存取米量与盘位。",
+      "inputs": [
+        "版本",
+        "依序三把粒数",
+        "可选盘位"
+      ],
+      "query_fields": [
+        "counts_in_draw_order",
+        "base",
+        "changing_line",
+        "changed",
+        "remaining"
+      ],
+      "sources": [
+        "kunde",
+        "living_yi",
+        "wu",
+        "rice892"
+      ],
+      "method_key": "cn.rice",
+      "validation_file": "validation.json",
+      "source_pages": [
+        "https://kunde.org.tw/talk-01.htm",
+        "https://www.kingstone.com.tw/basic/2800000094239/",
+        "https://blog.udn.com/hark6510/4367880",
+        "https://dict.th.gov.tw/detailPage.aspx?Ca=115&ID=892"
+      ]
+    }
+  },
+  "cli": {
+    "directory": "sources/github_publication",
+    "list": "python -m object_records_next list",
+    "build": "python -m object_records_next build --method METHOD --input INPUT.json",
+    "query": "python -m object_records_next query --method METHOD --input INPUT.json --field FIELD",
+    "reference": "python -m object_records_next lookup --method METHOD --section references",
+    "verify": "python -m object_records_next verify"
+  },
+  "validation_file": "validation.json",
+  "verification_checks": 78,
+  "sources_file": "sources.json",
+  "rights_file": "RIGHTS.md",
+  "formal_model_attempts": 0,
+  "new_event_questions": 0,
+  "historical_champion_accuracy": null
+}

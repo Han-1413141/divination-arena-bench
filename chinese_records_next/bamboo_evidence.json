@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0",
+  "language": "zh-CN",
+  "sources": {
+    "T4": {
+      "tier": "初刊书目及撰者说明",
+      "title": "清华大学出土文献研究与保护中心编，李学勤主编《清华大学藏战国竹简（肆）》，中西书局，2013年12月",
+      "url": "https://www.ctwx.tsinghua.edu.cn/info/1012/1385.htm",
+      "use": "出版与篇名、全篇63支。本次未逐页调阅全书书影。清华收藏本经过流传，未给未记录的出土地。"
+    },
+    "LI": {
+      "tier": "整理者撰文",
+      "title": "李学勤《筮法》《别卦》与《算表》",
+      "url": "https://www.tsinghua.edu.cn/info/1182/37325.htm",
+      "use": "清华简数字与周易起占不能混算。"
+    },
+    "WANG": {
+      "tier": "学术释文",
+      "title": "王化平《读清华简〈筮法〉随札》，周易研究2014年第3期，二之一、二之二",
+      "url": "https://wxs.swu.edu.cn/info/1025/1487.htm",
+      "use": "第二节四季四组各十二数；第二十四节方位，劳南罗北。"
+    },
+    "CHEN": {
+      "tier": "独立校释对读",
+      "title": "陈睿宏《清华大学藏战国竹简〈筮法〉论谭》，出土文献研究视野与方法第五辑，第183–185页",
+      "url": "https://chinese.nccu.edu.tw/upload/35/doc/3651/清華大學藏戰國竹簡《筮法》論譚.pdf",
+      "use": "第184页与注23给春例两列自下而上的另一种记数，指向整理本第84页；须将每一列单独倒序才能与本接口从上到下的输入比较。"
+    },
+    "OGURA": {
+      "tier": "原篇行次与同行释文",
+      "title": "小倉聖《馬王堆帛書「刑徳」篇「刑徳大遊」についての一考察》，第198–199页甲篇F、G，乙篇B",
+      "url": "https://waseda.repo.nii.ac.jp/record/1328/files/BungakuKenkyukaKiyo4_58_Ogura.pdf",
+      "use": "甲篇85–86及140行为两段单独的证据。仅提取原写年序与明言的刑、德五行；不补残字、不把两段硬连成条年历。"
+    },
+    "GAO_CHENG": {
+      "tier": "原卷图的学术校表与版本讨论",
+      "title": "高潔、程少軒《馬王堆帛書〈刑德〉、〈陰陽五行〉諸篇曆法與神煞再考》，中央研究院歷史語言研究所集刊94.4",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/1161/Article/2093",
+      "pdf": "https://www1.ihp.sinica.edu.tw/storage/publish2L/94-4-2 高潔、程少軒.pdf",
+      "use": "表一（页785–786）依裘锡圭主编《长沙马王堆汉墓简帛集成》校定个别误抄或错位。另用该论文对《刑德》乙篇岁徙计日的读法（页793–794）。《阴阳五行》乙篇大游图与《刑德》乙篇原图的图形及字段不同。"
+    }
+  },
+  "methods": {
+    "cn.shuzi": {
+      "level": "partial",
+      "inputs": [
+        "两列实际录得的数字，各从图上向下六位。缺数用null；季节可选"
+      ],
+      "fields": [
+        "四个三画卦、原始数字和阴阳",
+        "按第二十四节的卦位",
+        "四季对应特数的实际位置与缺数标记"
+      ],
+      "sources": [
+        "T4",
+        "LI",
+        "WANG",
+        "CHEN"
+      ],
+      "source_vectors": [
+        {
+          "id": "T4-DE-春",
+          "kind": "古籍所举盘式，未载独立事件反馈",
+          "source": "WANG, 二之一，第二节得",
+          "inputs": {
+            "season": "春",
+            "right_top_to_bottom": [
+              1,
+              1,
+              1,
+              6,
+              6,
+              6
+            ],
+            "left_top_to_bottom": [
+              1,
+              1,
+              6,
+              8,
+              1,
+              1
+            ]
+          },
+          "expected": {
+            "right_upper": "乾",
+            "right_lower": "坤",
+            "marked_cell": "left_lower",
+            "row_from_top": 4,
+            "number": 8
+          }
+        },
+        {
+          "id": "T4-DE-夏",
+          "kind": "古籍所举盘式，未载独立事件反馈",
+          "source": "WANG, 二之一，第二节得",
+          "inputs": {
+            "season": "夏",
+            "right_top_to_bottom": [
+              6,
+              6,
+              1,
+              1,
+              1,
+              6
+            ],
+            "left_top_to_bottom": [
+              6,
+              1,
+              1,
+              1,
+              6,
+              5
+            ]
+          },
+          "expected": {
+            "right_upper": "震",
+            "right_lower": "巽",
+            "marked_cell": "left_lower",
+            "row_from_top": 6,
+            "number": 5
+          }
+        },
+        {
+          "id": "T4-DE-秋",
+          "kind": "古籍所举盘式，未载独立事件反馈",
+          "source": "WANG, 二之一，第二节得",
+          "inputs": {
+            "season": "秋",
+            "right_top_to_bottom": [
+              6,
+              1,
+              6,
+              1,
+              6,
+              1
+            ],
+            "left_top_to_bottom": [
+              6,
+              1,
+              1,
+              9,
+              1,
+              6
+            ]
+          },
+          "expected": {
+            "right_upper": "劳",
+            "right_lower": "罗",
+            "marked_cell": "left_lower",
+            "row_from_top": 4,
+            "number": 9
+          }
+        },
+        {
+          "id": "T4-DE-冬",
+          "kind": "古籍所举盘式，未载独立事件反馈",
+          "source": "WANG, 二之一，第二节得",
+          "inputs": {
+            "season": "冬",
+            "right_top_to_bottom": [
+              1,
+              6,
+              6,
+              6,
+              1,
+              1
+            ],
+            "left_top_to_bottom": [
+              1,
+              6,
+              1,
+              1,
+              1,
+              4
+            ]
+          },
+          "expected": {
+            "right_upper": "艮",
+            "right_lower": "兑",
+            "marked_cell": "left_lower",
+            "row_from_top": 6,
+            "number": 4
+          }
+        }
+      ],
+      "limits": "按六种可见字数排图。未实现揲筮重建、全部35节占辞或由一列推另一列。不把四季特数是否出现判成事情得失。"
+    },
+    "cn.xingde": {
+      "level": "partial",
+      "inputs": [
+        "篇本选择",
+        "太阴纪年、甲篇原写年数或原历的二至日干支"
+      ],
+      "fields": [
+        "乙种校图的刑德方位与子午日标",
+        "甲篇原文有载的四组刑德位置",
+        "按高、程所解的乙篇岁徙日支及距二至天数"
+      ],
+      "sources": [
+        "GAO_CHENG",
+        "OGURA"
+      ],
+      "source_vectors": [
+        {
+          "id": "MWD-YB-01",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "甲子"
+          },
+          "expected": {
+            "index": 1,
+            "xing": "水",
+            "de": "木",
+            "ziwu": "甲子"
+          }
+        },
+        {
+          "id": "MWD-YB-06",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "己巳"
+          },
+          "expected": {
+            "index": 6,
+            "xing": "木",
+            "de": "木",
+            "ziwu": "甲午"
+          }
+        },
+        {
+          "id": "MWD-YB-11",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "甲戌"
+          },
+          "expected": {
+            "index": 11,
+            "xing": "金",
+            "de": "木",
+            "ziwu": "甲子"
+          }
+        },
+        {
+          "id": "MWD-YB-16",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "己卯"
+          },
+          "expected": {
+            "index": 16,
+            "xing": "火",
+            "de": "木",
+            "ziwu": "甲午"
+          }
+        },
+        {
+          "id": "MWD-YB-14",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "丁丑"
+          },
+          "expected": {
+            "index": 14,
+            "xing": "木",
+            "de": "水",
+            "ziwu": "壬午"
+          }
+        },
+        {
+          "id": "MWD-YB-42",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "乙巳"
+          },
+          "expected": {
+            "index": 42,
+            "xing": "木",
+            "de": "金",
+            "ziwu": "庚午"
+          }
+        },
+        {
+          "id": "MWD-YB-60",
+          "kind": "出土图式校读字段",
+          "source": "GAO_CHENG 表一，序号决定记录位置",
+          "inputs": {
+            "edition": "yinyang_wuxing_b_dayou",
+            "taiyin_year": "癸亥"
+          },
+          "expected": {
+            "index": 60,
+            "xing": "火",
+            "de": "土",
+            "ziwu": "戊午"
+          }
+        },
+        {
+          "id": "MWD-XA-11",
+          "kind": "古本直接记述，行次依小倉聖引文",
+          "source": "OGURA 甲篇F或G",
+          "inputs": {
+            "edition": "xingde_a_text",
+            "year_as_written": 11
+          },
+          "expected": {
+            "xing": "金",
+            "de": "金",
+            "line": "85"
+          }
+        },
+        {
+          "id": "MWD-XA-14",
+          "kind": "古本直接记述，行次依小倉聖引文",
+          "source": "OGURA 甲篇F或G",
+          "inputs": {
+            "edition": "xingde_a_text",
+            "year_as_written": 14
+          },
+          "expected": {
+            "xing": "木",
+            "de": "土",
+            "line": "85–86"
+          }
+        },
+        {
+          "id": "MWD-XA-15",
+          "kind": "古本直接记述，行次依小倉聖引文",
+          "source": "OGURA 甲篇F或G",
+          "inputs": {
+            "edition": "xingde_a_text",
+            "year_as_written": 15
+          },
+          "expected": {
+            "xing": "木",
+            "de": "木",
+            "line": "140"
+          }
+        },
+        {
+          "id": "MWD-XA-16",
+          "kind": "古本直接记述，行次依小倉聖引文",
+          "source": "OGURA 甲篇F或G",
+          "inputs": {
+            "edition": "xingde_a_text",
+            "year_as_written": 16
+          },
+          "expected": {
+            "xing": "金",
+            "de": "金",
+            "line": "140"
+          }
+        }
+      ],
+      "limits": "乙种校图指《阴阳五行》乙篇。不能当作另一帛书《刑德》乙篇的原图。岁徙取日指《刑德》乙篇的一种学术校读。甲篇只按已载年数查，不反查公历日期。"
+    }
+  },
+  "rights": "自行编写程序及有限的历史事实字段，未附现代论文图表、书影、完整校释或卜辞，不转授第三方权利。",
+  "scope": "校验例均非比赛题；两种方法新增可计分题均为0，无实测、无冠军成绩。"
+}

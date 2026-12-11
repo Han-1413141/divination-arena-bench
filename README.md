@@ -1,6 +1,8 @@
 # Divination Arena Bench · 赛事断事基准
 
-v1.3.0 的赛事卷收录 **139 个案例、162 个计分项**，覆盖六爻、奇门遁甲和小雷诺曼。另有 **62 个附卷案例、75 个计分项**。本版新收 9 次大六壬射覆和 2 道西洋卜问赛事题。读者能直接查询题主刊出的六壬原课，或按原问时地重建的两种宫制星盘。[新增分卷及使用方法](docs/V13_RELEASE.md)
+v1.4.0 收录 **211 个案例题包、248 个计分项**。赛事主卷有 139 案 162 项，均有同一事实对应的第一名原答。17 份附卷合计 72 案 86 项。按有关联的房产、汇款等案例合并，全库为 208 个事件组。新增 10 个塔罗事件使用西班牙语和波兰语论坛共同牌阵，普通首答者分别命中 2/6、1/5。[新增案例及人类参照](docs/西班牙语及波兰语塔罗论坛附卷.md) · [逐门适配](method_support/术数分组目录.md) · [数据卡](DATA_CARD.md)
+
+[统一离线排盘](docs/CHART_CLI.md)接受已登记版本的原始观测。[多术数出卷器](sampling/PUBLICATION.md)按证据等级、术数和完整事件组抽取固定数量的计分项。已从原固定百题以外的材料编出一份九术百题示例。程序的千项规模检验使用合成数据。
 
 [各术数的单案自动辅助](docs/METHOD_ASSISTANCE.md) · [术数目录](method_support/catalog.json) · [牌义资料](reference_cards/README.md) · [已验证的排盘程序](chart_plugins/public_registry.json)
 
@@ -83,3 +85,5 @@ python -B -m unittest discover -s tests -p "test_*.py" -v
 这是**公开历史档案的回溯层**。排除了欧洲杯等知名事件、教材原例和已发现的明显反查线索。小众原帖仍可能曾被模型见过，部分也可用关键词找到。全库没有以“未进入训练集”为名义收录的题。
 
 [数据卡](DATA_CARD.md) · [全库分卷索引](editions.json) · [冠军准确率](results/human_reference.json) · [题源与权利](docs/SOURCES_AND_RIGHTS.md) · [记忆风险](docs/MEMORY_RISK.md) · [实测与隔离](docs/RUNNING.md) · [评分细则](docs/EVALUATION.md) · [与其他基准的关系](docs/RELATED_WORK.md)
+
+[完整适配范围与同案迁移](docs/V14_RELEASE.md)列出本版 137 个程序 ID 的适用范围、可运行的版本和赛事成绩条件。

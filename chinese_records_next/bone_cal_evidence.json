@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0",
+  "language": "zh-CN",
+  "sources": {
+    "bahui_zhang_cheng": {
+      "tier": "分层校勘及古籍引文",
+      "title": "张婷、程少轩《堪舆“八会”异说考辨》，《汉学研究》41(4)，2023，305–340页",
+      "url": "https://ccsndb.ncl.edu.tw/nclccs/pdf/01_041_004_01_10.pdf",
+      "use": "《潜研堂文集》卷十四及表一见318–319页。《历事明原》所引《堪舆经》和表三见321–322页。北大藏汉简《揕舆》岁位见326–327页，整理本《北京大学藏西汉竹书（伍）》138页。"
+    },
+    "congchen_lijiahao": {
+      "tier": "据出土楚、秦简所作校释",
+      "title": "李家浩《睡虎地秦简〈日书〉“楚除”的性质及其他》，《中央研究院历史语言研究所集刊》70(4)，1999",
+      "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/3149UTxdruk.pdf#page=4",
+      "use": "885–887页表二及其下讨论。只取九店楚简一行；第一月结值寅，按各月月建顺排。表格另有秦简楚除甲、乙，不混入。"
+    },
+    "congchen_shan": {
+      "tier": "独立的简号及释文对读",
+      "title": "单育辰《占毕随录之十一》，复旦大学出土文献与古文字研究中心",
+      "url": "https://fdgwz.org.cn/Web/Show/862",
+      "use": "以九店M56简31、32核对外阳、外害两名。"
+    },
+    "chicken_lingwai": {
+      "tier": "宋人原书，古籍电子版",
+      "title": "周去非《岭外代答》志异门·鸡卜",
+      "url": "https://www.shidianguji.com/book/SK1079/chapter/1lxud5ul37rwq",
+      "use": "核左右骨身份，以及依直曲、偏正、距骨的传统倾向。只编入观测及对应，没有复刻书影、站方释文或任何取骨操作。"
+    },
+    "chicken_dazhai": {
+      "tier": "据田野调查的学术综述",
+      "title": "杨清媚《文化、历史中的“民族精神”——陶云逵与中国人类学的德国因素》，《社会》33(2)，2013，53–83页",
+      "url": "https://html.rhhz.net/society/html/2013-2-03.htm",
+      "use": "第四节（二）占卜与观念结构，通过陶云逵1943年《西南部族之鸡骨卜》核大寨纳苏原则。版别名标示所述田野传统，未复核原调查全部26图。"
+    },
+    "scapula_nishida": {
+      "tier": "亲验原物、逐号校释",
+      "title": "Ai Nishida, Old Tibetan Scapulimancy, Revue d’Etudes Tibétaines 37, 2016",
+      "url": "https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_37_15.pdf#page=6",
+      "use": "263–265页为有藏文铭文的肩胛骨，266–273页为七件米兰木简 Text 1–7。作者亲见骨，并以数字图像、旧释文校读木简。七件木简材料均为木，未将骨面部位误作羊的左右肩。"
+    },
+    "scapula_huber": {
+      "tier": "实地访谈、作者绘图和图例",
+      "title": "Toni Huber, Shoulder Blades, Nomads and Lamas: Adaptations of Scapulimancy on the Tibetan Plateau, 2026",
+      "url": "https://doi.org/10.1553/978OEAW50671s235",
+      "use": "田野调查2002–2003年；取 Padma nor bu 的两套口述图例，图2及图3，247–250页。图版定位 https://epub.oeaw.ac.at/0xc1aa5572%200x00417085.pdf#page=14 。仅按列出的观察特征查询。"
+    }
+  },
+  "methods": {
+    "cn.bahui": {
+      "level": "版本限定历日推算与汉简查录",
+      "inputs": [
+        "edition 取 beida_han_suiwei、kanyujing_lishimingyuan 或 qian_daxin",
+        "month 常月序数1–12；day_ganzhi 可选，须为有效六十甲子"
+      ],
+      "fields": [
+        "汉简当月原载会名、干支或单支",
+        "两家推法的阴建、阳建、取干支位置、大会日；《堪舆经》另给小会日",
+        "可选事前日干支与列日比对"
+      ],
+      "sources": [
+        "bahui_zhang_cheng"
+      ],
+      "source_vectors": [
+        {
+          "id": "BH-HAN-JUL",
+          "kind": "原简原载",
+          "source": "bahui_zhang_cheng 326页",
+          "inputs": {
+            "edition": "beida_han_suiwei",
+            "month": 7
+          },
+          "expected": {
+            "written_day": "庚辰",
+            "written_term": "重会"
+          }
+        },
+        {
+          "id": "BH-HAN-MAR",
+          "kind": "原简单支，不补日干",
+          "source": "bahui_zhang_cheng 326页",
+          "inputs": {
+            "edition": "beida_han_suiwei",
+            "month": 3
+          },
+          "expected": {
+            "written_day": "申",
+            "specificity": "仅地支"
+          }
+        },
+        {
+          "id": "BH-KY-MAY",
+          "kind": "古籍所引实例",
+          "source": "bahui_zhang_cheng 表三",
+          "inputs": {
+            "edition": "kanyujing_lishimingyuan",
+            "month": 5
+          },
+          "expected": {
+            "major_day": "丙午",
+            "minor_day": "戊午",
+            "yang_build": "午",
+            "yin_build": "午"
+          }
+        },
+        {
+          "id": "BH-QIAN-MAY",
+          "kind": "钱氏原说",
+          "source": "bahui_zhang_cheng 表一",
+          "inputs": {
+            "edition": "qian_daxin",
+            "month": 5
+          },
+          "expected": {
+            "major_day": "壬子",
+            "minor_day": null,
+            "major_stem_position": "子"
+          }
+        }
+      ],
+      "limits": "月份从原资料取得。不转公历，不排闰月；汉简不分大小会。钱大昕的解释列作后代复原异说，其小会无逐月定位。",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    },
+    "cn.congchen": {
+      "level": "战国九店楚简校本的逐月排表",
+      "inputs": [
+        "edition = jiudian_lijiahao；xia_month 为夏历常月1–12",
+        "day_branch 可选，给单个值日地支"
+      ],
+      "fields": [
+        "月建、十二值日顺序、当日支名、缺字和补字状态"
+      ],
+      "sources": [
+        "congchen_lijiahao",
+        "congchen_shan"
+      ],
+      "source_vectors": [
+        {
+          "id": "CC-M1-JIE",
+          "kind": "校释明确给出第一月结值寅",
+          "source": "congchen_lijiahao 886–887页",
+          "inputs": {
+            "edition": "jiudian_lijiahao",
+            "xia_month": 1,
+            "day_branch": "寅"
+          },
+          "expected": {
+            "selected": {
+              "day_name": "结",
+              "order_from_jie": 1
+            }
+          }
+        },
+        {
+          "id": "CC-M1-WAIYANG",
+          "kind": "月建排列与独立释文核名，非发掘历日实例",
+          "source": "congchen_lijiahao 表二；congchen_shan 九店M56简31",
+          "inputs": {
+            "edition": "jiudian_lijiahao",
+            "xia_month": 1,
+            "day_branch": "申"
+          },
+          "expected": {
+            "selected": {
+              "day_name": "外阳",
+              "order_from_jie": 7
+            }
+          }
+        },
+        {
+          "id": "CC-M1-WAIHAI",
+          "kind": "按夏历常月排表，与独立释文核名",
+          "source": "congchen_lijiahao 表二；congchen_shan 九店M56简32",
+          "inputs": {
+            "edition": "jiudian_lijiahao",
+            "xia_month": 1,
+            "day_branch": "酉"
+          },
+          "expected": {
+            "selected": {
+              "day_name": "外害",
+              "order_from_jie": 8
+            }
+          }
+        },
+        {
+          "id": "CC-M1-LACUNA",
+          "kind": "校本缺字位置",
+          "source": "congchen_lijiahao 表二",
+          "inputs": {
+            "edition": "jiudian_lijiahao",
+            "xia_month": 1,
+            "day_branch": "巳"
+          },
+          "expected": {
+            "selected": {
+              "day_name": null,
+              "reading_status": "缺文"
+            }
+          }
+        }
+      ],
+      "limits": "据李家浩对丛辰的考释。十二位中两名残缺、另有一名补首字，均在输出逐项标记；未移用《秦除》名或其他释本作占辞。",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    },
+    "cn.chickenbone": {
+      "level": "按两种记载计算已观察骨相对应的传统规则",
+      "inputs": [
+        "lingwai：left/right 为每侧签形观察数组，缺失为 null；每项含 shape、alignment、distance",
+        "dazhai_tao：left_holes/right_holes 为已观察的主客两骨签孔数；symmetric 表示数相同且位置对称，未知为 null；topic 为原记事项；reported_excessive 可为 true、false 或 null"
+      ],
+      "fields": [
+        "左右骨角色、逐签原记倾向；大寨本显示数量关系、对称情况及原调查所记的事项差异"
+      ],
+      "sources": [
+        "chicken_lingwai",
+        "chicken_dazhai"
+      ],
+      "source_vectors": [
+        {
+          "id": "CB-LW-STRAIGHT",
+          "kind": "取原书明列的形态作规则向量。无当事人和结局。",
+          "source": "chicken_lingwai 鸡卜",
+          "inputs": {
+            "edition": "lingwai",
+            "left": [
+              {
+                "shape": "直",
+                "alignment": "正",
+                "distance": "未记"
+              }
+            ],
+            "right": null
+          },
+          "expected": {
+            "left": {
+              "role": "侬，问者",
+              "markers": [
+                {
+                  "source_tendency": "多吉"
+                }
+              ]
+            },
+            "right": {
+              "record_status": "此侧未记"
+            }
+          }
+        },
+        {
+          "id": "CB-DZ-EQUAL-MARRIAGE",
+          "kind": "同数同位的婚姻规则；取2仅作等数输入",
+          "source": "chicken_dazhai 第四节（二）",
+          "inputs": {
+            "edition": "dazhai_tao",
+            "left_holes": 2,
+            "right_holes": 2,
+            "symmetric": true,
+            "reported_excessive": false,
+            "topic": "婚姻"
+          },
+          "expected": {
+            "count_relation": "相等",
+            "source_tendency": "有利"
+          }
+        },
+        {
+          "id": "CB-DZ-EQUAL-ILLNESS",
+          "kind": "同数同位的疾病规则；取2仅作等数输入",
+          "source": "chicken_dazhai 第四节（二）",
+          "inputs": {
+            "edition": "dazhai_tao",
+            "left_holes": 2,
+            "right_holes": 2,
+            "symmetric": true,
+            "reported_excessive": false,
+            "topic": "疾病"
+          },
+          "expected": {
+            "count_relation": "相等",
+            "source_tendency": "不利"
+          }
+        }
+      ],
+      "limits": "只处理既有观测。宋本未逐列十八变，大寨本不复原二十六卦。未定孔数过多阈值，保留字段与条件。资料没有这些规则命中的可核现实结果。",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    },
+    "cn.scapula": {
+      "level": "米兰实物及木简逐号查录；藏北田野按图号查少量骨兆",
+      "inputs": [
+        "edition = miran_nishida，record_id 为下列7件木简之一或 73 RMF 25:16",
+        "edition = padma_fig2 或 padma_fig3，mark 为原图可定位的事前观察，简称按 bone_cal.PADMA"
+      ],
+      "fields": [
+        "实物材质、铭文字数以行计、原记事项与季时、所指骨面部位、拟补状态",
+        "按口述图号分开的部位/裂向和传统解释"
+      ],
+      "sources": [
+        "scapula_nishida",
+        "scapula_huber"
+      ],
+      "source_vectors": [
+        {
+          "id": "SC-RMF",
+          "kind": "有文肩胛骨实物",
+          "source": "scapula_nishida 263–265页",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "73 RMF 25:16"
+          },
+          "expected": {
+            "writing_support": "肩胛骨",
+            "find_year": 1973,
+            "inscribed_lines": 5,
+            "bone_length_cm": 17.5
+          }
+        },
+        {
+          "id": "SC-N58",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 1",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 58"
+          },
+          "expected": {
+            "text_number": 1,
+            "time_as_written": "狗年秋",
+            "bone_field_referred_to": null,
+            "diviners_reading_present_in_source": false
+          }
+        },
+        {
+          "id": "SC-N137",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 2",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 137"
+          },
+          "expected": {
+            "text_number": 2,
+            "time_as_written": null,
+            "bone_field_referred_to": null,
+            "diviners_reading_present_in_source": false
+          }
+        },
+        {
+          "id": "SC-N161",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 3",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 161"
+          },
+          "expected": {
+            "text_number": 3,
+            "time_as_written": null,
+            "bone_field_referred_to": "左部",
+            "diviners_reading_present_in_source": false
+          }
+        },
+        {
+          "id": "SC-N266",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 4",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 266"
+          },
+          "expected": {
+            "text_number": 4,
+            "time_as_written": "兔年春季首月",
+            "bone_field_referred_to": "中央",
+            "diviners_reading_present_in_source": false
+          }
+        },
+        {
+          "id": "SC-N744",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 5",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 744"
+          },
+          "expected": {
+            "text_number": 5,
+            "time_as_written": "兔年秋",
+            "bone_field_referred_to": "中央",
+            "diviners_reading_present_in_source": false,
+            "field_status": "释者拟补"
+          }
+        },
+        {
+          "id": "SC-N189",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 6",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 189"
+          },
+          "expected": {
+            "text_number": 6,
+            "time_as_written": null,
+            "bone_field_referred_to": "右部",
+            "diviners_reading_present_in_source": true
+          }
+        },
+        {
+          "id": "SC-N225",
+          "kind": "原木简号与简文",
+          "source": "scapula_nishida Text 7",
+          "inputs": {
+            "edition": "miran_nishida",
+            "record_id": "IOL Tib N 225"
+          },
+          "expected": {
+            "text_number": 7,
+            "time_as_written": null,
+            "bone_field_referred_to": "右部",
+            "diviners_reading_present_in_source": true
+          }
+        },
+        {
+          "id": "SC-F2-HANDLE",
+          "kind": "访谈图例",
+          "source": "scapula_huber 图2第11项",
+          "inputs": {
+            "edition": "padma_fig2",
+            "mark": "骨柄横裂"
+          },
+          "expected": {
+            "figure_entry": 11,
+            "source_association": "诸事不利"
+          }
+        },
+        {
+          "id": "SC-F3-HANDLE",
+          "kind": "同一讲述者的另一图例",
+          "source": "scapula_huber 图3第7项",
+          "inputs": {
+            "edition": "padma_fig3",
+            "mark": "骨柄横裂"
+          },
+          "expected": {
+            "figure_entry": 7,
+            "source_association": "有利"
+          }
+        },
+        {
+          "id": "SC-F3-HOLE",
+          "kind": "访谈图例",
+          "source": "scapula_huber 图3第2项",
+          "inputs": {
+            "edition": "padma_fig3",
+            "mark": "烧痕穿孔"
+          },
+          "expected": {
+            "figure_entry": 2,
+            "source_association": "有雨"
+          }
+        }
+      ],
+      "limits": "不推测木简涉及的骨是否取自羊。利害、降雨是口述传统的解释。两个原占者判断只标其有无，不用作事件结果。",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null
+    }
+  },
+  "rights": "代码与中文字段说明为本项目编写。仅编录古籍规则、实物号、史料事实和有限的田野规则摘要；不随附现代论文、书影、逐字译文、采访录音或第三方图表，不授予对这些材料的再分发权。",
+  "scope": "四种方法新增比赛断事题均为0。无已验证现实结局或人类冠军准确率，未发送任何模型请求。"
+}

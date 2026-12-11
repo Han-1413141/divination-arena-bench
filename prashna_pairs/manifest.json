@@ -1,0 +1,42 @@
+{
+  "edition": "prashna-pairs-1",
+  "method": "jyotish_prashna",
+  "case_count": 2,
+  "scored_slots": 2,
+  "new_events": 0,
+  "source_method": "western_horary",
+  "source_block": "WH-01",
+  "target_method_human_reference": null,
+  "pairs": [
+    {
+      "event_id": "AH8A50D28C",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "path": "data/AH8A50D28C.json",
+      "sha256": "55a80e04aeedfacee3d3ca4550838c85c40f712381e68563374e3bc4a4c57a71",
+      "source_path": "supplements/western-horary/data/western_horary/AH8A50D28C.json",
+      "source_sha256": "bf4acaef67a1450ba1c125561bc3e3ef11d7f3873e3ed118fae96125339c0163",
+      "form_sha256": "ca98f6c8fda1dc24293e2a024c9f54b998e03f05b90b77f3f9d88b54639fbc6f",
+      "source_cluster": "WH-01",
+      "event_cluster": "AH8A50D28C",
+      "scoring_condition": "沿用原案 Q1 的事实计分规则；无选项位置转换"
+    },
+    {
+      "event_id": "AH47DC9E12",
+      "method": "jyotish_prashna",
+      "qids": [
+        "Q1"
+      ],
+      "path": "data/AH47DC9E12.json",
+      "sha256": "778d2b707b0db992f946c3bc13c0f2d671573f815649fc206303cadd17871bf2",
+      "source_path": "supplements/western-horary/data/western_horary/AH47DC9E12.json",
+      "source_sha256": "3dfb3ae5df265aa713a05cfe914159d72f315b51a286e3302380e70320494d65",
+      "form_sha256": "b62e680dbc695bfd7c7d59d2b673a8906130d430fc161d19506c2b7c67eff804",
+      "source_cluster": "WH-01",
+      "event_cluster": "AH47DC9E12",
+      "scoring_condition": "沿用原案 Q1 的事实计分规则；无选项位置转换"
+    }
+  ]
+}

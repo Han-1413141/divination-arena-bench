@@ -1,0 +1,81 @@
+{
+  "case_id": "SI-A2268B31EBD6",
+  "method": "tarot",
+  "form": {
+    "instructions": "选择一个与判断相符的选项，写出选项内容。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "一名33岁的男子与一名29岁的女子当时的关系有没有出问题？请按这组三张牌判断他们当时的处境。",
+        "options": [
+          "当时相处融洽，没有明显冲突",
+          "当时两人之间有明显冲突"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "deck": "韦特塔罗（Rider–Waite）",
+    "source_representation": "原帖使用论坛标准牌图。以下还原牌名、图示方向和顺序；未附原图。",
+    "positions": [
+      {
+        "position": "牌序",
+        "cards": [
+          {
+            "position": 1,
+            "name": "圣杯三",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 2,
+            "name": "圣杯七",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          },
+          {
+            "position": 3,
+            "name": "星币十",
+            "orientation": "图标正向",
+            "orientation_as_reported": "upright"
+          }
+        ]
+      }
+    ],
+    "orientation_as_published": "位置中的正向指原帖显示的牌图方向。发题人实体牌的摆向另无记录。"
+  },
+  "lookup": {
+    "question_chart": {
+      "Q1": {
+        "deck": "韦特塔罗（Rider–Waite）",
+        "source_representation": "原帖使用论坛标准牌图。以下还原牌名、图示方向和顺序；未附原图。",
+        "positions": [
+          {
+            "position": "牌序",
+            "cards": [
+              {
+                "position": 1,
+                "name": "圣杯三",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 2,
+                "name": "圣杯七",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              },
+              {
+                "position": 3,
+                "name": "星币十",
+                "orientation": "图标正向",
+                "orientation_as_reported": "upright"
+              }
+            ]
+          }
+        ],
+        "orientation_as_published": "位置中的正向指原帖显示的牌图方向。发题人实体牌的摆向另无记录。"
+      }
+    }
+  }
+}

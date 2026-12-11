@@ -1,0 +1,222 @@
+{
+  "eu.pendulum": {
+    "entry_id": "eu.pendulum",
+    "name": "灵摆占",
+    "level": "recorded",
+    "scope": "按实测摆动、事前编码和闭合轨迹的带符号面积整理结果。",
+    "inputs": [
+      "器物",
+      "动向",
+      "可选校准和原始轨迹"
+    ],
+    "query_fields": [
+      "trials",
+      "net_orientation_y_down",
+      "predeclared_labels"
+    ],
+    "sources": [
+      "pend",
+      "pow"
+    ]
+  },
+  "eu.tea": {
+    "entry_id": "eu.tea",
+    "name": "茶叶、咖啡渣占",
+    "level": "partial",
+    "scope": "按传本分别整理杯底、杯壁、杯沿或杯碟的残渣标注。高地占者本还支持杯柄基准方位。",
+    "inputs": [
+      "饮料及版本",
+      "杯/碟",
+      "痕迹与部位",
+      "可选照片钟向和杯柄钟向"
+    ],
+    "query_fields": [
+      "marks",
+      "surface",
+      "book_compass_bearing_deg",
+      "book_relative_time"
+    ],
+    "sources": [
+      "tea",
+      "teacup",
+      "coffee",
+      "coffee_book"
+    ]
+  },
+  "eu.scry": {
+    "entry_id": "eu.scry",
+    "name": "水晶凝视",
+    "level": "recorded",
+    "scope": "实录观察者报告的先后、位置与经过时间，可登记没有形象报告的器物。",
+    "inputs": [
+      "介质",
+      "场景",
+      "有序所见"
+    ],
+    "query_fields": [
+      "material",
+      "reports"
+    ],
+    "sources": [
+      "crystal",
+      "dee"
+    ]
+  },
+  "cn.object": {
+    "entry_id": "cn.object",
+    "name": "器物相法",
+    "level": "recorded",
+    "scope": "材质、可见特征与位置；将实测尺寸换算为毫米。",
+    "inputs": [
+      "器物编号",
+      "材质",
+      "部位与特征",
+      "可选带单位尺寸"
+    ],
+    "query_fields": [
+      "observations",
+      "dimensions"
+    ],
+    "sources": [
+      "han",
+      "mirror"
+    ]
+  },
+  "cn.body": {
+    "entry_id": "cn.body",
+    "name": "体相",
+    "level": "recorded",
+    "scope": "按有权材料中的姿势、视角、区域和位置登记。",
+    "inputs": [
+      "视角",
+      "部位",
+      "姿态标记",
+      "可选图像相对坐标"
+    ],
+    "query_fields": [
+      "annotations",
+      "region_counts"
+    ],
+    "sources": [
+      "xiang",
+      "xiang635"
+    ]
+  },
+  "cn.boneface": {
+    "entry_id": "cn.boneface",
+    "name": "骨相",
+    "level": "recorded",
+    "scope": "登记古图或获准材料中所标骨部与视角。",
+    "inputs": [
+      "视角",
+      "部位",
+      "所见或图题",
+      "可选坐标"
+    ],
+    "query_fields": [
+      "annotations",
+      "region_counts"
+    ],
+    "sources": [
+      "xiang",
+      "xiang642"
+    ]
+  },
+  "cn.mole": {
+    "entry_id": "cn.mole",
+    "name": "痣相",
+    "level": "recorded",
+    "scope": "逐点登记已标明的区域、位置与同区数量。",
+    "inputs": [
+      "视角",
+      "区域",
+      "点位标注"
+    ],
+    "query_fields": [
+      "annotations",
+      "region_counts"
+    ],
+    "sources": [
+      "xiang642"
+    ]
+  },
+  "cn.voice": {
+    "entry_id": "cn.voice",
+    "name": "声相",
+    "level": "recorded",
+    "scope": "登记声源时段与人工标注，计算时长。",
+    "inputs": [
+      "声音材料标识",
+      "起止毫秒",
+      "声音/停顿或已标升降"
+    ],
+    "query_fields": [
+      "segments",
+      "annotated_duration_ms"
+    ],
+    "sources": [
+      "xiang",
+      "voice"
+    ]
+  },
+  "cn.medicine_lot": {
+    "entry_id": "cn.medicine_lot",
+    "name": "药签",
+    "level": "partial",
+    "scope": "广济宫25面印版的馆藏版号和签号双向索引。",
+    "inputs": [
+      "典藏版号",
+      "签号"
+    ],
+    "query_fields": [
+      "plate",
+      "number"
+    ],
+    "sources": [
+      "lot"
+    ]
+  },
+  "cn.birdlot": {
+    "entry_id": "cn.birdlot",
+    "name": "鸟取签",
+    "level": "recorded",
+    "scope": "金灵子24牌本，登记鸟实际取出的各牌号、先后与是否放回。",
+    "inputs": [
+      "牌组版本",
+      "实取牌序",
+      "可选有无放回"
+    ],
+    "query_fields": [
+      "draws",
+      "replacement"
+    ],
+    "sources": [
+      "bird",
+      "bird_field"
+    ]
+  },
+  "cn.rice": {
+    "entry_id": "cn.rice",
+    "name": "米卦",
+    "level": "partial",
+    "scope": "三种具名取数法复算本卦、变爻和之卦。文物辞典所记1080粒三盘本仅保存取米量与盘位。",
+    "inputs": [
+      "版本",
+      "依序三把粒数",
+      "可选盘位"
+    ],
+    "query_fields": [
+      "counts_in_draw_order",
+      "base",
+      "changing_line",
+      "changed",
+      "remaining"
+    ],
+    "sources": [
+      "kunde",
+      "living_yi",
+      "wu",
+      "rice892"
+    ]
+  }
+}

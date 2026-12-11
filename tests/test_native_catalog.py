@@ -41,7 +41,7 @@ class HistoricalEventCatalogTest(unittest.TestCase):
         self.assertEqual(view["manifest"], group["manifest"])
 
     def test_registry_and_edition_counts_match(self):
-        self.assertEqual(self.catalog["version"], "1.3")
+        self.assertEqual(self.catalog["version"], "1.4")
         self.assertEqual(len(self.catalog["entries"]), 209)
         for term in ("daliuren_recorded", "western_horary"):
             entry = method_intake.resolve(term, self.catalog)
@@ -50,3 +50,9 @@ class HistoricalEventCatalogTest(unittest.TestCase):
             self.assertEqual({case["method"] for case in manifest["cases"]}, {term})
             self.assertEqual(group["scored_slots"], sum(len(c["qids"]) for c in manifest["cases"]))
             self.assertEqual(group["case_packets"], len(manifest["cases"]))
+
+    def test_public_interface_names_resolve_to_the_registered_tradition(self):
+        for row in self.catalog["entries"]:
+            for key in row["public_interface_ids"]:
+                with self.subTest(key=key):
+                    self.assertEqual(method_intake.resolve(key, self.catalog)["id"], row["id"])

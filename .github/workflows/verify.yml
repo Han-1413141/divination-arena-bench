@@ -37,6 +37,19 @@ jobs:
           python3 -B -m chinese_special_v13 verify
       - name: Verify the frozen 100-question pilot
         run: python3 -B pilot.py verify
+      - name: Verify source records and region-specific charts
+        run: |
+          python3 -B -m chinese_records_next verify
+          python3 -B asia_records_next/verify.py
+          python3 -B -m object_records_next verify
+          python3 -B method_support/world_records_next/verify.py
+          python3 -B -m chinese_final_observations verify
+          python3 -B regional_final_observations/verify.py
+      - name: Reproduce the clustered multilingual paper
+        run: |
+          python3 -m pip install -r sampling/requirements.txt
+          python3 -B sampling/sampler.py verify --root . --paper sampling/v14_loading_example.json
+          python3 -B sampling/prashna_sampler.py verify --include-prashna --root . --paper sampling/prashna_example.json
       - name: Verify all paired charts, question IDs and source hashes
         run: python3 -B paired.py verify
       - name: Verify shared calendrical features

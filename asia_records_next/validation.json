@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "methods": 11,
+  "fixtures": 13,
+  "fixture_types": {
+    "source_artifact": 3,
+    "published_rule_example": 2,
+    "published_table_intersection": 1,
+    "reported_draw": 1,
+    "editor_witness": 1,
+    "documented_calendar_event": 1,
+    "source_rule_reconstruction": 2,
+    "structural_example": 2
+  },
+  "verified_same_version_combinations": {
+    "vietnamese_coin_hexagrams": 64,
+    "kasi_2026_month_starts": 12
+  },
+  "formal_event_questions": 0,
+  "human_champions": 0,
+  "paid_requests": 0,
+  "artifact_sha256": {
+    "__init__.py": "e1d68a66abc98388a29fa179ca65e2916801a3464d535db26f97ad836da759ca",
+    "__main__.py": "66444d775a2a8205527ab3c7f01a1f8f1e9d97a73ad02b8c62ca9c0e771df08c",
+    "asia_records.py": "198e375f6c78ff2f40eaea673dc2d9cba0d09cb69011cb476ccb307232eaf1aa",
+    "methods.json": "81594632d94445aafc3e1275e69777c2afa5864a2560c44673bb2b0c7332d9bd",
+    "fixtures.json": "6509b7a58854bd36a31e16d841f4870d0e5a616037dd04779e2157cc4220b082",
+    "verify.py": "51375e62644410f91e60a3cf69a2c91073d072cd9b07ac1ee4eeb994b23898c0",
+    "README.md": "05a45507fad15631c1e8855a67a1bc0455f71b566c07d8321680bd6b5b5fd62f",
+    "RIGHTS.md": "0a38b6f0d28e6932536e9265464e20fd00615d18c2cd9f9dd790ab6d8ff94030",
+    "integration.json": "d31bfe4b6372f6748f6604e75b481e617c1f3aa43b2a58e68b6dff629e93ef0e"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "status": "passed",
+  "methods": 3,
+  "source_vectors": 44,
+  "methods_rejecting_extra_outcome_field": 3,
+  "runtime_examples_exclude_evidence": true,
+  "new_scored_event_questions": 0,
+  "human_champion_accuracy": null,
+  "model_requests": 0,
+  "checks": {
+    "cn.bodyomens": {
+      "ok": true,
+      "status": "passed",
+      "source_vectors": 10,
+      "yuxia_hour_and_side_cells": 108,
+      "unresolved_cell_meanings": 1,
+      "clock_boundary_checks": 48,
+      "independent_observation_records": 1,
+      "independent_scored_outcomes": 0,
+      "new_scored_event_questions": 0
+    },
+    "cn.horse": {
+      "ok": true,
+      "source_vectors": 20,
+      "qimin_rule_vectors": 8,
+      "erya_terminology_vectors": 10,
+      "external_record_vectors": 2,
+      "rejected_input_checks": 11,
+      "scorable_competition_items": 0,
+      "model_calls": 0
+    },
+    "cn.taisu": {
+      "ok": true,
+      "status": "passed",
+      "source_vectors": 14,
+      "source_volumes_berlin": 2,
+      "source_volumes_kyoto": 7,
+      "invalid_inputs_rejected": 8,
+      "independent_observation_records": 0,
+      "new_scored_event_questions": 0,
+      "paid_model_calls": 0
+    }
+  },
+  "sha256_convention": "UTF-8 file bytes, CRLF normalized to LF",
+  "file_sha256": {
+    "README.md": "e13e01a27fa0c1782f4758fd9e197349ea6f8fdda89de974497ab653b6ca6ca3",
+    "RIGHTS.md": "34f248db05bcd48d1aeb3a21640f1facedfcb5415a4ea1d051761a82b601be22",
+    "__init__.py": "95ac86a1c57b6c9c87493fb3741d4257939e78ba2f5707e1d457a308efd7f2bf",
+    "__main__.py": "d2e306ed6a1810c8860f4c3940cde3842b3998bee760035915454849907a138c",
+    "bodyomens.py": "a263de38c2dd210c48327fcfef47f81c54199e222f55769d3202c1e1f20f1575",
+    "bodyomens_evidence.json": "208d1c38039f8b9a3f367960bbb0b15ae6a222e8aecd45d1ea86dfea45231c32",
+    "bodyomens_verify.py": "0d47b93490e13180339daf0451f65f2ef053efd23a6b26ea5b8f9f846b58589e",
+    "examples.json": "acbfc12840b148dc404b995fe76e66a160af64f51824c4294286d5d882e941c9",
+    "horse.py": "51aa3961ae4d9e27cf08f41570152730c2726f172b38a0d48dfa8babf97b31ea",
+    "horse_evidence.json": "e25a2bcaff933e14caefa02ba9d83e307ba1d6418db041af7d26abc8c82b1541",
+    "horse_verify.py": "c6ba1f76ab3e9d919531bcbfcfd08a06ece2c1ff0196b78d8c71fa9f91b33947",
+    "integration.json": "063d0ba1e23c66c00c9fefc77da1d0b7fe31e7e73a252beba649690c20133e02",
+    "taisu.py": "0ae36bafddb95e6079281fd2a6c7898a5fd737309c8ba146d5ceee80ac70460d",
+    "taisu_evidence.json": "53e3a35c682809de93087d01f5d91ef7e41a8a293f9e2c64323279d5a03cc69a",
+    "taisu_verify.py": "beb283707ca8cc4195395b39d70d4794f5ca46edd8501cd74850f42f7980e4a9",
+    "verify.py": "187996224e353f86378c0ea7ac3698fbe52ed3f04ccd44fdb027701f57b78a9f"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "package": "chinese_final_observations",
+  "package_version": "1.0.0",
+  "status": "verified_tools_only",
+  "python_min": "3.10",
+  "dependencies": [],
+  "public_allowlist": [
+    "__init__.py",
+    "__main__.py",
+    "horse.py",
+    "taisu.py",
+    "bodyomens.py",
+    "horse_evidence.json",
+    "horse_verify.py",
+    "taisu_evidence.json",
+    "taisu_verify.py",
+    "bodyomens_evidence.json",
+    "bodyomens_verify.py",
+    "integration.json",
+    "examples.json",
+    "verify.py",
+    "validation.json",
+    "README.md",
+    "RIGHTS.md"
+  ],
+  "runtime_files_without_test_evidence": [
+    "__init__.py",
+    "__main__.py",
+    "horse.py",
+    "taisu.py",
+    "bodyomens.py"
+  ],
+  "runtime_mode": "供受试者的外部包装仅调用 build(method, inputs)，提前提供已审定且匿名的当题观察。CLI 的 list、--example 与 verify 属于本地编题端。已知马名档案留在编辑端；受试不应看到源码或任意选择输入与档案号。",
+  "offline_commands": [
+    "python -B __main__.py list",
+    "python -B __main__.py list --method cn.taisu",
+    "python -B __main__.py build --method cn.horse --example",
+    "python -B __main__.py build --method cn.bodyomens --input observation.json",
+    "python -B __main__.py verify"
+  ],
+  "python_api": "from chinese_final_observations import METHODS, describe, build",
+  "test_file": "verify.py",
+  "validation_receipt": "validation.json",
+  "rights_file": "RIGHTS.md",
+  "evidence_files": [
+    "horse_evidence.json",
+    "taisu_evidence.json",
+    "bodyomens_evidence.json"
+  ],
+  "methods": {
+    "cn.bodyomens": {
+      "entry_id": "cn.bodyomens",
+      "key": "cn.bodyomens",
+      "title": "身体征兆占",
+      "level": "partial",
+      "editions": [
+        "yuxia_2637999",
+        "maoshi_ruan_zhengjian"
+      ],
+      "inputs": [
+        "版别与已有征兆类别",
+        "《玉匣记》用原录时支或带时差的当地钟时；耳鸣、眼跳还需左或右。可明确双侧，未记留空。郑笺现象不取时支。"
+      ],
+      "fields": [
+        "部位、侧别、钟时口径与时支、原书对应的判语类别、读法存疑说明、原录条件是否充分"
+      ],
+      "scope": "七法108个时支侧别位置（其中1个词义未定）。另列郑笺所记一项喷嚏民俗。两种古书不合断。现代钟时和双侧拆查属本包的程序约定；历史条目不作为现实结局。",
+      "source_records": "bodyomens_evidence.json",
+      "source_ids": [
+        "YUXIA",
+        "YUXIA-NCL",
+        "MAOSHI",
+        "MAOSHI-COLL",
+        "MAOSHI-FAC",
+        "LOC",
+        "LOC-NFR"
+      ],
+      "source_pages": [
+        "https://zh.wikisource.org/zh-hant/玉匣記",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5f/NCL-9910006988_增廣玉匣記.pdf#page=67",
+        "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一",
+        "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一校勘記",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e7/SSID-12479779_毛詩_一.pdf#page=53",
+        "https://www.loc.gov/item/00694192/",
+        "https://www.loc.gov/item/prn-15-216/"
+      ],
+      "fixture_ids": [
+        "BO-LOC-1894",
+        "BO-EAR-ZI-L",
+        "BO-EAR-ZI-R",
+        "BO-SNEEZE-MAO",
+        "BO-EYE-ZI-L",
+        "BO-EARHOT-WEI",
+        "BO-FACEHAI",
+        "BO-TWITCH-CHEN",
+        "BO-STARTLE-YOU",
+        "BO-ZHENG-VERSE3"
+      ],
+      "tests": "bodyomens_verify.py",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.horse": {
+      "entry_id": "cn.horse",
+      "key": "cn.horse",
+      "title": "相马",
+      "level": "partial",
+      "editions": [
+        "qimin",
+        "erya",
+        "archive"
+      ],
+      "inputs": [
+        "mode=qimin，observations 对象接收原记录明确说明的头颈、腹脊、胫蹄、耳、上下长短、髂胁、髋体等15项，可缺项。确切字段和取值见 horse.BODY_VALUES。",
+        "mode=erya，observations 中左前、右前、左后、右后按马自身左右记录下肢有无白毛；额有白毛、额白下达鼻梁、面额皆白、四蹄角质皆白分别观察，取 是／否／未记。",
+        "mode=archive，record_id 选择两条外部记录之一，可用 documented_at_or_before 限定原始文件形成日期。"
+      ],
+      "fields": [
+        "qimin 返回 8 项需有的外观、逐项符合状态、缺项及不符项。",
+        "erya 返回已记白足、缺记位置、六个命名位置组合或空值，另列额、鼻梁、面和四蹄的对应名词。",
+        "archive 返回档案分级、原始日期、摘录的外观事实和独立的《尔雅》部位对照。"
+      ],
+      "scope": "三羸五驽是书中八个首选排除条件，各自有两个特征。原书没有提供大小长短的量化界值，输入只接收明确观察；短上长下按原书词保留，不代定解剖界线。白足匹配只在四足记载齐全且组合与六个位置模式相同才给名称，这是本包的限定条件；各足白毛高度仍保存在档案说明里。文字命名只作对照，不生成速度、寿命、脾性、伤病或赛事表现。",
+      "source_records": "horse_evidence.json",
+      "source_ids": [
+        "QIMIN",
+        "QIMIN-CHECK",
+        "ERYA",
+        "MV",
+        "RA",
+        "VA"
+      ],
+      "source_pages": [
+        "https://www.shidianguji.com/book/SBCK071/chapter/SBCK071_63",
+        "https://ctext.org/wiki.pl?chapter=202616&if=en",
+        "https://zh.wikisource.org/wiki/爾雅注疏_(阮元校刻本)/卷十",
+        "https://collections.museumsvictoria.com.au/items/1234588",
+        "https://www.racingnsw.com.au/wp-content/uploads/Identification-of-a-Horse-PDF.pdf#page=2",
+        "https://www.co.caroline.va.us/310/Secretariat"
+      ],
+      "fixture_ids": [
+        "QM-1",
+        "QM-2",
+        "QM-3",
+        "QM-4",
+        "QM-5",
+        "QM-6",
+        "QM-7",
+        "QM-8",
+        "EY-1",
+        "EY-2",
+        "EY-3",
+        "EY-4",
+        "EY-5",
+        "EY-6",
+        "EY-7",
+        "EY-8",
+        "EY-9",
+        "EY-10",
+        "OBS-MV",
+        "OBS-VA"
+      ],
+      "tests": "horse_verify.py",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    },
+    "cn.taisu": {
+      "entry_id": "cn.taisu",
+      "key": "cn.taisu",
+      "title": "太素脉法",
+      "level": "recorded",
+      "editions": [
+        "berlin_libri_sin_79",
+        "kyoto_bb1917593x"
+      ],
+      "inputs": [
+        "edition、entry。柏林本可选卷次、寸关尺或四营名称；京都本可选四册的卷号区间。"
+      ],
+      "fields": [
+        "版本、所藏、卷数、影像起迄或释词位置、历史部位或阴阳组别；京都本另列该册登录号。"
+      ],
+      "scope": "纯文献功能。版本在查询前固定，不接受病例、人口资料、脉搏数值、症状、疾病或发生结果。现未发现能同时给出事前观察、校验结果和比赛冠军成绩的同批题目。原书预言不作客观答案。",
+      "source_records": "taisu_evidence.json",
+      "source_ids": [
+        "SBB",
+        "SBB-THREE",
+        "SBB-FOUR",
+        "HUANG",
+        "KYOTO",
+        "NPM-SURVEY",
+        "NEIJING"
+      ],
+      "source_pages": [
+        "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0017",
+        "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0026",
+        "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0031",
+        "https://www.sinomed.ac.cn/article.do?ui=2026105974",
+        "https://ci.nii.ac.jp/ncid/BB1917593X",
+        "https://square.umin.ac.jp/mayanagi/paper01/TaiwanKokyu.html",
+        "https://online.bunka.go.jp/heritages/detail/214199"
+      ],
+      "fixture_ids": [
+        "sbb-preface",
+        "sbb-upper",
+        "sbb-lower",
+        "sbb-cun",
+        "sbb-guan",
+        "sbb-chi",
+        "sbb-light",
+        "sbb-clear",
+        "sbb-heavy",
+        "sbb-turbid",
+        "kyoto-1",
+        "kyoto-2",
+        "kyoto-3",
+        "kyoto-4"
+      ],
+      "tests": "taisu_verify.py",
+      "new_scored_event_questions": 0,
+      "human_champion_accuracy": null,
+      "model_requests": 0
+    }
+  },
+  "adapters": [
+    {
+      "key": "cn.bodyomens",
+      "entry_id": "cn.bodyomens",
+      "level": "partial",
+      "edition": [
+        "yuxia_2637999",
+        "maoshi_ruan_zhengjian"
+      ],
+      "input": "版别与已有征兆类别；《玉匣记》用原录时支或带时差的当地钟时；耳鸣、眼跳还需左或右。可明确双侧，未记留空。郑笺现象不取时支。",
+      "output": "部位、侧别、钟时口径与时支、原书对应的判语类别、读法存疑说明、原录条件是否充分",
+      "sources": [
+        "https://zh.wikisource.org/zh-hant/玉匣記",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5f/NCL-9910006988_增廣玉匣記.pdf#page=67",
+        "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一",
+        "https://zh.wikisource.org/wiki/毛詩注疏_(阮元校刻本)/卷二之一校勘記",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e7/SSID-12479779_毛詩_一.pdf#page=53",
+        "https://www.loc.gov/item/00694192/",
+        "https://www.loc.gov/item/prn-15-216/"
+      ],
+      "tests": "bodyomens_verify.py",
+      "fixture_ids": [
+        "BO-LOC-1894",
+        "BO-EAR-ZI-L",
+        "BO-EAR-ZI-R",
+        "BO-SNEEZE-MAO",
+        "BO-EYE-ZI-L",
+        "BO-EARHOT-WEI",
+        "BO-FACEHAI",
+        "BO-TWITCH-CHEN",
+        "BO-STARTLE-YOU",
+        "BO-ZHENG-VERSE3"
+      ]
+    },
+    {
+      "key": "cn.horse",
+      "entry_id": "cn.horse",
+      "level": "partial",
+      "edition": [
+        "qimin",
+        "erya",
+        "archive"
+      ],
+      "input": "mode=qimin，observations 对象接收原记录明确说明的头颈、腹脊、胫蹄、耳、上下长短、髂胁、髋体等15项，可缺项。确切字段和取值见 horse.BODY_VALUES。；mode=erya，observations 中左前、右前、左后、右后按马自身左右记录下肢有无白毛；额有白毛、额白下达鼻梁、面额皆白、四蹄角质皆白分别观察，取 是／否／未记。；mode=archive，record_id 选择两条外部记录之一，可用 documented_at_or_before 限定原始文件形成日期。",
+      "output": "qimin 返回 8 项需有的外观、逐项符合状态、缺项及不符项。；erya 返回已记白足、缺记位置、六个命名位置组合或空值，另列额、鼻梁、面和四蹄的对应名词。；archive 返回档案分级、原始日期、摘录的外观事实和独立的《尔雅》部位对照。",
+      "sources": [
+        "https://www.shidianguji.com/book/SBCK071/chapter/SBCK071_63",
+        "https://ctext.org/wiki.pl?chapter=202616&if=en",
+        "https://zh.wikisource.org/wiki/爾雅注疏_(阮元校刻本)/卷十",
+        "https://collections.museumsvictoria.com.au/items/1234588",
+        "https://www.racingnsw.com.au/wp-content/uploads/Identification-of-a-Horse-PDF.pdf#page=2",
+        "https://www.co.caroline.va.us/310/Secretariat"
+      ],
+      "tests": "horse_verify.py",
+      "fixture_ids": [
+        "QM-1",
+        "QM-2",
+        "QM-3",
+        "QM-4",
+        "QM-5",
+        "QM-6",
+        "QM-7",
+        "QM-8",
+        "EY-1",
+        "EY-2",
+        "EY-3",
+        "EY-4",
+        "EY-5",
+        "EY-6",
+        "EY-7",
+        "EY-8",
+        "EY-9",
+        "EY-10",
+        "OBS-MV",
+        "OBS-VA"
+      ]
+    },
+    {
+      "key": "cn.taisu",
+      "entry_id": "cn.taisu",
+      "level": "recorded",
+      "edition": [
+        "berlin_libri_sin_79",
+        "kyoto_bb1917593x"
+      ],
+      "input": "edition、entry。柏林本可选卷次、寸关尺或四营名称；京都本可选四册的卷号区间。",
+      "output": "版本、所藏、卷数、影像起迄或释词位置、历史部位或阴阳组别；京都本另列该册登录号。",
+      "sources": [
+        "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0017",
+        "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0026",
+        "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598452&PHYSID=PHYS_0031",
+        "https://www.sinomed.ac.cn/article.do?ui=2026105974",
+        "https://ci.nii.ac.jp/ncid/BB1917593X",
+        "https://square.umin.ac.jp/mayanagi/paper01/TaiwanKokyu.html",
+        "https://online.bunka.go.jp/heritages/detail/214199"
+      ],
+      "tests": "taisu_verify.py",
+      "fixture_ids": [
+        "sbb-preface",
+        "sbb-upper",
+        "sbb-lower",
+        "sbb-cun",
+        "sbb-guan",
+        "sbb-chi",
+        "sbb-light",
+        "sbb-clear",
+        "sbb-heavy",
+        "sbb-turbid",
+        "kyoto-1",
+        "kyoto-2",
+        "kyoto-3",
+        "kyoto-4"
+      ]
+    }
+  ],
+  "formal_event_count": 0,
+  "human_champion_accuracy": null,
+  "model_requests": 0
+}

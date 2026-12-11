@@ -1,0 +1,102 @@
+{
+  "package": "regional_final_observations",
+  "status": "verified_tools_only",
+  "public_allowlist": [
+    "__init__.py",
+    "__main__.py",
+    "regional_records.py",
+    "methods.json",
+    "fixtures.json",
+    "example.json",
+    "verify.py",
+    "validation.json",
+    "README.md",
+    "RIGHTS.md",
+    "integration.json"
+  ],
+  "offline_commands": [
+    "python regional_records.py list",
+    "python regional_records.py describe yi.bone",
+    "python regional_records.py build sea.bird --input example.json",
+    "python verify.py"
+  ],
+  "python_api": "from regional_final_observations import METHODS, describe, build",
+  "source_catalog": "methods.json",
+  "fixtures": "fixtures.json",
+  "test_file": "verify.py",
+  "formal_event_count": 0,
+  "adapters": [
+    {
+      "key": "yi.bone",
+      "entry_id": "yi.bone",
+      "level": "partial",
+      "input": "指定物件。双股骨录占者左右两点间距的观察结论，或两边毫米数及每段误差；舌骨分鸡头朝己和背己两次原物观察。 / 原记录左右两根的相对长短、中骨是平伸、向外或卷曲；未载的项明写 unrecorded。",
+      "output": "左右内外角色、相对间距和传统判词；舌骨的长骨弯向与转面后的短骨读法分别给出。 / 左为主、右为客；原案左短右长对应主弱于客。只有原文记录的中骨形状会给出相应传统类别。",
+      "sources": [
+        "https://kclpure.kcl.ac.uk/portal/files/159874783/The_Chicken_andThe_egg_SWANCUTT_Publishedonline21Sepetember2021_GOLD_VoR_CC_BY_ND_.pdf#page=12",
+        "https://searcharchives.bl.uk/catalog/040-001617072",
+        "https://www.yizuren.com/yistudy/tygzykc/20404.html"
+      ],
+      "editions": [
+        "nuosu_ninglang_swancutt",
+        "nuosu_ganluo_mandible_fieldnote"
+      ],
+      "tests": "verify.py",
+      "fixture_ids": [
+        "GANLUO-OBS-ASYMMETRY",
+        "NINGLANG-left_closer",
+        "NINGLANG-right_closer",
+        "NINGLANG-equal",
+        "NINGLANG-TONGUE-ROTATE"
+      ]
+    },
+    {
+      "key": "sea.bird",
+      "entry_id": "sea.bird",
+      "level": "partial",
+      "input": "阶段、当地鸟名、听到或看到、观察者一侧。往田途中听 beragai 可附当事人记录的频次。 / 鸟的本地名称、飞行路径或鸟鸣相对观察者的一侧。",
+      "output": "候首兆、听各鸟方向或往农田途中应停工的日数，按具体阶段分别返回。 / 横过观察者视线时的本地术语及相对强弱，顺行逆行的本地读法，鸟鸣左右的名称。",
+      "sources": [
+        "https://www.gutenberg.org/files/57201/57201-h/57201-h.htm#Page_153",
+        "https://brill.com/view/journals/bki/117/1/article-p141_8.pdf#page=14"
+      ],
+      "editions": [
+        "iban_gomes_rice",
+        "iban_baleh_freeman"
+      ],
+      "tests": "verify.py",
+      "fixture_ids": [
+        "SARAWAK-FIRST-LEFT",
+        "SARAWAK-FIRST-RIGHT",
+        "SARAWAK-ONPATH-RIGHT",
+        "SARAWAK-ONPATH-EMBUAS",
+        "BALEH-mimpin",
+        "BALEH-raup"
+      ]
+    },
+    {
+      "key": "sea.bone",
+      "entry_id": "sea.bone",
+      "level": "partial",
+      "input": "frame 指动物解剖侧或占者侧；各骨逐孔记录头、足、中部、位置未录。null 表示未观察，空数组才表示无孔。",
+      "output": "依该地区当地术语还原 mi、hsa 骨，给出孔数、原书能匹配的示例号与传统读法。",
+      "sources": [
+        "https://gutenberg.net.au/ebooks08/0800061h.html",
+        "https://gutenberg.net.au/ebooks08/0800061h-images/0800061h-102.jpg",
+        "https://drumpublications.org/download/karenpeopleburma.pdf#page=159"
+      ],
+      "editions": [
+        "sgaw_tharrawaddy_marshall"
+      ],
+      "tests": "verify.py",
+      "fixture_ids": [
+        "THARRAWADDY-1",
+        "THARRAWADDY-2",
+        "THARRAWADDY-3",
+        "THARRAWADDY-4",
+        "THARRAWADDY-5",
+        "THARRAWADDY-6"
+      ]
+    }
+  ]
+}

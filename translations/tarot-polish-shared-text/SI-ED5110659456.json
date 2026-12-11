@@ -1,0 +1,34 @@
+{
+  "case_id": "SI-ED5110659456",
+  "language": "pl",
+  "form": {
+    "context": "Rano kobieta użyła nowej talii, by dowiedzieć się, co miłego przydarzy jej się tego dnia. Podała, że od razu domyśliła się odpowiedzi, a zdarzenie nastąpiło około godziny 16.",
+    "instructions": "Zinterpretuj podane karty. Podaj po jednej ostatecznej odpowiedzi na każde pytanie. Nie dobieraj nowych kart.",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "Co się wydarzyło? Podaj jedno konkretne zdarzenie."
+      }
+    ]
+  },
+  "chart": {
+    "deck": "Pictorial Key Tarot",
+    "spread": [
+      {
+        "role": "Przyjemne zdarzenie tego dnia; kolejność kart",
+        "cards": [
+          "Słońce",
+          "Dziesiątka Buław",
+          "Diabeł"
+        ]
+      },
+      {
+        "role": "Karta uzupełniająca do Diabła",
+        "cards": [
+          "Czwórka Kielichów"
+        ]
+      }
+    ],
+    "orientation": "W poście nie podano, czy karty były odwrócone."
+  }
+}

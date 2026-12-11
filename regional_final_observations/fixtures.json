@@ -1,0 +1,365 @@
+[
+  {
+    "id": "GANLUO-OBS-ASYMMETRY",
+    "method": "yi.bone",
+    "edition": "nuosu_ganluo_mandible_fieldnote",
+    "kind": "witnessed_observation",
+    "source": "XIAO",
+    "inputs": {
+      "edition": "nuosu_ganluo_mandible_fieldnote",
+      "flank_length_relation": "left_shorter",
+      "middle_shape": "unrecorded"
+    },
+    "expected": {
+      "witnessed_flank_reading": "主弱于客",
+      "middle_reading": null
+    },
+    "note": "田野实录写左短右长，未写中骨当场形状。"
+  },
+  {
+    "id": "NINGLANG-left_closer",
+    "method": "yi.bone",
+    "edition": "nuosu_ninglang_swancutt",
+    "kind": "published_rule_example",
+    "source": "SWANCUTT",
+    "inputs": {
+      "edition": "nuosu_ninglang_swancutt",
+      "object": "paired_femurs",
+      "observed_comparison": "left_closer"
+    },
+    "expected": {
+      "traditional_relation": "利聚内方",
+      "reader_left_role": "内方",
+      "reader_right_role": "外方"
+    },
+    "note": ""
+  },
+  {
+    "id": "NINGLANG-right_closer",
+    "method": "yi.bone",
+    "edition": "nuosu_ninglang_swancutt",
+    "kind": "published_rule_example",
+    "source": "SWANCUTT",
+    "inputs": {
+      "edition": "nuosu_ninglang_swancutt",
+      "object": "paired_femurs",
+      "observed_comparison": "right_closer"
+    },
+    "expected": {
+      "traditional_relation": "利趋外方",
+      "reader_left_role": "内方",
+      "reader_right_role": "外方"
+    },
+    "note": ""
+  },
+  {
+    "id": "NINGLANG-equal",
+    "method": "yi.bone",
+    "edition": "nuosu_ninglang_swancutt",
+    "kind": "published_rule_example",
+    "source": "SWANCUTT",
+    "inputs": {
+      "edition": "nuosu_ninglang_swancutt",
+      "object": "paired_femurs",
+      "observed_comparison": "equal"
+    },
+    "expected": {
+      "traditional_relation": "内外均衡",
+      "reader_left_role": "内方",
+      "reader_right_role": "外方"
+    },
+    "note": ""
+  },
+  {
+    "id": "NINGLANG-TONGUE-ROTATE",
+    "method": "yi.bone",
+    "edition": "nuosu_ninglang_swancutt",
+    "kind": "source_rule_reconstruction",
+    "source": "SWANCUTT",
+    "inputs": {
+      "edition": "nuosu_ninglang_swancutt",
+      "object": "tongue_bones",
+      "pair_facing_diviner": "even",
+      "short_bone_facing_away": "toward_reader"
+    },
+    "expected": {
+      "pair_reading": "有利",
+      "short_bone_reading": "事来较快"
+    },
+    "note": "由原文描述的两个视角组成测试，非某一场仪式。"
+  },
+  {
+    "id": "SARAWAK-FIRST-LEFT",
+    "method": "sea.bird",
+    "edition": "iban_gomes_rice",
+    "kind": "published_rule_example",
+    "source": "GOMES",
+    "inputs": {
+      "edition": "iban_gomes_rice",
+      "context": "first_encounter_of_annual_rice_search",
+      "species": "nendak",
+      "observation": "heard",
+      "side": "left"
+    },
+    "expected": {
+      "traditional_rule": "首兆合式"
+    },
+    "note": ""
+  },
+  {
+    "id": "SARAWAK-FIRST-RIGHT",
+    "method": "sea.bird",
+    "edition": "iban_gomes_rice",
+    "kind": "published_rule_example",
+    "source": "GOMES",
+    "inputs": {
+      "edition": "iban_gomes_rice",
+      "context": "first_encounter_of_annual_rice_search",
+      "species": "nendak",
+      "observation": "heard",
+      "side": "right"
+    },
+    "expected": {
+      "traditional_rule": "右侧不合首兆"
+    },
+    "note": ""
+  },
+  {
+    "id": "SARAWAK-ONPATH-RIGHT",
+    "method": "sea.bird",
+    "edition": "iban_gomes_rice",
+    "kind": "published_rule_example",
+    "source": "GOMES",
+    "inputs": {
+      "edition": "iban_gomes_rice",
+      "context": "on_way_to_padi_work",
+      "species": "nendak",
+      "observation": "heard",
+      "side": "right"
+    },
+    "expected": {
+      "traditional_rule": "当作吉声"
+    },
+    "note": ""
+  },
+  {
+    "id": "SARAWAK-ONPATH-EMBUAS",
+    "method": "sea.bird",
+    "edition": "iban_gomes_rice",
+    "kind": "published_rule_example",
+    "source": "GOMES",
+    "inputs": {
+      "edition": "iban_gomes_rice",
+      "context": "on_way_to_padi_work",
+      "species": "embuas",
+      "observation": "heard",
+      "side": "right"
+    },
+    "expected": {
+      "traditional_rule": "停工五日",
+      "rest_days_in_text": 5
+    },
+    "note": ""
+  },
+  {
+    "id": "BALEH-mimpin",
+    "method": "sea.bird",
+    "edition": "iban_baleh_freeman",
+    "kind": "source_rule_reconstruction",
+    "source": "FREEMAN",
+    "inputs": {
+      "edition": "iban_baleh_freeman",
+      "observation": "flight",
+      "species": "bejampong",
+      "path": "reader_right_to_left"
+    },
+    "expected": {
+      "form": "mimpin",
+      "relative_weight": "较强"
+    },
+    "note": "地方飞行方位规则。此处鸟名只供验证，不虚构目击。"
+  },
+  {
+    "id": "BALEH-raup",
+    "method": "sea.bird",
+    "edition": "iban_baleh_freeman",
+    "kind": "source_rule_reconstruction",
+    "source": "FREEMAN",
+    "inputs": {
+      "edition": "iban_baleh_freeman",
+      "observation": "flight",
+      "species": "bejampong",
+      "path": "reader_left_to_right"
+    },
+    "expected": {
+      "form": "raup",
+      "relative_weight": "相对较弱"
+    },
+    "note": "地方飞行方位规则。此处鸟名只供验证，不虚构目击。"
+  },
+  {
+    "id": "THARRAWADDY-1",
+    "method": "sea.bone",
+    "edition": "sgaw_tharrawaddy_marshall",
+    "kind": "interview_illustration",
+    "source": "MARSHALL",
+    "inputs": {
+      "edition": "sgaw_tharrawaddy_marshall",
+      "frame": "animal",
+      "left_holes": [
+        "position_unrecorded",
+        "position_unrecorded",
+        "position_unrecorded"
+      ],
+      "right_holes": [
+        "position_unrecorded"
+      ]
+    },
+    "expected": {
+      "matched_printed_patterns": [
+        {
+          "number": 1,
+          "traditional_class": "不利"
+        }
+      ],
+      "traditional_class": "不利"
+    },
+    "note": "访谈所举见证示例，不是应验事件。"
+  },
+  {
+    "id": "THARRAWADDY-2",
+    "method": "sea.bone",
+    "edition": "sgaw_tharrawaddy_marshall",
+    "kind": "interview_illustration",
+    "source": "MARSHALL",
+    "inputs": {
+      "edition": "sgaw_tharrawaddy_marshall",
+      "frame": "animal",
+      "left_holes": [
+        "position_unrecorded"
+      ],
+      "right_holes": [
+        "position_unrecorded",
+        "position_unrecorded",
+        "position_unrecorded"
+      ]
+    },
+    "expected": {
+      "matched_printed_patterns": [
+        {
+          "number": 2,
+          "traditional_class": "有利"
+        }
+      ],
+      "traditional_class": "有利"
+    },
+    "note": "访谈所举见证示例，不是应验事件。"
+  },
+  {
+    "id": "THARRAWADDY-3",
+    "method": "sea.bone",
+    "edition": "sgaw_tharrawaddy_marshall",
+    "kind": "interview_illustration",
+    "source": "MARSHALL",
+    "inputs": {
+      "edition": "sgaw_tharrawaddy_marshall",
+      "frame": "animal",
+      "left_holes": [
+        "head"
+      ],
+      "right_holes": [
+        "foot",
+        "head"
+      ]
+    },
+    "expected": {
+      "matched_printed_patterns": [
+        {
+          "number": 3,
+          "traditional_class": "有利"
+        }
+      ],
+      "traditional_class": "有利"
+    },
+    "note": "访谈所举见证示例，不是应验事件。"
+  },
+  {
+    "id": "THARRAWADDY-4",
+    "method": "sea.bone",
+    "edition": "sgaw_tharrawaddy_marshall",
+    "kind": "interview_illustration",
+    "source": "MARSHALL",
+    "inputs": {
+      "edition": "sgaw_tharrawaddy_marshall",
+      "frame": "animal",
+      "left_holes": [
+        "head"
+      ],
+      "right_holes": [
+        "head"
+      ]
+    },
+    "expected": {
+      "matched_printed_patterns": [
+        {
+          "number": 4,
+          "traditional_class": "尚可"
+        }
+      ],
+      "traditional_class": "尚可"
+    },
+    "note": "访谈所举见证示例，不是应验事件。"
+  },
+  {
+    "id": "THARRAWADDY-5",
+    "method": "sea.bone",
+    "edition": "sgaw_tharrawaddy_marshall",
+    "kind": "interview_illustration",
+    "source": "MARSHALL",
+    "inputs": {
+      "edition": "sgaw_tharrawaddy_marshall",
+      "frame": "animal",
+      "left_holes": [
+        "foot"
+      ],
+      "right_holes": [
+        "foot"
+      ]
+    },
+    "expected": {
+      "matched_printed_patterns": [
+        {
+          "number": 5,
+          "traditional_class": "略逊于尚可"
+        }
+      ],
+      "traditional_class": "略逊于尚可"
+    },
+    "note": "访谈所举见证示例，不是应验事件。"
+  },
+  {
+    "id": "THARRAWADDY-6",
+    "method": "sea.bone",
+    "edition": "sgaw_tharrawaddy_marshall",
+    "kind": "interview_illustration",
+    "source": "MARSHALL",
+    "inputs": {
+      "edition": "sgaw_tharrawaddy_marshall",
+      "frame": "animal",
+      "left_holes": [
+        "middle"
+      ],
+      "right_holes": null
+    },
+    "expected": {
+      "matched_printed_patterns": [
+        {
+          "number": 6,
+          "traditional_class": "甚为不利"
+        }
+      ],
+      "traditional_class": "甚为不利"
+    },
+    "note": "原文只说明左侧一枚中央孔，右骨不补写。"
+  }
+]
