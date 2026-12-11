@@ -1,0 +1,18 @@
+{
+  "title": "称骨法（现代四表具名版本）",
+  "status": "computed",
+  "school": "固定现代数表，依其子初换日、闰月下半月按下月规则",
+  "inputs": "原始农历干支年、月日、闰月标记、时支，或明确东八区的1901至2099年公历时刻",
+  "outputs": "四项重量、有效月、总钱数及折合两钱数",
+  "sources": [
+    "https://github.com/jangviktor-web/nihaixia-app/blob/6e9ab763c7685566bff2145097012c9c34f58767/assets/data/chenggu_bone_weight.json",
+    "https://recatools.com/bone-weight-fortune-calculator/?lang=zh-CN"
+  ],
+  "rights": "仅使用四项换算所需的数值，未收现代歌诀、注释和断语。",
+  "limits": "现代流传法，未据此认定唐代作者。库依赖 lunar_python==1.4.8。只给干支年时无法验证该年实际闰月或大小月，须由题源提供已核实的农历。",
+  "check": "python -X utf8 -B chart_plugins/evidence/old_oracles/verify.py",
+  "example_inputs": {
+    "local_civil_datetime": "1971-01-27T00:10:00+08:00"
+  },
+  "paid_requests": 0
+}

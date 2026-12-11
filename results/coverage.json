@@ -1,9 +1,9 @@
 {
-  "edition": "1.1.0",
-  "original_event_count": 138,
-  "original_scored_facts": 161,
-  "new_original_events_since_v1": 35,
-  "new_scored_facts_since_v1": 49,
+  "edition": "1.2.0",
+  "original_event_count": 139,
+  "original_scored_facts": 162,
+  "new_original_events_since_v1": 36,
+  "new_scored_facts_since_v1": 50,
   "reference_for_new_contests": {
     "qimen-more": {
       "qimen": {
@@ -17,6 +17,13 @@
         "events": 31,
         "questions": 31,
         "champion_correct": 10
+      }
+    },
+    "lenormand-ranked": {
+      "petit_lenormand": {
+        "events": 1,
+        "questions": 1,
+        "champion_correct": 1
       }
     }
   },
@@ -37,5 +44,7 @@
   "pilot100_changed": false,
   "ten_gods_source_events": 138,
   "model_scores_transferred": false,
-  "human_champion_scores_transferred": false
+  "human_champion_scores_transferred": false,
+  "supplementary_case_packets": 51,
+  "supplementary_scored_slots": 64
 }

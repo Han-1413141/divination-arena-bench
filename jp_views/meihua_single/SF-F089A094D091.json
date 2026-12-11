@@ -1,0 +1,202 @@
+{
+  "case_id": "SF-F089A094D091",
+  "event_id": "SF-F089A094D091",
+  "method": "meihua_single",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-F089A094D091",
+        "prompt": "纸袋里是哪个物件？",
+        "options": [
+          "太阳镜",
+          "裤类衣物（パンツ）"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张是一只印有 UNIQLO、LifeWear 的牛皮纸提袋。第二张是主持人的卦骰，显示坤、乾及四。两项候选以文字给出。"
+    ],
+    "public_host_clues": [
+      "主持人自己的卦是地天泰四爻，其举例把眼睛联系离，把裤子的活动、长形、圆形分别联系震、巽、乾；还提到坤可指身体内部、乾可指圆形、四爻可指腰部。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "太阳镜",
+        "image_location": null
+      },
+      {
+        "content": "裤类衣物（パンツ）",
+        "image_location": null
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-07-02",
+    "reply_date_jst": "2024-07-05",
+    "solar_month_branches_during_posting_window": [
+      "午"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 28,
+      "name": "泽风大过",
+      "upper_trigram": "兑",
+      "lower_trigram": "巽",
+      "bits_bottom_to_top": "011110"
+    },
+    "changed": {
+      "king_wen_number": 43,
+      "name": "泽天夬",
+      "upper_trigram": "兑",
+      "lower_trigram": "乾",
+      "bits_bottom_to_top": "111110"
+    },
+    "moving_positions": [
+      1
+    ],
+    "six_values": [
+      6,
+      7,
+      7,
+      7,
+      7,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阴",
+        "moving": true,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "bits_bottom_up": "011110",
+      "upper": "兑",
+      "lower": "巽"
+    },
+    "changed": {
+      "name": "夬",
+      "full_name": "泽天夬",
+      "bits_bottom_up": "111110",
+      "upper": "兑",
+      "lower": "乾"
+    },
+    "moving_position": 1,
+    "mutual": {
+      "name": "乾",
+      "full_name": "乾为天",
+      "bits_bottom_up": "111111",
+      "upper": "乾",
+      "lower": "乾"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "upper",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "lower",
+        "trigram": "巽",
+        "element": "木",
+        "relation_to_body": "体克对方"
+      },
+      "body_mutual": {
+        "half": "upper",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "use_mutual": {
+        "half": "lower",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "changed_use": {
+        "half": "lower",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "比和"
+      }
+    },
+    "month_qi": null,
+    "scope": "按参与者已成卦的唯一动爻列体、用、互卦、变卦及五行关系。",
+    "month_qi_by_possible_cast_month": {
+      "午": {
+        "month_branch": "午",
+        "group": "夏",
+        "vigorous": [
+          "离"
+        ],
+        "weak": [
+          "乾",
+          "兑"
+        ],
+        "source": "依公开活动时段的节令月及《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。"
+      }
+    },
+    "month_qi_note": "若卦取在公开出题与答帖之间，可按此处相应月份查表。"
+  },
+  "rule_version": "meihua-completed-hexagram-1.0.0",
+  "attribution": {
+    "rule_witnesses": [
+      "https://zh.wikisource.org/w/index.php?oldid=13881655",
+      "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+    ]
+  }
+}

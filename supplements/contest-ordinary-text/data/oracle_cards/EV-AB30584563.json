@@ -1,0 +1,119 @@
+{
+  "case_id": "EV-AB30584563",
+  "method": "oracle_cards",
+  "form": {
+    "questions": [
+      {
+        "id": "Q01",
+        "prompt": "一名女子请读牌者判断，她43岁那年六月中旬的一个星期六经历了什么事，或者说她那天是怎样度过的。",
+        "instructions": "用一句话给出一个具体事件。"
+      }
+    ]
+  },
+  "chart": {
+    "Q01": {
+      "deck": "满月神谕卡（Оракул Полной Луны）。原答简称“满月”，具体版次未知。",
+      "cards_in_order": [
+        "囚牢（темница）",
+        "锚（якорь）",
+        "圣水（святая вода）"
+      ],
+      "bottom_card": "塔（башня）",
+      "quintessence_as_reported": "惩罚（наказание）",
+      "orientation": "原答未记录方向",
+      "card_reference": [
+        {
+          "position": "主牌一",
+          "role": "main",
+          "ru": "темница",
+          "zh": "囚牢",
+          "lexical_gloss": "关押人的牢房。"
+        },
+        {
+          "position": "主牌二",
+          "role": "main",
+          "ru": "якорь",
+          "zh": "锚",
+          "lexical_gloss": "使船停泊的锚。"
+        },
+        {
+          "position": "主牌三",
+          "role": "main",
+          "ru": "святая вода",
+          "zh": "圣水",
+          "lexical_gloss": "宗教仪式中的圣水。"
+        },
+        {
+          "position": "底牌",
+          "role": "bottom",
+          "ru": "башня",
+          "zh": "塔",
+          "lexical_gloss": "塔形建筑。"
+        },
+        {
+          "position": "综合牌",
+          "role": "quintessence",
+          "ru": "наказание",
+          "zh": "惩罚",
+          "lexical_gloss": "因行为而受到的处罚。"
+        }
+      ],
+      "position_note": "主牌按原答顺序列出。底牌另列，综合牌由读者报告。原答没有提供综合牌的推算方法，三张主牌也没有分别命名位置。",
+      "gloss_type": "词面释义。原答未提供该版手册牌义。"
+    }
+  },
+  "lookup": {
+    "question_chart": {
+      "Q01": {
+        "deck": "满月神谕卡（Оракул Полной Луны）。原答简称“满月”，具体版次未知。",
+        "cards_in_order": [
+          "囚牢（темница）",
+          "锚（якорь）",
+          "圣水（святая вода）"
+        ],
+        "bottom_card": "塔（башня）",
+        "quintessence_as_reported": "惩罚（наказание）",
+        "orientation": "原答未记录方向",
+        "card_reference": [
+          {
+            "position": "主牌一",
+            "role": "main",
+            "ru": "темница",
+            "zh": "囚牢",
+            "lexical_gloss": "关押人的牢房。"
+          },
+          {
+            "position": "主牌二",
+            "role": "main",
+            "ru": "якорь",
+            "zh": "锚",
+            "lexical_gloss": "使船停泊的锚。"
+          },
+          {
+            "position": "主牌三",
+            "role": "main",
+            "ru": "святая вода",
+            "zh": "圣水",
+            "lexical_gloss": "宗教仪式中的圣水。"
+          },
+          {
+            "position": "底牌",
+            "role": "bottom",
+            "ru": "башня",
+            "zh": "塔",
+            "lexical_gloss": "塔形建筑。"
+          },
+          {
+            "position": "综合牌",
+            "role": "quintessence",
+            "ru": "наказание",
+            "zh": "惩罚",
+            "lexical_gloss": "因行为而受到的处罚。"
+          }
+        ],
+        "position_note": "主牌按原答顺序列出。底牌另列，综合牌由读者报告。原答没有提供综合牌的推算方法，三张主牌也没有分别命名位置。",
+        "gloss_type": "词面释义。原答未提供该版手册牌义。"
+      }
+    }
+  }
+}

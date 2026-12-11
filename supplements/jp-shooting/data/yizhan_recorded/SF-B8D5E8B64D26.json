@@ -1,0 +1,571 @@
+{
+  "case_id": "SF-B8D5E8B64D26",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "第一张为合上的花纹盒。第二张是透明袋里的黑色口罩。第三张是金色瓶盖的棕色眼药水瓶。\n主持人说盒内物品用于应对花粉症。\n参与者起卦所得地水师，动第3爻。",
+    "questions": [
+      {
+        "id": "SF-B8D5E8B64D26",
+        "prompt": "盒中是哪种应对花粉症的物品？",
+        "options": [
+          "眼药水",
+          "口罩"
+        ]
+      }
+    ],
+    "instructions": "选出一个物件，提交完整选项文字。"
+  },
+  "chart": {
+    "casting": {
+      "source": "本次个人答帖所附的周易原卦",
+      "line_order": "自初爻至上爻",
+      "base": {
+        "king_wen_number": 7,
+        "name": "地水师",
+        "upper_trigram": "坤",
+        "lower_trigram": "坎",
+        "bits_bottom_to_top": "010000"
+      },
+      "changed": {
+        "king_wen_number": 46,
+        "name": "地风升",
+        "upper_trigram": "坤",
+        "lower_trigram": "巽",
+        "bits_bottom_to_top": "011000"
+      },
+      "moving_positions": [
+        3
+      ],
+      "six_values": [
+        8,
+        7,
+        6,
+        8,
+        8,
+        8
+      ],
+      "lines_bottom_to_top": [
+        {
+          "position_from_bottom": 1,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 2,
+          "base": "阳",
+          "moving": false,
+          "changed": "阳"
+        },
+        {
+          "position_from_bottom": 3,
+          "base": "阴",
+          "moving": true,
+          "changed": "阳"
+        },
+        {
+          "position_from_bottom": 4,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 5,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 6,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        }
+      ],
+      "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+    },
+    "calendar": {
+      "announced_date_jst": "2024-04-20",
+      "reply_date_jst": "2024-04-20",
+      "solar_month_branches_during_posting_window": [
+        "辰"
+      ],
+      "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+    },
+    "yi": {
+      "version": "yizhan-1.0.0",
+      "method": "yizhan",
+      "input": {
+        "base_hex": "师",
+        "changed_hex": "升",
+        "moving_lines": [
+          3
+        ]
+      },
+      "base": {
+        "name": "师",
+        "full_name": "地水师",
+        "king_wen": 7,
+        "upper": "坤",
+        "upper_image": "地",
+        "lower": "坎",
+        "lower_image": "水",
+        "bits_bottom_up": "010000"
+      },
+      "nuclear": {
+        "name": "复",
+        "full_name": "地雷复",
+        "king_wen": 24,
+        "upper": "坤",
+        "upper_image": "地",
+        "lower": "震",
+        "lower_image": "雷",
+        "bits_bottom_up": "100000"
+      },
+      "changed": {
+        "name": "升",
+        "full_name": "地风升",
+        "king_wen": 46,
+        "upper": "坤",
+        "upper_image": "地",
+        "lower": "巽",
+        "lower_image": "风",
+        "bits_bottom_up": "011000"
+      },
+      "complement": {
+        "name": "同人",
+        "full_name": "天火同人",
+        "king_wen": 13,
+        "upper": "乾",
+        "upper_image": "天",
+        "lower": "离",
+        "lower_image": "火",
+        "bits_bottom_up": "101111"
+      },
+      "reversed": {
+        "name": "比",
+        "full_name": "水地比",
+        "king_wen": 8,
+        "upper": "坎",
+        "upper_image": "水",
+        "lower": "坤",
+        "lower_image": "地",
+        "bits_bottom_up": "000010"
+      },
+      "moving_positions": [
+        3
+      ],
+      "lines": [
+        {
+          "position": 1,
+          "title": "初六",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "師出以律，否臧，凶。",
+          "changed_text": "允升，大吉。"
+        },
+        {
+          "position": 2,
+          "title": "九二",
+          "polarity": "阳",
+          "moving": false,
+          "usual_6_to_9_value": 7,
+          "changed_polarity": "阳",
+          "base_text": "在師中吉，无咎；王三錫命。",
+          "changed_text": "孚乃利用禴，无咎。"
+        },
+        {
+          "position": 3,
+          "title": "六三",
+          "polarity": "阴",
+          "moving": true,
+          "usual_6_to_9_value": 6,
+          "changed_polarity": "阳",
+          "base_text": "師或輿尸，凶。",
+          "changed_text": "升虛邑。"
+        },
+        {
+          "position": 4,
+          "title": "六四",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "師左次，无咎。",
+          "changed_text": "王用享于岐山，吉无咎。"
+        },
+        {
+          "position": 5,
+          "title": "六五",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "田有禽，利執言，无咎。長子帥師，弟子輿尸，貞凶。",
+          "changed_text": "貞吉，升階。"
+        },
+        {
+          "position": 6,
+          "title": "上六",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "大君有命，開國承家，小人勿用。",
+          "changed_text": "冥升，利于不息之貞。"
+        }
+      ],
+      "relations": {
+        "base": [
+          {
+            "position": 1,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 4,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "上邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "承刚"
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "matches_position_polarity": false,
+            "central": true,
+            "paired_position": 5,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 1,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              },
+              {
+                "position": 3,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 6,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "下邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "乘刚"
+              },
+              {
+                "position": 4,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 4,
+            "matches_position_polarity": true,
+            "central": false,
+            "paired_position": 1,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 3,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 5,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 5,
+            "matches_position_polarity": false,
+            "central": true,
+            "paired_position": 2,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 4,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 6,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 6,
+            "matches_position_polarity": true,
+            "central": false,
+            "paired_position": 3,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 5,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          }
+        ],
+        "changed": [
+          {
+            "position": 1,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 4,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "上邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "承刚"
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "matches_position_polarity": false,
+            "central": true,
+            "paired_position": 5,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 1,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              },
+              {
+                "position": 3,
+                "relative": "上邻",
+                "polarity": "阳",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "matches_position_polarity": true,
+            "central": false,
+            "paired_position": 6,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "下邻",
+                "polarity": "阳",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 4,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 4,
+            "matches_position_polarity": true,
+            "central": false,
+            "paired_position": 1,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 3,
+                "relative": "下邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "乘刚"
+              },
+              {
+                "position": 5,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 5,
+            "matches_position_polarity": false,
+            "central": true,
+            "paired_position": 2,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 4,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 6,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 6,
+            "matches_position_polarity": true,
+            "central": false,
+            "paired_position": 3,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 5,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          }
+        ]
+      },
+      "texts": {
+        "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+        "base_judgment": "貞丈人吉，无咎。",
+        "changed_judgment": "元亨，用見大人，勿恤，南征吉。",
+        "base_lines": [
+          "師出以律，否臧，凶。",
+          "在師中吉，无咎；王三錫命。",
+          "師或輿尸，凶。",
+          "師左次，无咎。",
+          "田有禽，利執言，无咎。長子帥師，弟子輿尸，貞凶。",
+          "大君有命，開國承家，小人勿用。"
+        ],
+        "changed_lines": [
+          "允升，大吉。",
+          "孚乃利用禴，无咎。",
+          "升虛邑。",
+          "王用享于岐山，吉无咎。",
+          "貞吉，升階。",
+          "冥升，利于不息之貞。"
+        ],
+        "all_moving_special": null
+      }
+    },
+    "image_layout": [
+      {
+        "content": "眼药水",
+        "image_location": 3
+      },
+      {
+        "content": "口罩",
+        "image_location": 2
+      }
+    ],
+    "host_clues": [
+      "主持人说盒内物品用于应对花粉症。"
+    ]
+  },
+  "lookup": {
+    "line": {
+      "1": {
+        "position_from_bottom": 1,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "2": {
+        "position_from_bottom": 2,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      "3": {
+        "position_from_bottom": 3,
+        "base": "阴",
+        "moving": true,
+        "changed": "阳"
+      },
+      "4": {
+        "position_from_bottom": 4,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "5": {
+        "position_from_bottom": 5,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "6": {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    }
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》相应页面贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "节录卦爻辞，保留繁体，按爻位整理。",
+    "sources": [
+      {
+        "title": "周易/師",
+        "revid": 2405011,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2405011",
+        "sha256_wikitext": "131b206cbc0995b1adfdab9560e66d7843fd85e3172bb4e9f89bb37e4665c1f9"
+      },
+      {
+        "title": "周易/升",
+        "revid": 10646879,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10646879",
+        "sha256_wikitext": "443fb95dd115611d330e6ff8c5e71cde43295b15c5004bd1e2e7ecdf4754f742"
+      }
+    ]
+  }
+}

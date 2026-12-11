@@ -1,0 +1,106 @@
+{
+  "edition": "contest-overall-winner",
+  "case_count": 8,
+  "question_count": 14,
+  "printed_question_count": 14,
+  "methods": {
+    "tarot": 11,
+    "runes": 3
+  },
+  "cases": [
+    {
+      "id": "EV-5ED1BFC5D0",
+      "method": "tarot",
+      "path": "data/tarot/EV-5ED1BFC5D0.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "a70fc592cc70700466788df33698884b4e8725e94a335793b6aaf6eb0b168822",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-5D675853A0",
+      "method": "tarot",
+      "path": "data/tarot/EV-5D675853A0.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "18d5938723181058d2c863a407ba394fb26723182c7058d385f0d7db30c65858",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-CCCFD40460",
+      "method": "tarot",
+      "path": "data/tarot/EV-CCCFD40460.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "7f987e1b66944cdc4d165bb7b268911ed66a99dd56809d048f13933ce8be4fd1",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-E5EA647C46",
+      "method": "tarot",
+      "path": "data/tarot/EV-E5EA647C46.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "4d787e004806c96d8ffa84628b7b09c7cac067386c867d1dd2b475c6b2aadf1a",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-E0CB7CF5B0",
+      "method": "tarot",
+      "path": "data/tarot/EV-E0CB7CF5B0.json",
+      "qids": [
+        "Q01",
+        "Q02"
+      ],
+      "question_count": 2,
+      "sha256": "38e6d948fdf2fba6332cd64720c1a4131edca597b2879a4d2deaf07cf6969ccd",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-095642CA7F",
+      "method": "tarot",
+      "path": "data/tarot/EV-095642CA7F.json",
+      "qids": [
+        "Q01",
+        "Q02"
+      ],
+      "question_count": 2,
+      "sha256": "3cab2e381148e7026502899e3dc322a312415a354acf96458de95a8122f24b2d",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-EA6646BBC5",
+      "method": "runes",
+      "path": "data/runes/EV-EA6646BBC5.json",
+      "qids": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ],
+      "question_count": 3,
+      "sha256": "5d008f6d691abb26cf89fc39d6e843d18ca8c6541d7337feb717ceb83edbc087",
+      "subset": "overall_winner"
+    },
+    {
+      "id": "EV-33F21E29FE",
+      "method": "tarot",
+      "path": "data/tarot/EV-33F21E29FE.json",
+      "qids": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ],
+      "question_count": 3,
+      "sha256": "bc59659df282548defc00ef4a4069cdeb920bc5627be728920f88d829bdd58c0",
+      "subset": "overall_winner"
+    }
+  ]
+}

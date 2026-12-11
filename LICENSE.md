@@ -15,3 +15,9 @@
 新增六爻 31 案所用材料另列[周易与小成图来源](paired/RIGHTS_YI_ADDITIONAL.md)和[焦氏易林与梅花来源](paired/RIGHTS_YILIN_ADDITIONAL.md)。
 
 新增六爻案例的五种时间盘另见[增补时间盘权利说明](paired/RIGHTS_TIME_ADDITIONAL.md)。
+
+## v1.2 国际题源与程序
+
+国际题面使用研究者整理的事实和问题。论坛原帖、牌面美术、参赛者全文答卷与赛题原图的权利由相应权利人保有。各分卷的作者、机构、史料及使用范围见[国际题源说明](docs/INTERNATIONAL_SOURCES.md)。日本射覆附卷的经文和转录分别保留其署名与许可，详见[四法附卷权利说明](jp_views/RIGHTS.md)。
+
+牌义库采用本项目撰写的中文解释；参照的传统及流派见[逐项来源](reference_cards/sources.json)。所附 Astronomy Engine、历算库和 Unicode 字表分别保留[星历软件许可](method_support/world_vendor/ASTRONOMY_ENGINE_LICENSE.txt)、[历算库许可](birth_support/sources/LICENSE-lunar-python.txt)和[字表许可](birth_support/sources/LICENSE-Unicode.txt)。

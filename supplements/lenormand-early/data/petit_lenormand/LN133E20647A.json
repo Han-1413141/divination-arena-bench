@@ -1,0 +1,55 @@
+{
+  "case_id": "LN133E20647A",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "临近节假日，一位家长想提前为孩子买一张去外地换乘火车的长途汽车票。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "这一次家长买到这张汽车票了吗？",
+        "options": [
+          "没有买到",
+          "买到了"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题所列三张牌与结果位",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 6,
+        "name": "云",
+        "position": "第1位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 20,
+        "name": "花园",
+        "position": "第2位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 35,
+        "name": "锚",
+        "position": "第3位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 4,
+        "card": 25,
+        "name": "戒指",
+        "position": "结果位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      }
+    ]
+  }
+}

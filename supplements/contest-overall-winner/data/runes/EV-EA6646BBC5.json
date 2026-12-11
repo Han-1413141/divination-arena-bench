@@ -1,0 +1,242 @@
+{
+  "case_id": "EV-EA6646BBC5",
+  "method": "runes",
+  "form": {
+    "questions": [
+      {
+        "id": "Q01",
+        "prompt": "一位首饰收藏者在三只碟子下面分别藏了首饰。第一只碟子下面是一对耳环和一条手链。制作这套首饰用的是哪种材料？",
+        "instructions": "从给定选项中选一项，以选项文字作答。使用给出的原盘，无需另行抽取。",
+        "options": [
+          "琥珀",
+          "珍珠",
+          "猫眼石",
+          "虎眼石",
+          "碧石（Jasper）",
+          "孔雀石",
+          "红玉髓"
+        ]
+      },
+      {
+        "id": "Q02",
+        "prompt": "第二只碟子下面有一条手工串成的珠链，采用两种材料。是哪两种？",
+        "instructions": "从给定选项中选一项，以选项文字作答。使用给出的原盘，无需另行抽取。",
+        "options": [
+          "碧石（Jasper）与石榴石",
+          "红玉髓与赤铁矿",
+          "虎眼石与珍珠",
+          "玛瑙与孔雀石",
+          "绿松石与珍珠"
+        ]
+      },
+      {
+        "id": "Q03",
+        "prompt": "第三只碟子下面有出题人平日佩戴的三条手链。出题人要求选择它们使用的同一种材料。",
+        "instructions": "从给定选项中选一项，以选项文字作答。使用给出的原盘，无需另行抽取。",
+        "options": [
+          "琥珀",
+          "珍珠",
+          "猫眼石",
+          "虎眼石",
+          "碧石（Jasper）",
+          "孔雀石",
+          "红玉髓"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q01": {
+      "method": "卢恩符文",
+      "layout": "每种候选材料对应一次投符。表中保留原答的逆位标记，未标记者仅列符文名称。",
+      "draws": [
+        {
+          "option": "琥珀",
+          "rune": "Mannaz（逆位）"
+        },
+        {
+          "option": "珍珠",
+          "rune": "Raidho（逆位）"
+        },
+        {
+          "option": "猫眼石",
+          "rune": "Algiz（逆位）"
+        },
+        {
+          "option": "虎眼石",
+          "rune": "Laguz（逆位）"
+        },
+        {
+          "option": "碧石（Jasper）",
+          "rune": "Gebo"
+        },
+        {
+          "option": "孔雀石",
+          "rune": "Thurisaz"
+        },
+        {
+          "option": "红玉髓",
+          "rune": "Ingwaz"
+        }
+      ]
+    },
+    "Q02": {
+      "method": "卢恩符文",
+      "layout": "每种候选材料对应一次投符。表中保留原答的逆位标记，未标记者仅列符文名称。",
+      "draws": [
+        {
+          "option": "碧石（Jasper）与石榴石",
+          "rune": "Kenaz"
+        },
+        {
+          "option": "红玉髓与赤铁矿",
+          "rune": "Mannaz（逆位）"
+        },
+        {
+          "option": "虎眼石与珍珠",
+          "rune": "Ingwaz"
+        },
+        {
+          "option": "玛瑙与孔雀石",
+          "rune": "Perthro（逆位）"
+        },
+        {
+          "option": "绿松石与珍珠",
+          "rune": "Nauthiz（逆位）"
+        }
+      ]
+    },
+    "Q03": {
+      "method": "卢恩符文",
+      "layout": "每种候选材料对应一次投符。表中保留原答的逆位标记，未标记者仅列符文名称。",
+      "draws": [
+        {
+          "option": "琥珀",
+          "rune": "Fehu"
+        },
+        {
+          "option": "珍珠",
+          "rune": "Laguz"
+        },
+        {
+          "option": "猫眼石",
+          "rune": "Perthro（逆位）"
+        },
+        {
+          "option": "虎眼石",
+          "rune": "Thurisaz（逆位）"
+        },
+        {
+          "option": "碧石（Jasper）",
+          "rune": "Tiwaz"
+        },
+        {
+          "option": "孔雀石",
+          "rune": "Othala"
+        },
+        {
+          "option": "红玉髓",
+          "rune": "Ingwaz"
+        }
+      ]
+    }
+  },
+  "lookup": {
+    "question_chart": {
+      "Q01": {
+        "method": "卢恩符文",
+        "layout": "每种候选材料对应一次投符。表中保留原答的逆位标记，未标记者仅列符文名称。",
+        "draws": [
+          {
+            "option": "琥珀",
+            "rune": "Mannaz（逆位）"
+          },
+          {
+            "option": "珍珠",
+            "rune": "Raidho（逆位）"
+          },
+          {
+            "option": "猫眼石",
+            "rune": "Algiz（逆位）"
+          },
+          {
+            "option": "虎眼石",
+            "rune": "Laguz（逆位）"
+          },
+          {
+            "option": "碧石（Jasper）",
+            "rune": "Gebo"
+          },
+          {
+            "option": "孔雀石",
+            "rune": "Thurisaz"
+          },
+          {
+            "option": "红玉髓",
+            "rune": "Ingwaz"
+          }
+        ]
+      },
+      "Q02": {
+        "method": "卢恩符文",
+        "layout": "每种候选材料对应一次投符。表中保留原答的逆位标记，未标记者仅列符文名称。",
+        "draws": [
+          {
+            "option": "碧石（Jasper）与石榴石",
+            "rune": "Kenaz"
+          },
+          {
+            "option": "红玉髓与赤铁矿",
+            "rune": "Mannaz（逆位）"
+          },
+          {
+            "option": "虎眼石与珍珠",
+            "rune": "Ingwaz"
+          },
+          {
+            "option": "玛瑙与孔雀石",
+            "rune": "Perthro（逆位）"
+          },
+          {
+            "option": "绿松石与珍珠",
+            "rune": "Nauthiz（逆位）"
+          }
+        ]
+      },
+      "Q03": {
+        "method": "卢恩符文",
+        "layout": "每种候选材料对应一次投符。表中保留原答的逆位标记，未标记者仅列符文名称。",
+        "draws": [
+          {
+            "option": "琥珀",
+            "rune": "Fehu"
+          },
+          {
+            "option": "珍珠",
+            "rune": "Laguz"
+          },
+          {
+            "option": "猫眼石",
+            "rune": "Perthro（逆位）"
+          },
+          {
+            "option": "虎眼石",
+            "rune": "Thurisaz（逆位）"
+          },
+          {
+            "option": "碧石（Jasper）",
+            "rune": "Tiwaz"
+          },
+          {
+            "option": "孔雀石",
+            "rune": "Othala"
+          },
+          {
+            "option": "红玉髓",
+            "rune": "Ingwaz"
+          }
+        ]
+      }
+    }
+  }
+}

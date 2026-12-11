@@ -1,0 +1,202 @@
+{
+  "case_id": "SF-0468F3B28119",
+  "event_id": "SF-0468F3B28119",
+  "method": "meihua_single",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-0468F3B28119",
+        "prompt": "盒中是下列哪种小吃？",
+        "options": [
+          "吉备团子",
+          "仙贝米饼"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "原题问盒中物品。第一张实际展示一只印有 TENMAYA 的白蓝色提袋。第二张上方是吉备团子的红色图案纸盒，下方是透明袋装的仙贝米饼。"
+    ],
+    "public_host_clues": [
+      "主持人已知谜底，公开了自己的水泽节二爻。主持人把团子的圆联系乾、甜软联系坤，还将桃太郎故事中的猴、鸡、狗联想到坤、兑、乾，长男联想到震。",
+      "对仙贝，主持人把硬联系乾或艮、酱油联系坎、烘烤联系离。两种点心都可取兑。主持人还举了把水象读成酱油、泽象读成点心的例子，并提醒参与者提示也可能误导。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "吉备团子",
+        "image_location": "图2上"
+      },
+      {
+        "content": "仙贝米饼",
+        "image_location": "图2下"
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-11-11",
+    "reply_date_jst": "2024-11-15",
+    "solar_month_branches_during_posting_window": [
+      "亥"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 35,
+      "name": "火地晋",
+      "upper_trigram": "离",
+      "lower_trigram": "坤",
+      "bits_bottom_to_top": "000101"
+    },
+    "changed": {
+      "king_wen_number": 16,
+      "name": "雷地豫",
+      "upper_trigram": "震",
+      "lower_trigram": "坤",
+      "bits_bottom_to_top": "000100"
+    },
+    "moving_positions": [
+      6
+    ],
+    "six_values": [
+      8,
+      8,
+      8,
+      7,
+      8,
+      9
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "晋",
+      "full_name": "火地晋",
+      "bits_bottom_up": "000101",
+      "upper": "离",
+      "lower": "坤"
+    },
+    "changed": {
+      "name": "豫",
+      "full_name": "雷地豫",
+      "bits_bottom_up": "000100",
+      "upper": "震",
+      "lower": "坤"
+    },
+    "moving_position": 6,
+    "mutual": {
+      "name": "蹇",
+      "full_name": "水山蹇",
+      "bits_bottom_up": "001010",
+      "upper": "坎",
+      "lower": "艮"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "坤",
+        "element": "土",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "对方生体"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "艮",
+        "element": "土",
+        "relation_to_body": "比和"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "坎",
+        "element": "水",
+        "relation_to_body": "体克对方"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "对方克体"
+      }
+    },
+    "month_qi": null,
+    "scope": "按参与者已成卦的唯一动爻列体、用、互卦、变卦及五行关系。",
+    "month_qi_by_possible_cast_month": {
+      "亥": {
+        "month_branch": "亥",
+        "group": "冬",
+        "vigorous": [
+          "坎"
+        ],
+        "weak": [
+          "离"
+        ],
+        "source": "依公开活动时段的节令月及《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。"
+      }
+    },
+    "month_qi_note": "若卦取在公开出题与答帖之间，可按此处相应月份查表。"
+  },
+  "rule_version": "meihua-completed-hexagram-1.0.0",
+  "attribution": {
+    "rule_witnesses": [
+      "https://zh.wikisource.org/w/index.php?oldid=13881655",
+      "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "case_id": "SF-3BE3FECEF218",
+  "event_id": "SF-3BE3FECEF218",
+  "method": "xiaochengtu",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-3BE3FECEF218",
+        "prompt": "盒中是哪个物件？",
+        "options": [
+          "水晶",
+          "便携式 Wi-Fi 设备"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的花纹盒。第二张是在蓝底上拍摄、带圆形刻纹的透明多边形水晶。第三张是蓝底上的深色长方形便携网络设备，有屏幕。"
+    ],
+    "public_host_clues": [
+      "主持人举水晶为例，自己先想到艮，也可以因硬取乾、因漂亮取离；便携式 Wi-Fi 属电器可取震，因用于交流也可取巽。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "水晶",
+        "image_location": 2
+      },
+      {
+        "content": "便携式 Wi-Fi 设备",
+        "image_location": 3
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-08-31",
+    "reply_date_jst": "2024-09-01",
+    "solar_month_branches_during_posting_window": [
+      "申"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 49,
+      "name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101110"
+    },
+    "changed": {
+      "king_wen_number": 17,
+      "name": "泽雷随",
+      "upper_trigram": "兑",
+      "lower_trigram": "震",
+      "bits_bottom_to_top": "100110"
+    },
+    "moving_positions": [
+      3
+    ],
+    "six_values": [
+      7,
+      8,
+      9,
+      7,
+      7,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "edition": "霍斐然小成图八宫",
+    "grid": [
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        8,
+        1,
+        6
+      ]
+    ],
+    "center": null,
+    "cells": {
+      "1": {
+        "ground": "坎",
+        "sky": "离",
+        "from": "本下"
+      },
+      "2": {
+        "ground": "坤",
+        "sky": "巽",
+        "from": "本下互"
+      },
+      "3": {
+        "ground": "震",
+        "sky": "兑",
+        "from": "变上"
+      },
+      "4": {
+        "ground": "巽",
+        "sky": "乾",
+        "from": "本上互"
+      },
+      "6": {
+        "ground": "乾",
+        "sky": "艮",
+        "from": "变下互"
+      },
+      "7": {
+        "ground": "兑",
+        "sky": "震",
+        "from": "变下"
+      },
+      "8": {
+        "ground": "艮",
+        "sky": "巽",
+        "from": "变上互"
+      },
+      "9": {
+        "ground": "离",
+        "sky": "兑",
+        "from": "本上"
+      }
+    },
+    "forward_paths": {
+      "1": {
+        "visited": [
+          1,
+          9,
+          7,
+          3
+        ],
+        "repeated": 7
+      },
+      "2": {
+        "visited": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "repeated": 4
+      },
+      "3": {
+        "visited": [
+          3,
+          7
+        ],
+        "repeated": 3
+      },
+      "4": {
+        "visited": [
+          4,
+          6,
+          8
+        ],
+        "repeated": 4
+      },
+      "6": {
+        "visited": [
+          6,
+          8,
+          4
+        ],
+        "repeated": 6
+      },
+      "7": {
+        "visited": [
+          7,
+          3
+        ],
+        "repeated": 7
+      },
+      "8": {
+        "visited": [
+          8,
+          4,
+          6
+        ],
+        "repeated": 8
+      },
+      "9": {
+        "visited": [
+          9,
+          7,
+          3
+        ],
+        "repeated": 7
+      }
+    },
+    "base_bottom_to_top": "101110",
+    "changed_bottom_to_top": "100110",
+    "moving_lines": [
+      3
+    ]
+  },
+  "rule_version": "1.0.0"
+}

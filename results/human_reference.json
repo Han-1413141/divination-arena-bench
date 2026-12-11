@@ -30,6 +30,13 @@
       "champion_correct": 13,
       "champion_covered": 29,
       "champion_accuracy": 0.4482758620689655
+    },
+    "petit_lenormand": {
+      "cases": 1,
+      "questions": 1,
+      "champion_correct": 1,
+      "champion_covered": 1,
+      "champion_accuracy": 1.0
     }
   },
   "by_edition": {
@@ -83,6 +90,15 @@
         "champion_correct": 10,
         "champion_covered": 31,
         "champion_accuracy": 0.3225806451612903
+      }
+    },
+    "editions/lenormand-ranked": {
+      "petit_lenormand": {
+        "cases": 1,
+        "questions": 1,
+        "champion_correct": 1,
+        "champion_covered": 1,
+        "champion_accuracy": 1.0
       }
     }
   },

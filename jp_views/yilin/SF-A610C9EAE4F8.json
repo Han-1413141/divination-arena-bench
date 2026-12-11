@@ -1,0 +1,191 @@
+{
+  "case_id": "SF-A610C9EAE4F8",
+  "event_id": "SF-A610C9EAE4F8",
+  "method": "yilin",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-A610C9EAE4F8",
+        "prompt": "袋中是哪一种物品？",
+        "options": [
+          "茶",
+          "野山药",
+          "树生多孔菌（サルノコシカケ）"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张是一只灰色布提包。第二张左边是一瓶茶，中间是细长包装的野山药，右边是透明包装的片状树生菌。"
+    ],
+    "public_host_clues": [
+      "主持人在主帖的续帖里给出三个候选物。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "茶",
+        "image_location": "图2左"
+      },
+      {
+        "content": "野山药",
+        "image_location": "图2中"
+      },
+      {
+        "content": "树生多孔菌（サルノコシカケ）",
+        "image_location": "图2右"
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-05-04",
+    "reply_date_jst": "2024-05-06",
+    "solar_month_branches_during_posting_window": [
+      "辰",
+      "巳"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 49,
+      "name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101110"
+    },
+    "changed": {
+      "king_wen_number": 55,
+      "name": "雷火丰",
+      "upper_trigram": "震",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101100"
+    },
+    "moving_positions": [
+      5
+    ],
+    "six_values": [
+      7,
+      8,
+      7,
+      7,
+      9,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "革",
+      "king_wen": 49,
+      "full_name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "lines_bottom_up": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "target": {
+      "name": "丰",
+      "king_wen": 55,
+      "full_name": "雷火丰",
+      "upper_trigram": "震",
+      "lower_trigram": "离",
+      "lines_bottom_up": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "six_values_bottom_up": [
+      7,
+      8,
+      7,
+      7,
+      9,
+      8
+    ],
+    "differing_lines_bottom_up": [
+      5
+    ],
+    "source_chapter": 49,
+    "chapter_row": 55,
+    "hexagram_pair_numbers": [
+      49,
+      55
+    ],
+    "source_leaf": "KR3g0029_WYG_004-29a",
+    "printed_target": "豐",
+    "header_note": null,
+    "reference_passage": "牡飛闗啟憂患大解不為身禍",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "按参与者本卦检篇、之卦检栏。"
+  },
+  "rule_version": "old-oracles-1.0.0",
+  "attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_004.txt#L519-L519",
+    "source_volume_sha256": "9d07448f8e2dc5b32b78f2c3010571482510b600144efdb5eef5a8c32f377ab1"
+  }
+}

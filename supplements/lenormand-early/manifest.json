@@ -1,0 +1,31 @@
+{
+  "edition": "lenormand-early",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "petit_lenormand": 2
+  },
+  "cases": [
+    {
+      "id": "LN4084DA61CD",
+      "method": "petit_lenormand",
+      "path": "data/petit_lenormand/LN4084DA61CD.json",
+      "sha256": "484d30a0bf929ce92b9d176f5e34a1e4818cdfea16d3bd250ebc3fd24fe6f4f6",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "LN133E20647A",
+      "method": "petit_lenormand",
+      "path": "data/petit_lenormand/LN133E20647A.json",
+      "sha256": "77a15dc0ad380d6247b4d902e91ddce2ff074cc32e775158bf900e214dc6e6de",
+      "question_count": 1,
+      "qids": [
+        "Q1"
+      ]
+    }
+  ]
+}

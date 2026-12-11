@@ -1,0 +1,43 @@
+{
+  "case_id": "EV-3ABADCCBB6",
+  "method": "tarot",
+  "form": {
+    "questions": [
+      {
+        "id": "Q01",
+        "prompt": "一名女子请读牌者判断，她27岁那年十一月下旬的一个星期二，生活中发生了什么事。",
+        "instructions": "用一句话给出一个具体事件。"
+      }
+    ]
+  },
+  "chart": {
+    "Q01": {
+      "deck": "韦特塔罗",
+      "cards_in_order": [
+        "恶魔",
+        "宝剑八",
+        "圣杯三",
+        "太阳",
+        "愚人"
+      ],
+      "orientation": "原答未注明正逆位",
+      "position_meanings": "原答未标注牌位"
+    }
+  },
+  "lookup": {
+    "question_chart": {
+      "Q01": {
+        "deck": "韦特塔罗",
+        "cards_in_order": [
+          "恶魔",
+          "宝剑八",
+          "圣杯三",
+          "太阳",
+          "愚人"
+        ],
+        "orientation": "原答未注明正逆位",
+        "position_meanings": "原答未标注牌位"
+      }
+    }
+  }
+}

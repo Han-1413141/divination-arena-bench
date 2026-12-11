@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "legacy_inventory_count": 68,
+  "methods": [
+    {
+      "id": "bali_pawukon",
+      "title": "巴厘 Pawukon 的 Wuku、七日与五日",
+      "module": "regional",
+      "level": "partial",
+      "requirements": "当地已确定的公历日期",
+      "scope": "按210日循环给日序、周名及七日和五日名，标注已核的三个节日。",
+      "sources": [
+        "https://bimashindu.kemenag.go.id/berita-pusat/makna-mendalam-hari-suci-kuningan-bagi-umat-hindu-dan-jadwal-2025-74LiK",
+        "https://www.kalenderbali.info/referensi/show_wuku",
+        "https://resjembrana.bali.polri.go.id/2025/09/20/polres-jembrana-gelar-persembahyangan-tumpek-landep-asah-ketajaman-pikiran-dan-perkuat-iman/"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#bali_pawukon/positive",
+        "negative": "vectors.json#bali_pawukon/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "bazhai_house",
+      "title": "八宅大游年（坐山起伏位）",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "north_reference、sitting_deg 或 facing_deg",
+      "scope": "按坐山起伏位，列宅卦、东西四宅及八宫游年。",
+      "sources": [
+        "https://www.diancangwang.cn/xuanxuewushu/a6472c5f22f7/9facc247640d.html",
+        "https://www.fengshuiweb.co.uk/wp-content/uploads/2012/04/eightmansions-1.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#bazhai_house/positive",
+        "negative": "vectors.json#bazhai_house/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "bazhai_minggua",
+      "title": "八宅三元命卦",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "birth_timestamp、formula_sex",
+      "scope": "按立春换年及所选男式、女式起三元命卦，中五按版式寄宫。",
+      "sources": [
+        "https://www.diancangwang.cn/xuanxuewushu/a6472c5f22f7/9facc247640d.html",
+        "https://www.fateclick.com.tw/bazhai",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#bazhai_minggua/positive",
+        "negative": "vectors.json#bazhai_minggua/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "all_inputs"
+      }
+    },
+    {
+      "id": "character_divination",
+      "title": "测字",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "原始单字；手写需图像摘要或实际字迹",
+      "scope": "保留原字、异体及已记录的部首或笔迹。",
+      "sources": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=136279&ver=4"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#character_divination/positive",
+        "negative": "vectors.json#character_divination/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "chenggu",
+      "title": "称骨法",
+      "module": "weights",
+      "level": "computed",
+      "requirements": "原载年干支、农历月日、闰月标记、时支，或明确东八区时点",
+      "scope": "称骨四项钱数与总量，闰月下半月按下月计。",
+      "sources": [
+        "https://github.com/jangviktor-web/nihaixia-app/blob/6e9ab763c7685566bff2145097012c9c34f58767/assets/data/chenggu_bone_weight.json",
+        "https://recatools.com/bone-weight-fortune-calculator/?lang=zh-CN"
+      ],
+      "license_note": "数值表据 Apache-2.0 上游整理，见 third_party/README.md。",
+      "verification": {
+        "positive": "vectors.json#chenggu/positive",
+        "negative": "vectors.json#chenggu/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "local_civil_datetime"
+      }
+    },
+    {
+      "id": "daliuren",
+      "title": "大六壬",
+      "module": "liuren",
+      "level": "computed",
+      "requirements": "day_gz、hour_branch、month_general，或 civil_datetime；可给 day_night、noble_rule、month_branch。",
+      "scope": "天地盘、十二天将与贵人顺逆所依版本、四课、三传、六亲、旬空、旬遁和五子遁、驿马、丁马、日德、日禄、羊刃、鬼；有月支另出天马。",
+      "sources": [
+        "https://lhttjdr.github.io/calendar/docs/folk/liuren",
+        "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+        "https://www.shidianguji.com/book/SDZJ0728/chapter/1kg328b67x3pn",
+        "https://pypi.org/project/lunar-python/1.4.8/"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#daliuren/positive",
+        "negative": "vectors.json#daliuren/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "civil_datetime"
+      }
+    },
+    {
+      "id": "dunhuang_wuzhao",
+      "title": "敦煌五兆数占",
+      "module": "wuzhao",
+      "level": "partial",
+      "requirements": "木火土金水之一兆与五乡原读之支，可附日干",
+      "scope": "从已观察的兆、支排五乡、生克、亲属关系。",
+      "sources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b83067500",
+        "https://gallica.bnf.fr/ark:/12148/btv1b83002119",
+        "https://chinese.nccu.edu.tw/upload/35/doc/3602/論敦煌五兆之法的占筮之說.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#dunhuang_wuzhao/positive",
+        "negative": "vectors.json#dunhuang_wuzhao/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "face_record",
+      "title": "面相（图像与标注记录）",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "授权图片的摘要、视角及原图上人工标记的区域与点",
+      "scope": "整理已获授权的图像摘要、视角及人工标记的区域和二维坐标。",
+      "sources": [
+        "https://content.www.wellcomecollection.org/works/f2c67gs2"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#face_record/positive",
+        "negative": "vectors.json#face_record/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "geomantic_shield",
+      "title": "西方沙占盾盘",
+      "module": "observations",
+      "level": "computed",
+      "requirements": "四母点形或十六行原始点数",
+      "scope": "排四母、四女、四侄、两证人、裁判与可选调解人，逐位给点形及其来源。",
+      "sources": [
+        "https://www.princeton.edu/~ezb/geomancy/geostep.html",
+        "https://github.com/theratbeing/geomancy/blob/master/figures.py"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#geomantic_shield/positive",
+        "negative": "vectors.json#geomantic_shield/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "heluo_lishu",
+      "title": "河洛理数（史应选重订本）",
+      "module": "numbers",
+      "level": "computed",
+      "requirements": "原局四柱、性别；特例须给三元或二至区间，可查虚岁、月份",
+      "scope": "给定版式的先后天卦、元堂、岁限及分月时段。",
+      "sources": [
+        "https://www.shidianguji.com/book/NA09030/chapter/1m8od60nhc1me",
+        "https://www.shidianguji.com/zh/book/CADAL02033926/chapter/1l6xofc2tuiwe",
+        "https://ctext.org/library.pl?if=gb&res=96308",
+        "https://www.scribd.com/document/723623535/河洛理数起盘",
+        "https://xuanjipaipan.netlify.app/shuoming",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#heluo_lishu/positive",
+        "negative": "vectors.json#heluo_lishu/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "huanghei_day",
+      "title": "择日（黄黑道十二神值日）",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "timestamp",
+      "scope": "按北京时间给出节月、日干支与黄黑道十二神。可选择交节当日或交节时刻。",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/欽定協紀辨方書_(四庫全書本)/卷07",
+        "https://rl.cq2.cn/zeji/lingzheng-2025.html",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#huanghei_day/positive",
+        "negative": "vectors.json#huanghei_day/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "all_inputs"
+      }
+    },
+    {
+      "id": "huangji_yunshi",
+      "title": "皇极经世元会运世纪年",
+      "module": "cycles",
+      "level": "computed",
+      "requirements": "已换算为CE/BCE的中国纪年年份，公元前后均从1计数",
+      "scope": "固定纪元、元次、会次、运次、世次、岁次干支及世内年位",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/皇極經世/卷六上",
+        "https://www.shidianguji.com/zh/book/SK1574/chapter/1l9mfbfej5tm0"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#huangji_yunshi/positive",
+        "negative": "vectors.json#huangji_yunshi/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "ifa_signature",
+      "title": "伊法（双列签形）",
+      "module": "observations",
+      "level": "partial",
+      "requirements": "按右、左分别给四次自上而下的一/双痕，或实得余数",
+      "scope": "推得两列签形及行阵，不查占词和专名。",
+      "sources": [
+        "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+        "https://periodicos.unb.br/index.php/dasquestoes/article/download/16199/21318/"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#ifa_signature/positive",
+        "negative": "vectors.json#ifa_signature/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "japan_rokuyo",
+      "title": "日本六曜历注",
+      "module": "folk",
+      "level": "computed",
+      "requirements": "old_month、old_day；可加闰月及该月真实天数",
+      "scope": "在所给日本旧历的月日上推算当日和该月朔日的六曜，闰月按同名月处理。",
+      "sources": [
+        "https://www.ndl.go.jp/koyomi/chapter3/s3.html",
+        "https://www.jha.or.jp/jp/shop/products/suiro/pdf/suiro191.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#japan_rokuyo/positive",
+        "negative": "vectors.json#japan_rokuyo/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "java_weton",
+      "title": "爪哇 Weton 七日、五日与 Neptu",
+      "module": "regional",
+      "level": "computed",
+      "requirements": "当地已确定的公历日期，或原记录所载星期名和市集日名",
+      "scope": "给出星期、市集日、各自的数和总数。晚间出生必须先按该案例当地日界归日。",
+      "sources": [
+        "https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/",
+        "https://javanologi.uns.ac.id/2022/10/31/pasaran-jawa/",
+        "https://setneg.go.id/baca/index/membuka_catatan_sejarah_detik_detik_proklamasi_17_agustus_1945/1000"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#java_weton/positive",
+        "negative": "vectors.json#java_weton/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "jianchu_day",
+      "title": "择日（建除十二值日）",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "timestamp",
+      "scope": "按北京时间给出节月、日干支及建除十二值日。可选择交节当日或交节时刻。",
+      "sources": [
+        "https://www.shidianguji.com/book/SK1619/chapter/1l9llprtufm7o",
+        "https://rl.cq2.cn/zeji/lingzheng-2025.html",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#jianchu_day/positive",
+        "negative": "vectors.json#jianchu_day/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "all_inputs"
+      }
+    },
+    {
+      "id": "jiaobei",
+      "title": "筊杯",
+      "module": "observations",
+      "level": "computed",
+      "requirements": "每次两枚的物理平凸，不按阴阳别名输入",
+      "scope": "逐次给出两块筊杯的平凸面和圣筊、笑筊、阴筊。",
+      "sources": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2004.025.0955&a=132"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#jiaobei/positive",
+        "negative": "vectors.json#jiaobei/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "jiaoshi_yilin",
+      "title": "焦氏易林",
+      "module": "changes",
+      "level": "partial",
+      "requirements": "本、变卦或六个爻值",
+      "scope": "定位文渊阁本篇号和篇内栏号，发行版原有文本归 paired/ 的许可管理。",
+      "sources": [
+        "https://github.com/kanripo/KR3g0029/tree/764e995ce74aa249081918ca1b0c23bbca62bec8",
+        "https://zh.wikisource.org/wiki/焦氏易林_(四部叢刊本)/卷第十三"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#jiaoshi_yilin/positive",
+        "negative": "vectors.json#jiaoshi_yilin/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "kerala_ashtamangala",
+      "title": "喀拉拉贝卜的八吉数",
+      "module": "folk",
+      "level": "partial",
+      "requirements": "三堆实际枚数，或现场实录的三位余数；左、面前、右",
+      "scope": "由现场三堆数量或原余数求八吉数、各堆位值与星主。",
+      "sources": [
+        "https://storage.yandexcloud.net/j108/library/touvip7g/Panangadu_Nambudhiri_-_Prasna_Marga_%28Part_I%29.pdf",
+        "https://veda.harekrsna.cz/library/Astamangala_deva_prasna.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#kerala_ashtamangala/positive",
+        "negative": "vectors.json#kerala_ashtamangala/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "kigaku_year_month",
+      "title": "九星气学（年盘与月盘）",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "带时区的民用时刻，可指定交节界线",
+      "scope": "按日本本地历法列九星气学的年盘和月盘。",
+      "sources": [
+        "https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html",
+        "https://koyomizukan.com/kyusei/",
+        "https://2996.info/setsu/21740/",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#kigaku_year_month/positive",
+        "negative": "vectors.json#kigaku_year_month/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "all_inputs"
+      }
+    },
+    {
+      "id": "korean_yutjeom",
+      "title": "朝鲜半岛柶占三投",
+      "module": "regional",
+      "level": "partial",
+      "requirements": "三次投木的面向或名称",
+      "scope": "列上、中、下投名与三位数，不附象辞。",
+      "sources": [
+        "https://folkency.nfm.go.kr/en/topic/detail/4705",
+        "https://encykorea.aks.ac.kr/Article/E0042795",
+        "https://www.nfm.go.kr/_Upload/BALGANBOOK/817/sesi01.pdf#page=43",
+        "https://kyudb.snu.ac.kr/book/view.do?book_cd=GG43690_00"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#korean_yutjeom/positive",
+        "negative": "vectors.json#korean_yutjeom/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "landform_survey",
+      "title": "形势堪舆（现场相对测绘）",
+      "module": "compass",
+      "level": "partial",
+      "requirements": "现场立极点、北向基准和各地物相对坐标",
+      "scope": "计算现场地物的水平距离、方位角和高低角。",
+      "sources": [
+        "https://digiarch.sinica.edu.tw/digiarch_en/content/repository/resource_content.jsp?oid=4362278&queryString=%E7%BE%85%E7%B6%93&queryType=qs",
+        "https://scr.tnua.edu.tw/wp-content/uploads/JCR14-%E6%96%87%E8%B3%87%E5%AD%B8%E5%A0%B1.pdf#page=105"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#landform_survey/positive",
+        "negative": "vectors.json#landform_survey/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "lingqi_jing",
+      "title": "灵棋经",
+      "module": "ancient",
+      "level": "partial",
+      "requirements": "上、中、下三组各四枚灵棋实投的0/1面，或分组阳面数",
+      "scope": "输出三组有字/无字面数与全覆状态。",
+      "sources": [
+        "https://github.com/kanripo/KR3g0028/tree/2382d7d1e2b822a5a8f974b26d6e786b9c8add7d",
+        "https://zh.wikisource.org/w/index.php?oldid=2259789"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#lingqi_jing/positive",
+        "negative": "vectors.json#lingqi_jing/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "liuyao",
+      "title": "纳甲六爻",
+      "module": "changes",
+      "level": "computed",
+      "requirements": "本卦，及资料载明的变卦、月日干支、可选年时",
+      "scope": "纳甲六爻、六亲、伏神、世应。缺少动静或占日时保留空值。",
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?oldid=808899674",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#liuyao/positive",
+        "negative": "vectors.json#liuyao/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "maya_tzolkin_gmt",
+      "title": "玛雅 Tzolk'in、Haab 与长纪历（GMT 584283）",
+      "module": "regional",
+      "level": "computed",
+      "requirements": "当地已确定的前推格里高利历日期，支持公元1至9999年",
+      "scope": "按GMT 584283计算儒略日号、长纪历、260日神历以及365日太阳历。",
+      "sources": [
+        "https://maya.nmai.si.edu/2012-resetting-count/meaning-of-2012",
+        "https://research.famsi.org/research/calendrics/index.html",
+        "https://www.mesoweb.com/pari/publications/journal/1302/Correlation.pdf",
+        "https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#maya_tzolkin_gmt/positive",
+        "negative": "vectors.json#maya_tzolkin_gmt/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "meihua",
+      "title": "梅花易数",
+      "module": "changes",
+      "level": "computed",
+      "requirements": "单动爻的本变两卦，或给农历年支、月日、时支；公历模式限东八区",
+      "scope": "单动爻体用与互变，或所列时间起卦法。",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/梅花易",
+        "https://github.com/muyen/meihua-yishu/tree/53d23e8a99bc7ba05702b599a06bc2afa384c88a",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#meihua/positive",
+        "negative": "vectors.json#meihua/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "civil_time"
+      }
+    },
+    {
+      "id": "mo_mipham",
+      "title": "藏地麦彭文殊骰卜",
+      "module": "folk",
+      "level": "partial",
+      "requirements": "有先后的两次面音，或该版骰子的两次点数",
+      "scope": "六乘六的行列和条目编号。",
+      "sources": [
+        "https://www.shambhala.com/products/mo-tibetan-divination-system",
+        "https://www.tibetanbuddhistencyclopedia.com/en/images/8/85/Mo-tibetan-divination-system.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#mo_mipham/positive",
+        "negative": "vectors.json#mo_mipham/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "mongol_shagai",
+      "title": "蒙古沙嘎四距骨",
+      "module": "regional",
+      "level": "partial",
+      "requirements": "同一次投掷实录的四个朝上畜面。接受英文或蒙古文名",
+      "scope": "列出四枚骨的实见顺序、各畜面数，以及四畜齐见的名称。",
+      "sources": [
+        "https://www.horniman.ac.uk/object/1992.337/",
+        "https://gsrl.hypotheses.org/files/2015/05/Mongolian-Buddhism-Abstracts1.pdf#page=15",
+        "https://sudalgaa.gov.mn/download/TWlMi3#page=399"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#mongol_shagai/positive",
+        "negative": "vectors.json#mongol_shagai/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "mountain24",
+      "title": "罗经地盘正针二十四山",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "north_reference、sitting_deg 或 facing_deg",
+      "scope": "依实测北向基准计算坐向二十四山、偏角、卦宫与三元龙。",
+      "sources": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2018.024.0235",
+        "https://digiarch.sinica.edu.tw/digiarch_en/content/repository/resource_content.jsp?oid=4362278&queryString=%E7%BE%85%E7%B6%93&queryType=qs",
+        "https://lhttjdr.github.io/calendar/docs/folk/xuankong"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#mountain24/positive",
+        "negative": "vectors.json#mountain24/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "name_wuge",
+      "title": "姓名五格",
+      "module": "cycles",
+      "level": "partial",
+      "requirements": "原记录姓与名逐字笔画数，stroke_convention=source_recorded",
+      "scope": "计算天、地、人、外、总五格。",
+      "sources": [
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000000651672",
+        "https://uranahi.com/seimei/guide/ichiji/",
+        "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#name_wuge/positive",
+        "negative": "vectors.json#name_wuge/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "omikuji_sensoji",
+      "title": "浅草寺观音百签",
+      "module": "folk",
+      "level": "recorded",
+      "requirements": "实抽签棒号码，可附同号签纸的实际等级及印号",
+      "scope": "核对签棒、签匣与纸签编号，并保留原签面上已载的等级。",
+      "sources": [
+        "https://www.senso-ji.jp/faq/",
+        "https://www.kyozai.jpf.go.jp/kyozai/material/KCG00001/4omikuji.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#omikuji_sensoji/positive",
+        "negative": "vectors.json#omikuji_sensoji/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "oneiromancy",
+      "title": "梦占",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "只用事前梦境原述的脱敏转写",
+      "scope": "按原叙述顺序整理已获准使用的赛前梦境片段。",
+      "sources": [
+        "https://www.cssn.cn/lsx/lsx_zgs/202306/t20230607_5643432.shtml"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#oneiromancy/positive",
+        "negative": "vectors.json#oneiromancy/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "palm_record",
+      "title": "手相（掌纹记录）",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "授权图片的摘要、手别、原图标注的掌纹路径",
+      "scope": "整理已获授权的图像摘要、手别与人工描录的掌纹路径。",
+      "sources": [
+        "https://wellcomecollection.org/works/nj4c7esb"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#palm_record/positive",
+        "negative": "vectors.json#palm_record/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "petit_lenormand",
+      "title": "小雷诺曼",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "原牌号和位置，可附行列",
+      "scope": "核对小雷诺曼36张牌的编号、牌名和原摊牌位置。",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Das_Spiel_der_Hofnung_(The_Game_of_Hope).png"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#petit_lenormand/positive",
+        "negative": "vectors.json#petit_lenormand/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "playing_cards_52",
+      "title": "扑克牌占（52张法式花色）",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "原牌点数和花色、阵位",
+      "scope": "核对法式52张牌组的点数、花色与原阵位。",
+      "sources": [
+        "https://www.metmuseum.org/perspectives/suits-and-decks"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#playing_cards_52/positive",
+        "negative": "vectors.json#playing_cards_52/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "pyro_osteomancy",
+      "title": "甲骨卜（灼兆记录）",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "预先遮蔽验辞的授权图片摘要、骨材骨面、归一化裂纹轨迹",
+      "scope": "整理原始骨面、灼兆描线和图像摘要，裂纹坐标取自人工描录。",
+      "sources": [
+        "https://www.cam.ac.uk/research/news/world-first-as-3000-year-old-chinese-oracle-bones-go-3d"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#pyro_osteomancy/positive",
+        "negative": "vectors.json#pyro_osteomancy/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "qimen",
+      "title": "时家奇门遁甲",
+      "module": "qimen",
+      "level": "computed",
+      "requirements": "原载局号、遁和四柱，或东八区公历拆补时刻；可指定已支持的转盘或飞盘布局",
+      "scope": "输出局、旬首、值符、值使、九宫与空亡。原载置闰局从已给局号起算。",
+      "sources": [
+        "https://www.shidianguji.com/book/HY3334/chapter/1l0hek0lshgy7",
+        "https://www.qiwentop.com/yizang/shu-shu/qin-ding-xie-ji-bian-fang-shu/36/",
+        "https://bbs.china95.net/thread-3246608-3-1.html#pid29496738",
+        "https://github.com/6tail/lunar-python",
+        "https://www.9xji.com/qimen/901.html",
+        "https://web.archive.org/web/20100829175403/http://longyin.net/thread-379754-1-1.html"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#qimen/positive",
+        "negative": "vectors.json#qimen/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "civil_chaibu"
+      }
+    },
+    {
+      "id": "sanhe_water_yang",
+      "title": "三合水法（四阳局双山十二长生）",
+      "module": "compass",
+      "level": "partial",
+      "requirements": "原阳局、天盘缝针的来去水山",
+      "scope": "列四阳局双山十二长生及两处水位。",
+      "sources": [
+        "https://www.shidianguji.com/book/CADAL02055418/chapter/1l88dcl0wmkac",
+        "https://scr.tnua.edu.tw/wp-content/uploads/JCR14-%E6%96%87%E8%B3%87%E5%AD%B8%E5%A0%B1.pdf#page=105"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#sanhe_water_yang/positive",
+        "negative": "vectors.json#sanhe_water_yang/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "sikidy_antandroy",
+      "title": "马达加斯加 Antandroy 籽卜",
+      "module": "folk",
+      "level": "partial",
+      "requirements": "四行四列的籽数或1/2余数（mother_display_rows）",
+      "scope": "按所选 Antandroy 版式排16位、父列和奇偶。",
+      "sources": [
+        "https://anthropomada.com/bibliotheque/sikidyamadagascar-marcchemilier.pdf",
+        "https://ehess.modelisationsavoirs.fr/marc/ens/projets/datamining/divination/divination.html"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#sikidy_antandroy/positive",
+        "negative": "vectors.json#sikidy_antandroy/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "sukuyo",
+      "title": "宿曜（月宿傍通历）",
+      "module": "lunar_mansions",
+      "level": "computed",
+      "requirements": "calendar、calendar_name、lunar_month、lunar_day、leap_month",
+      "scope": "月朔、二十七宿顺序、逐日至本日的值宿",
+      "sources": [
+        "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf",
+        "https://nakshatra.tokyo/pc/30.html"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#sukuyo/positive",
+        "negative": "vectors.json#sukuyo/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "chinese_modern"
+      }
+    },
+    {
+      "id": "taixuan_jing",
+      "title": "太玄筮法",
+      "module": "ancient",
+      "level": "partial",
+      "requirements": "依方、州、部、家顺序给四个三进制画值，或四组策数；可给赞位或时分",
+      "scope": "计算八十一首序号、三玄与所给时分的赞位。",
+      "sources": [
+        "https://github.com/kanripo/KR3g0001/tree/1f76013f7d277f3273c994f4ef34bde1cdad8fb3",
+        "https://zh.wikisource.org/w/index.php?oldid=2651096"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#taixuan_jing/positive",
+        "negative": "vectors.json#taixuan_jing/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "tarot_rws",
+      "title": "塔罗（伟特系）",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "牌阵与按顺序记录的原牌，含牌位和正逆",
+      "scope": "检验伟特系78张牌的牌名、阵位、正逆与明载的抽取顺序。",
+      "sources": [
+        "https://en.wikisource.org/wiki/Pictorial_Key_to_the_Tarot"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#tarot_rws/positive",
+        "negative": "vectors.json#tarot_rws/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "temple_lots",
+      "title": "签占（有编号签本）",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "所用签本、签本总数、实抽签号及已获准使用的签文",
+      "scope": "保留给定签文与编号，按原记录核对确认杯。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=247153&indexCode=Culture_Place",
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2004.025.0955&a=132"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#temple_lots/positive",
+        "negative": "vectors.json#temple_lots/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "tibetan_mo_manjushri",
+      "title": "藏传文殊骰卜",
+      "module": "observations",
+      "level": "recorded",
+      "requirements": "依次两次原掷的音节",
+      "scope": "依实录顺序保留两次面音，输出有序音节对。",
+      "sources": [
+        "https://encyclopediaofbuddhism.org/wiki/Mo%3A_Tibetan_Divination_System"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#tibetan_mo_manjushri/positive",
+        "negative": "vectors.json#tibetan_mo_manjushri/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "tieban_kefen_record",
+      "title": "铁板神数（八刻原盘录入）",
+      "module": "numbers",
+      "level": "recorded",
+      "requirements": "原盘所载一至八刻的八个候选卦名",
+      "scope": "整理八刻、卦体和所示数字候选；不推算出生刻。",
+      "sources": [
+        "https://www.meipian.cn/43q9ge9e"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#tieban_kefen_record/positive",
+        "negative": "vectors.json#tieban_kefen_record/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "xiaochengtu",
+      "title": "小成图",
+      "module": "changes",
+      "level": "computed",
+      "requirements": "本、变卦或六个自下而上的爻值",
+      "scope": "霍斐然八宫天盘、宫位与正推路径。",
+      "sources": [
+        "https://pdf.fengshui86.com/yjpdf/zr_018829.pdf#page=3",
+        "https://blog.sina.com.cn/s/blog_659d6f2f0102vhsc.html"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#xiaochengtu/positive",
+        "negative": "vectors.json#xiaochengtu/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "xiaoliuren",
+      "title": "小六壬",
+      "module": "liuren",
+      "level": "computed",
+      "requirements": "lunar_month、lunar_day、is_leap_month、hour_branch，或 civil_datetime。",
+      "scope": "六宫顺序，月、日、时各自所临宫，步数。",
+      "sources": [
+        "https://zh.wikisource.org/zh-hans/玉匣記",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6e/NTUL-9900007270_%E5%A4%A7%E9%9B%9C%E5%AD%97%E4%B8%8D%E6%B1%82%E4%BA%BA.pdf#page=21",
+        "https://pypi.org/project/lunar-python/1.4.8/"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#xiaoliuren/positive",
+        "negative": "vectors.json#xiaoliuren/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "civil_datetime"
+      }
+    },
+    {
+      "id": "xuankong_xiagua",
+      "title": "三元玄空飞星（宅盘下卦）",
+      "module": "compass",
+      "level": "computed",
+      "requirements": "north_reference、sitting_deg 或 facing_deg、period 或 construction_timestamp",
+      "scope": "只排下卦的运山向三盘；不处理兼向替星、大空亡或现场换运认定。",
+      "sources": [
+        "https://lhttjdr.github.io/calendar/docs/folk/xuankong",
+        "https://www.bazipu.com/feixing",
+        "https://github.com/6tail/lunar-python"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#xuankong_xiagua/positive",
+        "negative": "vectors.json#xuankong_xiagua/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "construction_timestamp"
+      }
+    },
+    {
+      "id": "yanqin",
+      "title": "演禽（《选择纪要》七元法）",
+      "module": "lunar_mansions",
+      "level": "computed",
+      "requirements": "basis、yuan、ganzhi_day、hour_branch",
+      "scope": "年禽、月禽（原历年、月齐时）、日禽、时禽、符头、番禽、活曜",
+      "sources": [
+        "https://zh.wikisource.org/zh-hant/選擇紀要/下編",
+        "https://www.rili.com.cn/wannianli/2024/0210.html"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#yanqin/positive",
+        "negative": "vectors.json#yanqin/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "chinese_civil"
+      }
+    },
+    {
+      "id": "yizhan",
+      "title": "周易卦爻占",
+      "module": "changes",
+      "level": "partial",
+      "requirements": "本变卦、明示动位或六个自下而上的爻值",
+      "scope": "本卦、变卦、互卦、错卦、综卦和动爻。",
+      "sources": [
+        "https://zh.wikisource.org/wiki/周易"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#yizhan/positive",
+        "negative": "vectors.json#yizhan/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [],
+        "when": "stdlib_only"
+      }
+    },
+    {
+      "id": "yizhangjing",
+      "title": "一掌经四宫",
+      "module": "cycles",
+      "level": "computed",
+      "requirements": "原记性别、农历年支、农历月日、非闰月标识和时支，或性别与UTC+08:00民用时间",
+      "scope": "年、月、日、时各宫的支、十二星、六道，以及顺行或逆行",
+      "sources": [
+        "https://zh.wikisource.org/wiki/神機妙算達摩一掌經",
+        "https://cbetaonline.dila.edu.tw/zh/X1043_001",
+        "https://pypi.org/project/lunar-python/1.4.8/",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2024e.pdf"
+      ],
+      "license_note": "项目自编规则或记录格式，出处为核对依据。发布条件见 ../LICENSE.md。",
+      "verification": {
+        "positive": "vectors.json#yizhangjing/positive",
+        "negative": "vectors.json#yizhangjing/negative"
+      },
+      "runtime": {
+        "python": ">=3.10",
+        "packages": [
+          "lunar_python==1.4.8"
+        ],
+        "when": "local_datetime"
+      }
+    }
+  ],
+  "withheld": [
+    {
+      "id": "dading_birth",
+      "title": "大定新编生辰先天元数",
+      "reason": "特定古本的策数表与异文未单独制成可核的公开版。"
+    },
+    {
+      "id": "dading_wenshi",
+      "title": "大定数问事起策与合卦",
+      "reason": "六十日策数表的底本异文需另行整理。"
+    },
+    {
+      "id": "jinkoujue",
+      "title": "金口诀",
+      "reason": "旧版四位推式与多条原例有异文，须依赖未随本次发行的逐课对照。"
+    },
+    {
+      "id": "jyotish_muhurta",
+      "title": "印度择时占星（Muhurta）",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "jyotish_natal",
+      "title": "印度占星本命（Lahiri）",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "jyotish_prashna",
+      "title": "印度卜问占星（Prashna）",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "qizheng_siyu",
+      "title": "七政四余（果老星宗，Moira 本命盘）",
+      "reason": "原盘依赖外置 Moira 程序及配套星历，本插件目录没有独立分发和校验这些组件。"
+    },
+    {
+      "id": "shaozi_chentuan",
+      "title": "邵子神数（《陈抟神数秘旨》讲义本）",
+      "reason": "依特定讲义附表，版本和五位条号存在未解的读法差异。"
+    },
+    {
+      "id": "taiyi",
+      "title": "太乙神数",
+      "reason": "多版太乙积数与传统局表有未解的异文；完整对照依赖研究校勘库。"
+    },
+    {
+      "id": "tieban_tianyuan",
+      "title": "铁版神数（田园派第一条数）",
+      "reason": "旧版含现代杂志所引条号与条文，公开版尚未校验剥离条文的入口。"
+    },
+    {
+      "id": "western_electional",
+      "title": "西洋择时占星",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "western_horary",
+      "title": "西洋卜问占星",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "western_mundane",
+      "title": "西洋时事占星",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "western_natal",
+      "title": "西洋本命占星",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "western_sport",
+      "title": "西洋赛事占星（开赛盘）",
+      "reason": "旧版依研究环境的星历、宫制及底层天文计算；其他目录的独立实现另依各自验证范围。"
+    },
+    {
+      "id": "wuyin_xingli",
+      "title": "五音姓利",
+      "reason": "旧版查询依特定姓氏表与多个版本读音，当前公开包无独立校勘的姓目。"
+    },
+    {
+      "id": "zhanchamulun",
+      "title": "占察木轮",
+      "reason": "完整第三组轮相查询依赖特定电子佛典附表；本目录未重新发布其录文。"
+    }
+  ],
+  "summary": {
+    "published": 51,
+    "withheld": 17,
+    "computed": 24,
+    "partial": 15,
+    "recorded": 12
+  },
+  "tests": {
+    "command": "python -B -m chart_plugins verify",
+    "positive_scenarios": 51,
+    "negative_scenarios": 51,
+    "fixtures": "vectors.json"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "case_id": "DEMO-ONLY",
+  "information_cutoff": "2024-02-11T12:00:00+08:00",
+  "observations": [
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "birth_civil_time",
+      "role": "birth_time",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "birth_pillars",
+        "yizhangjing",
+        "chenggu",
+        "dading_birth",
+        "tieban_tianyuan",
+        "heluo_lishu",
+        "shaozi_chentuan"
+      ],
+      "value": "2024-02-10T08:00:00+08:00"
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "sex",
+      "role": "birth_record",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "yizhangjing",
+        "heluo_lishu",
+        "shaozi_chentuan"
+      ],
+      "value": "male"
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "name_basis",
+      "role": "name_record",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "name_wuge"
+      ],
+      "value": {
+        "stroke_convention": "source_recorded",
+        "surname_strokes": [
+          3
+        ],
+        "given_strokes": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "era_year",
+      "role": "study_period",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "huangji_yunshi"
+      ],
+      "value": {
+        "era": "CE",
+        "year": 2024
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "father_age",
+      "role": "birth_record",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "shaozi_chentuan"
+      ],
+      "value": 30
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "mother_age",
+      "role": "birth_record",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "shaozi_chentuan"
+      ],
+      "value": 29
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "target_domain",
+      "role": "study_design",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "shaozi_chentuan"
+      ],
+      "value": "chart_fixture"
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "heluo_query",
+      "role": "study_period",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "heluo_lishu"
+      ],
+      "value": {
+        "query_age": 16,
+        "query_month": 2
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "query_period",
+      "role": "study_period",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "dading_birth"
+      ],
+      "value": {
+        "year_pillar": "甲子"
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "event_civil_time",
+      "role": "divination_time",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "dading_wenshi"
+      ],
+      "value": "2024-02-11T09:00:00+08:00"
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "observed_trigrams",
+      "role": "casting",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "dading_wenshi"
+      ],
+      "value": {
+        "observation_type": "two_movements",
+        "first_observed_trigram": "坎",
+        "second_observed_trigram": "艮"
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "original_ke",
+      "role": "original_chart",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "tieban_kefen_record",
+        "tieban_original_record"
+      ],
+      "value": {
+        "edition": "synthetic-demo-only",
+        "ke": 3,
+        "fen": 2,
+        "divisions_per_ke": 6,
+        "fen_index_base": 1,
+        "source_locator": "demo-sheet-1"
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "eight_ke_charts",
+      "role": "original_chart",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "tieban_kefen_record"
+      ],
+      "value": {
+        "edition": "synthetic-demo-only",
+        "ordered_hexagrams": [
+          "乾",
+          "坤",
+          "屯",
+          "蒙",
+          "需",
+          "讼",
+          "师",
+          "比"
+        ],
+        "source_locator": "demo-sheet-1",
+        "mapping_version": "xinyi-eight-ke-public-example"
+      }
+    },
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "article_numbers",
+      "role": "original_chart",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "tieban_original_record"
+      ],
+      "value": {
+        "edition": "synthetic-demo-only",
+        "numbers": [
+          1,
+          2
+        ],
+        "source_locator": "demo-sheet-1"
+      }
+    }
+  ]
+}

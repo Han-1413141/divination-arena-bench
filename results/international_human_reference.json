@@ -1,0 +1,693 @@
+{
+  "version": "1.2.0",
+  "reference_scope": "每行只比较来源、题意和条件对应的答卷。不同分母不相加。",
+  "by_edition": {
+    "editions/lenormand-ranked": {
+      "manifest_sha256": "57cc35fa89af9397fd6ea51cf8d0477d62d8b17cdbc305e025dc80bf6b20c9d1",
+      "observations": [
+        {
+          "reference": "organizer_named_first",
+          "correct": 1,
+          "total": 1,
+          "unit": "participant_case",
+          "case_id": "LNE5CA038C26"
+        },
+        {
+          "reference": "public_determinate",
+          "correct": 2,
+          "total": 4,
+          "unit": "participant_case",
+          "case_id": "LNE5CA038C26",
+          "indeterminate_or_early": 1,
+          "historical_condition": "shared_written_cards",
+          "award_type": "organizer_named_first"
+        }
+      ]
+    },
+    "supplements/lenormand-early": {
+      "manifest_sha256": "a2994be3c9bac47d3b97ec65965c71646e8b7c01824c7d78cc6206f954efbfb6",
+      "observations": [
+        {
+          "reference": "public_determinate",
+          "correct": 1,
+          "total": 4,
+          "unit": "participant_case",
+          "case_id": "LN4084DA61CD",
+          "indeterminate_or_early": 0,
+          "historical_condition": "written_cards_with_original_image",
+          "award_type": "ordinary_answers"
+        },
+        {
+          "reference": "public_determinate",
+          "correct": 5,
+          "total": 6,
+          "unit": "participant_case",
+          "case_id": "LN133E20647A",
+          "indeterminate_or_early": 1,
+          "historical_condition": "shared_written_cards",
+          "award_type": "prize_for_correct_answer"
+        }
+      ]
+    },
+    "supplements/lenormand-late": {
+      "manifest_sha256": "3f54b7cb871a34f4faf0e1e0b51277174ee16bd1c3e5c0ee213cc2c71f312c7a",
+      "observations": [
+        {
+          "reference": "same_information_all_attempts",
+          "correct": 21,
+          "total": 55,
+          "unit": "participant_case_all_facts"
+        },
+        {
+          "reference": "same_information_complete",
+          "correct": 21,
+          "total": 43,
+          "unit": "participant_case_all_facts"
+        },
+        {
+          "reference": "same_information_all_targets",
+          "correct": 24,
+          "total": 64,
+          "unit": "participant_target"
+        },
+        {
+          "reference": "same_information_determinate_targets",
+          "correct": 24,
+          "total": 50,
+          "unit": "participant_target"
+        }
+      ],
+      "different_information_state_participant_cases": 7,
+      "clusters": 12,
+      "per_case": {
+        "LN20CE317ACF": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 2,
+          "visible_coded_total": 4,
+          "indeterminate_or_early": 5,
+          "matched_attempts": 4,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 5,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN372246CC79": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 0,
+          "visible_coded_total": 3,
+          "indeterminate_or_early": 4,
+          "matched_attempts": 7,
+          "matched_indeterminate": 4,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LNCEF91DF961": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 0,
+          "visible_coded_total": 2,
+          "indeterminate_or_early": 1,
+          "matched_attempts": 3,
+          "matched_indeterminate": 1,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LNAEB59FDE67": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 0,
+          "visible_coded_total": 3,
+          "indeterminate_or_early": 1,
+          "matched_attempts": 4,
+          "matched_indeterminate": 1,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LNCC9D66004D": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 4,
+          "visible_coded_total": 5,
+          "indeterminate_or_early": 3,
+          "matched_attempts": 6,
+          "matched_indeterminate": 1,
+          "other_information_state_attempts": 2,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LNDE6B63D527": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 3,
+          "visible_coded_total": 4,
+          "indeterminate_or_early": 3,
+          "matched_attempts": 7,
+          "matched_indeterminate": 3,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN9E08B414CE": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 1,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 1,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN217F5A13DC": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 1,
+          "indeterminate_or_early": 1,
+          "matched_attempts": 2,
+          "matched_indeterminate": 1,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LND8C8D6A9BC": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 2,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 2,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LNB9298F603E": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 1,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 1,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN87569D9FD9": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 2,
+          "visible_coded_total": 4,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 4,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LNF81EA92366": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 1,
+          "indeterminate_or_early": 1,
+          "matched_attempts": 2,
+          "matched_indeterminate": 1,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN136E7884A9": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 3,
+          "visible_coded_total": 3,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 3,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN8BF2E1B4E6": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 5,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 5,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        },
+        "LN86B85DAD49": {
+          "condition": "same_spread_and_question_information",
+          "award_type": "ordinary_answers",
+          "visible_coded_correct": 1,
+          "visible_coded_total": 4,
+          "indeterminate_or_early": 0,
+          "matched_attempts": 4,
+          "matched_indeterminate": 0,
+          "other_information_state_attempts": 0,
+          "awardees": 0,
+          "winner_correct": 0,
+          "unit": "participant_case_all_asked_facts"
+        }
+      },
+      "per_target": {
+        "LN20CE317ACF": {
+          "Q1": {
+            "total": 4,
+            "determinate": 4,
+            "correct": 2
+          }
+        },
+        "LN372246CC79": {
+          "Q1": {
+            "total": 7,
+            "determinate": 3,
+            "correct": 1
+          },
+          "Q2": {
+            "total": 7,
+            "determinate": 5,
+            "correct": 1
+          }
+        },
+        "LNCEF91DF961": {
+          "Q1": {
+            "total": 3,
+            "determinate": 2,
+            "correct": 0
+          }
+        },
+        "LNAEB59FDE67": {
+          "Q1": {
+            "total": 4,
+            "determinate": 3,
+            "correct": 0
+          }
+        },
+        "LNCC9D66004D": {
+          "Q1": {
+            "total": 6,
+            "determinate": 5,
+            "correct": 4
+          }
+        },
+        "LNDE6B63D527": {
+          "Q1": {
+            "total": 7,
+            "determinate": 4,
+            "correct": 3
+          }
+        },
+        "LN9E08B414CE": {
+          "Q1": {
+            "total": 1,
+            "determinate": 1,
+            "correct": 1
+          }
+        },
+        "LN217F5A13DC": {
+          "Q1": {
+            "total": 2,
+            "determinate": 2,
+            "correct": 1
+          },
+          "Q2": {
+            "total": 2,
+            "determinate": 1,
+            "correct": 1
+          }
+        },
+        "LND8C8D6A9BC": {
+          "Q1": {
+            "total": 2,
+            "determinate": 2,
+            "correct": 1
+          }
+        },
+        "LNB9298F603E": {
+          "Q1": {
+            "total": 1,
+            "determinate": 1,
+            "correct": 1
+          }
+        },
+        "LN87569D9FD9": {
+          "Q1": {
+            "total": 4,
+            "determinate": 4,
+            "correct": 2
+          }
+        },
+        "LNF81EA92366": {
+          "Q1": {
+            "total": 2,
+            "determinate": 1,
+            "correct": 1
+          }
+        },
+        "LN136E7884A9": {
+          "Q1": {
+            "total": 3,
+            "determinate": 3,
+            "correct": 3
+          }
+        },
+        "LN8BF2E1B4E6": {
+          "Q1": {
+            "total": 5,
+            "determinate": 5,
+            "correct": 1
+          }
+        },
+        "LN86B85DAD49": {
+          "Q1": {
+            "total": 4,
+            "determinate": 4,
+            "correct": 1
+          }
+        }
+      }
+    },
+    "supplements/tarot-disc-round": {
+      "manifest_sha256": "8d7c22c9bdde9f81426b75d586e5f5bf0314211acd096336b85923c2ba2cd8fa",
+      "observations": [
+        {
+          "reference": "round_winner_disc_text",
+          "correct": 2,
+          "total": 3,
+          "unit": "winner_target",
+          "case_id": "IX18F1312D47CC"
+        }
+      ]
+    },
+    "supplements/tarot-hidden-object": {
+      "manifest_sha256": "36e9ad7a3849d1b15a3b87c5b1dc71a140fbd8df57adb14c4bbc7d2b5a39107c",
+      "observations": [
+        {
+          "reference": "round_winner_hidden_object_text",
+          "correct": 0,
+          "total": 1,
+          "unit": "winner_target",
+          "case_id": "IX86478216521B"
+        },
+        {
+          "reference": "all_entrants_research_exact_location",
+          "correct": 0,
+          "total": 3,
+          "unit": "participant_case",
+          "case_id": "IX86478216521B"
+        }
+      ]
+    },
+    "supplements/lenormand-common": {
+      "manifest_sha256": "5e00b97f5aad7043528daa544cf6eff8e44f81b011600b8d479ff607f403f911",
+      "observations": [
+        {
+          "reference": "common_spread_practice",
+          "correct": 1,
+          "total": 4,
+          "unit": "participant_case",
+          "case_id": "IXE5D2FF2D9F3F"
+        },
+        {
+          "reference": "common_spread_practice",
+          "correct": 4,
+          "total": 4,
+          "unit": "participant_case",
+          "case_id": "IX8491832750C3"
+        }
+      ]
+    },
+    "supplements/tarot-reader-draw": {
+      "manifest_sha256": "6b860fad0f09972b30b526b0ddf4bd16aab55ae676633bb92fb03427b42adf5b",
+      "observations": [
+        {
+          "reference": "ordinary_reader_specific_draw",
+          "correct": 0,
+          "total": 1,
+          "unit": "participant_case",
+          "case_id": "IXF59738AC5B53"
+        },
+        {
+          "reference": "ordinary_reader_specific_draw",
+          "correct": 0,
+          "total": 1,
+          "unit": "participant_case",
+          "case_id": "IXAC8520A0E760"
+        },
+        {
+          "reference": "all_individual_draws_before_return",
+          "correct": 0,
+          "total": 4,
+          "unit": "participant_case",
+          "case_id": "IXAC8520A0E760"
+        },
+        {
+          "reference": "all_individual_draws_before_reveal",
+          "correct": 0,
+          "total": 7,
+          "unit": "participant_case",
+          "case_id": "IXAC8520A0E760"
+        }
+      ]
+    },
+    "supplements/jp-shooting": {
+      "manifest_sha256": "1d0f93ba249ee3f2945c791bb0cd57ff26fa2464bb3590e7add709fa2f741b9b",
+      "observations": [
+        {
+          "reference": "selected_pre_reveal_yizhan_reply",
+          "correct": 5,
+          "total": 9,
+          "unit": "one_selected_reader_per_event"
+        }
+      ],
+      "distinct_readers": 3,
+      "private_hint_offered_events": 4,
+      "comparable_official_champion": null
+    },
+    "supplements/contest-closest": {
+      "manifest_sha256": "4a11889874d7fa66053c23ebc3d362fc6e5fbe4e9634673a597415ac26fc520f",
+      "observations": [
+        {
+          "reference": "主持人点名最接近者",
+          "correct": 0,
+          "total": 1,
+          "unit": "selected_reader_target"
+        }
+      ],
+      "original_input_by_case": {
+        "EV-6B113BDDFA": {
+          "visual_condition": "original_container_image_checked_and_described",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        }
+      }
+    },
+    "supplements/contest-joint-winner": {
+      "manifest_sha256": "5836bf3165e6dfc9696c6403ac0f87a5db1240c67c829b38324ef26a08fdd942",
+      "observations": [
+        {
+          "reference": "同场并列冠军",
+          "correct": 3,
+          "total": 5,
+          "unit": "selected_reader_target"
+        }
+      ],
+      "original_input_by_case": {
+        "EV-1E8CE76C5E": {
+          "visual_condition": "image_in_original_unrecovered",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-A263F11DF9": {
+          "visual_condition": "image_in_original_unrecovered",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        }
+      }
+    },
+    "supplements/contest-ordinary-illustrated": {
+      "manifest_sha256": "6491850902f13cbd25a52f45253a659a3532fa64e9140f5467e0132c3c39d9ba",
+      "observations": [
+        {
+          "reference": "普通参赛者",
+          "correct": 0,
+          "total": 2,
+          "unit": "selected_reader_target"
+        }
+      ],
+      "original_input_by_case": {
+        "EV-4D1F0878DB": {
+          "visual_condition": "original_container_image_checked_and_described",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-882552420E": {
+          "visual_condition": "original_container_image_checked_and_described",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        }
+      }
+    },
+    "supplements/contest-ordinary-text": {
+      "manifest_sha256": "e6191af011127d14ad037fd9ad3fd105ec729d34123ed6f22ad800dfc1e1e215",
+      "observations": [
+        {
+          "reference": "普通参赛者",
+          "correct": 0,
+          "total": 2,
+          "unit": "selected_reader_target"
+        }
+      ],
+      "original_input_by_case": {
+        "EV-3ABADCCBB6": {
+          "visual_condition": "original_question_text_only",
+          "privacy_adaptation": "age_in_place_of_identifying_dates_and_name",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "first_response_no_earlier_round_answer"
+        },
+        "EV-AB30584563": {
+          "visual_condition": "original_question_text_only",
+          "privacy_adaptation": "age_in_place_of_identifying_dates_and_name",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "first_response_no_earlier_round_answer"
+        }
+      }
+    },
+    "supplements/contest-overall-winner": {
+      "manifest_sha256": "ab14fdc0271f3f58d6f22feb256f8c0e1c40d5c0fd2f7f2bb9e2d8cd43abfdcd",
+      "observations": [
+        {
+          "reference": "周年赛总冠军",
+          "correct": 3,
+          "total": 6,
+          "unit": "selected_reader_target"
+        },
+        {
+          "reference": "赛事冠军",
+          "correct": 5,
+          "total": 8,
+          "unit": "selected_reader_target"
+        }
+      ],
+      "original_input_by_case": {
+        "EV-095642CA7F": {
+          "visual_condition": "image_in_original_unrecovered",
+          "privacy_adaptation": "age_in_place_of_identifying_dates_and_name",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-33F21E29FE": {
+          "visual_condition": "image_in_original_unrecovered",
+          "privacy_adaptation": "source_given_name_removed",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-5D675853A0": {
+          "visual_condition": "image_in_original_text_partial",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "prior_posts_possible_what_reader_opened_unknown"
+        },
+        "EV-5ED1BFC5D0": {
+          "visual_condition": "image_in_original_text_partial",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "prior_posts_possible_what_reader_opened_unknown"
+        },
+        "EV-CCCFD40460": {
+          "visual_condition": "image_in_original_text_partial",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "prior_posts_possible_what_reader_opened_unknown"
+        },
+        "EV-E0CB7CF5B0": {
+          "visual_condition": "image_in_original_text_partial",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "prior_posts_possible_what_reader_opened_unknown"
+        },
+        "EV-E5EA647C46": {
+          "visual_condition": "image_in_original_text_partial",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "prior_posts_possible_what_reader_opened_unknown"
+        },
+        "EV-EA6646BBC5": {
+          "visual_condition": "image_in_original_unrecovered",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        }
+      }
+    },
+    "supplements/contest-round-prize": {
+      "manifest_sha256": "4576ee270838b7e95d3bc9afe24c2c41205b7aca5ad10d0a14d0f76dd58236db",
+      "observations": [
+        {
+          "reference": "当轮获杯者",
+          "correct": 3,
+          "total": 4,
+          "unit": "selected_reader_target"
+        }
+      ],
+      "original_input_by_case": {
+        "EV-121DCBE3B0": {
+          "visual_condition": "original_masked_image_checked_and_described",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-229E64285E": {
+          "visual_condition": "image_in_original_unrecovered",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-45EA2F1454": {
+          "visual_condition": "original_masked_image_checked_and_described",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        },
+        "EV-FA5F908A96": {
+          "visual_condition": "original_container_image_checked_and_described",
+          "privacy_adaptation": "neutral_identifiers_only",
+          "reader_draw": "own_reported_draw",
+          "prior_answers": "other_answers_publicly_accessible"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "case_id": "IX18F1312D47CC",
+  "method": "tarot",
+  "form": {
+    "case": "IX18F1312D47CC",
+    "language": "zh",
+    "context": "有三张内容未知的光盘。每张光盘各有一组专门为它抽的牌和七种备选内容。请按题号查看对应牌组，每题选一项。",
+    "questions": [
+      {
+        "id": "IX18F1312D47CCQ1",
+        "prompt": "第1张光盘。从给出的内容中选出这张光盘实际记录的一项。",
+        "options": [
+          "空白光盘",
+          "健身塑形和肚皮舞",
+          "孩子的洗礼录像",
+          "儿童动画",
+          "Windows 启动盘",
+          "扎伊采夫积木识字教学",
+          "编织教学"
+        ]
+      },
+      {
+        "id": "IX18F1312D47CCQ2",
+        "prompt": "第2张光盘。从给出的内容中选出这张光盘实际记录的一项。",
+        "options": [
+          "编辫子教学",
+          "婚礼录像",
+          "绘画教学",
+          "空白光盘",
+          "管风琴音乐",
+          "幼儿园晨间文艺演出录像",
+          "英语教学"
+        ]
+      },
+      {
+        "id": "IX18F1312D47CCQ3",
+        "prompt": "第3张光盘。从给出的内容中选出这张光盘实际记录的一项。",
+        "options": [
+          "克里米亚介绍",
+          "电影《艾曼纽》",
+          "尤利娅·维索茨卡娅主持的《在家吃》烹饪节目",
+          "空白光盘",
+          "牙科影像",
+          "产院出院录像",
+          "电子游戏《暗黑破坏神》"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "IX18F1312D47CCQ1": {
+        "deck_as_recorded": "莱德–韦特塔罗牌",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "星币七",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "圣杯五",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "宝剑侍从",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [],
+        "orientation_note": "未记载"
+      },
+      "IX18F1312D47CCQ2": {
+        "deck_as_recorded": "莱德–韦特塔罗牌",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "宝剑九",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "宝剑王后",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "权杖五",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [
+          {
+            "card": "权杖王后",
+            "role_as_recorded": "抽牌时另行跳出的牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "orientation_note": "未记载"
+      },
+      "IX18F1312D47CCQ3": {
+        "deck_as_recorded": "莱德–韦特塔罗牌",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "宝剑八",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "宝剑二",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "权杖王牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [],
+        "orientation_note": "未记载"
+      }
+    }
+  },
+  "lookup": {
+    "draw": {
+      "IX18F1312D47CCQ1": {
+        "deck_as_recorded": "莱德–韦特塔罗牌",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "星币七",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "圣杯五",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "宝剑侍从",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [],
+        "orientation_note": "未记载"
+      },
+      "IX18F1312D47CCQ2": {
+        "deck_as_recorded": "莱德–韦特塔罗牌",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "宝剑九",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "宝剑王后",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "权杖五",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [
+          {
+            "card": "权杖王后",
+            "role_as_recorded": "抽牌时另行跳出的牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "orientation_note": "未记载"
+      },
+      "IX18F1312D47CCQ3": {
+        "deck_as_recorded": "莱德–韦特塔罗牌",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "宝剑八",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "宝剑二",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "权杖王牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [],
+        "orientation_note": "未记载"
+      }
+    }
+  }
+}

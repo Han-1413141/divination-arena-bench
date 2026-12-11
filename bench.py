@@ -11,7 +11,7 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
-METHODS = ("liuyao", "qimen", "astrology")
+METHODS = ("liuyao", "qimen", "astrology", "petit_lenormand", "tarot", "yizhan_recorded", "runes", "oracle_cards")
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 PRIVATE_FIELDS = {"gold", "official_key", "official_answer", "correct_answer", "champion_answer",
                   "champion_hit", "answer_key", "required_route", "answer_field", "key_commitment_private",
@@ -162,6 +162,13 @@ def lookup(doc,section,value=None):
         chart=chart[0]["chart"]
     if section=="all" and value is None:return chart
     check(isinstance(chart,dict), "此盘仅支持 all 查询")
+    if section=="card" and doc["method"] in ("petit_lenormand","tarot"):
+        cards=chart.get("cards",[])
+        check(isinstance(cards,list) and bool(cards),"本盘未提供单一线性牌列，请按原题分组读取")
+        check(str(value).isascii() and str(value).isdigit(),"牌位须为从 1 开始的序号")
+        position=int(value)
+        check(1<=position<=len(cards),"此牌位超出本案牌列")
+        return cards[position-1]
     if section=="line" and doc["method"]=="liuyao":
         check(str(value) in list("123456") and len(chart.get("lines",[]))==6,"爻位须为1至6")
         n=int(value)

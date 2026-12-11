@@ -1,0 +1,1533 @@
+{
+  "bali_pawukon": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "calendar_date": "2025-05-03"
+      },
+      "expected": {
+        "festival_from_three_checked_names": "Kuningan"
+      }
+    },
+    "negative": {
+      "input": {
+        "calendar_date": "2025-02-30"
+      }
+    }
+  },
+  "bazhai_house": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "sitting_deg": 315,
+        "north_reference": "magnetic"
+      },
+      "expected": {
+        "house_gua": "乾",
+        "palaces.乾.relation": "伏位"
+      }
+    },
+    "negative": {
+      "input": {
+        "sitting_deg": 7.5,
+        "north_reference": "magnetic"
+      }
+    }
+  },
+  "bazhai_minggua": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "birth_timestamp": "1990-09-15T12:00:00+08:00",
+        "formula_sex": "女式"
+      },
+      "expected": {
+        "assigned_number": 8,
+        "gua": "艮"
+      }
+    },
+    "negative": {
+      "input": {
+        "birth_timestamp": "1990-09-15T12:00:00+08:00",
+        "formula_sex": "未知"
+      }
+    }
+  },
+  "character_divination": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "character": "木",
+        "form": "typed"
+      },
+      "expected": {
+        "original_character": "木",
+        "unicode": "U+6728"
+      }
+    },
+    "negative": {
+      "input": {
+        "character": "木",
+        "form": "handwritten"
+      }
+    }
+  },
+  "chenggu": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "lunar_year_ganzhi": "甲子",
+        "lunar_month": 1,
+        "lunar_day": 1,
+        "hour_branch": "子",
+        "is_leap_month": false
+      },
+      "expected": {
+        "total_qian": 39,
+        "liang_and_qian": [
+          3,
+          9
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "lunar_year_ganzhi": "甲子",
+        "lunar_month": 13,
+        "lunar_day": 1,
+        "hour_branch": "子",
+        "is_leap_month": false
+      }
+    }
+  },
+  "daliuren": {
+    "basis": "《六壬大全》卷五所载的三传取数。",
+    "positive": {
+      "input": {
+        "day_gz": "戊申",
+        "hour_branch": "卯",
+        "month_general": "辰",
+        "day_night": "day"
+      },
+      "expected": {
+        "transmissions.0.branch": "戌",
+        "transmissions.1.branch": "酉",
+        "transmissions.2.branch": "午"
+      }
+    },
+    "negative": {
+      "input": {
+        "day_gz": "甲丑",
+        "hour_branch": "子",
+        "month_general": "卯"
+      }
+    }
+  },
+  "dunhuang_wuzhao": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "omen": "木",
+        "branches": [
+          "木",
+          "火",
+          "土",
+          "金",
+          "水"
+        ],
+        "day_stem": "甲"
+      },
+      "expected": {
+        "towns.1.town": "火",
+        "towns.1.town_kin": "子孙"
+      }
+    },
+    "negative": {
+      "input": {
+        "omen": "木",
+        "branches": [
+          "火",
+          "火",
+          "火",
+          "火"
+        ]
+      }
+    }
+  },
+  "face_record": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "view": "frontal",
+        "image_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "landmarks": [
+          {
+            "region": "nose",
+            "xy": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "landmarks.0.point": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "view": "frontal",
+        "image_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "landmarks": [
+          {
+            "region": "nose",
+            "xy": [
+              0.5,
+              1.5
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "geomantic_shield": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "mothers": [
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": {
+        "figures.4.points_top_down": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "figures.14.points_top_down": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "figures.14.from_positions": [
+          13,
+          14
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "mothers": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "heluo_lishu": {
+    "basis": "《河洛理数》先天卦、元堂、后天卦的古籍取数例，未收个人问事或批语。",
+    "positive": {
+      "input": {
+        "pillars": [
+          "甲子",
+          "丁卯",
+          "庚申",
+          "庚辰"
+        ],
+        "sex": "男"
+      },
+      "expected": {
+        "heaven_number": 31,
+        "earth_number": 34,
+        "prenatal.name": "姤",
+        "yuantang": 6,
+        "postnatal.name": "中孚",
+        "postnatal_yuantang": 3
+      }
+    },
+    "negative": {
+      "input": {
+        "pillars": [
+          "甲丑",
+          "甲丑",
+          "甲丑",
+          "甲丑"
+        ],
+        "sex": "男"
+      }
+    }
+  },
+  "huanghei_day": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "timestamp": "2025-02-03T12:00:00+08:00"
+      },
+      "expected": {
+        "day_officer": "朱雀"
+      }
+    },
+    "negative": {
+      "input": {
+        "timestamp": "2025-02-03T12:00:00"
+      }
+    }
+  },
+  "huangji_yunshi": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "era": "CE",
+        "year": 34
+      },
+      "expected": {
+        "shi_in_yuan": 2236,
+        "year_in_shi": 1
+      }
+    },
+    "negative": {
+      "input": {
+        "era": "CE",
+        "year": 0
+      }
+    }
+  },
+  "ifa_signature": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "right_ikin_remainders": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "left_ikin_remainders": [
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "right_top_down": [
+          2,
+          1,
+          1,
+          2
+        ],
+        "left_top_down": [
+          1,
+          1,
+          2,
+          2
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "right_top_down": [
+          1,
+          1,
+          2,
+          3
+        ],
+        "left_top_down": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "japan_rokuyo": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "old_month": 8,
+        "old_day": 3
+      },
+      "expected": {
+        "rokuyo": "仏滅",
+        "remainder_mod_6": 5
+      }
+    },
+    "negative": {
+      "input": {
+        "old_month": 2,
+        "old_day": 30,
+        "days_in_month": 29
+      }
+    }
+  },
+  "java_weton": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "calendar_date": "1633-07-08"
+      },
+      "expected": {
+        "weekday": "Jumat",
+        "pasaran": "Legi"
+      }
+    },
+    "negative": {
+      "input": {
+        "calendar_date": "1600-01-01"
+      }
+    }
+  },
+  "jianchu_day": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "timestamp": "2025-02-03T12:00:00+08:00"
+      },
+      "expected": {
+        "day_officer": "除"
+      }
+    },
+    "negative": {
+      "input": {
+        "timestamp": "2025-02-03T12:00:00"
+      }
+    }
+  },
+  "jiaobei": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "upward_faces": [
+          [
+            "flat",
+            "convex"
+          ],
+          [
+            "flat",
+            "flat"
+          ],
+          [
+            "convex",
+            "convex"
+          ]
+        ]
+      },
+      "expected": {
+        "throws.0.form": "圣筊",
+        "throws.1.form": "笑筊",
+        "throws.2.form": "阴筊"
+      }
+    },
+    "negative": {
+      "input": {
+        "upward_faces": [
+          [
+            "flat",
+            "edge"
+          ]
+        ]
+      }
+    }
+  },
+  "jiaoshi_yilin": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "base": "坤",
+        "changed": "乾"
+      },
+      "expected": {
+        "yilin_pair": [
+          2,
+          1
+        ],
+        "yilin_location.chapter_row": 2
+      }
+    },
+    "negative": {
+      "input": {
+        "base": "坤",
+        "moving_positions": [
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "kerala_ashtamangala": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "observed_remainders": [
+          8,
+          3,
+          1
+        ]
+      },
+      "expected": {
+        "ashtamangala_number": 831
+      }
+    },
+    "negative": {
+      "input": {
+        "left": 12,
+        "front": 13,
+        "right": 14
+      }
+    }
+  },
+  "kigaku_year_month": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "timestamp": "2025-02-04T12:00:00+09:00"
+      },
+      "expected": {
+        "annual.center": 2
+      }
+    },
+    "negative": {
+      "input": {
+        "timestamp": "2025-02-04T12:00:00"
+      }
+    }
+  },
+  "korean_yutjeom": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "throw_names": [
+          "do",
+          "do",
+          "do"
+        ]
+      },
+      "expected": {
+        "three_throw_code": "111"
+      }
+    },
+    "negative": {
+      "input": {
+        "throw_names": [
+          "do",
+          "do"
+        ]
+      }
+    }
+  },
+  "landform_survey": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "site_type": "阳宅",
+        "north_reference": "true",
+        "features": [
+          {
+            "kind": "山顶",
+            "east_m": 30,
+            "north_m": 40,
+            "up_m": 20
+          }
+        ]
+      },
+      "expected": {
+        "features.0.horizontal_m": 50
+      }
+    },
+    "negative": {
+      "input": {
+        "site_type": "阳宅",
+        "north_reference": "unknown",
+        "features": [
+          {
+            "kind": "山顶",
+            "east_m": 30,
+            "north_m": 40,
+            "up_m": 20
+          }
+        ]
+      }
+    }
+  },
+  "lingqi_jing": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "marked_faces": {
+          "upper": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "middle": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "lower": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "expected": {
+        "counts_upper_middle_lower": [
+          2,
+          1,
+          0
+        ],
+        "unmarked_counts": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "counts_upper_middle_lower": [
+          5,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "liuyao": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "base": "乾",
+        "changed": "姤",
+        "month": "辰",
+        "day": "甲子"
+      },
+      "expected": {
+        "moving_positions": [
+          1
+        ],
+        "base.palace": "乾",
+        "lines.0.six_spirit": "青龙"
+      }
+    },
+    "negative": {
+      "input": {
+        "base": "东"
+      }
+    }
+  },
+  "maya_tzolkin_gmt": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "calendar_date": "2012-12-21"
+      },
+      "expected": {
+        "long_count": [
+          13,
+          0,
+          0,
+          0,
+          0
+        ],
+        "tzolkin_numeral": 4,
+        "tzolkin_sign": "Ajaw",
+        "haab_day": 3,
+        "haab_month": "K'ank'in"
+      }
+    },
+    "negative": {
+      "input": {
+        "calendar_date": "2012-12-32"
+      }
+    }
+  },
+  "meihua": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "year_branch": "子",
+        "lunar_month": 1,
+        "lunar_day": 1,
+        "hour_branch": "子"
+      },
+      "expected": {
+        "upper_sum": 3,
+        "lower_sum": 4,
+        "moving_line": 4
+      }
+    },
+    "negative": {
+      "input": {
+        "base": "乾",
+        "changed": "乾"
+      }
+    }
+  },
+  "mo_mipham": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "ordered_pips": [
+          2,
+          1
+        ]
+      },
+      "expected": {
+        "ordered_pair": "RA DHI",
+        "entry_number": 12
+      }
+    },
+    "negative": {
+      "input": {
+        "ordered_pips": [
+          0,
+          6
+        ]
+      }
+    }
+  },
+  "mongol_shagai": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "faces": [
+          "horse",
+          "sheep",
+          "goat",
+          "camel"
+        ]
+      },
+      "expected": {
+        "four_distinct": true,
+        "attested_pattern": "дөрвөн бэрх"
+      }
+    },
+    "negative": {
+      "input": {
+        "faces": [
+          "horse",
+          "sheep",
+          "goat",
+          "unknown"
+        ]
+      }
+    }
+  },
+  "mountain24": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "facing_deg": 180,
+        "north_reference": "magnetic"
+      },
+      "expected": {
+        "facing.mountain": "午",
+        "sitting.mountain": "子"
+      }
+    },
+    "negative": {
+      "input": {
+        "facing_deg": 7.5,
+        "north_reference": "magnetic"
+      }
+    }
+  },
+  "name_wuge": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "stroke_convention": "source_recorded",
+        "surname_strokes": [
+          5
+        ],
+        "given_strokes": [
+          7,
+          8
+        ]
+      },
+      "expected": {
+        "grids.天格": 6,
+        "grids.人格": 12,
+        "grids.地格": 15,
+        "grids.总格": 20
+      }
+    },
+    "negative": {
+      "input": {
+        "stroke_convention": "source_recorded",
+        "surname_strokes": [],
+        "given_strokes": [
+          7
+        ]
+      }
+    }
+  },
+  "omikuji_sensoji": {
+    "basis": "公开校历、器物定义或规则取数示例，出处见 registry 的对应条目。",
+    "positive": {
+      "input": {
+        "drawn_stick": "第九",
+        "printed_number": 9,
+        "printed_grade": "大吉"
+      },
+      "expected": {
+        "number": 9,
+        "drawer_kanji": "九",
+        "observed_paper_grade": "大吉"
+      }
+    },
+    "negative": {
+      "input": {
+        "drawn_stick": 9,
+        "printed_number": 8
+      }
+    }
+  },
+  "oneiromancy": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "dream_segments": [
+          "蓝色的布",
+          "一盏灯"
+        ]
+      },
+      "expected": {
+        "pre_reveal_dream.1.account": "一盏灯"
+      }
+    },
+    "negative": {
+      "input": {
+        "dream_segments": [
+          ""
+        ]
+      }
+    }
+  },
+  "palm_record": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "hand": "left",
+        "image_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "lines": [
+          {
+            "line_kind": "life",
+            "trace": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "lines.0.line": "life"
+      }
+    },
+    "negative": {
+      "input": {
+        "hand": "left",
+        "image_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "lines": [
+          {
+            "line_kind": "life",
+            "trace": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "petit_lenormand": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "spread": "单牌",
+        "cards": [
+          {
+            "card": 1,
+            "position": "中心",
+            "orientation": "upright"
+          }
+        ]
+      },
+      "expected": {
+        "cards.0.name": "骑士",
+        "cards.0.orientation": "upright"
+      }
+    },
+    "negative": {
+      "input": {
+        "spread": "重复牌测试",
+        "cards": [
+          {
+            "card": 1,
+            "position": "中心",
+            "orientation": "upright"
+          },
+          {
+            "card": 1,
+            "position": "中心",
+            "orientation": "upright"
+          }
+        ]
+      }
+    }
+  },
+  "playing_cards_52": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "spread": "单牌",
+        "cards": [
+          {
+            "card": "AH",
+            "position": "中心",
+            "orientation": "upright"
+          }
+        ]
+      },
+      "expected": {
+        "cards.0.name": "红桃A",
+        "cards.0.orientation": "upright"
+      }
+    },
+    "negative": {
+      "input": {
+        "spread": "重复牌测试",
+        "cards": [
+          {
+            "card": "AH",
+            "position": "中心",
+            "orientation": "upright"
+          },
+          {
+            "card": "AH",
+            "position": "中心",
+            "orientation": "upright"
+          }
+        ]
+      }
+    }
+  },
+  "pyro_osteomancy": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "material": "plastron",
+        "surface": "front",
+        "image_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "cracks": [
+          {
+            "trace": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "marked_cracks.0.trace_xy": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "material": "plastron",
+        "surface": "front",
+        "image_sha256": "bad",
+        "cracks": [
+          {
+            "trace": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "qimen": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "mode": "recorded_ju",
+        "ju": 1,
+        "dun": "阳",
+        "ganzhi": [
+          "甲子",
+          "甲子",
+          "甲子",
+          "甲子"
+        ]
+      },
+      "expected": {
+        "ju": 1,
+        "dun": "阳",
+        "xun_head": "甲子",
+        "concealed_jia_stem": "戊"
+      }
+    },
+    "negative": {
+      "input": {
+        "mode": "recorded_ju",
+        "ju": 99,
+        "dun": "阳",
+        "ganzhi": [
+          "甲子",
+          "甲子",
+          "甲子",
+          "甲子"
+        ]
+      }
+    }
+  },
+  "sanhe_water_yang": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "bureau": "火",
+        "inlet_mountain": "艮寅",
+        "outlet_mountain": "辛戌"
+      },
+      "expected": {
+        "inlet.stage": "长生",
+        "outlet.stage": "墓"
+      }
+    },
+    "negative": {
+      "input": {
+        "bureau": "土",
+        "inlet_mountain": "艮寅",
+        "outlet_mountain": "辛戌"
+      }
+    }
+  },
+  "sikidy_antandroy": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "mother_display_rows": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": {
+        "figures.15.seeds": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "daughter_display_rows": [
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "mother_display_rows": [
+          [
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "sukuyo": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "calendar": "recorded_lunisolar",
+        "calendar_name": "日本旧历",
+        "lunar_month": 1,
+        "lunar_day": 2,
+        "leap_month": false
+      },
+      "expected": {
+        "月朔宿": "室",
+        "本日宿": "壁"
+      }
+    },
+    "negative": {
+      "input": {
+        "calendar": "recorded_lunisolar",
+        "calendar_name": "日本旧历",
+        "lunar_month": 1,
+        "lunar_day": 2,
+        "leap_month": true
+      }
+    }
+  },
+  "taixuan_jing": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "lines_fang_zhou_bu_jia": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "cast_period": "旦"
+      },
+      "expected": {
+        "head_number": 81,
+        "reading_positions": [
+          1,
+          5,
+          7
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "lines_fang_zhou_bu_jia": [
+          4,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "tarot_rws": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "spread": "单牌",
+        "cards": [
+          {
+            "card": "major:0",
+            "position": "中心",
+            "orientation": "upright"
+          }
+        ]
+      },
+      "expected": {
+        "cards.0.name": "愚者",
+        "cards.0.orientation": "upright"
+      }
+    },
+    "negative": {
+      "input": {
+        "spread": "重复牌测试",
+        "cards": [
+          {
+            "card": "major:0",
+            "position": "中心",
+            "orientation": "upright"
+          },
+          {
+            "card": "major:0",
+            "position": "中心",
+            "orientation": "upright"
+          }
+        ]
+      }
+    }
+  },
+  "temple_lots": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "edition": "演示签本",
+        "number": 2,
+        "total": 3,
+        "verse": [
+          "方格内有一枚圆点"
+        ]
+      },
+      "expected": {
+        "number": 2,
+        "verse_lines.0": "方格内有一枚圆点"
+      }
+    },
+    "negative": {
+      "input": {
+        "edition": "演示",
+        "number": 4,
+        "total": 3,
+        "verse": [
+          "点"
+        ]
+      }
+    }
+  },
+  "tibetan_mo_manjushri": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "throws": [
+          "AH",
+          "DHI"
+        ]
+      },
+      "expected": {
+        "ordered_pair": "AH DHI"
+      }
+    },
+    "negative": {
+      "input": {
+        "throws": [
+          "AH",
+          "X"
+        ]
+      }
+    }
+  },
+  "tieban_kefen_record": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "candidate_hexagrams": [
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾"
+        ]
+      },
+      "expected": {
+        "candidates.7.upper": "乾",
+        "candidates.7.ke": 8,
+        "selected_ke": null
+      }
+    },
+    "negative": {
+      "input": {
+        "candidate_hexagrams": [
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾",
+          "乾"
+        ]
+      }
+    }
+  },
+  "xiaochengtu": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "base": "中孚",
+        "changed": "既济"
+      },
+      "expected": {
+        "cells.1.sky": "兑",
+        "cells.7.sky": "离"
+      }
+    },
+    "negative": {
+      "input": {
+        "base": "乾",
+        "changed": "无"
+      }
+    }
+  },
+  "xiaoliuren": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "lunar_month": 3,
+        "lunar_day": 5,
+        "is_leap_month": false,
+        "hour_branch": "辰"
+      },
+      "expected": {
+        "month_palace": "速喜",
+        "day_palace": "大安",
+        "hour_palace": "小吉"
+      }
+    },
+    "negative": {
+      "input": {
+        "lunar_month": 0,
+        "lunar_day": 5,
+        "is_leap_month": false,
+        "hour_branch": "辰"
+      }
+    }
+  },
+  "xuankong_xiagua": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "period": 9,
+        "sitting_deg": 0,
+        "north_reference": "magnetic"
+      },
+      "expected": {
+        "palaces.中.period_star": 9,
+        "palaces.中.mountain_star": 5,
+        "palaces.中.facing_star": 4
+      }
+    },
+    "negative": {
+      "input": {
+        "period": 9,
+        "sitting_deg": 5,
+        "north_reference": "magnetic"
+      }
+    }
+  },
+  "yanqin": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "basis": "recorded_cycle",
+        "yuan": 1,
+        "ganzhi_day": "甲子",
+        "hour_branch": "子"
+      },
+      "expected": {
+        "各禽.日.宿": "虚"
+      }
+    },
+    "negative": {
+      "input": {
+        "basis": "recorded_cycle",
+        "yuan": 8,
+        "ganzhi_day": "甲子",
+        "hour_branch": "子"
+      }
+    }
+  },
+  "yizhan": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "line_values": [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "expected": {
+        "base.name": "乾",
+        "changed.name": "姤",
+        "moving_positions": [
+          1
+        ]
+      }
+    },
+    "negative": {
+      "input": {
+        "line_values": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "yizhangjing": {
+    "basis": "按注明规则构造的结构校验，不含真实问事。",
+    "positive": {
+      "input": {
+        "sex": "male",
+        "year_branch": "子",
+        "lunar_month": 1,
+        "lunar_day": 1,
+        "is_leap_month": false,
+        "hour_branch": "子"
+      },
+      "expected": {
+        "positions.3.branch": "子",
+        "positions.3.star": "天贵"
+      }
+    },
+    "negative": {
+      "input": {
+        "sex": "male",
+        "year_branch": "子",
+        "lunar_month": 1,
+        "lunar_day": 1,
+        "is_leap_month": true,
+        "hour_branch": "子"
+      }
+    }
+  }
+}

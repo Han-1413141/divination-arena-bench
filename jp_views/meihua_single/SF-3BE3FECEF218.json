@@ -1,0 +1,203 @@
+{
+  "case_id": "SF-3BE3FECEF218",
+  "event_id": "SF-3BE3FECEF218",
+  "method": "meihua_single",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-3BE3FECEF218",
+        "prompt": "盒中是哪个物件？",
+        "options": [
+          "水晶",
+          "便携式 Wi-Fi 设备"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的花纹盒。第二张是在蓝底上拍摄、带圆形刻纹的透明多边形水晶。第三张是蓝底上的深色长方形便携网络设备，有屏幕。"
+    ],
+    "public_host_clues": [
+      "主持人举水晶为例，自己先想到艮，也可以因硬取乾、因漂亮取离；便携式 Wi-Fi 属电器可取震，因用于交流也可取巽。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "水晶",
+        "image_location": 2
+      },
+      {
+        "content": "便携式 Wi-Fi 设备",
+        "image_location": 3
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-08-31",
+    "reply_date_jst": "2024-09-01",
+    "solar_month_branches_during_posting_window": [
+      "申"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 49,
+      "name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101110"
+    },
+    "changed": {
+      "king_wen_number": 17,
+      "name": "泽雷随",
+      "upper_trigram": "兑",
+      "lower_trigram": "震",
+      "bits_bottom_to_top": "100110"
+    },
+    "moving_positions": [
+      3
+    ],
+    "six_values": [
+      7,
+      8,
+      9,
+      7,
+      7,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "革",
+      "full_name": "泽火革",
+      "bits_bottom_up": "101110",
+      "upper": "兑",
+      "lower": "离"
+    },
+    "changed": {
+      "name": "随",
+      "full_name": "泽雷随",
+      "bits_bottom_up": "100110",
+      "upper": "兑",
+      "lower": "震"
+    },
+    "moving_position": 3,
+    "mutual": {
+      "name": "姤",
+      "full_name": "天风姤",
+      "bits_bottom_up": "011111",
+      "upper": "乾",
+      "lower": "巽"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "upper",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "lower",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "对方克体"
+      },
+      "body_mutual": {
+        "half": "upper",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "use_mutual": {
+        "half": "lower",
+        "trigram": "巽",
+        "element": "木",
+        "relation_to_body": "体克对方"
+      },
+      "changed_use": {
+        "half": "lower",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "体克对方"
+      }
+    },
+    "month_qi": null,
+    "scope": "按参与者已成卦的唯一动爻列体、用、互卦、变卦及五行关系。",
+    "month_qi_by_possible_cast_month": {
+      "申": {
+        "month_branch": "申",
+        "group": "秋",
+        "vigorous": [
+          "乾",
+          "兑"
+        ],
+        "weak": [
+          "震",
+          "巽"
+        ],
+        "source": "依公开活动时段的节令月及《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。"
+      }
+    },
+    "month_qi_note": "若卦取在公开出题与答帖之间，可按此处相应月份查表。"
+  },
+  "rule_version": "meihua-completed-hexagram-1.0.0",
+  "attribution": {
+    "rule_witnesses": [
+      "https://zh.wikisource.org/w/index.php?oldid=13881655",
+      "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+    ]
+  }
+}

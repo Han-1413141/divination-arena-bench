@@ -1,0 +1,23 @@
+# 离线牌义参考
+
+为已成牌阵提供逐张读法。塔罗收录韦特–史密斯系统 78 张牌，小雷诺曼收录 36 个图符，另有“满月”神谕卡原例出现的 5 个词目。参考表只依牌名、原记朝向和所处位置取释义，模型输入含基本义、延伸读法、组合读法及具体版本提示。程序不需要答案册、案例库或网络。
+
+在仓库根目录运行。Python 3.10 或更新版本即可。
+
+```powershell
+python -X utf8 -B -m reference_cards card tarot "Eight of Wands" --orientation reversed
+python -X utf8 -B -m reference_cards card petit_lenormand 猫头鹰
+python -X utf8 -B -m reference_cards card moon_oracle 圣水
+python -X utf8 -B -m reference_cards list tarot
+python -X utf8 -B -m reference_cards unit path/to/one-case.json
+```
+
+Python 调用 `from reference_cards import explain_unit` 后将已核过的单案字典作为唯一参数。返回值的 `by_question` 以原题号索引本题牌组，不读取题干内容或其他事件。每个牌组记录原有角色、牌阵位置、牌组名称，各牌保留原名及顺序、朝向记录、释义对应的来源号。没有专名牌位的三张牌维持原顺序。查单张可直接调用 `card_entry(method, name, mark=None, deck=None)`。
+
+**塔罗。** 图像参考采用韦特与史密斯的版本。基础义和延伸义沿用现代韦特系的象征性教学读法，全部为本项目自写短释。逆位可体现主题受阻、减弱、转向或失去分寸。程序分别记录正位、逆位、未记正逆、未标逆位及原例不分正逆。朝向未知时并列可参考的读法。原赛使用猫、蒸汽朋克等主题牌组时，仅对读同名牌的象征，各版的色彩、人物及构图仍须依原图。特定牌组的长矛、石币花色只在有版本依据时映射。原记录出现单个俄文字母的宝剑宫廷牌时只提供宝剑花色和宫廷牌类别。[韦特原著](https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot) · [Joan Bunning 的现代教学](https://www.learntarot.com/cards.htm) · [逆位体系](https://www.learntarot.com/ltr.htm) · [出版社花色对照](https://www.llewellyn.com/encyclopedia/article/25237)
+
+**小雷诺曼。** 36 个图符按通行顺序编号。使用现代线性牌阵的邻牌修饰读法，保留原题另置的结果牌。十二号“鸟”兼收实见的“猫头鹰”牌名。人物牌依题主的事先指代，朝向及云的明暗边须有实际图像记录。锚、塔、太阳等在不同体系分别检索。历史上《希望游戏》的说明及现代邻牌读法另列来源。[现代36牌索引](https://labyrinthos.co/blogs/lenormand-cards) · [邻牌读法](https://labyrinthos.co/blogs/learn-tarot-with-labyrinthos-academy/how-to-read-lenormand-card-combinations) · [早期说明书译本](https://www.tarotassociation.net/lenormand/GameofHope.pdf)
+
+**满月神谕卡。** 该原例三张主牌另有底牌、综合牌。提供俄文牌题及中文本义。现有材料能定位独立神谕卡体系，原占使用的印次、五张牌的原手册解释及综合牌的计算规则缺少直接记录。这组独立使用 `moon_oracle`，也兼容原数据中的 `oracle_cards`。[作者资料](https://www.youtube.com/watch?v=h7nCQFsF4wA)
+
+本目录没有收录第三方牌图、书页或现代解说原文。释义选择不依据真实问事情境、选项或事后结局。[来源索引](sources.json) · [覆盖检查程序](verify.py)

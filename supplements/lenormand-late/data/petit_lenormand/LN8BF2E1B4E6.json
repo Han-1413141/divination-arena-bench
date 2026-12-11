@@ -1,0 +1,61 @@
+{
+  "case_id": "LN8BF2E1B4E6",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "提问者以自己当天是否出勤作题。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "提问者当天实际去工作地点上班了吗？",
+        "options": [
+          "当天去了工作地点",
+          "当天没去工作地点"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题记录的牌序与附加位置",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 6,
+        "name": "云",
+        "name_ru": "Тучи",
+        "position": "从左到右，第1张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 23,
+        "name": "老鼠",
+        "name_ru": "Крысы",
+        "position": "从左到右，第2张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 5,
+        "name": "树",
+        "name_ru": "Дерево",
+        "position": "从左到右，第3张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      }
+    ],
+    "groups": [
+      {
+        "group": 1,
+        "role": "从左到右",
+        "listed_positions": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}

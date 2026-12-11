@@ -1,0 +1,33 @@
+{
+  "edition": "contest-ordinary-illustrated",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "tarot": 2
+  },
+  "cases": [
+    {
+      "id": "EV-4D1F0878DB",
+      "method": "tarot",
+      "path": "data/tarot/EV-4D1F0878DB.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "1516ca05a5636543e67a40420cd10300aea11435185da52138ceed519a9ff1b9",
+      "subset": "ordinary"
+    },
+    {
+      "id": "EV-882552420E",
+      "method": "tarot",
+      "path": "data/tarot/EV-882552420E.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "26c10e3c1ff102153bd8dca420f472d81348f838de432ee5eeafc7e29777d34b",
+      "subset": "ordinary"
+    }
+  ]
+}

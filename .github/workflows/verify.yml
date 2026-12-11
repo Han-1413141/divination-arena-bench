@@ -9,12 +9,30 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned calendar dependency for reconstruction
+        run: python3 -m pip install -r chart_plugins/requirements.txt
       - name: Test scoring and input isolation on synthetic cases
         run: python3 -B -m unittest discover -s tests -p 'test_*.py' -v
       - name: Verify public case hashes and group counts
         run: python3 -B bench.py verify
       - name: Verify all editions and distinct event counts
         run: python3 -B verify_suite.py
+      - name: Verify international editions and source-event groups
+        run: |
+          python3 -B verify_supplements.py
+          python3 -B jp_views/verify.py
+      - name: Check method coverage and every assisted paper
+        run: |
+          python3 -B method_support/build_catalog.py --check
+          python3 -B verify_assisted.py --all
+          python3 -B reference_cards/verify.py
+      - name: Verify public calculation and observation modules offline
+        run: |
+          python3 -B -m chart_plugins verify
+          python3 -B birth_support/verify.py
       - name: Verify the frozen 100-question pilot
         run: python3 -B pilot.py verify
       - name: Verify all paired charts, question IDs and source hashes

@@ -1,0 +1,200 @@
+{
+  "case_id": "SF-2DE88683F598",
+  "event_id": "SF-2DE88683F598",
+  "method": "meihua_single",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-2DE88683F598",
+        "prompt": "盒里是哪个物件？",
+        "options": [
+          "带式胶水",
+          "数字定时器"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的花纹盒。第二张左边是装在蓝白色包装中的带式胶水，右边是带液晶数字屏和按钮的白色定时器。"
+    ],
+    "public_host_clues": [],
+    "original_scene_positions": [
+      {
+        "content": "带式胶水",
+        "image_location": "图2左"
+      },
+      {
+        "content": "数字定时器",
+        "image_location": "图2右"
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-05-18",
+    "reply_date_jst": "2024-05-18",
+    "solar_month_branches_during_posting_window": [
+      "巳"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 19,
+      "name": "地泽临",
+      "upper_trigram": "坤",
+      "lower_trigram": "兑",
+      "bits_bottom_to_top": "110000"
+    },
+    "changed": {
+      "king_wen_number": 11,
+      "name": "地天泰",
+      "upper_trigram": "坤",
+      "lower_trigram": "乾",
+      "bits_bottom_to_top": "111000"
+    },
+    "moving_positions": [
+      3
+    ],
+    "six_values": [
+      7,
+      7,
+      6,
+      8,
+      8,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阴",
+        "moving": true,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "临",
+      "full_name": "地泽临",
+      "bits_bottom_up": "110000",
+      "upper": "坤",
+      "lower": "兑"
+    },
+    "changed": {
+      "name": "泰",
+      "full_name": "地天泰",
+      "bits_bottom_up": "111000",
+      "upper": "坤",
+      "lower": "乾"
+    },
+    "moving_position": 3,
+    "mutual": {
+      "name": "复",
+      "full_name": "地雷复",
+      "bits_bottom_up": "100000",
+      "upper": "坤",
+      "lower": "震"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "upper",
+        "trigram": "坤",
+        "element": "土",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "lower",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "体生对方"
+      },
+      "body_mutual": {
+        "half": "upper",
+        "trigram": "坤",
+        "element": "土",
+        "relation_to_body": "比和"
+      },
+      "use_mutual": {
+        "half": "lower",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "对方克体"
+      },
+      "changed_use": {
+        "half": "lower",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "体生对方"
+      }
+    },
+    "month_qi": null,
+    "scope": "按参与者已成卦的唯一动爻列体、用、互卦、变卦及五行关系。",
+    "month_qi_by_possible_cast_month": {
+      "巳": {
+        "month_branch": "巳",
+        "group": "夏",
+        "vigorous": [
+          "离"
+        ],
+        "weak": [
+          "乾",
+          "兑"
+        ],
+        "source": "依公开活动时段的节令月及《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。"
+      }
+    },
+    "month_qi_note": "若卦取在公开出题与答帖之间，可按此处相应月份查表。"
+  },
+  "rule_version": "meihua-completed-hexagram-1.0.0",
+  "attribution": {
+    "rule_witnesses": [
+      "https://zh.wikisource.org/w/index.php?oldid=13881655",
+      "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+    ]
+  }
+}

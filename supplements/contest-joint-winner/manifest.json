@@ -1,0 +1,36 @@
+{
+  "edition": "contest-joint-winner",
+  "case_count": 2,
+  "question_count": 5,
+  "printed_question_count": 5,
+  "methods": {
+    "tarot": 5
+  },
+  "cases": [
+    {
+      "id": "EV-1E8CE76C5E",
+      "method": "tarot",
+      "path": "data/tarot/EV-1E8CE76C5E.json",
+      "qids": [
+        "Q01",
+        "Q02"
+      ],
+      "question_count": 2,
+      "sha256": "6ab8457384742d9895ab6a666ee296046e0cd6f01743f15625247ccc19a12532",
+      "subset": "joint_winner"
+    },
+    {
+      "id": "EV-A263F11DF9",
+      "method": "tarot",
+      "path": "data/tarot/EV-A263F11DF9.json",
+      "qids": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ],
+      "question_count": 3,
+      "sha256": "739360542f6b351cc3f4dac1cf382f6535e0187a47a55833e4588158b44e9246",
+      "subset": "joint_winner"
+    }
+  ]
+}

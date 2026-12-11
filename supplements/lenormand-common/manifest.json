@@ -1,0 +1,33 @@
+{
+  "edition": "lenormand-common",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "petit_lenormand": 2
+  },
+  "cases": [
+    {
+      "id": "IX8491832750C3",
+      "method": "petit_lenormand",
+      "subset": "common_spread_practice",
+      "path": "data/petit_lenormand/IX8491832750C3.json",
+      "sha256": "bd31056cd9bc72079e49ff3fbd19d0da719f93953190b5f5eb700da0370b8654",
+      "question_count": 1,
+      "qids": [
+        "IX8491832750C3Q1"
+      ]
+    },
+    {
+      "id": "IXE5D2FF2D9F3F",
+      "method": "petit_lenormand",
+      "subset": "common_spread_practice",
+      "path": "data/petit_lenormand/IXE5D2FF2D9F3F.json",
+      "sha256": "52d5f6288adc38bc429eaa6b54c7bc1b1bba2102ddada94528b7dfa5599affa0",
+      "question_count": 1,
+      "qids": [
+        "IXE5D2FF2D9F3FQ1"
+      ]
+    }
+  ]
+}

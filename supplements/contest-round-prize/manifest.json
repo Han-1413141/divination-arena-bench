@@ -1,0 +1,55 @@
+{
+  "edition": "contest-round-prize",
+  "case_count": 4,
+  "question_count": 4,
+  "printed_question_count": 4,
+  "methods": {
+    "tarot": 4
+  },
+  "cases": [
+    {
+      "id": "EV-FA5F908A96",
+      "method": "tarot",
+      "path": "data/tarot/EV-FA5F908A96.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "ea36eb04121349c91d4f65bce74e8f8109a0a475476da7837ac42bbb06c91983",
+      "subset": "round_cup"
+    },
+    {
+      "id": "EV-229E64285E",
+      "method": "tarot",
+      "path": "data/tarot/EV-229E64285E.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "932981e6bccf51ac6d4895ef6ff5826f231f3748edf62b95f8d0d766a739a0ec",
+      "subset": "round_cup"
+    },
+    {
+      "id": "EV-121DCBE3B0",
+      "method": "tarot",
+      "path": "data/tarot/EV-121DCBE3B0.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "6895e52d268a0ba8bb34f95056842eeccc78b2c370ad66bc7842755fedb1d676",
+      "subset": "round_cup"
+    },
+    {
+      "id": "EV-45EA2F1454",
+      "method": "tarot",
+      "path": "data/tarot/EV-45EA2F1454.json",
+      "qids": [
+        "Q01"
+      ],
+      "question_count": 1,
+      "sha256": "f5d0ea0ae9383d25a67cacf8890cb532174d51d493011e5b40ebe73d09e58fe4",
+      "subset": "round_cup"
+    }
+  ]
+}

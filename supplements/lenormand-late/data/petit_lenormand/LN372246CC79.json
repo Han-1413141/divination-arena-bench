@@ -1,0 +1,137 @@
+{
+  "case_id": "LN372246CC79",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "一组看房者约了第二天看一套公寓。出题人分别为两个问题列牌。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "这组人最后买下这套公寓了吗？",
+        "options": [
+          "最终没买",
+          "最终买下了"
+        ]
+      },
+      {
+        "id": "Q2",
+        "prompt": "他们在约定的第二天来看房了吗？",
+        "options": [
+          "约定当天来了",
+          "约定当天没来"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题记录的牌序与附加位置",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 29,
+        "name": "女士",
+        "name_ru": "Женщина",
+        "position": "是否购房，第1张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 15,
+        "name": "熊",
+        "name_ru": "Медведь",
+        "position": "是否购房，第2张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 5,
+        "name": "树",
+        "name_ru": "Дерево",
+        "position": "是否购房，第3张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 4,
+        "card": 13,
+        "name": "孩子",
+        "name_ru": "Ребёнок",
+        "position": "购房组原文列出的合成牌",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 5,
+        "card": 22,
+        "name": "岔路",
+        "name_ru": "Развилка",
+        "position": "是否按日来看房，第1张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 6,
+        "card": 23,
+        "name": "老鼠",
+        "name_ru": "Крысы",
+        "position": "是否按日来看房，第2张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 7,
+        "card": 35,
+        "name": "锚",
+        "name_ru": "Якорь",
+        "position": "是否按日来看房，第3张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 8,
+        "card": 8,
+        "name": "棺材",
+        "name_ru": "Гроб",
+        "position": "看房组原文列出的合成牌",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      }
+    ],
+    "groups": [
+      {
+        "group": 1,
+        "role": "是否购房",
+        "listed_positions": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": 2,
+        "role": "购房组原文列出的合成牌",
+        "listed_positions": [
+          4
+        ]
+      },
+      {
+        "group": 3,
+        "role": "是否按日来看房",
+        "listed_positions": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "group": 4,
+        "role": "看房组原文列出的合成牌",
+        "listed_positions": [
+          8
+        ]
+      }
+    ]
+  }
+}

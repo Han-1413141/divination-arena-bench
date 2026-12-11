@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "catalogue": {
+    "tarot": 78,
+    "petit_lenormand": 36,
+    "moon_oracle_title_glosses": 5
+  },
+  "checked": {
+    "unique_unit_files": 45,
+    "units_by_method": {
+      "petit_lenormand": 20,
+      "tarot": 24,
+      "moon_oracle": 1
+    },
+    "card_occurrences": {
+      "petit_lenormand": 87,
+      "tarot": 160,
+      "moon_oracle": 5
+    },
+    "distinct_card_entries": {
+      "petit_lenormand": 29,
+      "tarot": 67,
+      "moon_oracle": 5
+    },
+    "identification": {
+      "identified": 246,
+      "title_only": 5,
+      "court_rank_unspecified": 1
+    }
+  },
+  "invariance_to_case_id_question_text_and_options": true,
+  "model_submissions": 0
+}

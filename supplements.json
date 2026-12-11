@@ -1,0 +1,122 @@
+{
+  "version": "1.2.0",
+  "editions": [
+    {
+      "name": "小雷诺曼共用原牌",
+      "root": "supplements/lenormand-early",
+      "cases": 2,
+      "scored_targets": 2,
+      "level": "common_spread",
+      "manifest_sha256": "a2994be3c9bac47d3b97ec65965c71646e8b7c01824c7d78cc6206f954efbfb6",
+      "scorebook_commitment": "f4c05bab6dab2b7bc91aadd65fa998678b60b83ee386651c469928c6530d7b90"
+    },
+    {
+      "name": "俄语论坛小雷诺曼统一牌阵练习（后期）",
+      "root": "supplements/lenormand-late",
+      "cases": 15,
+      "scored_targets": 17,
+      "level": "common_spread_time_matched",
+      "manifest_sha256": "3f54b7cb871a34f4faf0e1e0b51277174ee16bd1c3e5c0ee213cc2c71f312c7a",
+      "scorebook_commitment": "12e9018f3fad4883837cbc19d5e50c25630d844d589c011599d702cb98d35c5f"
+    },
+    {
+      "name": "俄语塔罗光盘竞猜",
+      "root": "supplements/tarot-disc-round",
+      "cases": 1,
+      "scored_targets": 3,
+      "level": "round_winner_own_draw_text_without_source_photo",
+      "manifest_sha256": "8d7c22c9bdde9f81426b75d586e5f5bf0314211acd096336b85923c2ba2cd8fa",
+      "scorebook_commitment": "acb55ea0cc5178d8a594849a80b2a68b781915c1dd0e7709c5eab0729231f5f6"
+    },
+    {
+      "name": "英语塔罗藏物赛",
+      "root": "supplements/tarot-hidden-object",
+      "cases": 1,
+      "scored_targets": 1,
+      "level": "host_winner_own_draw_research_exact_location",
+      "manifest_sha256": "36e9ad7a3849d1b15a3b87c5b1dc71a140fbd8df57adb14c4bbc7d2b5a39107c",
+      "scorebook_commitment": "dda022bca1ee439c559f36e465a62109cd376edd2ae57f0cd2c13fb921cd4d3d"
+    },
+    {
+      "name": "俄语小雷诺曼统一牌阵两案",
+      "root": "supplements/lenormand-common",
+      "cases": 2,
+      "scored_targets": 2,
+      "level": "ordinary_readers_common_spread",
+      "manifest_sha256": "5e00b97f5aad7043528daa544cf6eff8e44f81b011600b8d479ff607f403f911",
+      "scorebook_commitment": "490d5e75b8e09cb61759eb956304018b9dfba7c0ca7175392cde1edfc9b4ea4d"
+    },
+    {
+      "name": "俄语塔罗个人抽牌两案",
+      "root": "supplements/tarot-reader-draw",
+      "cases": 2,
+      "scored_targets": 2,
+      "level": "ordinary_reader_own_draw",
+      "manifest_sha256": "6b860fad0f09972b30b526b0ddf4bd16aab55ae676633bb92fb03427b42adf5b",
+      "scorebook_commitment": "f5d907814784ddc00ffffdf33eb962c023023b696166008ce0d439d0b5807805"
+    },
+    {
+      "name": "日本周易实物射覆九案",
+      "root": "supplements/jp-shooting",
+      "cases": 9,
+      "scored_targets": 9,
+      "level": "ordinary_reader_own_draw_public_image_transcription",
+      "manifest_sha256": "1d0f93ba249ee3f2945c791bb0cd57ff26fa2464bb3590e7add709fa2f741b9b",
+      "scorebook_commitment": "9713be9e96e73434392c9a7721ba8b044b40e2d422f180f673001869437e3dd1"
+    },
+    {
+      "name": "俄语藏物赛主办人点名最接近者",
+      "root": "supplements/contest-closest",
+      "cases": 1,
+      "scored_targets": 1,
+      "level": "closest_reported_draw",
+      "manifest_sha256": "4a11889874d7fa66053c23ebc3d362fc6e5fbe4e9634673a597415ac26fc520f",
+      "scorebook_commitment": "a0a455bd176414844a3372bd20e213bfd4cc4984a8f0d188f28ada1dab4de12d"
+    },
+    {
+      "name": "俄语比赛并列冠军的指定原牌",
+      "root": "supplements/contest-joint-winner",
+      "cases": 2,
+      "scored_targets": 5,
+      "level": "joint_winner_reported_draw",
+      "manifest_sha256": "5836bf3165e6dfc9696c6403ac0f87a5db1240c67c829b38324ef26a08fdd942",
+      "scorebook_commitment": "5ad2a4b5fce109940bf1fab5c535fb018c4568b7de4fa5170cd825eee819d9b3"
+    },
+    {
+      "name": "俄语实物练习普通答者，有原图",
+      "root": "supplements/contest-ordinary-illustrated",
+      "cases": 2,
+      "scored_targets": 2,
+      "level": "ordinary_illustrated_reported_draw",
+      "manifest_sha256": "6491850902f13cbd25a52f45253a659a3532fa64e9140f5467e0132c3c39d9ba",
+      "scorebook_commitment": "df6c71fe98290da34370c83a30db76fea795a435e5fe8e2e5380f7202a234fd7"
+    },
+    {
+      "name": "俄语文字生活练习普通答者",
+      "root": "supplements/contest-ordinary-text",
+      "cases": 2,
+      "scored_targets": 2,
+      "level": "ordinary_text_reported_draw",
+      "manifest_sha256": "e6191af011127d14ad037fd9ad3fd105ec729d34123ed6f22ad800dfc1e1e215",
+      "scorebook_commitment": "953a101943852e92206ea6bc9c2f417b8a241f7c557e0cf86f9eaf8d517559d2"
+    },
+    {
+      "name": "俄语周年赛及会员赛总冠军的自抽牌",
+      "root": "supplements/contest-overall-winner",
+      "cases": 8,
+      "scored_targets": 14,
+      "level": "overall_winner_reported_draw",
+      "manifest_sha256": "ab14fdc0271f3f58d6f22feb256f8c0e1c40d5c0fd2f7f2bb9e2d8cd43abfdcd",
+      "scorebook_commitment": "2eb81cc5adc457b0b9ddf3fd393ed9f47977f5bde9c8a78903ea688fa729c536"
+    },
+    {
+      "name": "俄语比赛当轮获杯者",
+      "root": "supplements/contest-round-prize",
+      "cases": 4,
+      "scored_targets": 4,
+      "level": "round_cup_reported_draw",
+      "manifest_sha256": "4576ee270838b7e95d3bc9afe24c2c41205b7aca5ad10d0a14d0f76dd58236db",
+      "scorebook_commitment": "1d725c8e4d8eaaf784c519d7d6515706903a8446c78865991a7e7ecabc10ba42"
+    }
+  ]
+}

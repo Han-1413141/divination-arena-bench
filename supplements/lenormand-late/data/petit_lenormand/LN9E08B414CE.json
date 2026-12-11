@@ -1,0 +1,129 @@
+{
+  "case_id": "LN9E08B414CE",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "家长在八月询问孩子将上学校两班中的哪一班，对两种班次各列了一组牌。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "孩子后来上的是第一班还是第二班？",
+        "options": [
+          "第一班",
+          "第二班"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题记录的牌序与附加位置",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 20,
+        "name": "花园",
+        "name_ru": "Сад",
+        "position": "第一班，第1张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 1,
+        "name": "骑士",
+        "name_ru": "Всадник",
+        "position": "第一班，第2张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 32,
+        "name": "月亮",
+        "name_ru": "Луна",
+        "position": "第一班，第3张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 4,
+        "card": 17,
+        "name": "鹳",
+        "name_ru": "Аист",
+        "position": "第一班原文合成牌",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 5,
+        "card": 20,
+        "name": "花园",
+        "name_ru": "Сад",
+        "position": "第二班，第1张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 6,
+        "card": 23,
+        "name": "老鼠",
+        "name_ru": "Крысы",
+        "position": "第二班，第2张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 7,
+        "card": 27,
+        "name": "信",
+        "name_ru": "Письмо",
+        "position": "第二班，第3张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 8,
+        "card": 34,
+        "name": "鱼",
+        "name_ru": "Рыбы",
+        "position": "第二班原文合成牌",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      }
+    ],
+    "groups": [
+      {
+        "group": 1,
+        "role": "第一班",
+        "listed_positions": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": 2,
+        "role": "第一班原文合成牌",
+        "listed_positions": [
+          4
+        ]
+      },
+      {
+        "group": 3,
+        "role": "第二班",
+        "listed_positions": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "group": 4,
+        "role": "第二班原文合成牌",
+        "listed_positions": [
+          8
+        ]
+      }
+    ]
+  }
+}

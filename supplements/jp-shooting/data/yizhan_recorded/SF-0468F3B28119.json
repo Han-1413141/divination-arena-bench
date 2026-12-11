@@ -1,0 +1,572 @@
+{
+  "case_id": "SF-0468F3B28119",
+  "method": "yizhan_recorded",
+  "form": {
+    "context": "原题问盒中物品。第一张实际展示一只印有 TENMAYA 的白蓝色提袋。第二张上方是吉备团子的红色图案纸盒，下方是透明袋装的仙贝米饼。\n主持人已知谜底，公开了自己的水泽节二爻。主持人把团子的圆联系乾、甜软联系坤，还将桃太郎故事中的猴、鸡、狗联想到坤、兑、乾，长男联想到震。\n对仙贝，主持人把硬联系乾或艮、酱油联系坎、烘烤联系离。两种点心都可取兑。主持人还举了把水象读成酱油、泽象读成点心的例子，并提醒参与者提示也可能误导。\n参与者起卦所得火地晋，动第6爻。",
+    "questions": [
+      {
+        "id": "SF-0468F3B28119",
+        "prompt": "盒中是下列哪种小吃？",
+        "options": [
+          "吉备团子",
+          "仙贝米饼"
+        ]
+      }
+    ],
+    "instructions": "选出一个物件，提交完整选项文字。"
+  },
+  "chart": {
+    "casting": {
+      "source": "本次个人答帖所附的周易原卦",
+      "line_order": "自初爻至上爻",
+      "base": {
+        "king_wen_number": 35,
+        "name": "火地晋",
+        "upper_trigram": "离",
+        "lower_trigram": "坤",
+        "bits_bottom_to_top": "000101"
+      },
+      "changed": {
+        "king_wen_number": 16,
+        "name": "雷地豫",
+        "upper_trigram": "震",
+        "lower_trigram": "坤",
+        "bits_bottom_to_top": "000100"
+      },
+      "moving_positions": [
+        6
+      ],
+      "six_values": [
+        8,
+        8,
+        8,
+        7,
+        8,
+        9
+      ],
+      "lines_bottom_to_top": [
+        {
+          "position_from_bottom": 1,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 2,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 3,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 4,
+          "base": "阳",
+          "moving": false,
+          "changed": "阳"
+        },
+        {
+          "position_from_bottom": 5,
+          "base": "阴",
+          "moving": false,
+          "changed": "阴"
+        },
+        {
+          "position_from_bottom": 6,
+          "base": "阳",
+          "moving": true,
+          "changed": "阴"
+        }
+      ],
+      "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+    },
+    "calendar": {
+      "announced_date_jst": "2024-11-11",
+      "reply_date_jst": "2024-11-15",
+      "solar_month_branches_during_posting_window": [
+        "亥"
+      ],
+      "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+    },
+    "yi": {
+      "version": "yizhan-1.0.0",
+      "method": "yizhan",
+      "input": {
+        "base_hex": "晋",
+        "changed_hex": "豫",
+        "moving_lines": [
+          6
+        ]
+      },
+      "base": {
+        "name": "晋",
+        "full_name": "火地晋",
+        "king_wen": 35,
+        "upper": "离",
+        "upper_image": "火",
+        "lower": "坤",
+        "lower_image": "地",
+        "bits_bottom_up": "000101"
+      },
+      "nuclear": {
+        "name": "蹇",
+        "full_name": "水山蹇",
+        "king_wen": 39,
+        "upper": "坎",
+        "upper_image": "水",
+        "lower": "艮",
+        "lower_image": "山",
+        "bits_bottom_up": "001010"
+      },
+      "changed": {
+        "name": "豫",
+        "full_name": "雷地豫",
+        "king_wen": 16,
+        "upper": "震",
+        "upper_image": "雷",
+        "lower": "坤",
+        "lower_image": "地",
+        "bits_bottom_up": "000100"
+      },
+      "complement": {
+        "name": "需",
+        "full_name": "水天需",
+        "king_wen": 5,
+        "upper": "坎",
+        "upper_image": "水",
+        "lower": "乾",
+        "lower_image": "天",
+        "bits_bottom_up": "111010"
+      },
+      "reversed": {
+        "name": "明夷",
+        "full_name": "地火明夷",
+        "king_wen": 36,
+        "upper": "坤",
+        "upper_image": "地",
+        "lower": "离",
+        "lower_image": "火",
+        "bits_bottom_up": "101000"
+      },
+      "moving_positions": [
+        6
+      ],
+      "lines": [
+        {
+          "position": 1,
+          "title": "初六",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "晉如，摧如，貞吉。罔孚，裕无咎。",
+          "changed_text": "鳴豫，凶。"
+        },
+        {
+          "position": 2,
+          "title": "六二",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "晉如，愁如，貞吉。受茲介福，于其王母。",
+          "changed_text": "介于石，不終日，貞吉。"
+        },
+        {
+          "position": 3,
+          "title": "六三",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "眾允，悔亡。",
+          "changed_text": "盱豫，悔。遲有悔。"
+        },
+        {
+          "position": 4,
+          "title": "九四",
+          "polarity": "阳",
+          "moving": false,
+          "usual_6_to_9_value": 7,
+          "changed_polarity": "阳",
+          "base_text": "晉如鼫鼠，貞厲。",
+          "changed_text": "由豫，大有得。勿疑。朋盍戠。"
+        },
+        {
+          "position": 5,
+          "title": "六五",
+          "polarity": "阴",
+          "moving": false,
+          "usual_6_to_9_value": 8,
+          "changed_polarity": "阴",
+          "base_text": "悔亡，矢得勿恤，往吉无不利。",
+          "changed_text": "貞疾，恆不死。"
+        },
+        {
+          "position": 6,
+          "title": "上九",
+          "polarity": "阳",
+          "moving": true,
+          "usual_6_to_9_value": 9,
+          "changed_polarity": "阴",
+          "base_text": "晉其角，維用伐邑，厲吉无咎，貞吝。",
+          "changed_text": "冥豫，成有渝，无咎。"
+        }
+      ],
+      "relations": {
+        "base": [
+          {
+            "position": 1,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 4,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "matches_position_polarity": true,
+            "central": true,
+            "paired_position": 5,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 1,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 3,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 6,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 4,
+                "relative": "上邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "承刚"
+              }
+            ]
+          },
+          {
+            "position": 4,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 1,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 3,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              },
+              {
+                "position": 5,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 5,
+            "matches_position_polarity": false,
+            "central": true,
+            "paired_position": 2,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 4,
+                "relative": "下邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "乘刚"
+              },
+              {
+                "position": 6,
+                "relative": "上邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "承刚"
+              }
+            ]
+          },
+          {
+            "position": 6,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 3,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 5,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              }
+            ]
+          }
+        ],
+        "changed": [
+          {
+            "position": 1,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 4,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "matches_position_polarity": true,
+            "central": true,
+            "paired_position": 5,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 1,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 3,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 6,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 2,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              },
+              {
+                "position": 4,
+                "relative": "上邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "承刚"
+              }
+            ]
+          },
+          {
+            "position": 4,
+            "matches_position_polarity": false,
+            "central": false,
+            "paired_position": 1,
+            "response": true,
+            "neighbours": [
+              {
+                "position": 3,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              },
+              {
+                "position": 5,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": true,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 5,
+            "matches_position_polarity": false,
+            "central": true,
+            "paired_position": 2,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 4,
+                "relative": "下邻",
+                "polarity": "阳",
+                "opposite_polarities": true,
+                "soft_against_firm": "乘刚"
+              },
+              {
+                "position": 6,
+                "relative": "上邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          },
+          {
+            "position": 6,
+            "matches_position_polarity": true,
+            "central": false,
+            "paired_position": 3,
+            "response": false,
+            "neighbours": [
+              {
+                "position": 5,
+                "relative": "下邻",
+                "polarity": "阴",
+                "opposite_polarities": false,
+                "soft_against_firm": null
+              }
+            ]
+          }
+        ]
+      },
+      "texts": {
+        "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+        "base_judgment": "康侯用錫馬蕃庶，晝日三接。",
+        "changed_judgment": "利建侯行師。",
+        "base_lines": [
+          "晉如，摧如，貞吉。罔孚，裕无咎。",
+          "晉如，愁如，貞吉。受茲介福，于其王母。",
+          "眾允，悔亡。",
+          "晉如鼫鼠，貞厲。",
+          "悔亡，矢得勿恤，往吉无不利。",
+          "晉其角，維用伐邑，厲吉无咎，貞吝。"
+        ],
+        "changed_lines": [
+          "鳴豫，凶。",
+          "介于石，不終日，貞吉。",
+          "盱豫，悔。遲有悔。",
+          "由豫，大有得。勿疑。朋盍戠。",
+          "貞疾，恆不死。",
+          "冥豫，成有渝，无咎。"
+        ],
+        "all_moving_special": null
+      }
+    },
+    "image_layout": [
+      {
+        "content": "吉备团子",
+        "image_location": "图2上"
+      },
+      {
+        "content": "仙贝米饼",
+        "image_location": "图2下"
+      }
+    ],
+    "host_clues": [
+      "主持人已知谜底，公开了自己的水泽节二爻。主持人把团子的圆联系乾、甜软联系坤，还将桃太郎故事中的猴、鸡、狗联想到坤、兑、乾，长男联想到震。",
+      "对仙贝，主持人把硬联系乾或艮、酱油联系坎、烘烤联系离。两种点心都可取兑。主持人还举了把水象读成酱油、泽象读成点心的例子，并提醒参与者提示也可能误导。"
+    ]
+  },
+  "lookup": {
+    "line": {
+      "1": {
+        "position_from_bottom": 1,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "2": {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "3": {
+        "position_from_bottom": 3,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "4": {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      "5": {
+        "position_from_bottom": 5,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      "6": {
+        "position_from_bottom": 6,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      }
+    }
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》相应页面贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "节录卦爻辞，保留繁体，按爻位整理。",
+    "sources": [
+      {
+        "title": "周易/晉",
+        "revid": 10646579,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10646579",
+        "sha256_wikitext": "7322474e504b7919ee7f29188f90aade0c384a2e5f4570de3eea3c8cbb083354"
+      },
+      {
+        "title": "周易/豫",
+        "revid": 10645735,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10645735",
+        "sha256_wikitext": "65bf434245ce44f90a7034ebef4159cd64b85f7cdb099c7f52e8820215bbfe5b"
+      }
+    ]
+  }
+}

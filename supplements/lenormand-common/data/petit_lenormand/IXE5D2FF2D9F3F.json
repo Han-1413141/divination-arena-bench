@@ -1,0 +1,85 @@
+{
+  "case_id": "IXE5D2FF2D9F3F",
+  "method": "petit_lenormand",
+  "form": {
+    "case": "IXE5D2FF2D9F3F",
+    "language": "zh",
+    "context": "出题人给出按顺序排列的三张小雷诺曼牌和一张结果牌。请根据这一组牌回答。",
+    "questions": [
+      {
+        "id": "IXE5D2FF2D9F3FQ1",
+        "prompt": "这位年轻人有没有在那个夏天出国工作？",
+        "options": [
+          "没有出国工作",
+          "出国工作"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "IXE5D2FF2D9F3FQ1": {
+        "deck_as_recorded": "小雷诺曼",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "蛇",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "花束",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "老鼠",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [
+          {
+            "card": "船",
+            "role_as_recorded": "结果牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "orientation_note": "原记录未注明正逆位。"
+      }
+    }
+  },
+  "lookup": {
+    "draw": {
+      "IXE5D2FF2D9F3FQ1": {
+        "deck_as_recorded": "小雷诺曼",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "蛇",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "花束",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "老鼠",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [
+          {
+            "card": "船",
+            "role_as_recorded": "结果牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "orientation_note": "原记录未注明正逆位。"
+      }
+    }
+  }
+}

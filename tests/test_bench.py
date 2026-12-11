@@ -113,7 +113,7 @@ class SyntheticEdition(unittest.TestCase):
     def test_method_denominators_and_missing_cases(self):
         del self.answers["cases"]["SYN2"]
         self.answers["cases"]["SYN3"]={"status":"invalid"}
-        reports=self.scores();self.assertEqual(set(reports),set(bench.METHODS))
+        reports=self.scores();self.assertEqual(set(reports),{row["method"] for row in self.rows})
         self.assertEqual(reports["qimen"]["unfinished"],2);self.assertIsNone(reports["qimen"]["accuracy"])
         self.assertEqual(reports["astrology"]["accuracy"],0.0)
         self.assertEqual(reports["liuyao"]["accuracy"],1.0)

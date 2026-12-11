@@ -1,0 +1,23 @@
+{
+  "case_id": "DEMO-ONLY",
+  "information_cutoff": "2024-02-11T12:00:00+08:00",
+  "observations": [
+    {
+      "case_id": "DEMO-ONLY",
+      "field": "birth_civil_time",
+      "role": "birth_time",
+      "source_id": "SYNTHETIC-FIXTURE",
+      "available_at": "2024-02-11T09:00:00+08:00",
+      "allowed_methods": [
+        "birth_pillars",
+        "yizhangjing",
+        "chenggu",
+        "dading_birth",
+        "tieban_tianyuan",
+        "heluo_lishu",
+        "shaozi_chentuan"
+      ],
+      "value": "2024-02-10T08:00:00+08:00"
+    }
+  ]
+}

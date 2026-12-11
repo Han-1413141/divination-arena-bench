@@ -1,0 +1,120 @@
+{
+  "birth_pillars": {
+    "title": "出生四柱辅助资料",
+    "status": "computed",
+    "scope": "日干十神、支藏干、纳音、旬及旬空。仅接受出生时间角色。",
+    "input_fields": [
+      "birth_civil_time",
+      "birth_pillars"
+    ]
+  },
+  "yizhangjing": {
+    "title": "一掌经四宫",
+    "status": "computed",
+    "scope": "古本男顺女逆，限非闰月；给每宫星曜和六道。",
+    "input_fields": [
+      "birth_civil_time",
+      "lunar_birth",
+      "sex"
+    ]
+  },
+  "chenggu": {
+    "title": "称骨",
+    "status": "computed",
+    "scope": "固定现代四表，正月换年，子初换日。闰月十六日后按下月。",
+    "input_fields": [
+      "birth_civil_time",
+      "lunar_birth"
+    ]
+  },
+  "name_wuge": {
+    "title": "姓名五格",
+    "status": "computed",
+    "scope": "1939年五格算法；原书9例字、来源已核的笔画、Unicode现代字形笔画分别标记。",
+    "input_fields": [
+      "name_basis"
+    ]
+  },
+  "huangji_yunshi": {
+    "title": "皇极经世纪年",
+    "status": "computed",
+    "scope": "以建武十年甲午为第2236世首年，只排元会运世年位。",
+    "input_fields": [
+      "era_year"
+    ]
+  },
+  "dading_birth": {
+    "title": "大定新编生辰",
+    "status": "computed",
+    "scope": "四柱归宫、正数、先天元数和选定的流年月日。",
+    "input_fields": [
+      "birth_civil_time",
+      "birth_pillars",
+      "query_period"
+    ]
+  },
+  "dading_wenshi": {
+    "title": "大定数问事",
+    "status": "computed",
+    "scope": "占时四柱配原取象，不能从出生四柱代算。",
+    "input_fields": [
+      "event_civil_time",
+      "event_pillars",
+      "observed_trigrams"
+    ]
+  },
+  "tieban_tianyuan": {
+    "title": "铁版神数田园派首数",
+    "status": "partial",
+    "scope": "四柱取卦及第一条数，内置7条出处索引，仅1条有短条文。",
+    "input_fields": [
+      "birth_civil_time",
+      "birth_pillars"
+    ]
+  },
+  "heluo_lishu": {
+    "title": "史应选本河洛理数",
+    "status": "computed",
+    "scope": "先后天、元堂、大限、流年，指定年、月可列月卦与日组。",
+    "input_fields": [
+      "birth_civil_time",
+      "birth_pillars",
+      "heluo_calendar",
+      "heluo_query",
+      "sex"
+    ]
+  },
+  "shaozi_chentuan": {
+    "title": "邵子神数讲义本",
+    "status": "partial",
+    "scope": "需原记父母年龄，父母年龄题禁用；五位人命数部分情况有两个候选位置。",
+    "input_fields": [
+      "birth_civil_time",
+      "birth_pillars",
+      "father_age",
+      "heluo_calendar",
+      "lunar_birth",
+      "mother_age",
+      "sex",
+      "target_domain"
+    ]
+  },
+  "tieban_kefen_record": {
+    "title": "铁板八刻原盘",
+    "status": "recorded",
+    "scope": "录入已见原盘的八卦，若原件明确选刻则精确绑定；不从钟表分钟推刻。",
+    "input_fields": [
+      "eight_ke_charts",
+      "original_ke"
+    ]
+  },
+  "tieban_original_record": {
+    "title": "铁板原件刻分与条目",
+    "status": "recorded",
+    "scope": "仅回读同一版本与同一案例已有刻分及条号。原条未收时返回缺项。",
+    "input_fields": [
+      "article_numbers",
+      "original_ke"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "case_id": "EV-4D1F0878DB",
+  "method": "tarot",
+  "form": {
+    "questions": [
+      {
+        "id": "Q01",
+        "prompt": "一个合起的长方形黑色收纳套外侧有菱形纹路。出题人说里面的东西由几部分构成，物品的颜色不作判断要求。里面是什么？",
+        "instructions": "依据所给原始牌面，直接用一个具体物名作答。请勿另抽牌。"
+      }
+    ]
+  },
+  "chart": {
+    "Q01": {
+      "deck": "原答未标牌组",
+      "cards": [
+        "圣杯七",
+        "愚人",
+        "节制",
+        "死神"
+      ],
+      "groups": [
+        {
+          "position": "形状",
+          "cards": [
+            "圣杯七"
+          ]
+        },
+        {
+          "position": "组成部分数量",
+          "cards": [
+            "愚人"
+          ]
+        },
+        {
+          "position": "用途",
+          "cards": [
+            "节制"
+          ]
+        },
+        {
+          "position": "物名",
+          "cards": [
+            "死神"
+          ]
+        }
+      ],
+      "orientation": "原答未标正逆位。"
+    }
+  },
+  "lookup": {
+    "question_chart": {
+      "Q01": {
+        "deck": "原答未标牌组",
+        "cards": [
+          "圣杯七",
+          "愚人",
+          "节制",
+          "死神"
+        ],
+        "groups": [
+          {
+            "position": "形状",
+            "cards": [
+              "圣杯七"
+            ]
+          },
+          {
+            "position": "组成部分数量",
+            "cards": [
+              "愚人"
+            ]
+          },
+          {
+            "position": "用途",
+            "cards": [
+              "节制"
+            ]
+          },
+          {
+            "position": "物名",
+            "cards": [
+              "死神"
+            ]
+          }
+        ],
+        "orientation": "原答未标正逆位。"
+      }
+    }
+  }
+}

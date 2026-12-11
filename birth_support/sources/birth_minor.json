@@ -1,0 +1,88 @@
+{
+  "YZJ": {
+    "title": "神機妙算達摩一掌經，十二星總論",
+    "url": "https://zh.wikisource.org/wiki/神機妙算達摩一掌經",
+    "position": "六度神数、十二星总论，两次男女宫位举例。原文提到醜宮，系丑宫的繁简转换误字。",
+    "tier": "原文公开转录",
+    "use": "提取规则与两个算例的数据点。不转载星曜断语。"
+  },
+  "CBETA": {
+    "title": "看命一掌金，卍續藏 X59 no.1043",
+    "url": "https://cbetaonline.dila.edu.tw/zh/X1043_001",
+    "position": "X59n1043 p.0027b，手掌命法",
+    "tier": "古籍电子校本",
+    "use": "交叉核对起掌法；不复制CBETA标校文件。"
+  },
+  "NDL": {
+    "title": "熊崎健翁《最新姓名学：開運の礎》，婦女界社，昭和十四年",
+    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000651672",
+    "iiif": "https://dl.ndl.go.jp/api/iiif/1107089/manifest.json",
+    "position": "原书116至123页，姓名の五格剖象法、五格剖象と其の實例",
+    "tier": "国家图书馆书目及原书影像",
+    "use": "书目信息和算术规则。原书影像不随包再分发。"
+  },
+  "WUGE": {
+    "title": "URANAHI 逐页整理的原书实例如表",
+    "url": "https://uranahi.com/seimei/guide/ichiji/",
+    "corroborating": "https://uranahi.com/seimei/method/",
+    "tier": "带原书页码的二次核读",
+    "position": "吉田茂、乾新兵衛、原敬的笔画及五格",
+    "use": "三组已发表例的独立核对点，不转录网站文字及其他内容。"
+  },
+  "UNI": {
+    "title": "Unicode 17.0.0 Unihan kTotalStrokes",
+    "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+    "definition": "https://www.unicode.org/reports/tr38/#kTotalStrokes",
+    "tier": "软件数据原始发布",
+    "use": "按Unicode许可分发独立抽取字段；保留完整LICENSE-Unicode.txt。"
+  },
+  "HUANGJI": {
+    "title": "邵雍《皇極經世》卷六上，以运经世",
+    "url": "https://zh.wikisource.org/zh-hans/皇極經世/卷六上",
+    "facsimile": "https://upload.wikimedia.org/wikipedia/commons/4/44/NAJDA-298-0079_%E7%9A%87%E6%A5%B5%E7%B5%8C%E4%B8%96%E6%9B%B89.pdf#page=33",
+    "tier": "原文及古籍影像",
+    "position": "经世之卯二千二百三十六，甲午；其后下一世起于甲子",
+    "use": "仅录两处史籍纪年位置。"
+  },
+  "HUANGJI_RATIOS": {
+    "title": "张行成《皇極經世索隱·經世觀物總要》",
+    "url": "https://www.shidianguji.com/zh/book/SK1574/chapter/1l9mfbfej5tm0",
+    "tier": "古籍原文校释",
+    "position": "皇極經世機要圖后总元、会、运、世之数",
+    "use": "仅实现换算关系；未转录平台整理文本。"
+  },
+  "DADING_EVENT": {
+    "title": "《欽定古今圖書集成》理學彙編學行典第23卷，《皇極經世心易發微四》",
+    "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/理學彙編/學行典/第023卷",
+    "facsimile": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_599_(1700-1725).djvu/2",
+    "position": "大定根源、取动卦、动卦数、阴阳加策、年除数、大定起例、数有隔借、以数合卦、卦有动爻",
+    "tier": "公版古籍及对应页校对",
+    "use": "按该本自编规则代码。60干支立成数系此版本；未转载断语。"
+  },
+  "DADING_BIRTH": {
+    "title": "杨向春《大定新编》卷一",
+    "url": "https://www.shidianguji.com/book/CADAL02094342/chapter/1lb317l13h2y6",
+    "position": "起先天例、干支所属卦正数、八卦策数加诀；含算至970原例",
+    "tier": "古籍转录，部分数字须查影本",
+    "use": "通过原书规则和分项算例独立实现，不复制现代作家释文及内容。"
+  },
+  "DADING_BIRTH_SCAN": {
+    "title": "杭州图书馆藏《大定新編四卷》第1册（ZJLib-638dbc6e12527e24117d0441-1）",
+    "url": "https://commons.wikimedia.org/wiki/File:ZJLib-638dbc6e12527e24117d0441-1_大定新編四卷_第1冊.pdf",
+    "tier": "古籍原书影像",
+    "position": "卷一开卷，起先天例、干支所属卦正数、八卦策数加诀",
+    "use": "仅链接影像。OCR 的干支错字以各柱与全例合计及相同算例的异录交叉核对；参看README。"
+  },
+  "LUNAR": {
+    "title": "lunar-python 1.4.8",
+    "url": "https://pypi.org/project/lunar-python/1.4.8/",
+    "tier": "有版本的上游历算库",
+    "use": "MIT。保留原始发布包、SHA-256和LICENSE-lunar-python.txt。仅公历输入用到此库。"
+  },
+  "HKO": {
+    "title": "香港天文台 2024 Gregorian-Lunar Calendar Conversion Table",
+    "url": "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2024e.pdf",
+    "tier": "台历原始发布",
+    "use": "只核对二月十日为正月初一，不分发原表。"
+  }
+}

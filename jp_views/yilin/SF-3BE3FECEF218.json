@@ -1,0 +1,185 @@
+{
+  "case_id": "SF-3BE3FECEF218",
+  "event_id": "SF-3BE3FECEF218",
+  "method": "yilin",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-3BE3FECEF218",
+        "prompt": "盒中是哪个物件？",
+        "options": [
+          "水晶",
+          "便携式 Wi-Fi 设备"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的花纹盒。第二张是在蓝底上拍摄、带圆形刻纹的透明多边形水晶。第三张是蓝底上的深色长方形便携网络设备，有屏幕。"
+    ],
+    "public_host_clues": [
+      "主持人举水晶为例，自己先想到艮，也可以因硬取乾、因漂亮取离；便携式 Wi-Fi 属电器可取震，因用于交流也可取巽。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "水晶",
+        "image_location": 2
+      },
+      {
+        "content": "便携式 Wi-Fi 设备",
+        "image_location": 3
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-08-31",
+    "reply_date_jst": "2024-09-01",
+    "solar_month_branches_during_posting_window": [
+      "申"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 49,
+      "name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101110"
+    },
+    "changed": {
+      "king_wen_number": 17,
+      "name": "泽雷随",
+      "upper_trigram": "兑",
+      "lower_trigram": "震",
+      "bits_bottom_to_top": "100110"
+    },
+    "moving_positions": [
+      3
+    ],
+    "six_values": [
+      7,
+      8,
+      9,
+      7,
+      7,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "革",
+      "king_wen": 49,
+      "full_name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "lines_bottom_up": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "target": {
+      "name": "随",
+      "king_wen": 17,
+      "full_name": "泽雷随",
+      "upper_trigram": "兑",
+      "lower_trigram": "震",
+      "lines_bottom_up": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    "six_values_bottom_up": [
+      7,
+      8,
+      9,
+      7,
+      7,
+      8
+    ],
+    "differing_lines_bottom_up": [
+      3
+    ],
+    "source_chapter": 49,
+    "chapter_row": 18,
+    "hexagram_pair_numbers": [
+      49,
+      17
+    ],
+    "source_leaf": "KR3g0029_WYG_004-26a",
+    "printed_target": "隨",
+    "header_note": null,
+    "reference_passage": "目瞤足動嘉喜有頃舉家蒙寵",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "按参与者本卦检篇、之卦检栏。"
+  },
+  "rule_version": "old-oracles-1.0.0",
+  "attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_004.txt#L461-L461",
+    "source_volume_sha256": "9d07448f8e2dc5b32b78f2c3010571482510b600144efdb5eef5a8c32f377ab1"
+  }
+}

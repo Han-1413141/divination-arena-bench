@@ -1,0 +1,56 @@
+{
+  "case_id": "LNE5CA038C26",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "当事人当天在挑选笔记本电脑。原题特别注明，结果位图案中的书是打开的。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "当事人当天买了笔记本电脑吗？",
+        "options": [
+          "当天没有买",
+          "当天买了"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题所列三张牌与结果位",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 5,
+        "name": "树",
+        "position": "第1位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 7,
+        "name": "蛇",
+        "position": "第2位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 14,
+        "name": "狐狸",
+        "position": "第3位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 4,
+        "card": 26,
+        "name": "书",
+        "position": "结果位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆",
+        "printed_feature": "图案中书本打开"
+      }
+    ]
+  }
+}

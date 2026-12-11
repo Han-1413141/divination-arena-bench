@@ -1,0 +1,185 @@
+{
+  "case_id": "SF-7884ED149ACC",
+  "event_id": "SF-7884ED149ACC",
+  "method": "yilin",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-7884ED149ACC",
+        "prompt": "盒里是哪件祓除仪式用的物品？",
+        "options": [
+          "魔斩铃（鈴）",
+          "魔斩钟（鐘）"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的花纹盒。第二张左侧小盒里是一枚青绿色、带紫绳的钟。右侧是连着长彩绳的金色圆铃，透明包装上写着“魔切り鈴”。"
+    ],
+    "public_host_clues": [
+      "两件物品都是祓除仪式用具。主持人说它们都有声音、带弧度、内部中空，用途相近。其举例把发声联系震、铃的圆形联系乾、钟的山形联系艮。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "魔斩铃（鈴）",
+        "image_location": "图2右"
+      },
+      {
+        "content": "魔斩钟（鐘）",
+        "image_location": "图2左"
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-08-11",
+    "reply_date_jst": "2024-08-12",
+    "solar_month_branches_during_posting_window": [
+      "申"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 49,
+      "name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101110"
+    },
+    "changed": {
+      "king_wen_number": 13,
+      "name": "天火同人",
+      "upper_trigram": "乾",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101111"
+    },
+    "moving_positions": [
+      6
+    ],
+    "six_values": [
+      7,
+      8,
+      7,
+      7,
+      7,
+      6
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": true,
+        "changed": "阳"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "革",
+      "king_wen": 49,
+      "full_name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "lines_bottom_up": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "target": {
+      "name": "同人",
+      "king_wen": 13,
+      "full_name": "天火同人",
+      "upper_trigram": "乾",
+      "lower_trigram": "离",
+      "lines_bottom_up": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "six_values_bottom_up": [
+      7,
+      8,
+      7,
+      7,
+      7,
+      6
+    ],
+    "differing_lines_bottom_up": [
+      6
+    ],
+    "source_chapter": 49,
+    "chapter_row": 14,
+    "hexagram_pair_numbers": [
+      49,
+      13
+    ],
+    "source_leaf": "KR3g0029_WYG_004-25b",
+    "printed_target": "同人",
+    "header_note": null,
+    "reference_passage": "疾貧望幸使伯行販開牢擇羊多得大䍧",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "按参与者本卦检篇、之卦检栏。"
+  },
+  "rule_version": "old-oracles-1.0.0",
+  "attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_004.txt#L455-L456",
+    "source_volume_sha256": "9d07448f8e2dc5b32b78f2c3010571482510b600144efdb5eef5a8c32f377ab1"
+  }
+}

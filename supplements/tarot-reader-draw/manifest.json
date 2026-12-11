@@ -1,0 +1,33 @@
+{
+  "edition": "tarot-reader-draw",
+  "case_count": 2,
+  "question_count": 2,
+  "printed_question_count": 2,
+  "methods": {
+    "tarot": 2
+  },
+  "cases": [
+    {
+      "id": "IXAC8520A0E760",
+      "method": "tarot",
+      "subset": "ordinary_reader_specific_draw",
+      "path": "data/tarot/IXAC8520A0E760.json",
+      "sha256": "9bb617d9ec839653f7b050bac1643edd6103b33f53c8cf72905f57f0c3631faa",
+      "question_count": 1,
+      "qids": [
+        "IXAC8520A0E760Q1"
+      ]
+    },
+    {
+      "id": "IXF59738AC5B53",
+      "method": "tarot",
+      "subset": "ordinary_reader_specific_draw",
+      "path": "data/tarot/IXF59738AC5B53.json",
+      "sha256": "7d5f7176a480adf3c3e4c75b6b300296b4e44f6720a12d7dfb4bbbfeeaae7463",
+      "question_count": 1,
+      "qids": [
+        "IXF59738AC5B53Q1"
+      ]
+    }
+  ]
+}

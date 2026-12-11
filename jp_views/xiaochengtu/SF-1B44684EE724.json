@@ -1,0 +1,250 @@
+{
+  "case_id": "SF-1B44684EE724",
+  "event_id": "SF-1B44684EE724",
+  "method": "xiaochengtu",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-1B44684EE724",
+        "prompt": "盒中的纸条写着哪项内容？",
+        "options": [
+          "绿字“常識力”（常识判断力）",
+          "黑字“愛情”（关爱）",
+          "红紫字“金銭感覚”（金钱观）"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的花纹盒。第二张是一排三张白纸，左边是绿字“常識力”，中间是黑字“愛情”，右边是红紫字“金銭感覚”。"
+    ],
+    "public_host_clues": [
+      "主持人说，这次题目与从母亲那里学到的东西有关。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "绿字“常識力”（常识判断力）",
+        "image_location": "图2左"
+      },
+      {
+        "content": "黑字“愛情”（关爱）",
+        "image_location": "图2中"
+      },
+      {
+        "content": "红紫字“金銭感覚”（金钱观）",
+        "image_location": "图2右"
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-05-11",
+    "reply_date_jst": "2024-05-11",
+    "solar_month_branches_during_posting_window": [
+      "巳"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 55,
+      "name": "雷火丰",
+      "upper_trigram": "震",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101100"
+    },
+    "changed": {
+      "king_wen_number": 51,
+      "name": "震为雷",
+      "upper_trigram": "震",
+      "lower_trigram": "震",
+      "bits_bottom_to_top": "100100"
+    },
+    "moving_positions": [
+      3
+    ],
+    "six_values": [
+      7,
+      8,
+      9,
+      7,
+      8,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "edition": "霍斐然小成图八宫",
+    "grid": [
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        8,
+        1,
+        6
+      ]
+    ],
+    "center": null,
+    "cells": {
+      "1": {
+        "ground": "坎",
+        "sky": "离",
+        "from": "本下"
+      },
+      "2": {
+        "ground": "坤",
+        "sky": "巽",
+        "from": "本下互"
+      },
+      "3": {
+        "ground": "震",
+        "sky": "震",
+        "from": "变上"
+      },
+      "4": {
+        "ground": "巽",
+        "sky": "兑",
+        "from": "本上互"
+      },
+      "6": {
+        "ground": "乾",
+        "sky": "艮",
+        "from": "变下互"
+      },
+      "7": {
+        "ground": "兑",
+        "sky": "震",
+        "from": "变下"
+      },
+      "8": {
+        "ground": "艮",
+        "sky": "坎",
+        "from": "变上互"
+      },
+      "9": {
+        "ground": "离",
+        "sky": "震",
+        "from": "本上"
+      }
+    },
+    "forward_paths": {
+      "1": {
+        "visited": [
+          1,
+          9,
+          3
+        ],
+        "repeated": 3
+      },
+      "2": {
+        "visited": [
+          2,
+          4,
+          7,
+          3
+        ],
+        "repeated": 3
+      },
+      "3": {
+        "visited": [
+          3
+        ],
+        "repeated": 3
+      },
+      "4": {
+        "visited": [
+          4,
+          7,
+          3
+        ],
+        "repeated": 3
+      },
+      "6": {
+        "visited": [
+          6,
+          8,
+          1,
+          9,
+          3
+        ],
+        "repeated": 3
+      },
+      "7": {
+        "visited": [
+          7,
+          3
+        ],
+        "repeated": 3
+      },
+      "8": {
+        "visited": [
+          8,
+          1,
+          9,
+          3
+        ],
+        "repeated": 3
+      },
+      "9": {
+        "visited": [
+          9,
+          3
+        ],
+        "repeated": 3
+      }
+    },
+    "base_bottom_to_top": "101100",
+    "changed_bottom_to_top": "100100",
+    "moving_lines": [
+      3
+    ]
+  },
+  "rule_version": "1.0.0"
+}

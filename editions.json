@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "editions": [
     {
       "name": "赛事主卷",
@@ -35,12 +35,19 @@
       "manifest_sha256": "988980d0ae240e09afb8ce44a0bcfdfb377311712a60c21440680ac2bbdd572f",
       "cases": 31,
       "scored_targets": 31
+    },
+    {
+      "name": "小雷诺曼具名第一名",
+      "root": "editions/lenormand-ranked",
+      "cases": 1,
+      "scored_targets": 1,
+      "manifest_sha256": "57cc35fa89af9397fd6ea51cf8d0477d62d8b17cdbc305e025dc80bf6b20c9d1"
     }
   ],
   "totals": {
-    "cases": 138,
-    "questions": 161,
-    "printed": 162
+    "cases": 139,
+    "questions": 162,
+    "printed": 163
   },
   "by_method": {
     "liuyao": {
@@ -52,6 +59,11 @@
       "cases": 6,
       "questions": 29,
       "printed": 30
+    },
+    "petit_lenormand": {
+      "cases": 1,
+      "questions": 1,
+      "printed": 1
     }
   }
 }

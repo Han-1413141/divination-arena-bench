@@ -1,0 +1,56 @@
+{
+  "case_id": "LN4084DA61CD",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "起牌人预先设定了一个时段。主持人给出了共用牌序。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "在这个时段内，当事人和对方有过联系吗？",
+        "options": [
+          "有过联系",
+          "没有联系"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题所列三张牌与结果位",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 15,
+        "name": "熊",
+        "position": "第1位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 34,
+        "name": "鱼",
+        "position": "第2位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 12,
+        "name": "鸟",
+        "position": "第3位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆",
+        "source_name": "猫头鹰"
+      },
+      {
+        "listed_position": 4,
+        "card": 25,
+        "name": "戒指",
+        "position": "结果位",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      }
+    ]
+  }
+}

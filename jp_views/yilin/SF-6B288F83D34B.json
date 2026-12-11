@@ -1,0 +1,191 @@
+{
+  "case_id": "SF-6B288F83D34B",
+  "event_id": "SF-6B288F83D34B",
+  "method": "yilin",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-6B288F83D34B",
+        "prompt": "盒中是哪一种当季蔬菜？",
+        "options": [
+          "竹笋",
+          "芦笋",
+          "青豌豆"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张为合上的长方形花纹盒。",
+      "第二张是带壳竹笋，第三张是黑色托盘中的绿色豆荚，第四张是一束绿色芦笋。"
+    ],
+    "public_host_clues": [
+      "主持人说盒中装的是有营养的当季蔬菜。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "竹笋",
+        "image_location": 2
+      },
+      {
+        "content": "芦笋",
+        "image_location": 4
+      },
+      {
+        "content": "青豌豆",
+        "image_location": 3
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-04-06",
+    "reply_date_jst": "2024-04-07",
+    "solar_month_branches_during_posting_window": [
+      "辰"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 16,
+      "name": "雷地豫",
+      "upper_trigram": "震",
+      "lower_trigram": "坤",
+      "bits_bottom_to_top": "000100"
+    },
+    "changed": {
+      "king_wen_number": 40,
+      "name": "雷水解",
+      "upper_trigram": "震",
+      "lower_trigram": "坎",
+      "bits_bottom_to_top": "010100"
+    },
+    "moving_positions": [
+      2
+    ],
+    "six_values": [
+      8,
+      6,
+      8,
+      7,
+      8,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": true,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "豫",
+      "king_wen": 16,
+      "full_name": "雷地豫",
+      "upper_trigram": "震",
+      "lower_trigram": "坤",
+      "lines_bottom_up": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "target": {
+      "name": "解",
+      "king_wen": 40,
+      "full_name": "雷水解",
+      "upper_trigram": "震",
+      "lower_trigram": "坎",
+      "lines_bottom_up": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "six_values_bottom_up": [
+      8,
+      6,
+      8,
+      7,
+      8,
+      8
+    ],
+    "differing_lines_bottom_up": [
+      2
+    ],
+    "source_chapter": 16,
+    "chapter_row": 40,
+    "hexagram_pair_numbers": [
+      16,
+      40
+    ],
+    "source_leaf": "KR3g0029_WYG_001-79a",
+    "printed_target": "解",
+    "header_note": null,
+    "reference_passage": "周德既成杼軸不傾太宰東西夏國康寜",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "按参与者本卦检篇、之卦检栏。"
+  },
+  "rule_version": "old-oracles-1.0.0",
+  "attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_001.txt#L1415-L1415",
+    "source_volume_sha256": "4c8ac7793a733323f1e43d6de2bfe744b2cd08cb7906955179e4c2e40aca3153"
+  }
+}

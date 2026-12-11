@@ -1,0 +1,220 @@
+{
+  "case_id": "SF-A610C9EAE4F8",
+  "event_id": "SF-A610C9EAE4F8",
+  "method": "meihua_single",
+  "form": {
+    "questions": [
+      {
+        "id": "SF-A610C9EAE4F8",
+        "prompt": "袋中是哪一种物品？",
+        "options": [
+          "茶",
+          "野山药",
+          "树生多孔菌（サルノコシカケ）"
+        ]
+      }
+    ],
+    "question_image_descriptions": [
+      "第一张是一只灰色布提包。第二张左边是一瓶茶，中间是细长包装的野山药，右边是透明包装的片状树生菌。"
+    ],
+    "public_host_clues": [
+      "主持人在主帖的续帖里给出三个候选物。"
+    ],
+    "original_scene_positions": [
+      {
+        "content": "茶",
+        "image_location": "图2左"
+      },
+      {
+        "content": "野山药",
+        "image_location": "图2中"
+      },
+      {
+        "content": "树生多孔菌（サルノコシカケ）",
+        "image_location": "图2右"
+      }
+    ],
+    "response_format": "选出一个物件，提交完整选项文字。"
+  },
+  "calendar": {
+    "announced_date_jst": "2024-05-04",
+    "reply_date_jst": "2024-05-06",
+    "solar_month_branches_during_posting_window": [
+      "辰",
+      "巳"
+    ],
+    "note": "日期来自出题和所收答帖。节令月按两个已知时刻换算。实际取卦时刻未记载。"
+  },
+  "casting": {
+    "source": "本次个人答帖所附的周易原卦",
+    "line_order": "自初爻至上爻",
+    "base": {
+      "king_wen_number": 49,
+      "name": "泽火革",
+      "upper_trigram": "兑",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101110"
+    },
+    "changed": {
+      "king_wen_number": 55,
+      "name": "雷火丰",
+      "upper_trigram": "震",
+      "lower_trigram": "离",
+      "bits_bottom_to_top": "101100"
+    },
+    "moving_positions": [
+      5
+    ],
+    "six_values": [
+      7,
+      8,
+      7,
+      7,
+      9,
+      8
+    ],
+    "lines_bottom_to_top": [
+      {
+        "position_from_bottom": 1,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 2,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 3,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 4,
+        "base": "阳",
+        "moving": false,
+        "changed": "阳"
+      },
+      {
+        "position_from_bottom": 5,
+        "base": "阳",
+        "moving": true,
+        "changed": "阴"
+      },
+      {
+        "position_from_bottom": 6,
+        "base": "阴",
+        "moving": false,
+        "changed": "阴"
+      }
+    ],
+    "rule": "由已知本卦和动爻逐爻推算之卦和六七八九。"
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "革",
+      "full_name": "泽火革",
+      "bits_bottom_up": "101110",
+      "upper": "兑",
+      "lower": "离"
+    },
+    "changed": {
+      "name": "丰",
+      "full_name": "雷火丰",
+      "bits_bottom_up": "101100",
+      "upper": "震",
+      "lower": "离"
+    },
+    "moving_position": 5,
+    "mutual": {
+      "name": "姤",
+      "full_name": "天风姤",
+      "bits_bottom_up": "011111",
+      "upper": "乾",
+      "lower": "巽"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "体克对方"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "巽",
+        "element": "木",
+        "relation_to_body": "对方生体"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "体克对方"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "对方生体"
+      }
+    },
+    "month_qi": null,
+    "scope": "按参与者已成卦的唯一动爻列体、用、互卦、变卦及五行关系。",
+    "month_qi_by_possible_cast_month": {
+      "辰": {
+        "month_branch": "辰",
+        "group": "四季土月",
+        "vigorous": [
+          "坤",
+          "艮"
+        ],
+        "weak": [
+          "坎"
+        ],
+        "source": "依公开活动时段的节令月及《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。"
+      },
+      "巳": {
+        "month_branch": "巳",
+        "group": "夏",
+        "vigorous": [
+          "离"
+        ],
+        "weak": [
+          "乾",
+          "兑"
+        ],
+        "source": "依公开活动时段的节令月及《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。"
+      }
+    },
+    "month_qi_note": "若卦取在公开出题与答帖之间，可按此处相应月份查表。"
+  },
+  "rule_version": "meihua-completed-hexagram-1.0.0",
+  "attribution": {
+    "rule_witnesses": [
+      "https://zh.wikisource.org/w/index.php?oldid=13881655",
+      "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+    ]
+  }
+}

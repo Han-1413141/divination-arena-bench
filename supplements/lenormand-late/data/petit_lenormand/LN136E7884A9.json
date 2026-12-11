@@ -1,0 +1,61 @@
+{
+  "case_id": "LN136E7884A9",
+  "method": "petit_lenormand",
+  "form": {
+    "context": "提问者关心一笔汇款是否在当天收到。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "提问者当天收到了所问的汇款吗？",
+        "options": [
+          "当天收到了",
+          "当天没收到"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "spread": "原题记录的牌序与附加位置",
+    "deck_size": 36,
+    "cards": [
+      {
+        "listed_position": 1,
+        "card": 34,
+        "name": "鱼",
+        "name_ru": "Рыбы",
+        "position": "从左到右，第1张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 2,
+        "card": 12,
+        "name": "猫头鹰",
+        "name_ru": "Совы",
+        "position": "从左到右，第2张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      },
+      {
+        "listed_position": 3,
+        "card": 17,
+        "name": "鹳",
+        "name_ru": "Аист",
+        "position": "从左到右，第3张",
+        "orientation": "not_recorded",
+        "orientation_label": "未记正逆"
+      }
+    ],
+    "groups": [
+      {
+        "group": 1,
+        "role": "从左到右",
+        "listed_positions": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}

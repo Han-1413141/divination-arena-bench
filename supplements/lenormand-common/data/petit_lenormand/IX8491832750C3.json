@@ -1,0 +1,85 @@
+{
+  "case_id": "IX8491832750C3",
+  "method": "petit_lenormand",
+  "form": {
+    "case": "IX8491832750C3",
+    "language": "zh",
+    "context": "出题人给出按顺序排列的三张小雷诺曼牌和一张结果牌。请根据这一组牌回答。",
+    "questions": [
+      {
+        "id": "IX8491832750C3Q1",
+        "prompt": "这位参加入学考试的年轻人是否获得录取？",
+        "options": [
+          "获得录取",
+          "未获录取"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "by_question": {
+      "IX8491832750C3Q1": {
+        "deck_as_recorded": "小雷诺曼",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "猫头鹰",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "树",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "狗",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [
+          {
+            "card": "锚",
+            "role_as_recorded": "结果牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "orientation_note": "原记录未注明正逆位。"
+      }
+    }
+  },
+  "lookup": {
+    "draw": {
+      "IX8491832750C3Q1": {
+        "deck_as_recorded": "小雷诺曼",
+        "cards_in_source_order": [
+          {
+            "sequence": 1,
+            "card": "猫头鹰",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 2,
+            "card": "树",
+            "orientation_as_reported": null
+          },
+          {
+            "sequence": 3,
+            "card": "狗",
+            "orientation_as_reported": null
+          }
+        ],
+        "position_meanings_as_recorded": null,
+        "additional_cards": [
+          {
+            "card": "锚",
+            "role_as_recorded": "结果牌",
+            "orientation_as_reported": null
+          }
+        ],
+        "orientation_note": "原记录未注明正逆位。"
+      }
+    }
+  }
+}
