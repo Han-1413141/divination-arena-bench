@@ -1,0 +1,97 @@
+{
+  "case_id": "RN-532C7A54CF47",
+  "method": "runes",
+  "form": {
+    "context": "申请人想知道自己会不会被心理学专业录取，使用三枚主符加一枚补符，并请人解读。",
+    "instructions": "按题选一项。符序与原帖一致。unmarked 表示记录没有注明方向；未标方向的符仍按未标处理。资料中的古英语诗句主题仅作为文字参考。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "申请人获心理学专业录取了吗？",
+        "options": [
+          "是",
+          "否"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "layout": "按原问对应的符与位置依次列出。",
+      "draws": [
+        {
+          "position": 1,
+          "role": "主符",
+          "name": "Othala",
+          "source_spelling": "othalreverse.gif",
+          "orientation": "reversed",
+          "orientation_in_source": "reversed",
+          "reference": {
+            "name_as_recorded": "Othala",
+            "glyph": "ᛟ",
+            "orientation_as_recorded": "reversed",
+            "old_english_name": "Eþel",
+            "old_english_glyph": "ᛟ",
+            "poem_stanza": 23,
+            "old_english_stanza_motif": "故土与家产",
+            "elder_name_note": "通常释为继承的家庭产业或故土。"
+          }
+        },
+        {
+          "position": 2,
+          "role": "主符",
+          "name": "Uruz",
+          "source_spelling": "uruz.gif",
+          "orientation": "upright",
+          "orientation_in_source": "upright_icon",
+          "reference": {
+            "name_as_recorded": "Uruz",
+            "glyph": "ᚢ",
+            "orientation_as_recorded": "upright",
+            "old_english_name": "Ur",
+            "old_english_glyph": "ᚢ",
+            "poem_stanza": 2,
+            "old_english_stanza_motif": "长角的原牛",
+            "elder_name_note": "早期字名有异释；古英语诗对应原牛。"
+          }
+        },
+        {
+          "position": 3,
+          "role": "主符",
+          "name": "Ansuz",
+          "source_spelling": "ansuz.gif",
+          "orientation": "upright",
+          "orientation_in_source": "upright_icon",
+          "reference": {
+            "name_as_recorded": "Ansuz",
+            "glyph": "ᚨ",
+            "orientation_as_recorded": "upright",
+            "old_english_name": "Os",
+            "old_english_glyph": "ᚩ",
+            "poem_stanza": 4,
+            "old_english_stanza_motif": "言语的来源；本版英译作口",
+            "elder_name_note": "通常联系神；古英语对应诗节以言语为中心。"
+          }
+        },
+        {
+          "position": 4,
+          "role": "补符",
+          "name": "Sowilo",
+          "source_spelling": "sol.gif",
+          "orientation": "unmarked",
+          "orientation_in_source": "base_icon",
+          "reference": {
+            "name_as_recorded": "Sowilo",
+            "glyph": "ᛊ",
+            "orientation_as_recorded": "unmarked",
+            "old_english_name": "Sigel",
+            "old_english_glyph": "ᛋ",
+            "poem_stanza": 16,
+            "old_english_stanza_motif": "航海者盼望的太阳",
+            "elder_name_note": "通常释为太阳。"
+          }
+        }
+      ]
+    }
+  }
+}

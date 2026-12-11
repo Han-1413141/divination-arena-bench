@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "editions": [
     {
       "name": "小雷诺曼共用原牌",
@@ -207,6 +207,15 @@
       "manifest_sha256": "a06503f652f66e36abcac293cd1cf07bba728f34c18186de1ebbaf5ac46a0e13",
       "scorebook_commitment": "940bafb09cf36a3acb6cc9330eae995e62fda8b46328405f8fa6e75f3f3d67d8",
       "level": "ordinary_rune_reading_querent_feedback"
+    },
+    {
+      "name": "俄语卢恩实占，首份事前判断和后续反馈",
+      "root": "supplements/runes-followup",
+      "level": "ordinary_rune_followup_directional",
+      "cases": 7,
+      "scored_targets": 8,
+      "manifest_sha256": "3fff3414e32cd254f481a5b5f92ac2b35da1f7ef751fb66df6566f9a39d0d6b3",
+      "scorebook_commitment": "c9aaa86fa3e86b5b49923e7881bc1c1fb5f0c030bdf427f36d57353736fcc69b"
     }
   ]
 }

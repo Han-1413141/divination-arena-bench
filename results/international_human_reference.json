@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "reference_scope": "每行只比较来源、题意和条件对应的答卷。不同分母不相加。",
   "by_edition": {
     "editions/lenormand-ranked": {
@@ -1245,6 +1245,38 @@
         }
       ],
       "input_relation": "三位普通读者各自解读实际所用的一组符，三位问事人事后分别反馈。同场其他读者、全部问事以及没有后续反馈的问事均不在此分母。"
+    },
+    "supplements/runes-followup": {
+      "manifest_sha256": "3fff3414e32cd254f481a5b5f92ac2b35da1f7ef751fb66df6566f9a39d0d6b3",
+      "formal_first_place_items": 0,
+      "formal_first_place_opportunities": 8,
+      "observations": [
+        {
+          "reference": "first_directional_reading",
+          "correct": 1,
+          "total": 8,
+          "unit": "participant_item"
+        },
+        {
+          "reference": "external_draw_provider",
+          "correct": 1,
+          "total": 7,
+          "unit": "participant_item"
+        },
+        {
+          "reference": "querent_self_reading",
+          "correct": 0,
+          "total": 1,
+          "unit": "participant_item"
+        },
+        {
+          "reference": "exclude_two_qualified_directions",
+          "correct": 1,
+          "total": 6,
+          "unit": "participant_item"
+        }
+      ],
+      "input_relation": "各问采用同一组原符及揭晓前首份判断。普通答手可见论坛的其他资料；本卷匿名并删除无关私人细节。自判一问和有条件两问另列，不与其他分母相加。"
     }
   }
 }

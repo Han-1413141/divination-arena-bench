@@ -10,11 +10,20 @@ def explain_unit(unit):
         guide = []
         for row in spread["draws"]:
             recorded = {"name": row["name"], "orientation": row["orientation"]}
-            item = runes("runes", {"draws": [recorded]})["draws"][0]
+            if row["name"] == "Wyrd":
+                item = {
+                    "name_as_recorded": row["name"],
+                    "orientation_as_recorded": row["orientation"],
+                    "note_zh": "原帖另列 Wyrd。此名不在古弗萨克二十四符内。原帖没有记载符形或单独释义。",
+                }
+            else:
+                item = runes("runes", {"draws": [recorded]})["draws"][0]
+            if "role" in row:
+                item["role"] = row["role"]
             item.update(
                 position=row["position"],
                 source_spelling=row.get("source_spelling"),
-                source_orientation=row.get("orientation_as_recorded"),
+                source_orientation=row.get("orientation_as_recorded", row.get("orientation_in_source")),
             )
             if row.get("option") is not None:
                 item["option"] = row["option"]

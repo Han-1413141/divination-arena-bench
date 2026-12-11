@@ -62,6 +62,13 @@ PUBLISHED_TO_ENTRY = {
 # These notes describe the input and the human comparison of the released
 # historical rounds. Actual packet and question counts come from their manifests.
 NATIVE_EVENT_SUPPLEMENTS = {
+    "supplements/runes-followup": {
+        "method": "runes",
+        "source_family": "俄语 Спасатели 实占讨论，自发问事及回访",
+        "chart_condition": "按原序给出所问各项的实抽符，保留补符和关联盘。Wyrd 按原帖登记，缺符形、诗节和释义。",
+        "human_reference_scope": "普通读符者一人七项，问事人自判一项。有条件和语意宽泛的两次判断另行报告。",
+        "reading_program": "method_support/recorded_runes.py",
+    },
     "supplements/runes-practice": {
         "method": "runes",
         "source_family": "俄语 Спасатели 论坛的卢恩实占及当事人反馈",

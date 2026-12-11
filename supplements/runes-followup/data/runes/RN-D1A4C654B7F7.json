@@ -1,0 +1,140 @@
+{
+  "case_id": "RN-D1A4C654B7F7",
+  "method": "runes",
+  "form": {
+    "context": "七月初，一位身在外地的人询问自己是否能在当年年底前动身回到家乡。读符者就当年和次年分别取符，本题只采用当年的三枚。",
+    "instructions": "按题选一项。符序与原帖一致。unmarked 表示记录没有注明方向；未标方向的符仍按未标处理。资料中的古英语诗句主题仅作为文字参考。",
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "当事人是否在当年结束前回到了家乡？",
+        "options": [
+          "否",
+          "是"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "Q1": {
+      "layout": "按原问对应的符与位置依次列出。",
+      "draws": [
+        {
+          "position": 1,
+          "role": "按列出次序",
+          "name": "Wunjo",
+          "source_spelling": "Вуньо ПП",
+          "orientation": "reversed",
+          "orientation_in_source": "reversed",
+          "reference": {
+            "name_as_recorded": "Wunjo",
+            "glyph": "ᚹ",
+            "orientation_as_recorded": "reversed",
+            "old_english_name": "Wynn",
+            "old_english_glyph": "ᚹ",
+            "poem_stanza": 8,
+            "old_english_stanza_motif": "丰足与欢乐",
+            "elder_name_note": "通常释为喜乐。"
+          }
+        },
+        {
+          "position": 2,
+          "role": "按列出次序",
+          "name": "Ansuz",
+          "source_spelling": "Ансуз ПП",
+          "orientation": "reversed",
+          "orientation_in_source": "reversed",
+          "reference": {
+            "name_as_recorded": "Ansuz",
+            "glyph": "ᚨ",
+            "orientation_as_recorded": "reversed",
+            "old_english_name": "Os",
+            "old_english_glyph": "ᚩ",
+            "poem_stanza": 4,
+            "old_english_stanza_motif": "言语的来源；本版英译作口",
+            "elder_name_note": "通常联系神；古英语对应诗节以言语为中心。"
+          }
+        },
+        {
+          "position": 3,
+          "role": "按列出次序",
+          "name": "Thurisaz",
+          "source_spelling": "Турисаз",
+          "orientation": "unmarked",
+          "orientation_in_source": "unmarked",
+          "reference": {
+            "name_as_recorded": "Thurisaz",
+            "glyph": "ᚦ",
+            "orientation_as_recorded": "unmarked",
+            "old_english_name": "Þorn",
+            "old_english_glyph": "ᚦ",
+            "poem_stanza": 3,
+            "old_english_stanza_motif": "扎人的刺；古诺尔斯对应诗名 Thurs 指巨人",
+            "elder_name_note": "通常联系巨人，古英语对应诗节用刺。"
+          }
+        }
+      ]
+    },
+    "related_casts": [
+      {
+        "subject": "同份答复中针对次年的一组",
+        "draws": [
+          {
+            "position": 1,
+            "role": "原序",
+            "name": "Fehu",
+            "source_spelling": "Феху ПП",
+            "orientation": "reversed",
+            "orientation_in_source": "reversed",
+            "reference": {
+              "name_as_recorded": "Fehu",
+              "glyph": "ᚠ",
+              "orientation_as_recorded": "reversed",
+              "old_english_name": "Feoh",
+              "old_english_glyph": "ᚠ",
+              "poem_stanza": 1,
+              "old_english_stanza_motif": "财物与分赠",
+              "elder_name_note": "重建名通常释为牲畜或动产，北欧符文诗亦谈财富。"
+            }
+          },
+          {
+            "position": 2,
+            "role": "原序",
+            "name": "Gebo",
+            "source_spelling": "Гебо",
+            "orientation": "unmarked",
+            "orientation_in_source": "unmarked",
+            "reference": {
+              "name_as_recorded": "Gebo",
+              "glyph": "ᚷ",
+              "orientation_as_recorded": "unmarked",
+              "old_english_name": "Gyfu",
+              "old_english_glyph": "ᚷ",
+              "poem_stanza": 7,
+              "old_english_stanza_motif": "赠与及援助",
+              "elder_name_note": "通常释为馈赠。"
+            }
+          },
+          {
+            "position": 3,
+            "role": "原序",
+            "name": "Raidho",
+            "source_spelling": "Райдо ПП",
+            "orientation": "reversed",
+            "orientation_in_source": "reversed",
+            "reference": {
+              "name_as_recorded": "Raidho",
+              "glyph": "ᚱ",
+              "orientation_as_recorded": "reversed",
+              "old_english_name": "Rad",
+              "old_english_glyph": "ᚱ",
+              "poem_stanza": 5,
+              "old_english_stanza_motif": "乘马远行",
+              "elder_name_note": "常释为骑行或旅程。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -104,7 +104,7 @@ def case_material(case, method, order="primary"):
         from reference_cards import explain_unit
         return unit, explain_unit(unit)
 
-    if method == "runes" and edition.manifest["edition"] == "practice-first-three":
+    if method == "runes" and edition.manifest["edition"] in {"practice-first-three", "rune-followup-after-v17-1"}:
         from method_support.recorded_runes import explain_unit
         return unit, explain_unit(unit)
 

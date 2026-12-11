@@ -43,7 +43,7 @@ class HistoricalEventCatalogTest(unittest.TestCase):
         self.assertEqual(view["manifest"], group["manifest"])
 
     def test_registry_and_edition_counts_match(self):
-        self.assertEqual(self.catalog["version"], "1.7")
+        self.assertEqual(self.catalog["version"], "1.8")
         self.assertEqual(len(self.catalog["entries"]), 209)
         for term in ("daliuren_recorded", "western_horary"):
             entry = method_intake.resolve(term, self.catalog)

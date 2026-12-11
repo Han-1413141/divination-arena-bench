@@ -1,5 +1,5 @@
 {
-  "edition": "1.7.0",
+  "edition": "1.8.0",
   "original_event_count": 142,
   "original_scored_facts": 165,
   "new_original_events_since_v1": 39,
@@ -59,17 +59,17 @@
   "ten_gods_source_events": 147,
   "model_scores_transferred": false,
   "human_champion_scores_transferred": false,
-  "supplementary_case_packets": 100,
-  "supplementary_scored_slots": 117,
-  "supplementary_event_clusters": 97,
-  "supplementary_editions": 23,
+  "supplementary_case_packets": 107,
+  "supplementary_scored_slots": 125,
+  "supplementary_event_clusters": 103,
+  "supplementary_editions": 24,
   "new_v13_recorded_cases": 11,
   "new_v13_scored_slots": 11,
   "new_v13_champion_comparable_slots": 0,
   "new_v13_model_calls": 0,
-  "all_case_packets": 242,
-  "all_scored_slots": 282,
-  "all_event_clusters": 239,
+  "all_case_packets": 249,
+  "all_scored_slots": 290,
+  "all_event_clusters": 245,
   "geomancy_paired_method_opportunities": {
     "western_15": 7,
     "islamic_16": 7
@@ -113,5 +113,16 @@
     "draw_providers_covered": 3,
     "champion_covered": 0,
     "model_calls": 0
+  },
+  "runes_followup": {
+    "case_packets": 7,
+    "scored_slots": 8,
+    "event_clusters": 6,
+    "distinct_querent_accounts": 6,
+    "distinct_draw_provider_accounts": 2,
+    "directional_first_reading_correct": 1,
+    "directional_first_reading_total": 8,
+    "verified_champion_coverage": 0,
+    "model_requests": 0
   }
 }

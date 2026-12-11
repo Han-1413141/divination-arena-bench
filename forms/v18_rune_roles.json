@@ -1,0 +1,210 @@
+{
+  "scope": "由源站帖子链接的数字账号确认。先前可定位的旧卷发题人、供盘者和答手均列入既发试卷的严格身份排除，并与本次问事、供盘和反馈角色区分。",
+  "roles": {
+    "RN-V18-A01": {
+      "new_case_roles": {
+        "RN-2DEAC43455D2": [
+          "querent",
+          "feedback"
+        ],
+        "RN-B7CB79FEA6BF": [
+          "querent",
+          "feedback"
+        ]
+      },
+      "verified_older_case_roles": [
+        {
+          "case": "IXE5D2FF2D9F3F",
+          "role": "respondent"
+        }
+      ]
+    },
+    "RN-V18-A02": {
+      "new_case_roles": {
+        "RN-2DEAC43455D2": [
+          "reader"
+        ],
+        "RN-B7CB79FEA6BF": [
+          "reader"
+        ],
+        "RN-2B7A43ECC57E": [
+          "reader"
+        ],
+        "RN-AFCC8DEE4F55": [
+          "reader"
+        ],
+        "RN-D1A4C654B7F7": [
+          "reader"
+        ],
+        "RN-4E62B68EA9B0": [
+          "reader"
+        ]
+      },
+      "verified_older_case_roles": []
+    },
+    "RN-V18-A03": {
+      "new_case_roles": {
+        "RN-2B7A43ECC57E": [
+          "querent",
+          "feedback"
+        ]
+      },
+      "verified_older_case_roles": []
+    },
+    "RN-V18-A04": {
+      "new_case_roles": {
+        "RN-AFCC8DEE4F55": [
+          "querent",
+          "feedback"
+        ]
+      },
+      "verified_older_case_roles": [
+        {
+          "case": "EV-882552420E",
+          "role": "opener"
+        },
+        {
+          "case": "IXAC8520A0E760",
+          "role": "opener"
+        },
+        {
+          "case": "IXF59738AC5B53",
+          "role": "opener"
+        },
+        {
+          "case": "RV-33498219C034",
+          "role": "opener"
+        },
+        {
+          "case": "RV-7069E8083E09",
+          "role": "opener"
+        }
+      ]
+    },
+    "RN-V18-A05": {
+      "new_case_roles": {
+        "RN-D1A4C654B7F7": [
+          "querent",
+          "feedback"
+        ]
+      },
+      "verified_older_case_roles": [
+        {
+          "case": "LN136E7884A9",
+          "role": "respondent"
+        }
+      ]
+    },
+    "RN-V18-A06": {
+      "new_case_roles": {
+        "RN-4E62B68EA9B0": [
+          "querent",
+          "feedback"
+        ]
+      },
+      "verified_older_case_roles": [
+        {
+          "case": "IX18F1312D47CC",
+          "role": "draw_provider"
+        },
+        {
+          "case": "IX18F1312D47CC",
+          "role": "respondent"
+        },
+        {
+          "case": "IXF59738AC5B53",
+          "role": "draw_provider"
+        },
+        {
+          "case": "IXF59738AC5B53",
+          "role": "respondent"
+        },
+        {
+          "case": "RV-1BF0DD944562",
+          "role": "respondent"
+        }
+      ]
+    },
+    "RN-V18-A07": {
+      "new_case_roles": {
+        "RN-532C7A54CF47": [
+          "querent",
+          "reader",
+          "feedback"
+        ]
+      },
+      "verified_older_case_roles": [
+        {
+          "case": "LN136E7884A9",
+          "role": "draw_provider"
+        },
+        {
+          "case": "LN136E7884A9",
+          "role": "opener"
+        },
+        {
+          "case": "LN20CE317ACF",
+          "role": "respondent"
+        },
+        {
+          "case": "LN86B85DAD49",
+          "role": "draw_provider"
+        },
+        {
+          "case": "LN86B85DAD49",
+          "role": "opener"
+        },
+        {
+          "case": "LN87569D9FD9",
+          "role": "respondent"
+        },
+        {
+          "case": "LN8BF2E1B4E6",
+          "role": "draw_provider"
+        },
+        {
+          "case": "LN8BF2E1B4E6",
+          "role": "opener"
+        },
+        {
+          "case": "LNF81EA92366",
+          "role": "respondent"
+        }
+      ]
+    }
+  },
+  "cross_stratum_exclusion_blocks": {
+    "RN-V18-A01": [
+      "IXE5D2FF2D9F3F",
+      "RN-2DEAC43455D2",
+      "RN-B7CB79FEA6BF"
+    ],
+    "RN-V18-A04": [
+      "EV-882552420E",
+      "IXAC8520A0E760",
+      "IXF59738AC5B53",
+      "RN-AFCC8DEE4F55",
+      "RV-33498219C034",
+      "RV-7069E8083E09"
+    ],
+    "RN-V18-A05": [
+      "LN136E7884A9",
+      "RN-D1A4C654B7F7"
+    ],
+    "RN-V18-A06": [
+      "IX18F1312D47CC",
+      "IXF59738AC5B53",
+      "RN-4E62B68EA9B0",
+      "RV-1BF0DD944562"
+    ],
+    "RN-V18-A07": [
+      "LN136E7884A9",
+      "LN20CE317ACF",
+      "LN86B85DAD49",
+      "LN87569D9FD9",
+      "LN8BF2E1B4E6",
+      "LNF81EA92366",
+      "RN-532C7A54CF47"
+    ]
+  }
+}
