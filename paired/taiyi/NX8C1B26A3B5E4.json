@@ -1,0 +1,622 @@
+{
+  "case_id": "NX8C1B26A3B5E4",
+  "method": "taiyi",
+  "form": {
+    "case": "NX8C1B26A3B5E4",
+    "context": "一名销售人员询问本人在当前岗位当月的销售情况。\n原图仅见干支，未补写公历时刻。\n原盘年、月、日、时干支依次为己亥、乙亥、己酉、癸酉。",
+    "questions": [
+      {
+        "id": "NX8C1B26A3B5E4Q",
+        "kind": "binary",
+        "stem": "他在这个月能否成交产生销售业绩？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "乙亥",
+    "month_branch": "亥",
+    "day_ganzhi": "己酉",
+    "day_branch": "酉",
+    "hour_ganzhi": "癸酉",
+    "hour_branch": "酉",
+    "xun": "甲辰",
+    "xun_empty": [
+      "寅",
+      "卯"
+    ],
+    "days_until_next_xun": 5,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "己未"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "辛酉"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 2,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 3,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 4,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 5,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 6,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 7,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 8,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 9,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 10,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 11,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 12,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "己亥",
+        "乙亥",
+        "己酉",
+        "癸酉"
+      ],
+      "lunar_month_day_as_printed": null,
+      "xun_empty_as_printed": [
+        "寅",
+        "卯"
+      ],
+      "reference_days_60": [
+        {
+          "offset_days": 0,
+          "ganzhi": "己酉"
+        },
+        {
+          "offset_days": 1,
+          "ganzhi": "庚戌"
+        },
+        {
+          "offset_days": 2,
+          "ganzhi": "辛亥"
+        },
+        {
+          "offset_days": 3,
+          "ganzhi": "壬子"
+        },
+        {
+          "offset_days": 4,
+          "ganzhi": "癸丑"
+        },
+        {
+          "offset_days": 5,
+          "ganzhi": "甲寅"
+        },
+        {
+          "offset_days": 6,
+          "ganzhi": "乙卯"
+        },
+        {
+          "offset_days": 7,
+          "ganzhi": "丙辰"
+        },
+        {
+          "offset_days": 8,
+          "ganzhi": "丁巳"
+        },
+        {
+          "offset_days": 9,
+          "ganzhi": "戊午"
+        },
+        {
+          "offset_days": 10,
+          "ganzhi": "己未"
+        },
+        {
+          "offset_days": 11,
+          "ganzhi": "庚申"
+        },
+        {
+          "offset_days": 12,
+          "ganzhi": "辛酉"
+        },
+        {
+          "offset_days": 13,
+          "ganzhi": "壬戌"
+        },
+        {
+          "offset_days": 14,
+          "ganzhi": "癸亥"
+        },
+        {
+          "offset_days": 15,
+          "ganzhi": "甲子"
+        },
+        {
+          "offset_days": 16,
+          "ganzhi": "乙丑"
+        },
+        {
+          "offset_days": 17,
+          "ganzhi": "丙寅"
+        },
+        {
+          "offset_days": 18,
+          "ganzhi": "丁卯"
+        },
+        {
+          "offset_days": 19,
+          "ganzhi": "戊辰"
+        },
+        {
+          "offset_days": 20,
+          "ganzhi": "己巳"
+        },
+        {
+          "offset_days": 21,
+          "ganzhi": "庚午"
+        },
+        {
+          "offset_days": 22,
+          "ganzhi": "辛未"
+        },
+        {
+          "offset_days": 23,
+          "ganzhi": "壬申"
+        },
+        {
+          "offset_days": 24,
+          "ganzhi": "癸酉"
+        },
+        {
+          "offset_days": 25,
+          "ganzhi": "甲戌"
+        },
+        {
+          "offset_days": 26,
+          "ganzhi": "乙亥"
+        },
+        {
+          "offset_days": 27,
+          "ganzhi": "丙子"
+        },
+        {
+          "offset_days": 28,
+          "ganzhi": "丁丑"
+        },
+        {
+          "offset_days": 29,
+          "ganzhi": "戊寅"
+        },
+        {
+          "offset_days": 30,
+          "ganzhi": "己卯"
+        },
+        {
+          "offset_days": 31,
+          "ganzhi": "庚辰"
+        },
+        {
+          "offset_days": 32,
+          "ganzhi": "辛巳"
+        },
+        {
+          "offset_days": 33,
+          "ganzhi": "壬午"
+        },
+        {
+          "offset_days": 34,
+          "ganzhi": "癸未"
+        },
+        {
+          "offset_days": 35,
+          "ganzhi": "甲申"
+        },
+        {
+          "offset_days": 36,
+          "ganzhi": "乙酉"
+        },
+        {
+          "offset_days": 37,
+          "ganzhi": "丙戌"
+        },
+        {
+          "offset_days": 38,
+          "ganzhi": "丁亥"
+        },
+        {
+          "offset_days": 39,
+          "ganzhi": "戊子"
+        },
+        {
+          "offset_days": 40,
+          "ganzhi": "己丑"
+        },
+        {
+          "offset_days": 41,
+          "ganzhi": "庚寅"
+        },
+        {
+          "offset_days": 42,
+          "ganzhi": "辛卯"
+        },
+        {
+          "offset_days": 43,
+          "ganzhi": "壬辰"
+        },
+        {
+          "offset_days": 44,
+          "ganzhi": "癸巳"
+        },
+        {
+          "offset_days": 45,
+          "ganzhi": "甲午"
+        },
+        {
+          "offset_days": 46,
+          "ganzhi": "乙未"
+        },
+        {
+          "offset_days": 47,
+          "ganzhi": "丙申"
+        },
+        {
+          "offset_days": 48,
+          "ganzhi": "丁酉"
+        },
+        {
+          "offset_days": 49,
+          "ganzhi": "戊戌"
+        },
+        {
+          "offset_days": 50,
+          "ganzhi": "己亥"
+        },
+        {
+          "offset_days": 51,
+          "ganzhi": "庚子"
+        },
+        {
+          "offset_days": 52,
+          "ganzhi": "辛丑"
+        },
+        {
+          "offset_days": 53,
+          "ganzhi": "壬寅"
+        },
+        {
+          "offset_days": 54,
+          "ganzhi": "癸卯"
+        },
+        {
+          "offset_days": 55,
+          "ganzhi": "甲辰"
+        },
+        {
+          "offset_days": 56,
+          "ganzhi": "乙巳"
+        },
+        {
+          "offset_days": 57,
+          "ganzhi": "丙午"
+        },
+        {
+          "offset_days": 58,
+          "ganzhi": "丁未"
+        },
+        {
+          "offset_days": 59,
+          "ganzhi": "戊申"
+        }
+      ],
+      "reference_months_13": [
+        {
+          "offset_months": 0,
+          "ganzhi": "乙亥"
+        },
+        {
+          "offset_months": 1,
+          "ganzhi": "丙子"
+        },
+        {
+          "offset_months": 2,
+          "ganzhi": "丁丑"
+        },
+        {
+          "offset_months": 3,
+          "ganzhi": "戊寅"
+        },
+        {
+          "offset_months": 4,
+          "ganzhi": "己卯"
+        },
+        {
+          "offset_months": 5,
+          "ganzhi": "庚辰"
+        },
+        {
+          "offset_months": 6,
+          "ganzhi": "辛巳"
+        },
+        {
+          "offset_months": 7,
+          "ganzhi": "壬午"
+        },
+        {
+          "offset_months": 8,
+          "ganzhi": "癸未"
+        },
+        {
+          "offset_months": 9,
+          "ganzhi": "甲申"
+        },
+        {
+          "offset_months": 10,
+          "ganzhi": "乙酉"
+        },
+        {
+          "offset_months": 11,
+          "ganzhi": "丙戌"
+        },
+        {
+          "offset_months": 12,
+          "ganzhi": "丁亥"
+        }
+      ]
+    }
+  },
+  "chart": {
+    "count_mode": "hourly",
+    "lunar_year": null,
+    "accumulated_units": 550,
+    "bureau": 46,
+    "dun": "阴",
+    "cycle_index": 190,
+    "epoch": null,
+    "origin": "日序与时序入局，冬夏至换遁",
+    "palaces": {
+      "乾": 1,
+      "午": 2,
+      "艮": 3,
+      "卯": 4,
+      "酉": 6,
+      "坤": 7,
+      "子": 8,
+      "巽": 9
+    },
+    "stations": [
+      {
+        "station": "子",
+        "spirit": "地主"
+      },
+      {
+        "station": "丑",
+        "spirit": "阳德"
+      },
+      {
+        "station": "艮",
+        "spirit": "和德"
+      },
+      {
+        "station": "寅",
+        "spirit": "吕申"
+      },
+      {
+        "station": "卯",
+        "spirit": "高丛"
+      },
+      {
+        "station": "辰",
+        "spirit": "太阳"
+      },
+      {
+        "station": "巽",
+        "spirit": "大炅"
+      },
+      {
+        "station": "巳",
+        "spirit": "大神"
+      },
+      {
+        "station": "午",
+        "spirit": "大威"
+      },
+      {
+        "station": "未",
+        "spirit": "天道"
+      },
+      {
+        "station": "坤",
+        "spirit": "大武"
+      },
+      {
+        "station": "申",
+        "spirit": "武德"
+      },
+      {
+        "station": "酉",
+        "spirit": "太簇"
+      },
+      {
+        "station": "戌",
+        "spirit": "阴主"
+      },
+      {
+        "station": "乾",
+        "spirit": "阴德"
+      },
+      {
+        "station": "亥",
+        "spirit": "大义"
+      }
+    ],
+    "taiyi_palace": 1,
+    "sky_eye": "申",
+    "sky_eye_name": "武德",
+    "plan_spirit": "亥",
+    "strike_spirit": "乾",
+    "strike_spirit_name": "阴德",
+    "host_count": 7,
+    "guest_count": 1,
+    "host_general": 7,
+    "host_assistant": 1,
+    "guest_general": 1,
+    "guest_assistant": 3,
+    "source_check": {
+      "edition": "太乙秘书公开录文",
+      "compared_fields": 10,
+      "different_fields": [],
+      "unattested_fields": [],
+      "core_fields_agree_in_this_edition": true,
+      "formal_core_chart_blocked": false
+    }
+  },
+  "rule_version": "太乙时计，冬至后阳遁、夏至后阴遁。仅收十个核心字段与《太乙秘书》核对无异文、无缺项的局。"
+}

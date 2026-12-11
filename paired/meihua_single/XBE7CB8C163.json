@@ -1,0 +1,306 @@
+{
+  "case_id": "XBE7CB8C163",
+  "method": "meihua_single",
+  "form": {
+    "case": "XBE7CB8C163",
+    "context": "问事人看中一块土地，正在考虑租用，想知道能否把这块地租下来。\n原盘年、月、日、时干支依次为庚子、庚辰、丙戌、丙申。",
+    "questions": [
+      {
+        "id": "XBE7CB8C163Q",
+        "stem": "问事人能顺利租下看中的那块地吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "庚子",
+    "year_branch": "子",
+    "month_ganzhi": "庚辰",
+    "month_branch": "辰",
+    "day_ganzhi": "丙戌",
+    "day_branch": "戌",
+    "hour_ganzhi": "丙申",
+    "hour_branch": "申",
+    "xun": "甲申",
+    "xun_empty": [
+      "午",
+      "未"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊戌"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 2,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 3,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 4,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 5,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 6,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 7,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_months": 8,
+        "branch": "子",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_months": 9,
+        "branch": "丑",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_months": 10,
+        "branch": "寅",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_months": 11,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_months": 12,
+        "branch": "辰",
+        "ganzhi": "壬辰"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 2,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 3,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 4,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 5,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 6,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 7,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 8,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 9,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 10,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 11,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 12,
+        "branch": "子",
+        "ganzhi": "壬子"
+      }
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "睽",
+    "target_hex": "大有",
+    "base_bits": "110101",
+    "target_bits": "111101",
+    "moving_positions": [
+      3
+    ]
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "睽",
+      "full_name": "火泽睽",
+      "bits_bottom_up": "110101",
+      "upper": "离",
+      "lower": "兑"
+    },
+    "changed": {
+      "name": "大有",
+      "full_name": "火天大有",
+      "bits_bottom_up": "111101",
+      "upper": "离",
+      "lower": "乾"
+    },
+    "moving_position": 3,
+    "mutual": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "bits_bottom_up": "101010",
+      "upper": "坎",
+      "lower": "离"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "upper",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "lower",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "体克对方"
+      },
+      "body_mutual": {
+        "half": "upper",
+        "trigram": "坎",
+        "element": "水",
+        "relation_to_body": "对方克体"
+      },
+      "use_mutual": {
+        "half": "lower",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "比和"
+      },
+      "changed_use": {
+        "half": "lower",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "体克对方"
+      }
+    },
+    "month_qi": {
+      "month_branch": "辰",
+      "group": "四季土月",
+      "vigorous": [
+        "坤",
+        "艮"
+      ],
+      "weak": [
+        "坎"
+      ],
+      "source": "原盘月建，《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。辰戌丑未单列。"
+    },
+    "scope": "据同一原占已成六爻卦与唯一动位，列体、用、体互、用互、变用及生克。未采用梅花原生起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "《梅花易数》唯一动爻体用互变法，引用原六爻成卦。"
+  },
+  "rule_sources": [
+    "https://zh.wikisource.org/w/index.php?oldid=13881655",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+  ]
+}

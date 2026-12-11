@@ -1,0 +1,361 @@
+{
+  "case_id": "X622B2BCF540C",
+  "method": "xiaochengtu",
+  "form": {
+    "case": "X622B2BCF540C",
+    "context": "问事人的一个投资项目预计在下个月开工。\n原盘年、月、日、时干支依次为辛丑、丁酉、壬午、辛亥。",
+    "questions": [
+      {
+        "id": "X622B2BCF540CQ",
+        "kind": "binary",
+        "stem": "这一项目最后给问事人带来盈利了吗？",
+        "asked_unit": "实际结果"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "丁酉",
+    "month_branch": "酉",
+    "day_ganzhi": "壬午",
+    "day_branch": "午",
+    "hour_ganzhi": "辛亥",
+    "hour_branch": "亥",
+    "xun": "甲戌",
+    "xun_empty": [
+      "申",
+      "酉"
+    ],
+    "days_until_next_xun": 2,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "甲午"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "戌",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_months": 2,
+        "branch": "亥",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_months": 3,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_months": 4,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_months": 5,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 6,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 7,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 8,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 9,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 10,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 11,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 12,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ]
+  },
+  "casting": {
+    "line_order": "自初爻至上爻",
+    "values": [
+      7,
+      7,
+      6,
+      8,
+      6,
+      9
+    ],
+    "evidence": "根据原载本卦、之卦与动爻逐位回推。未记载实际投掷面或揲蓍操作。"
+  },
+  "chart": {
+    "edition": "霍斐然小成图八宫",
+    "grid": [
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        8,
+        1,
+        6
+      ]
+    ],
+    "center": null,
+    "cells": {
+      "1": {
+        "ground": "坎",
+        "sky": "兑",
+        "from": "本下"
+      },
+      "2": {
+        "ground": "坤",
+        "sky": "震",
+        "from": "本下互"
+      },
+      "3": {
+        "ground": "震",
+        "sky": "坎",
+        "from": "变上"
+      },
+      "4": {
+        "ground": "巽",
+        "sky": "坤",
+        "from": "本上互"
+      },
+      "6": {
+        "ground": "乾",
+        "sky": "兑",
+        "from": "变下互"
+      },
+      "7": {
+        "ground": "兑",
+        "sky": "乾",
+        "from": "变下"
+      },
+      "8": {
+        "ground": "艮",
+        "sky": "离",
+        "from": "变上互"
+      },
+      "9": {
+        "ground": "离",
+        "sky": "艮",
+        "from": "本上"
+      }
+    },
+    "forward_paths": {
+      "1": {
+        "visited": [
+          1,
+          7,
+          6
+        ],
+        "repeated": 7
+      },
+      "2": {
+        "visited": [
+          2,
+          3,
+          1,
+          7,
+          6
+        ],
+        "repeated": 7
+      },
+      "3": {
+        "visited": [
+          3,
+          1,
+          7,
+          6
+        ],
+        "repeated": 7
+      },
+      "4": {
+        "visited": [
+          4,
+          2,
+          3,
+          1,
+          7,
+          6
+        ],
+        "repeated": 7
+      },
+      "6": {
+        "visited": [
+          6,
+          7
+        ],
+        "repeated": 6
+      },
+      "7": {
+        "visited": [
+          7,
+          6
+        ],
+        "repeated": 7
+      },
+      "8": {
+        "visited": [
+          8,
+          9
+        ],
+        "repeated": 8
+      },
+      "9": {
+        "visited": [
+          9,
+          8
+        ],
+        "repeated": 9
+      }
+    },
+    "base_bottom_to_top": "110001",
+    "changed_bottom_to_top": "111010",
+    "moving_lines": [
+      3,
+      5,
+      6
+    ]
+  },
+  "rule_version": {
+    "plugin_version": "1.0.0",
+    "chart_version": "1.0.0",
+    "rule": "霍斐然小成图八宫法，中宫留空。"
+  }
+}

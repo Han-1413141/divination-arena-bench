@@ -1,0 +1,605 @@
+{
+  "case_id": "X2E99AC569F",
+  "method": "yilin",
+  "form": {
+    "case": "X2E99AC569F",
+    "context": "一项任职安排等待所在单位正式公示。\n原盘年、月、日、时干支依次为己亥、壬申、甲辰、甲子。\n【历表】\n原盘公历起卦时间为2019-09-03 23:51。原盘以23时子初换日，取次日干支起卦；下表按各公历日白天的日干支列示。\n2019-09-04 甲辰、2019-09-05 乙巳、2019-09-06 丙午、2019-09-07 丁未、2019-09-08 戊申、2019-09-09 己酉、2019-09-10 庚戌、2019-09-11 辛亥、2019-09-12 壬子、2019-09-13 癸丑\n2019-09-14 甲寅、2019-09-15 乙卯、2019-09-16 丙辰、2019-09-17 丁巳、2019-09-18 戊午、2019-09-19 己未、2019-09-20 庚申、2019-09-21 辛酉、2019-09-22 壬戌、2019-09-23 癸亥\n2019-09-24 甲子、2019-09-25 乙丑、2019-09-26 丙寅、2019-09-27 丁卯、2019-09-28 戊辰、2019-09-29 己巳、2019-09-30 庚午、2019-10-01 辛未、2019-10-02 壬申、2019-10-03 癸酉\n2019-10-04 甲戌、2019-10-05 乙亥、2019-10-06 丙子、2019-10-07 丁丑、2019-10-08 戊寅、2019-10-09 己卯、2019-10-10 庚辰、2019-10-11 辛巳、2019-10-12 壬午、2019-10-13 癸未\n2019-10-14 甲申、2019-10-15 乙酉、2019-10-16 丙戌、2019-10-17 丁亥、2019-10-18 戊子、2019-10-19 己丑、2019-10-20 庚寅、2019-10-21 辛卯、2019-10-22 壬辰、2019-10-23 癸巳\n2019-10-24 甲午、2019-10-25 乙未、2019-10-26 丙申、2019-10-27 丁酉、2019-10-28 戊戌、2019-10-29 己亥、2019-10-30 庚子、2019-10-31 辛丑、2019-11-01 壬寅、2019-11-02 癸卯",
+    "questions": [
+      {
+        "id": "X2E99AC569FQ",
+        "stem": "这项任职决定在哪个公历月日正式公布？",
+        "kind": "short",
+        "asked_unit": "公历月日"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "壬申",
+    "month_branch": "申",
+    "day_ganzhi": "甲辰",
+    "day_branch": "辰",
+    "hour_ganzhi": "甲子",
+    "hour_branch": "子",
+    "xun": "甲辰",
+    "xun_empty": [
+      "寅",
+      "卯"
+    ],
+    "days_until_next_xun": 11,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "civil_date": "2019-09-04",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 2,
+        "civil_date": "2019-09-05",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 3,
+        "civil_date": "2019-09-06",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 4,
+        "civil_date": "2019-09-07",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 5,
+        "civil_date": "2019-09-08",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 6,
+        "civil_date": "2019-09-09",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 7,
+        "civil_date": "2019-09-10",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 8,
+        "civil_date": "2019-09-11",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 9,
+        "civil_date": "2019-09-12",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 10,
+        "civil_date": "2019-09-13",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 11,
+        "civil_date": "2019-09-14",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_days": 12,
+        "civil_date": "2019-09-15",
+        "ganzhi": "乙卯"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "酉",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_months": 2,
+        "branch": "戌",
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_months": 3,
+        "branch": "亥",
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_months": 4,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 5,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 6,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 7,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 8,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 9,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 10,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 11,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 12,
+        "branch": "申",
+        "ganzhi": "甲申"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "cast_local_civil_datetime": "2019-09-03T23:51",
+    "cast_day_boundary": "23:00换日（原盘晚子时）",
+    "reference_day_convention": "起卦公历日期后的第1至第60个自然日，按各日正午的干支排列。",
+    "reference_days_60": [
+      {
+        "offset_days": 1,
+        "civil_date": "2019-09-04",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 2,
+        "civil_date": "2019-09-05",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 3,
+        "civil_date": "2019-09-06",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 4,
+        "civil_date": "2019-09-07",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 5,
+        "civil_date": "2019-09-08",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 6,
+        "civil_date": "2019-09-09",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 7,
+        "civil_date": "2019-09-10",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 8,
+        "civil_date": "2019-09-11",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 9,
+        "civil_date": "2019-09-12",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 10,
+        "civil_date": "2019-09-13",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 11,
+        "civil_date": "2019-09-14",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_days": 12,
+        "civil_date": "2019-09-15",
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_days": 13,
+        "civil_date": "2019-09-16",
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_days": 14,
+        "civil_date": "2019-09-17",
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_days": 15,
+        "civil_date": "2019-09-18",
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_days": 16,
+        "civil_date": "2019-09-19",
+        "ganzhi": "己未"
+      },
+      {
+        "offset_days": 17,
+        "civil_date": "2019-09-20",
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 18,
+        "civil_date": "2019-09-21",
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_days": 19,
+        "civil_date": "2019-09-22",
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_days": 20,
+        "civil_date": "2019-09-23",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 21,
+        "civil_date": "2019-09-24",
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 22,
+        "civil_date": "2019-09-25",
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 23,
+        "civil_date": "2019-09-26",
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 24,
+        "civil_date": "2019-09-27",
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 25,
+        "civil_date": "2019-09-28",
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 26,
+        "civil_date": "2019-09-29",
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 27,
+        "civil_date": "2019-09-30",
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 28,
+        "civil_date": "2019-10-01",
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 29,
+        "civil_date": "2019-10-02",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 30,
+        "civil_date": "2019-10-03",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 31,
+        "civil_date": "2019-10-04",
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 32,
+        "civil_date": "2019-10-05",
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 33,
+        "civil_date": "2019-10-06",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 34,
+        "civil_date": "2019-10-07",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 35,
+        "civil_date": "2019-10-08",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_days": 36,
+        "civil_date": "2019-10-09",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_days": 37,
+        "civil_date": "2019-10-10",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_days": 38,
+        "civil_date": "2019-10-11",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_days": 39,
+        "civil_date": "2019-10-12",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_days": 40,
+        "civil_date": "2019-10-13",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_days": 41,
+        "civil_date": "2019-10-14",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_days": 42,
+        "civil_date": "2019-10-15",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_days": 43,
+        "civil_date": "2019-10-16",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_days": 44,
+        "civil_date": "2019-10-17",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_days": 45,
+        "civil_date": "2019-10-18",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_days": 46,
+        "civil_date": "2019-10-19",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_days": 47,
+        "civil_date": "2019-10-20",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_days": 48,
+        "civil_date": "2019-10-21",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_days": 49,
+        "civil_date": "2019-10-22",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_days": 50,
+        "civil_date": "2019-10-23",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 51,
+        "civil_date": "2019-10-24",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_days": 52,
+        "civil_date": "2019-10-25",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_days": 53,
+        "civil_date": "2019-10-26",
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_days": 54,
+        "civil_date": "2019-10-27",
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_days": 55,
+        "civil_date": "2019-10-28",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_days": 56,
+        "civil_date": "2019-10-29",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_days": 57,
+        "civil_date": "2019-10-30",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_days": 58,
+        "civil_date": "2019-10-31",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_days": 59,
+        "civil_date": "2019-11-01",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 60,
+        "civil_date": "2019-11-02",
+        "ganzhi": "癸卯"
+      }
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "涣",
+    "target_hex": "巽",
+    "base_bits": "010011",
+    "target_bits": "011011",
+    "moving_positions": [
+      3
+    ]
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "涣",
+      "king_wen": 59,
+      "full_name": "风水涣",
+      "upper_trigram": "巽",
+      "lower_trigram": "坎",
+      "lines_bottom_up": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "target": {
+      "name": "巽",
+      "king_wen": 57,
+      "full_name": "巽为风",
+      "upper_trigram": "巽",
+      "lower_trigram": "巽",
+      "lines_bottom_up": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      3
+    ],
+    "source_chapter": 59,
+    "chapter_row": 58,
+    "hexagram_pair_numbers": [
+      59,
+      57
+    ],
+    "source_leaf": "KR3g0029_WYG_004-82a",
+    "printed_target": "㢲",
+    "header_note": null,
+    "reference_passage": "南國少子才略美好求我長女賤薄不與反得醜惡後乃大悔",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "焦氏易林文渊阁四库本，按本卦与之卦检索林辞。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_004.txt#L1471-L1472",
+    "source_volume_sha256": "9d07448f8e2dc5b32b78f2c3010571482510b600144efdb5eef5a8c32f377ab1"
+  }
+}

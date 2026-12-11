@@ -1,0 +1,288 @@
+{
+  "case_id": "XF195AAC6A6",
+  "method": "yilin",
+  "form": {
+    "case": "XF195AAC6A6",
+    "context": "一名考生申请进入一所大学就读，已针对这所学校的录取结果起卦。\n原盘年、月、日、时干支依次为壬寅、癸卯、辛酉、戊子。",
+    "questions": [
+      {
+        "id": "XF195AAC6A6Q",
+        "stem": "这次申请能被所问的大学录取吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "壬寅",
+    "year_branch": "寅",
+    "month_ganzhi": "癸卯",
+    "month_branch": "卯",
+    "day_ganzhi": "辛酉",
+    "day_branch": "酉",
+    "hour_ganzhi": "戊子",
+    "hour_branch": "子",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 3,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "癸酉"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 2,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 3,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 4,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 5,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 6,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 7,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 8,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 9,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 10,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_months": 11,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_months": 12,
+        "branch": "卯",
+        "ganzhi": "乙卯"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 2,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 3,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 4,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 5,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 6,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 7,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 8,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 9,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 10,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 11,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_years": 12,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      }
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "遁",
+    "target_hex": "否",
+    "base_bits": "001111",
+    "target_bits": "000111",
+    "moving_positions": [
+      3
+    ]
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "遁",
+      "king_wen": 33,
+      "full_name": "天山遁",
+      "upper_trigram": "乾",
+      "lower_trigram": "艮",
+      "lines_bottom_up": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "target": {
+      "name": "否",
+      "king_wen": 12,
+      "full_name": "天地否",
+      "upper_trigram": "乾",
+      "lower_trigram": "坤",
+      "lines_bottom_up": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      3
+    ],
+    "source_chapter": 33,
+    "chapter_row": 13,
+    "hexagram_pair_numbers": [
+      33,
+      12
+    ],
+    "source_leaf": "KR3g0029_WYG_003-12b",
+    "printed_target": "否",
+    "header_note": null,
+    "reference_passage": "海老水乾魚鼈蕭索髙落無澗獨有沙石",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "焦氏易林文渊阁四库本，按本卦与之卦检索林辞。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_003.txt#L220-L220",
+    "source_volume_sha256": "244eb0068ab386509554cc16d94a05a41ff32027c2be454b60973988992e7863"
+  }
+}

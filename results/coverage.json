@@ -1,0 +1,41 @@
+{
+  "edition": "1.1.0",
+  "original_event_count": 138,
+  "original_scored_facts": 161,
+  "new_original_events_since_v1": 35,
+  "new_scored_facts_since_v1": 49,
+  "reference_for_new_contests": {
+    "qimen-more": {
+      "qimen": {
+        "events": 4,
+        "questions": 18,
+        "champion_correct": 7
+      }
+    },
+    "liuyao-more": {
+      "liuyao": {
+        "events": 31,
+        "questions": 31,
+        "champion_correct": 10
+      }
+    }
+  },
+  "number_of_existing_events_represented_by_derived_charts": 132,
+  "derived_method_opportunities": {
+    "yizhan": 132,
+    "xiaochengtu": 132,
+    "yilin": 132,
+    "meihua_single": 56,
+    "daliuren": 51,
+    "xiaoliuren": 52,
+    "meihua_time": 52,
+    "qimen_time": 51,
+    "taiyi": 60
+  },
+  "total_derived_method_opportunities": 718,
+  "published_pilot100_sha256": "9ead1c688b00d1fdbc05c30f56485568c3ad285f555866b8875d7b99d9f6b136",
+  "pilot100_changed": false,
+  "ten_gods_source_events": 138,
+  "model_scores_transferred": false,
+  "human_champion_scores_transferred": false
+}

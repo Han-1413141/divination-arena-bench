@@ -1,0 +1,60 @@
+{
+  "schema": "1.1.0",
+  "methods": {
+    "yizhan": {
+      "manifest": "paired/yizhan/manifest.json",
+      "sha256": "e545d362d3dddb19a79f5d9cca6dc5f93a0e00acfe17ac891b7f08c48aceb386",
+      "cases": 132,
+      "scored_slots": 132
+    },
+    "xiaochengtu": {
+      "manifest": "paired/xiaochengtu/manifest.json",
+      "sha256": "bc5be8af9887b4c1f8cc24ed48b592d9b98fff7c297c0072da7df70c73f42ba9",
+      "cases": 132,
+      "scored_slots": 132
+    },
+    "yilin": {
+      "manifest": "paired/yilin/manifest.json",
+      "sha256": "6a8b6a05fe6f4ddec0ef5dd7770399e8a80505b264d89816c4f2f06a4ca988c9",
+      "cases": 132,
+      "scored_slots": 132
+    },
+    "meihua_single": {
+      "manifest": "paired/meihua_single/manifest.json",
+      "sha256": "dad162e66aa301ec27adeb0379d9f07c93a6659a24e85a60ecff82a2af86e327",
+      "cases": 56,
+      "scored_slots": 56
+    },
+    "daliuren": {
+      "manifest": "paired/daliuren/manifest.json",
+      "sha256": "72546f522d6244b4239a90794435ec431bc627ece8b982dbabe9f71c2f1ecdd2",
+      "cases": 51,
+      "scored_slots": 51
+    },
+    "xiaoliuren": {
+      "manifest": "paired/xiaoliuren/manifest.json",
+      "sha256": "9787a7fec441732857af5f7dc307ce27557d51bb51057a68e7decb44f14dbb64",
+      "cases": 52,
+      "scored_slots": 52
+    },
+    "meihua_time": {
+      "manifest": "paired/meihua_time/manifest.json",
+      "sha256": "ead62e158471f99baf96f734b1af66ac8193fec6b5b2d19dea2bcfcd9ac4b53d",
+      "cases": 52,
+      "scored_slots": 52
+    },
+    "qimen_time": {
+      "manifest": "paired/qimen_time/manifest.json",
+      "sha256": "0388e475659518f16f1732b518f5aab9983a880039c6a225897d9729749f5a9a",
+      "cases": 51,
+      "scored_slots": 51
+    },
+    "taiyi": {
+      "manifest": "paired/taiyi/manifest.json",
+      "sha256": "623f5a6f2f3f1684ab894ab1d0f40daf081551a510655b176c304ba947c5ffb5",
+      "cases": 60,
+      "scored_slots": 60
+    }
+  },
+  "scope": "同案转盘、事实问题不变。原赛冠军的成绩不转移到新方法。"
+}

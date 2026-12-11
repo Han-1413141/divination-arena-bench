@@ -292,13 +292,13 @@ def adjudicate(document, edition, case, slot, answer, rule):
     return votes[0]["hit"] if votes[0]["hit"]==votes[1]["hit"] else None
 
 
-def score(edition, submissions, key, decisions, method=None, include_champion=False):
+def score(edition, submissions, key, decisions, method=None, include_champion=False, scored_methods=METHODS):
     check(submissions["manifest_sha256"]==key["manifest_sha256"]==edition.sha256,"答卷或私有评分册未绑定本版清单")
     check(decisions is None or decisions["manifest_sha256"]==edition.sha256, "裁决文件未绑定本版清单")
     roster=set(edition.index)
     check(not (set(submissions["cases"])-roster), "答卷含未登记的案例")
     keys=key["cases"]
-    chosen=[m for m in METHODS if not method or m==method]
+    chosen=[m for m in scored_methods if not method or m==method]
     reports={}
     for m in chosen:
         states=Counter();details=[]; cases=0; champion_known=0;champion_hits=0;source_conditions=Counter()

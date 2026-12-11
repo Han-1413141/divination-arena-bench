@@ -1,0 +1,313 @@
+{
+  "case_id": "X01F2F7181D",
+  "method": "taiyi",
+  "form": {
+    "case": "X01F2F7181D",
+    "context": "求职者将参加当天的面试，询问这一次能不能成功。",
+    "questions": [
+      {
+        "id": "X01F2F7181DQ",
+        "stem": "求职者通过了当天的面试吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "辛丑",
+    "month_branch": "丑",
+    "day_ganzhi": "丙寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "乙未",
+    "hour_branch": "未",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ]
+  },
+  "chart": {
+    "count_mode": "hourly",
+    "lunar_year": null,
+    "accumulated_units": 32,
+    "bureau": 32,
+    "dun": "阳",
+    "cycle_index": 32,
+    "epoch": null,
+    "origin": "日序与时序入局，冬夏至换遁",
+    "palaces": {
+      "乾": 1,
+      "午": 2,
+      "艮": 3,
+      "卯": 4,
+      "酉": 6,
+      "坤": 7,
+      "子": 8,
+      "巽": 9
+    },
+    "stations": [
+      {
+        "station": "子",
+        "spirit": "地主"
+      },
+      {
+        "station": "丑",
+        "spirit": "阳德"
+      },
+      {
+        "station": "艮",
+        "spirit": "和德"
+      },
+      {
+        "station": "寅",
+        "spirit": "吕申"
+      },
+      {
+        "station": "卯",
+        "spirit": "高丛"
+      },
+      {
+        "station": "辰",
+        "spirit": "太阳"
+      },
+      {
+        "station": "巽",
+        "spirit": "大炅"
+      },
+      {
+        "station": "巳",
+        "spirit": "大神"
+      },
+      {
+        "station": "午",
+        "spirit": "大威"
+      },
+      {
+        "station": "未",
+        "spirit": "天道"
+      },
+      {
+        "station": "坤",
+        "spirit": "大武"
+      },
+      {
+        "station": "申",
+        "spirit": "武德"
+      },
+      {
+        "station": "酉",
+        "spirit": "太簇"
+      },
+      {
+        "station": "戌",
+        "spirit": "阴主"
+      },
+      {
+        "station": "乾",
+        "spirit": "阴德"
+      },
+      {
+        "station": "亥",
+        "spirit": "大义"
+      }
+    ],
+    "taiyi_palace": 3,
+    "sky_eye": "巳",
+    "sky_eye_name": "大神",
+    "plan_spirit": "未",
+    "strike_spirit": "子",
+    "strike_spirit_name": "地主",
+    "host_count": 25,
+    "guest_count": 8,
+    "host_general": 5,
+    "host_assistant": 5,
+    "guest_general": 8,
+    "guest_assistant": 4,
+    "source_check": {
+      "edition": "太乙秘书公开录文",
+      "compared_fields": 10,
+      "different_fields": [],
+      "unattested_fields": [],
+      "core_fields_agree_in_this_edition": true,
+      "formal_core_chart_blocked": false
+    }
+  },
+  "rule_version": "太乙时计，冬至后阳遁、夏至后阴遁。仅收十个核心字段与《太乙秘书》核对无异文、无缺项的局。"
+}

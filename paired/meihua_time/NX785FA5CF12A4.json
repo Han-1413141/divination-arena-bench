@@ -1,0 +1,741 @@
+{
+  "case_id": "NX785FA5CF12A4",
+  "method": "meihua_time",
+  "form": {
+    "case": "NX785FA5CF12A4",
+    "context": "女方想了解自己和现任男友的关系走向。\n原载农历正月初二。\n原盘年、月、日、时干支依次为辛丑、庚寅、壬辰、辛亥。",
+    "questions": [
+      {
+        "id": "NX785FA5CF12A4Q",
+        "kind": "binary",
+        "stem": "两人后来是否结婚？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "庚寅",
+    "month_branch": "寅",
+    "day_ganzhi": "壬辰",
+    "day_branch": "辰",
+    "hour_ganzhi": "辛亥",
+    "hour_branch": "亥",
+    "xun": "甲申",
+    "xun_empty": [
+      "午",
+      "未"
+    ],
+    "days_until_next_xun": 2,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "甲辰"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_months": 2,
+        "branch": "辰",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_months": 3,
+        "branch": "巳",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_months": 4,
+        "branch": "午",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_months": 5,
+        "branch": "未",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_months": 6,
+        "branch": "申",
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_months": 7,
+        "branch": "酉",
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_months": 8,
+        "branch": "戌",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_months": 9,
+        "branch": "亥",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_months": 10,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_months": 11,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_months": 12,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "辛丑",
+        "庚寅",
+        "壬辰",
+        "辛亥"
+      ],
+      "lunar_month_day_as_printed": "正月初二",
+      "xun_empty_as_printed": [
+        "午",
+        "未"
+      ],
+      "reference_days_60": [
+        {
+          "offset_days": 0,
+          "ganzhi": "壬辰",
+          "civil_date": "2021-02-13"
+        },
+        {
+          "offset_days": 1,
+          "ganzhi": "癸巳",
+          "civil_date": "2021-02-14"
+        },
+        {
+          "offset_days": 2,
+          "ganzhi": "甲午",
+          "civil_date": "2021-02-15"
+        },
+        {
+          "offset_days": 3,
+          "ganzhi": "乙未",
+          "civil_date": "2021-02-16"
+        },
+        {
+          "offset_days": 4,
+          "ganzhi": "丙申",
+          "civil_date": "2021-02-17"
+        },
+        {
+          "offset_days": 5,
+          "ganzhi": "丁酉",
+          "civil_date": "2021-02-18"
+        },
+        {
+          "offset_days": 6,
+          "ganzhi": "戊戌",
+          "civil_date": "2021-02-19"
+        },
+        {
+          "offset_days": 7,
+          "ganzhi": "己亥",
+          "civil_date": "2021-02-20"
+        },
+        {
+          "offset_days": 8,
+          "ganzhi": "庚子",
+          "civil_date": "2021-02-21"
+        },
+        {
+          "offset_days": 9,
+          "ganzhi": "辛丑",
+          "civil_date": "2021-02-22"
+        },
+        {
+          "offset_days": 10,
+          "ganzhi": "壬寅",
+          "civil_date": "2021-02-23"
+        },
+        {
+          "offset_days": 11,
+          "ganzhi": "癸卯",
+          "civil_date": "2021-02-24"
+        },
+        {
+          "offset_days": 12,
+          "ganzhi": "甲辰",
+          "civil_date": "2021-02-25"
+        },
+        {
+          "offset_days": 13,
+          "ganzhi": "乙巳",
+          "civil_date": "2021-02-26"
+        },
+        {
+          "offset_days": 14,
+          "ganzhi": "丙午",
+          "civil_date": "2021-02-27"
+        },
+        {
+          "offset_days": 15,
+          "ganzhi": "丁未",
+          "civil_date": "2021-02-28"
+        },
+        {
+          "offset_days": 16,
+          "ganzhi": "戊申",
+          "civil_date": "2021-03-01"
+        },
+        {
+          "offset_days": 17,
+          "ganzhi": "己酉",
+          "civil_date": "2021-03-02"
+        },
+        {
+          "offset_days": 18,
+          "ganzhi": "庚戌",
+          "civil_date": "2021-03-03"
+        },
+        {
+          "offset_days": 19,
+          "ganzhi": "辛亥",
+          "civil_date": "2021-03-04"
+        },
+        {
+          "offset_days": 20,
+          "ganzhi": "壬子",
+          "civil_date": "2021-03-05"
+        },
+        {
+          "offset_days": 21,
+          "ganzhi": "癸丑",
+          "civil_date": "2021-03-06"
+        },
+        {
+          "offset_days": 22,
+          "ganzhi": "甲寅",
+          "civil_date": "2021-03-07"
+        },
+        {
+          "offset_days": 23,
+          "ganzhi": "乙卯",
+          "civil_date": "2021-03-08"
+        },
+        {
+          "offset_days": 24,
+          "ganzhi": "丙辰",
+          "civil_date": "2021-03-09"
+        },
+        {
+          "offset_days": 25,
+          "ganzhi": "丁巳",
+          "civil_date": "2021-03-10"
+        },
+        {
+          "offset_days": 26,
+          "ganzhi": "戊午",
+          "civil_date": "2021-03-11"
+        },
+        {
+          "offset_days": 27,
+          "ganzhi": "己未",
+          "civil_date": "2021-03-12"
+        },
+        {
+          "offset_days": 28,
+          "ganzhi": "庚申",
+          "civil_date": "2021-03-13"
+        },
+        {
+          "offset_days": 29,
+          "ganzhi": "辛酉",
+          "civil_date": "2021-03-14"
+        },
+        {
+          "offset_days": 30,
+          "ganzhi": "壬戌",
+          "civil_date": "2021-03-15"
+        },
+        {
+          "offset_days": 31,
+          "ganzhi": "癸亥",
+          "civil_date": "2021-03-16"
+        },
+        {
+          "offset_days": 32,
+          "ganzhi": "甲子",
+          "civil_date": "2021-03-17"
+        },
+        {
+          "offset_days": 33,
+          "ganzhi": "乙丑",
+          "civil_date": "2021-03-18"
+        },
+        {
+          "offset_days": 34,
+          "ganzhi": "丙寅",
+          "civil_date": "2021-03-19"
+        },
+        {
+          "offset_days": 35,
+          "ganzhi": "丁卯",
+          "civil_date": "2021-03-20"
+        },
+        {
+          "offset_days": 36,
+          "ganzhi": "戊辰",
+          "civil_date": "2021-03-21"
+        },
+        {
+          "offset_days": 37,
+          "ganzhi": "己巳",
+          "civil_date": "2021-03-22"
+        },
+        {
+          "offset_days": 38,
+          "ganzhi": "庚午",
+          "civil_date": "2021-03-23"
+        },
+        {
+          "offset_days": 39,
+          "ganzhi": "辛未",
+          "civil_date": "2021-03-24"
+        },
+        {
+          "offset_days": 40,
+          "ganzhi": "壬申",
+          "civil_date": "2021-03-25"
+        },
+        {
+          "offset_days": 41,
+          "ganzhi": "癸酉",
+          "civil_date": "2021-03-26"
+        },
+        {
+          "offset_days": 42,
+          "ganzhi": "甲戌",
+          "civil_date": "2021-03-27"
+        },
+        {
+          "offset_days": 43,
+          "ganzhi": "乙亥",
+          "civil_date": "2021-03-28"
+        },
+        {
+          "offset_days": 44,
+          "ganzhi": "丙子",
+          "civil_date": "2021-03-29"
+        },
+        {
+          "offset_days": 45,
+          "ganzhi": "丁丑",
+          "civil_date": "2021-03-30"
+        },
+        {
+          "offset_days": 46,
+          "ganzhi": "戊寅",
+          "civil_date": "2021-03-31"
+        },
+        {
+          "offset_days": 47,
+          "ganzhi": "己卯",
+          "civil_date": "2021-04-01"
+        },
+        {
+          "offset_days": 48,
+          "ganzhi": "庚辰",
+          "civil_date": "2021-04-02"
+        },
+        {
+          "offset_days": 49,
+          "ganzhi": "辛巳",
+          "civil_date": "2021-04-03"
+        },
+        {
+          "offset_days": 50,
+          "ganzhi": "壬午",
+          "civil_date": "2021-04-04"
+        },
+        {
+          "offset_days": 51,
+          "ganzhi": "癸未",
+          "civil_date": "2021-04-05"
+        },
+        {
+          "offset_days": 52,
+          "ganzhi": "甲申",
+          "civil_date": "2021-04-06"
+        },
+        {
+          "offset_days": 53,
+          "ganzhi": "乙酉",
+          "civil_date": "2021-04-07"
+        },
+        {
+          "offset_days": 54,
+          "ganzhi": "丙戌",
+          "civil_date": "2021-04-08"
+        },
+        {
+          "offset_days": 55,
+          "ganzhi": "丁亥",
+          "civil_date": "2021-04-09"
+        },
+        {
+          "offset_days": 56,
+          "ganzhi": "戊子",
+          "civil_date": "2021-04-10"
+        },
+        {
+          "offset_days": 57,
+          "ganzhi": "己丑",
+          "civil_date": "2021-04-11"
+        },
+        {
+          "offset_days": 58,
+          "ganzhi": "庚寅",
+          "civil_date": "2021-04-12"
+        },
+        {
+          "offset_days": 59,
+          "ganzhi": "辛卯",
+          "civil_date": "2021-04-13"
+        }
+      ],
+      "reference_months_13": [
+        {
+          "offset_months": 0,
+          "ganzhi": "庚寅"
+        },
+        {
+          "offset_months": 1,
+          "ganzhi": "辛卯"
+        },
+        {
+          "offset_months": 2,
+          "ganzhi": "壬辰"
+        },
+        {
+          "offset_months": 3,
+          "ganzhi": "癸巳"
+        },
+        {
+          "offset_months": 4,
+          "ganzhi": "甲午"
+        },
+        {
+          "offset_months": 5,
+          "ganzhi": "乙未"
+        },
+        {
+          "offset_months": 6,
+          "ganzhi": "丙申"
+        },
+        {
+          "offset_months": 7,
+          "ganzhi": "丁酉"
+        },
+        {
+          "offset_months": 8,
+          "ganzhi": "戊戌"
+        },
+        {
+          "offset_months": 9,
+          "ganzhi": "己亥"
+        },
+        {
+          "offset_months": 10,
+          "ganzhi": "庚子"
+        },
+        {
+          "offset_months": 11,
+          "ganzhi": "辛丑"
+        },
+        {
+          "offset_months": 12,
+          "ganzhi": "壬寅"
+        }
+      ],
+      "civil_date_as_printed": "2021-02-13"
+    }
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "小畜",
+        "full_name": "风天小畜",
+        "upper": "巽",
+        "lower": "乾",
+        "bits_bottom_up": "111011",
+        "upper_element": "木",
+        "lower_element": "金"
+      },
+      "mutual": {
+        "name": "睽",
+        "full_name": "火泽睽",
+        "upper": "离",
+        "lower": "兑",
+        "bits_bottom_up": "110101",
+        "upper_element": "火",
+        "lower_element": "金"
+      },
+      "changed": {
+        "name": "大畜",
+        "full_name": "山天大畜",
+        "upper": "艮",
+        "lower": "乾",
+        "bits_bottom_up": "111001",
+        "upper_element": "土",
+        "lower_element": "金"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 5,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "復自道，何其咎，吉。"
+      },
+      {
+        "position": 2,
+        "line_name": "九二",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "牽復，吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "車說輹，夫妻反目。"
+      },
+      {
+        "position": 4,
+        "line_name": "六四",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "有孚，血去惕出，无咎。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阴",
+        "moving": true,
+        "text": "有孚攣如，富以其鄰。"
+      },
+      {
+        "position": 6,
+        "line_name": "上九",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "既雨既處，尚得載，婦貞厲，月幾望，君子征凶。"
+      }
+    ],
+    "relations": {
+      "body": "乾",
+      "body_half": "下",
+      "body_element": "金",
+      "use": "巽",
+      "use_half": "上",
+      "use_element": "木",
+      "changed_use": "艮",
+      "changed_use_element": "土",
+      "base_relation": "体克用",
+      "changed_relation": "变用生体",
+      "mutual_upper_relation": "上互克体",
+      "mutual_lower_relation": "体与下互比和"
+    },
+    "calendar": {
+      "day_ganzhi": "壬辰",
+      "hour_branch": "亥",
+      "season_for_lookup": "春",
+      "seasonal_prosperous": [
+        "震",
+        "巽"
+      ],
+      "seasonal_weak": [
+        "坤",
+        "艮"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "癸巳"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "甲午"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "乙未"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "丙申"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "丁酉"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "戊戌"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "己亥"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "庚子"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "辛丑"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "壬寅"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "癸卯"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "甲辰"
+        }
+      ]
+    }
+  },
+  "rule_version": "《梅花易数》卷一，农历年支、月、日、时起卦。"
+}

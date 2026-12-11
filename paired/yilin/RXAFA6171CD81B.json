@@ -1,0 +1,305 @@
+{
+  "case_id": "RXAFA6171CD81B",
+  "method": "yilin",
+  "form": {
+    "case": "RXAFA6171CD81B",
+    "context": "问事时，两人仍在交往。\n原盘年、月、日、时干支依次为辛丑、辛丑、甲申、己巳。\n原盘仅列干支，未载公历日期。",
+    "questions": [
+      {
+        "id": "RXAFA6171CD81BQ",
+        "kind": "binary",
+        "stem": "这段关系后来是否以分手告终？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "辛丑",
+    "month_branch": "丑",
+    "day_ganzhi": "甲申",
+    "day_branch": "申",
+    "hour_ganzhi": "己巳",
+    "hour_branch": "巳",
+    "xun": "甲申",
+    "xun_empty": [
+      "午",
+      "未"
+    ],
+    "days_until_next_xun": 10,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "丙申"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "辛丑",
+        "辛丑",
+        "甲申",
+        "己巳"
+      ],
+      "civil_datetime_as_printed": null,
+      "lunar_month_day_as_printed": null,
+      "xun_empty_as_printed": [
+        "午",
+        "未"
+      ]
+    },
+    "printed_calendar_notes": [
+      "原盘仅列干支，未载公历日期。"
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "屯",
+    "target_hex": "比",
+    "base_bits": "100010",
+    "target_bits": "000010",
+    "moving_positions": [
+      1
+    ]
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "屯",
+      "king_wen": 3,
+      "full_name": "水雷屯",
+      "upper_trigram": "坎",
+      "lower_trigram": "震",
+      "lines_bottom_up": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "target": {
+      "name": "比",
+      "king_wen": 8,
+      "full_name": "水地比",
+      "upper_trigram": "坎",
+      "lower_trigram": "坤",
+      "lines_bottom_up": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      1
+    ],
+    "source_chapter": 3,
+    "chapter_row": 8,
+    "hexagram_pair_numbers": [
+      3,
+      8
+    ],
+    "source_leaf": "KR3g0029_WYG_001-11b",
+    "printed_target": "比",
+    "header_note": null,
+    "reference_passage": "獐鹿逐牧飽歸其居反還次舍無有疾故",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "焦氏易林文渊阁四库本，按本卦与之卦检索林辞。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_001.txt#L198-L198",
+    "source_volume_sha256": "4c8ac7793a733323f1e43d6de2bfe744b2cd08cb7906955179e4c2e40aca3153"
+  }
+}

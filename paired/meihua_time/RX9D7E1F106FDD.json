@@ -1,0 +1,371 @@
+{
+  "case_id": "RX9D7E1F106FDD",
+  "method": "meihua_time",
+  "form": {
+    "case": "RX9D7E1F106FDD",
+    "context": "招标结果产生后，排名第二的一方提出质疑。",
+    "questions": [
+      {
+        "id": "RX9D7E1F106FDDQ",
+        "kind": "binary",
+        "stem": "这次质疑是否对招标结果产生了实际影响？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "壬寅",
+    "year_branch": "寅",
+    "month_ganzhi": "己酉",
+    "month_branch": "酉",
+    "day_ganzhi": "丙寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "壬辰",
+    "hour_branch": "辰",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 2,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 3,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 4,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_months": 5,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_months": 6,
+        "branch": "卯",
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_months": 7,
+        "branch": "辰",
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_months": 8,
+        "branch": "巳",
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_months": 9,
+        "branch": "午",
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_months": 10,
+        "branch": "未",
+        "ganzhi": "己未"
+      },
+      {
+        "offset_months": 11,
+        "branch": "申",
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_months": 12,
+        "branch": "酉",
+        "ganzhi": "辛酉"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 2,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 3,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 4,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 5,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 6,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 7,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 8,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 9,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 10,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 11,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_years": 12,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      }
+    ]
+  },
+  "chart": {
+    "method": "meihua",
+    "version": "meihua-1.0.0",
+    "hexagrams": {
+      "base": {
+        "name": "咸",
+        "full_name": "泽山咸",
+        "upper": "兑",
+        "lower": "艮",
+        "bits_bottom_up": "001110",
+        "upper_element": "金",
+        "lower_element": "土"
+      },
+      "mutual": {
+        "name": "姤",
+        "full_name": "天风姤",
+        "upper": "乾",
+        "lower": "巽",
+        "bits_bottom_up": "011111",
+        "upper_element": "金",
+        "lower_element": "木"
+      },
+      "changed": {
+        "name": "革",
+        "full_name": "泽火革",
+        "upper": "兑",
+        "lower": "离",
+        "bits_bottom_up": "101110",
+        "upper_element": "金",
+        "lower_element": "火"
+      },
+      "mutual_basis": "本卦"
+    },
+    "moving_line": 1,
+    "lines": [
+      {
+        "position": 1,
+        "line_name": "初六",
+        "before": "阴",
+        "after": "阳",
+        "moving": true,
+        "text": "咸其拇。"
+      },
+      {
+        "position": 2,
+        "line_name": "六二",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "咸其腓，凶，居吉。"
+      },
+      {
+        "position": 3,
+        "line_name": "九三",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "咸其股，執其隨，往吝。"
+      },
+      {
+        "position": 4,
+        "line_name": "九四",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "貞吉悔亡，憧憧往來，朋從爾思。"
+      },
+      {
+        "position": 5,
+        "line_name": "九五",
+        "before": "阳",
+        "after": "阳",
+        "moving": false,
+        "text": "咸其脢，无悔。"
+      },
+      {
+        "position": 6,
+        "line_name": "上六",
+        "before": "阴",
+        "after": "阴",
+        "moving": false,
+        "text": "咸其輔，頰，舌。"
+      }
+    ],
+    "relations": {
+      "body": "兑",
+      "body_half": "上",
+      "body_element": "金",
+      "use": "艮",
+      "use_half": "下",
+      "use_element": "土",
+      "changed_use": "离",
+      "changed_use_element": "火",
+      "base_relation": "用生体",
+      "changed_relation": "变用克体",
+      "mutual_upper_relation": "体与上互比和",
+      "mutual_lower_relation": "体克下互"
+    },
+    "calendar": {
+      "day_ganzhi": "丙寅",
+      "hour_branch": "辰",
+      "season_for_lookup": "秋",
+      "seasonal_prosperous": [
+        "乾",
+        "兑"
+      ],
+      "seasonal_weak": [
+        "震",
+        "巽"
+      ]
+    },
+    "timing": {
+      "following_twelve_days": [
+        {
+          "days_after": 1,
+          "ganzhi": "丁卯"
+        },
+        {
+          "days_after": 2,
+          "ganzhi": "戊辰"
+        },
+        {
+          "days_after": 3,
+          "ganzhi": "己巳"
+        },
+        {
+          "days_after": 4,
+          "ganzhi": "庚午"
+        },
+        {
+          "days_after": 5,
+          "ganzhi": "辛未"
+        },
+        {
+          "days_after": 6,
+          "ganzhi": "壬申"
+        },
+        {
+          "days_after": 7,
+          "ganzhi": "癸酉"
+        },
+        {
+          "days_after": 8,
+          "ganzhi": "甲戌"
+        },
+        {
+          "days_after": 9,
+          "ganzhi": "乙亥"
+        },
+        {
+          "days_after": 10,
+          "ganzhi": "丙子"
+        },
+        {
+          "days_after": 11,
+          "ganzhi": "丁丑"
+        },
+        {
+          "days_after": 12,
+          "ganzhi": "戊寅"
+        }
+      ]
+    }
+  },
+  "rule_version": "《梅花易数》卷一，农历年支、月、日、时起卦。"
+}

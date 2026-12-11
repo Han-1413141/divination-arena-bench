@@ -1,0 +1,647 @@
+{
+  "case_id": "X030E68E789",
+  "method": "yizhan",
+  "form": {
+    "case": "X030E68E789",
+    "context": "一位问事人替客户询问某次项目投标的结果。\n原盘年、月、日、时干支依次为壬寅、癸卯、己未、庚午。",
+    "questions": [
+      {
+        "id": "X030E68E789Q",
+        "stem": "客户此次投标能成功吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "壬寅",
+    "year_branch": "寅",
+    "month_ganzhi": "癸卯",
+    "month_branch": "卯",
+    "day_ganzhi": "己未",
+    "day_branch": "未",
+    "hour_ganzhi": "庚午",
+    "hour_branch": "午",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 5,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "辛未"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 2,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 3,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 4,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 5,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 6,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 7,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 8,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 9,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 10,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_months": 11,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_months": 12,
+        "branch": "卯",
+        "ganzhi": "乙卯"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 2,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 3,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 4,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 5,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 6,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 7,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 8,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 9,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 10,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 11,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_years": 12,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      }
+    ]
+  },
+  "casting": {
+    "line_order": "自初爻至上爻",
+    "values": [
+      7,
+      9,
+      7,
+      7,
+      6,
+      8
+    ],
+    "evidence": "根据原载本卦、之卦与动爻逐位回推。未记载实际投掷面或揲蓍操作。"
+  },
+  "chart": {
+    "version": "yizhan-1.0.0",
+    "method": "yizhan",
+    "input": {
+      "base_hex": "大壮",
+      "changed_hex": "革",
+      "moving_lines": [
+        2,
+        5
+      ]
+    },
+    "base": {
+      "name": "大壮",
+      "full_name": "雷天大壮",
+      "king_wen": 34,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111100"
+    },
+    "nuclear": {
+      "name": "夬",
+      "full_name": "泽天夬",
+      "king_wen": 43,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "乾",
+      "lower_image": "天",
+      "bits_bottom_up": "111110"
+    },
+    "changed": {
+      "name": "革",
+      "full_name": "泽火革",
+      "king_wen": 49,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101110"
+    },
+    "complement": {
+      "name": "观",
+      "full_name": "风地观",
+      "king_wen": 20,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "坤",
+      "lower_image": "地",
+      "bits_bottom_up": "000011"
+    },
+    "reversed": {
+      "name": "遁",
+      "full_name": "天山遁",
+      "king_wen": 33,
+      "upper": "乾",
+      "upper_image": "天",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001111"
+    },
+    "moving_positions": [
+      2,
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "壯于趾，征凶，有孚。",
+        "changed_text": "鞏用黃牛之革。"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "usual_6_to_9_value": 9,
+        "changed_polarity": "阴",
+        "base_text": "貞吉。",
+        "changed_text": "已日乃革之，征吉，无咎。"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "小人用壯，君子用罔，貞厲。羝羊觸藩，羸其角。",
+        "changed_text": "征凶，貞厲，革言三就，有孚。"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "貞吉悔亡，藩決不羸，壯于大轝之腹。",
+        "changed_text": "悔亡，有孚改命，吉。"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": true,
+        "usual_6_to_9_value": 6,
+        "changed_polarity": "阳",
+        "base_text": "喪羊于易，无悔。",
+        "changed_text": "大人虎變，未占有孚。"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "usual_6_to_9_value": 8,
+        "changed_polarity": "阴",
+        "base_text": "羝羊觸藩，不能退，不能遂，无攸利，艱則吉。",
+        "changed_text": "君子豹變，小人革面，征凶，居貞吉。"
+      }
+    ],
+    "relations": {
+      "base": [
+        {
+          "position": 1,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 5,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 2,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 3,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "position": 1,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 5,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 2,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 3,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            }
+          ]
+        }
+      ]
+    },
+    "texts": {
+      "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+      "base_judgment": "利貞。",
+      "changed_judgment": "已日乃孚，元亨。利貞。悔亡。",
+      "base_lines": [
+        "壯于趾，征凶，有孚。",
+        "貞吉。",
+        "小人用壯，君子用罔，貞厲。羝羊觸藩，羸其角。",
+        "貞吉悔亡，藩決不羸，壯于大轝之腹。",
+        "喪羊于易，无悔。",
+        "羝羊觸藩，不能退，不能遂，无攸利，艱則吉。"
+      ],
+      "changed_lines": [
+        "鞏用黃牛之革。",
+        "已日乃革之，征吉，无咎。",
+        "征凶，貞厲，革言三就，有孚。",
+        "悔亡，有孚改命，吉。",
+        "大人虎變，未占有孚。",
+        "君子豹變，小人革面，征凶，居貞吉。"
+      ],
+      "all_moving_special": null
+    }
+  },
+  "rule_version": {
+    "plugin_version": "yi-qimen/1.0",
+    "chart_version": "yizhan-1.0.0",
+    "rule": "《周易》今本，六九变爻。"
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》各对应篇章贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "提取卦辞、爻辞，按爻序排列，去标记并保留原繁体；页面并列异体取首读。",
+    "sources": [
+      {
+        "title": "周易/大壯",
+        "revid": 10646529,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10646529",
+        "sha256_wikitext": "cddc93eed027f6a988901d305169ec51ba9b38c783b14488de6f1b141aec868b"
+      },
+      {
+        "title": "周易/革",
+        "revid": 10643173,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10643173",
+        "sha256_wikitext": "095de39170ac0e2407fbebd131f3957b08f13d1aeea25eed4f331aa672fde643"
+      }
+    ]
+  }
+}

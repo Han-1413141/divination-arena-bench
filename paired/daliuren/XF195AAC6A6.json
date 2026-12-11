@@ -1,0 +1,391 @@
+{
+  "case_id": "XF195AAC6A6",
+  "method": "daliuren",
+  "form": {
+    "case": "XF195AAC6A6",
+    "context": "一名考生申请进入一所大学就读，已针对这所学校的录取结果起卦。",
+    "questions": [
+      {
+        "id": "XF195AAC6A6Q",
+        "stem": "这次申请能被所问的大学录取吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "壬寅",
+    "year_branch": "寅",
+    "month_ganzhi": "癸卯",
+    "month_branch": "卯",
+    "day_ganzhi": "辛酉",
+    "day_branch": "酉",
+    "hour_ganzhi": "戊子",
+    "hour_branch": "子",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 3,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "癸酉"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 2,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 3,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 4,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 5,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 6,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 7,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 8,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 9,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 10,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_months": 11,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_months": 12,
+        "branch": "卯",
+        "ganzhi": "乙卯"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 2,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 3,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 4,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 5,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 6,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 7,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 8,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 9,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 10,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 11,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_years": 12,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      }
+    ]
+  },
+  "chart": {
+    "general_rule": "liuren_daquan",
+    "noble_origin": "寅",
+    "day_markers": {
+      "day_horse": "亥",
+      "ding_horse": "巳",
+      "day_virtue": "巳",
+      "day_prosperity": "酉",
+      "day_blade": "戌",
+      "day_ghosts": [
+        "巳",
+        "午"
+      ],
+      "heaven_horse": "申"
+    },
+    "day_gz": "辛酉",
+    "hour_branch": "子",
+    "month_general": "亥",
+    "day_night": "night",
+    "xunkong": [
+      "子",
+      "丑"
+    ],
+    "heaven_earth": [
+      {
+        "earth": "子",
+        "heaven": "亥",
+        "general": "玄武",
+        "hidden_stem": "癸",
+        "five_rat_stem": "己",
+        "kin": "子孙",
+        "xunkong": false
+      },
+      {
+        "earth": "丑",
+        "heaven": "子",
+        "general": "太阴",
+        "hidden_stem": null,
+        "five_rat_stem": "戊",
+        "kin": "子孙",
+        "xunkong": true
+      },
+      {
+        "earth": "寅",
+        "heaven": "丑",
+        "general": "天后",
+        "hidden_stem": null,
+        "five_rat_stem": "己",
+        "kin": "父母",
+        "xunkong": true
+      },
+      {
+        "earth": "卯",
+        "heaven": "寅",
+        "general": "贵人",
+        "hidden_stem": "甲",
+        "five_rat_stem": "庚",
+        "kin": "妻财",
+        "xunkong": false
+      },
+      {
+        "earth": "辰",
+        "heaven": "卯",
+        "general": "螣蛇",
+        "hidden_stem": "乙",
+        "five_rat_stem": "辛",
+        "kin": "妻财",
+        "xunkong": false
+      },
+      {
+        "earth": "巳",
+        "heaven": "辰",
+        "general": "朱雀",
+        "hidden_stem": "丙",
+        "five_rat_stem": "壬",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "午",
+        "heaven": "巳",
+        "general": "六合",
+        "hidden_stem": "丁",
+        "five_rat_stem": "癸",
+        "kin": "官鬼",
+        "xunkong": false
+      },
+      {
+        "earth": "未",
+        "heaven": "午",
+        "general": "勾陈",
+        "hidden_stem": "戊",
+        "five_rat_stem": "甲",
+        "kin": "官鬼",
+        "xunkong": false
+      },
+      {
+        "earth": "申",
+        "heaven": "未",
+        "general": "青龙",
+        "hidden_stem": "己",
+        "five_rat_stem": "乙",
+        "kin": "父母",
+        "xunkong": false
+      },
+      {
+        "earth": "酉",
+        "heaven": "申",
+        "general": "天空",
+        "hidden_stem": "庚",
+        "five_rat_stem": "丙",
+        "kin": "兄弟",
+        "xunkong": false
+      },
+      {
+        "earth": "戌",
+        "heaven": "酉",
+        "general": "白虎",
+        "hidden_stem": "辛",
+        "five_rat_stem": "丁",
+        "kin": "兄弟",
+        "xunkong": false
+      },
+      {
+        "earth": "亥",
+        "heaven": "戌",
+        "general": "太常",
+        "hidden_stem": "壬",
+        "five_rat_stem": "戊",
+        "kin": "父母",
+        "xunkong": false
+      }
+    ],
+    "lessons": [
+      {
+        "n": 1,
+        "lower": "辛",
+        "upper": "酉",
+        "general": "白虎"
+      },
+      {
+        "n": 2,
+        "lower": "酉",
+        "upper": "申",
+        "general": "天空"
+      },
+      {
+        "n": 3,
+        "lower": "酉",
+        "upper": "申",
+        "general": "天空"
+      },
+      {
+        "n": 4,
+        "lower": "申",
+        "upper": "未",
+        "general": "青龙"
+      }
+    ],
+    "course": "别责",
+    "transmissions": [
+      {
+        "branch": "丑",
+        "hidden_stem": null,
+        "xunkong": true,
+        "general": "天后",
+        "kin": "父母"
+      },
+      {
+        "branch": "酉",
+        "hidden_stem": "辛",
+        "xunkong": false,
+        "general": "白虎",
+        "kin": "兄弟"
+      },
+      {
+        "branch": "酉",
+        "hidden_stem": "辛",
+        "xunkong": false,
+        "general": "白虎",
+        "kin": "兄弟"
+      }
+    ]
+  },
+  "rule_version": "《六壬大全》九宗门，按中气换将，卯至申支用昼贵；沿原盘日柱。"
+}

@@ -1,0 +1,221 @@
+{
+  "case_id": "X19FB6C24B6",
+  "method": "xiaoliuren",
+  "form": {
+    "case": "X19FB6C24B6",
+    "context": "问事人持有一项金融投资，次日就会知道盈亏结果。",
+    "questions": [
+      {
+        "id": "X19FB6C24B6Q",
+        "stem": "这笔将于次日出结果的投资能挣钱吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "癸巳",
+    "month_branch": "巳",
+    "day_ganzhi": "戊午",
+    "day_branch": "午",
+    "hour_ganzhi": "甲寅",
+    "hour_branch": "寅",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 6,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "己未"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "庚午"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "午",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_months": 2,
+        "branch": "未",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_months": 3,
+        "branch": "申",
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_months": 4,
+        "branch": "酉",
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_months": 5,
+        "branch": "戌",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_months": 6,
+        "branch": "亥",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_months": 7,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_months": 8,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_months": 9,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 10,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 11,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 12,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ]
+  },
+  "chart": {
+    "hour_branch": "寅",
+    "palaces": [
+      "大安",
+      "留连",
+      "速喜",
+      "赤口",
+      "小吉",
+      "空亡"
+    ],
+    "month_palace": "速喜",
+    "day_palace": "大安",
+    "hour_palace": "速喜"
+  },
+  "rule_version": "《玉匣记》六壬时课，农历月、日、原时支顺数六宫。"
+}

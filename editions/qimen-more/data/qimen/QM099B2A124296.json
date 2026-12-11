@@ -1,0 +1,251 @@
+{
+  "case_id": "QM099B2A124296",
+  "method": "qimen",
+  "form": {
+    "case": "QM099B2A124296",
+    "context": "当事人准备外出，在出门时起局。",
+    "instructions": "按各问要求给一个判断。可说明依据；只按作答内容评分。",
+    "questions": [
+      {
+        "id": "Q1",
+        "kind": "choice",
+        "stem": "这次外出的主要目的是什么？",
+        "options": [
+          "缴费",
+          "还款",
+          "做美容或美发",
+          "购物",
+          "办理贷款",
+          "请客吃饭"
+        ]
+      },
+      {
+        "id": "Q2",
+        "kind": "short",
+        "stem": "当事人去了什么类型的地方？原想做的事办成了吗？实际还做了什么？"
+      },
+      {
+        "id": "Q3",
+        "kind": "short",
+        "stem": "这趟外出实际花了多少元？按十元取整。"
+      },
+      {
+        "id": "Q4",
+        "kind": "choice",
+        "stem": "当事人与谁同行？",
+        "options": [
+          "子女",
+          "长辈",
+          "配偶",
+          "独自出门",
+          "同事"
+        ]
+      },
+      {
+        "id": "Q5",
+        "kind": "choice",
+        "stem": "当事人事后怎样评价这次外出的结果？",
+        "options": [
+          "一般",
+          "不满意",
+          "很满意"
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "calendar": {
+      "clock": "2010-03-14T10:21:00+08:00",
+      "year_month_day_hour": [
+        "庚寅",
+        "己卯",
+        "癸亥",
+        "丁巳"
+      ],
+      "lunar_date": "二〇一〇年正月廿九",
+      "solar_term": "惊蜇",
+      "yuan": "下元",
+      "dun": "阳",
+      "ju": 4,
+      "xun_head": "甲寅",
+      "hidden_jia_stem": "癸",
+      "void_by_pillar": [
+        "午未",
+        "申酉",
+        "子丑",
+        "子丑"
+      ],
+      "source_method": "置闰排宫",
+      "chief_star": "天英",
+      "chief_star_palace": 1,
+      "chief_door": "景",
+      "chief_door_palace": 3,
+      "clock_basis": "公历时刻与盘上真太阳时表记相同，原软件经度设置为东经116.38度，事件地点未明示。"
+    },
+    "palaces": [
+      {
+        "palace": 1,
+        "printed_rows": [
+          "壬 值符 ○",
+          "天英 癸",
+          "伤门 丁",
+          "白虎"
+        ],
+        "hidden_stem": "壬",
+        "sky_god": "值符",
+        "hour_void": true,
+        "horse": false,
+        "star": "天英",
+        "sky_stem": "癸",
+        "door": "伤",
+        "earth_stem": "丁",
+        "earth_god": "白虎"
+      },
+      {
+        "palace": 2,
+        "printed_rows": [
+          "癸 玄武",
+          "天任 壬",
+          "开门 丙 禽 己",
+          "螣蛇"
+        ],
+        "hidden_stem": "癸",
+        "sky_god": "玄武",
+        "hour_void": false,
+        "horse": false,
+        "star": "天任",
+        "sky_stem": "壬",
+        "door": "开",
+        "earth_stem": "丙",
+        "hosted_earth_stem": "己",
+        "earth_god": "螣蛇"
+      },
+      {
+        "palace": 3,
+        "printed_rows": [
+          "丁 太阴",
+          "天柱 辛",
+          "景门 乙",
+          "九地"
+        ],
+        "hidden_stem": "丁",
+        "sky_god": "太阴",
+        "hour_void": false,
+        "horse": false,
+        "star": "天柱",
+        "sky_stem": "辛",
+        "door": "景",
+        "earth_stem": "乙",
+        "earth_god": "九地"
+      },
+      {
+        "palace": 4,
+        "printed_rows": [
+          "丙 六合",
+          "天心 庚",
+          "死门 戊",
+          "九天"
+        ],
+        "hidden_stem": "丙",
+        "sky_god": "六合",
+        "hour_void": false,
+        "horse": false,
+        "star": "天心",
+        "sky_stem": "庚",
+        "door": "死",
+        "earth_stem": "戊",
+        "earth_god": "九天"
+      },
+      {
+        "palace": 5,
+        "printed_rows": [
+          "乙",
+          "",
+          "己",
+          ""
+        ],
+        "hidden_stem": "乙",
+        "earth_stem": "己"
+      },
+      {
+        "palace": 6,
+        "printed_rows": [
+          "戊 九天 马",
+          "天辅 戊",
+          "生门 庚",
+          "六合"
+        ],
+        "hidden_stem": "戊",
+        "sky_god": "九天",
+        "hour_void": false,
+        "horse": true,
+        "star": "天辅",
+        "sky_stem": "戊",
+        "door": "生",
+        "earth_stem": "庚",
+        "earth_god": "六合"
+      },
+      {
+        "palace": 7,
+        "printed_rows": [
+          "己 九地",
+          "天冲 乙",
+          "休门 辛",
+          "太阴"
+        ],
+        "hidden_stem": "己",
+        "sky_god": "九地",
+        "hour_void": false,
+        "horse": false,
+        "star": "天冲",
+        "sky_stem": "乙",
+        "door": "休",
+        "earth_stem": "辛",
+        "earth_god": "太阴"
+      },
+      {
+        "palace": 8,
+        "printed_rows": [
+          "庚 螣蛇 ○",
+          "天芮 丙 禽 己",
+          "杜门 壬",
+          "玄武"
+        ],
+        "hidden_stem": "庚",
+        "sky_god": "螣蛇",
+        "hour_void": true,
+        "horse": false,
+        "star": "天芮",
+        "sky_stem": "丙",
+        "hosted_sky_stem": "己",
+        "door": "杜",
+        "earth_stem": "壬",
+        "earth_god": "玄武"
+      },
+      {
+        "palace": 9,
+        "printed_rows": [
+          "辛 白虎",
+          "天蓬 丁",
+          "惊门 癸",
+          "值符"
+        ],
+        "hidden_stem": "辛",
+        "sky_god": "白虎",
+        "hour_void": false,
+        "horse": false,
+        "star": "天蓬",
+        "sky_stem": "丁",
+        "door": "惊",
+        "earth_stem": "癸",
+        "earth_god": "值符"
+      }
+    ],
+    "orientation": "上南下北；宫号依洛书。",
+    "void_palaces": [
+      1,
+      8
+    ],
+    "horse_palace": 6
+  }
+}

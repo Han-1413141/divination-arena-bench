@@ -1,0 +1,384 @@
+{
+  "case_id": "RX297137514B66",
+  "method": "meihua_single",
+  "form": {
+    "case": "RX297137514B66",
+    "context": "应试者参加了一家国有企业的招聘考试。\n原盘年、月、日、时干支依次为壬寅、壬子、丁酉、辛亥。\n起卦时间为2022-12-10 21:16，农历冬月十七。",
+    "questions": [
+      {
+        "id": "RX297137514B66Q",
+        "kind": "binary",
+        "stem": "应试者最终是否通过这次招聘进入该单位？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "壬寅",
+    "year_branch": "寅",
+    "month_ganzhi": "壬子",
+    "month_branch": "子",
+    "day_ganzhi": "丁酉",
+    "day_branch": "酉",
+    "hour_ganzhi": "辛亥",
+    "hour_branch": "亥",
+    "xun": "甲午",
+    "xun_empty": [
+      "辰",
+      "巳"
+    ],
+    "days_until_next_xun": 7,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "己酉"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_months": 2,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_months": 3,
+        "branch": "卯",
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_months": 4,
+        "branch": "辰",
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_months": 5,
+        "branch": "巳",
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_months": 6,
+        "branch": "午",
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_months": 7,
+        "branch": "未",
+        "ganzhi": "己未"
+      },
+      {
+        "offset_months": 8,
+        "branch": "申",
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_months": 9,
+        "branch": "酉",
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_months": 10,
+        "branch": "戌",
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_months": 11,
+        "branch": "亥",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_months": 12,
+        "branch": "子",
+        "ganzhi": "甲子"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 2,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 3,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 4,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 5,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 6,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 7,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 8,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 9,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 10,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 11,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_years": 12,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      }
+    ],
+    "source_time_observations": {
+      "four_pillars": [
+        "壬寅",
+        "壬子",
+        "丁酉",
+        "辛亥"
+      ],
+      "civil_datetime_as_printed": "2022-12-10T21:16",
+      "lunar_month_day_as_printed": "冬月十七",
+      "next_12_civil_dates": [
+        {
+          "offset_days": 1,
+          "ganzhi": "戊戌",
+          "civil_date": "2022-12-11"
+        },
+        {
+          "offset_days": 2,
+          "ganzhi": "己亥",
+          "civil_date": "2022-12-12"
+        },
+        {
+          "offset_days": 3,
+          "ganzhi": "庚子",
+          "civil_date": "2022-12-13"
+        },
+        {
+          "offset_days": 4,
+          "ganzhi": "辛丑",
+          "civil_date": "2022-12-14"
+        },
+        {
+          "offset_days": 5,
+          "ganzhi": "壬寅",
+          "civil_date": "2022-12-15"
+        },
+        {
+          "offset_days": 6,
+          "ganzhi": "癸卯",
+          "civil_date": "2022-12-16"
+        },
+        {
+          "offset_days": 7,
+          "ganzhi": "甲辰",
+          "civil_date": "2022-12-17"
+        },
+        {
+          "offset_days": 8,
+          "ganzhi": "乙巳",
+          "civil_date": "2022-12-18"
+        },
+        {
+          "offset_days": 9,
+          "ganzhi": "丙午",
+          "civil_date": "2022-12-19"
+        },
+        {
+          "offset_days": 10,
+          "ganzhi": "丁未",
+          "civil_date": "2022-12-20"
+        },
+        {
+          "offset_days": 11,
+          "ganzhi": "戊申",
+          "civil_date": "2022-12-21"
+        },
+        {
+          "offset_days": 12,
+          "ganzhi": "己酉",
+          "civil_date": "2022-12-22"
+        }
+      ],
+      "xun_empty_as_printed": [
+        "辰",
+        "巳"
+      ]
+    },
+    "printed_calendar_notes": [
+      "起卦时间为2022-12-10 21:16，农历冬月十七。"
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "噬嗑",
+    "target_hex": "颐",
+    "base_bits": "100101",
+    "target_bits": "100001",
+    "moving_positions": [
+      4
+    ]
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "噬嗑",
+      "full_name": "火雷噬嗑",
+      "bits_bottom_up": "100101",
+      "upper": "离",
+      "lower": "震"
+    },
+    "changed": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "bits_bottom_up": "100001",
+      "upper": "艮",
+      "lower": "震"
+    },
+    "moving_position": 4,
+    "mutual": {
+      "name": "蹇",
+      "full_name": "水山蹇",
+      "bits_bottom_up": "001010",
+      "upper": "坎",
+      "lower": "艮"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "体生对方"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "艮",
+        "element": "土",
+        "relation_to_body": "体克对方"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "坎",
+        "element": "水",
+        "relation_to_body": "对方生体"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "艮",
+        "element": "土",
+        "relation_to_body": "体克对方"
+      }
+    },
+    "month_qi": {
+      "month_branch": "子",
+      "group": "冬",
+      "vigorous": [
+        "坎"
+      ],
+      "weak": [
+        "离"
+      ],
+      "source": "原盘月建，《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。辰戌丑未单列。"
+    },
+    "scope": "据同一原占已成六爻卦与唯一动位，列体、用、体互、用互、变用及生克。未采用梅花原生起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "《梅花易数》唯一动爻体用互变法，引用原六爻成卦。"
+  },
+  "rule_sources": [
+    "https://zh.wikisource.org/w/index.php?oldid=13881655",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+  ]
+}

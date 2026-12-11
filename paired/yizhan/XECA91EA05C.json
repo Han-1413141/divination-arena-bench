@@ -1,0 +1,965 @@
+{
+  "case_id": "XECA91EA05C",
+  "method": "yizhan",
+  "form": {
+    "case": "XECA91EA05C",
+    "context": "一名申请人计划在所问日期办理开户。\n原盘年、月、日、时干支依次为己亥、辛未、壬戌、庚戌。\n【历表】\n原盘公历起卦时间为2019-07-24 19:40。下表按各公历日白天的日干支列示。\n原题指定办理开户的日期为公历2019年8月30日。\n2019-07-25 癸亥、2019-07-26 甲子、2019-07-27 乙丑、2019-07-28 丙寅、2019-07-29 丁卯、2019-07-30 戊辰、2019-07-31 己巳、2019-08-01 庚午、2019-08-02 辛未、2019-08-03 壬申\n2019-08-04 癸酉、2019-08-05 甲戌、2019-08-06 乙亥、2019-08-07 丙子、2019-08-08 丁丑、2019-08-09 戊寅、2019-08-10 己卯、2019-08-11 庚辰、2019-08-12 辛巳、2019-08-13 壬午\n2019-08-14 癸未、2019-08-15 甲申、2019-08-16 乙酉、2019-08-17 丙戌、2019-08-18 丁亥、2019-08-19 戊子、2019-08-20 己丑、2019-08-21 庚寅、2019-08-22 辛卯、2019-08-23 壬辰\n2019-08-24 癸巳、2019-08-25 甲午、2019-08-26 乙未、2019-08-27 丙申、2019-08-28 丁酉、2019-08-29 戊戌、2019-08-30 己亥、2019-08-31 庚子、2019-09-01 辛丑、2019-09-02 壬寅\n2019-09-03 癸卯、2019-09-04 甲辰、2019-09-05 乙巳、2019-09-06 丙午、2019-09-07 丁未、2019-09-08 戊申、2019-09-09 己酉、2019-09-10 庚戌、2019-09-11 辛亥、2019-09-12 壬子\n2019-09-13 癸丑、2019-09-14 甲寅、2019-09-15 乙卯、2019-09-16 丙辰、2019-09-17 丁巳、2019-09-18 戊午、2019-09-19 己未、2019-09-20 庚申、2019-09-21 辛酉、2019-09-22 壬戌",
+    "questions": [
+      {
+        "id": "XECA91EA05CQ",
+        "stem": "在所问日期去开户能成功吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "辛未",
+    "month_branch": "未",
+    "day_ganzhi": "壬戌",
+    "day_branch": "戌",
+    "hour_ganzhi": "庚戌",
+    "hour_branch": "戌",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 2,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "civil_date": "2019-07-25",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 2,
+        "civil_date": "2019-07-26",
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 3,
+        "civil_date": "2019-07-27",
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 4,
+        "civil_date": "2019-07-28",
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 5,
+        "civil_date": "2019-07-29",
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 6,
+        "civil_date": "2019-07-30",
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 7,
+        "civil_date": "2019-07-31",
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 8,
+        "civil_date": "2019-08-01",
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 9,
+        "civil_date": "2019-08-02",
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 10,
+        "civil_date": "2019-08-03",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 11,
+        "civil_date": "2019-08-04",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 12,
+        "civil_date": "2019-08-05",
+        "ganzhi": "甲戌"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "申",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_months": 2,
+        "branch": "酉",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_months": 3,
+        "branch": "戌",
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_months": 4,
+        "branch": "亥",
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_months": 5,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 6,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 7,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 8,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 9,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 10,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 11,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 12,
+        "branch": "未",
+        "ganzhi": "癸未"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "cast_local_civil_datetime": "2019-07-24T19:40",
+    "cast_day_boundary": "原盘时刻未落在晚子时",
+    "reference_day_convention": "起卦公历日期后的第1至第60个自然日，按各日正午的干支排列。",
+    "reference_days_60": [
+      {
+        "offset_days": 1,
+        "civil_date": "2019-07-25",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 2,
+        "civil_date": "2019-07-26",
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 3,
+        "civil_date": "2019-07-27",
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 4,
+        "civil_date": "2019-07-28",
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 5,
+        "civil_date": "2019-07-29",
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 6,
+        "civil_date": "2019-07-30",
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 7,
+        "civil_date": "2019-07-31",
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 8,
+        "civil_date": "2019-08-01",
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 9,
+        "civil_date": "2019-08-02",
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 10,
+        "civil_date": "2019-08-03",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 11,
+        "civil_date": "2019-08-04",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 12,
+        "civil_date": "2019-08-05",
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 13,
+        "civil_date": "2019-08-06",
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 14,
+        "civil_date": "2019-08-07",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 15,
+        "civil_date": "2019-08-08",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 16,
+        "civil_date": "2019-08-09",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_days": 17,
+        "civil_date": "2019-08-10",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_days": 18,
+        "civil_date": "2019-08-11",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_days": 19,
+        "civil_date": "2019-08-12",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_days": 20,
+        "civil_date": "2019-08-13",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_days": 21,
+        "civil_date": "2019-08-14",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_days": 22,
+        "civil_date": "2019-08-15",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_days": 23,
+        "civil_date": "2019-08-16",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_days": 24,
+        "civil_date": "2019-08-17",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_days": 25,
+        "civil_date": "2019-08-18",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_days": 26,
+        "civil_date": "2019-08-19",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_days": 27,
+        "civil_date": "2019-08-20",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_days": 28,
+        "civil_date": "2019-08-21",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_days": 29,
+        "civil_date": "2019-08-22",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_days": 30,
+        "civil_date": "2019-08-23",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_days": 31,
+        "civil_date": "2019-08-24",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 32,
+        "civil_date": "2019-08-25",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_days": 33,
+        "civil_date": "2019-08-26",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_days": 34,
+        "civil_date": "2019-08-27",
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_days": 35,
+        "civil_date": "2019-08-28",
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_days": 36,
+        "civil_date": "2019-08-29",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_days": 37,
+        "civil_date": "2019-08-30",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_days": 38,
+        "civil_date": "2019-08-31",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_days": 39,
+        "civil_date": "2019-09-01",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_days": 40,
+        "civil_date": "2019-09-02",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 41,
+        "civil_date": "2019-09-03",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 42,
+        "civil_date": "2019-09-04",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 43,
+        "civil_date": "2019-09-05",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 44,
+        "civil_date": "2019-09-06",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 45,
+        "civil_date": "2019-09-07",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 46,
+        "civil_date": "2019-09-08",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 47,
+        "civil_date": "2019-09-09",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 48,
+        "civil_date": "2019-09-10",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 49,
+        "civil_date": "2019-09-11",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 50,
+        "civil_date": "2019-09-12",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 51,
+        "civil_date": "2019-09-13",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 52,
+        "civil_date": "2019-09-14",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_days": 53,
+        "civil_date": "2019-09-15",
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_days": 54,
+        "civil_date": "2019-09-16",
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_days": 55,
+        "civil_date": "2019-09-17",
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_days": 56,
+        "civil_date": "2019-09-18",
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_days": 57,
+        "civil_date": "2019-09-19",
+        "ganzhi": "己未"
+      },
+      {
+        "offset_days": 58,
+        "civil_date": "2019-09-20",
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 59,
+        "civil_date": "2019-09-21",
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_days": 60,
+        "civil_date": "2019-09-22",
+        "ganzhi": "壬戌"
+      }
+    ],
+    "question_target_civil_date": "2019-08-30"
+  },
+  "casting": {
+    "line_order": "自初爻至上爻",
+    "values": [
+      7,
+      8,
+      7,
+      9,
+      6,
+      8
+    ],
+    "evidence": "根据原载本卦、之卦与动爻逐位回推。未记载实际投掷面或揲蓍操作。"
+  },
+  "chart": {
+    "version": "yizhan-1.0.0",
+    "method": "yizhan",
+    "input": {
+      "base_hex": "丰",
+      "changed_hex": "既济",
+      "moving_lines": [
+        4,
+        5
+      ]
+    },
+    "base": {
+      "name": "丰",
+      "full_name": "雷火丰",
+      "king_wen": 55,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101100"
+    },
+    "nuclear": {
+      "name": "大过",
+      "full_name": "泽风大过",
+      "king_wen": 28,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011110"
+    },
+    "changed": {
+      "name": "既济",
+      "full_name": "水火既济",
+      "king_wen": 63,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "离",
+      "lower_image": "火",
+      "bits_bottom_up": "101010"
+    },
+    "complement": {
+      "name": "涣",
+      "full_name": "风水涣",
+      "king_wen": 59,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "坎",
+      "lower_image": "水",
+      "bits_bottom_up": "010011"
+    },
+    "reversed": {
+      "name": "旅",
+      "full_name": "火山旅",
+      "king_wen": 56,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001101"
+    },
+    "moving_positions": [
+      4,
+      5
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初九",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "遇其配主，雖旬无咎，往有尚。",
+        "changed_text": "曳其輪，濡其尾，无咎。"
+      },
+      {
+        "position": 2,
+        "title": "六二",
+        "polarity": "阴",
+        "moving": false,
+        "usual_6_to_9_value": 8,
+        "changed_polarity": "阴",
+        "base_text": "豐其蔀，日中見斗，往得疑疾，有孚發若，吉。",
+        "changed_text": "婦喪其茀，勿逐，七日得。"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "豐其沛，日中見沬，折其右肱，无咎。",
+        "changed_text": "高宗伐鬼方，三年克之，小人勿用。"
+      },
+      {
+        "position": 4,
+        "title": "九四",
+        "polarity": "阳",
+        "moving": true,
+        "usual_6_to_9_value": 9,
+        "changed_polarity": "阴",
+        "base_text": "豐其蔀，日中見斗，遇其夷主，吉。",
+        "changed_text": "繻有衣袽，終日戒。"
+      },
+      {
+        "position": 5,
+        "title": "六五",
+        "polarity": "阴",
+        "moving": true,
+        "usual_6_to_9_value": 6,
+        "changed_polarity": "阳",
+        "base_text": "來章，有慶譽，吉。",
+        "changed_text": "東鄰殺牛，不如西鄰之禴祭，實受其福。"
+      },
+      {
+        "position": 6,
+        "title": "上六",
+        "polarity": "阴",
+        "moving": false,
+        "usual_6_to_9_value": 8,
+        "changed_polarity": "阴",
+        "base_text": "豐其屋，蔀其家，窺其戶，闃其无人，三歲不觌，凶。",
+        "changed_text": "濡其首，厲。"
+      }
+    ],
+    "relations": {
+      "base": [
+        {
+          "position": 1,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 5,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 2,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 3,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "position": 1,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 4,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 5,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 1,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 2,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 3,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            }
+          ]
+        }
+      ]
+    },
+    "texts": {
+      "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+      "base_judgment": "亨。王假之，勿憂，宜日中。",
+      "changed_judgment": "亨小。利貞。初吉終亂。",
+      "base_lines": [
+        "遇其配主，雖旬无咎，往有尚。",
+        "豐其蔀，日中見斗，往得疑疾，有孚發若，吉。",
+        "豐其沛，日中見沬，折其右肱，无咎。",
+        "豐其蔀，日中見斗，遇其夷主，吉。",
+        "來章，有慶譽，吉。",
+        "豐其屋，蔀其家，窺其戶，闃其无人，三歲不觌，凶。"
+      ],
+      "changed_lines": [
+        "曳其輪，濡其尾，无咎。",
+        "婦喪其茀，勿逐，七日得。",
+        "高宗伐鬼方，三年克之，小人勿用。",
+        "繻有衣袽，終日戒。",
+        "東鄰殺牛，不如西鄰之禴祭，實受其福。",
+        "濡其首，厲。"
+      ],
+      "all_moving_special": null
+    }
+  },
+  "rule_version": {
+    "plugin_version": "yi-qimen/1.0",
+    "chart_version": "yizhan-1.0.0",
+    "rule": "《周易》今本，六九变爻。"
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》各对应篇章贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "提取卦辞、爻辞，按爻序排列，去标记并保留原繁体；页面并列异体取首读。",
+    "sources": [
+      {
+        "title": "周易/豐",
+        "revid": 10645290,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10645290",
+        "sha256_wikitext": "decc267b9a05f7779a16ca01bc00fce9bff4e650fd3b1195d0f97d91297df302"
+      },
+      {
+        "title": "周易/既濟",
+        "revid": 2572417,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2572417",
+        "sha256_wikitext": "e9099522d8013177a9316c8fc499a10b80d50edd18b3401cbd79b2d31ab58d78"
+      }
+    ]
+  }
+}

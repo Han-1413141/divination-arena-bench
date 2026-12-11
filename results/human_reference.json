@@ -18,18 +18,18 @@
   },
   "collection": {
     "liuyao": {
-      "cases": 101,
-      "questions": 101,
-      "champion_correct": 80,
-      "champion_covered": 101,
-      "champion_accuracy": 0.7920792079207921
+      "cases": 132,
+      "questions": 132,
+      "champion_correct": 90,
+      "champion_covered": 132,
+      "champion_accuracy": 0.6818181818181818
     },
     "qimen": {
-      "cases": 2,
-      "questions": 11,
-      "champion_correct": 6,
-      "champion_covered": 11,
-      "champion_accuracy": 0.5454545454545454
+      "cases": 6,
+      "questions": 29,
+      "champion_correct": 13,
+      "champion_covered": 29,
+      "champion_accuracy": 0.4482758620689655
     }
   },
   "by_edition": {
@@ -65,6 +65,24 @@
         "champion_correct": 12,
         "champion_covered": 12,
         "champion_accuracy": 1.0
+      }
+    },
+    "editions/qimen-more": {
+      "qimen": {
+        "cases": 4,
+        "questions": 18,
+        "champion_correct": 7,
+        "champion_covered": 18,
+        "champion_accuracy": 0.3888888888888889
+      }
+    },
+    "editions/liuyao-more": {
+      "liuyao": {
+        "cases": 31,
+        "questions": 31,
+        "champion_correct": 10,
+        "champion_covered": 31,
+        "champion_accuracy": 0.3225806451612903
       }
     }
   },

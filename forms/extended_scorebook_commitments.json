@@ -1,0 +1,75 @@
+{
+  "algorithm": "SHA-256(nonce32 || 0x00 || compact canonical UTF-8 JSON with sorted keys)",
+  "editions": {
+    "original/赛事主卷": {
+      "manifest_sha256": "575a2ae756b59eabd5d854fdab58fb777c477288b957fce91b865569d7b9bfec",
+      "case_count": 67,
+      "commitment": "6562cedba735fa894c608ae40d9272266216bc5d56652de12aae7c94a361463a"
+    },
+    "original/liuyao-24": {
+      "manifest_sha256": "010e40d91bf5fd94e2e9f89429b6729d59edad67ffb8e21d8e697ee50465c5b1",
+      "case_count": 24,
+      "commitment": "995bc9ec0c98d869279c5d7f58dd35c35d22cd127335ffaf675e6223e95554ed"
+    },
+    "original/liuyao-additional": {
+      "manifest_sha256": "dcc3ce20b70d1f9e138f9f2a8e3b12672e6248e578c1c1713bba5574054b6d24",
+      "case_count": 12,
+      "commitment": "f7d1d35f67f954e27dbc9c5616d38bee51c7d903eb03331fc90e0eb672e3bd00"
+    },
+    "original/qimen-more": {
+      "manifest_sha256": "e995ee2a335c85d3cd4fc8be6dfea4029b3d8aa9a32ea4d429ccc42358144857",
+      "case_count": 4,
+      "commitment": "dde0b8155a4fa84a8807aa47a97a578d7adf60a8d902a825346ee6faf33e84cb"
+    },
+    "original/liuyao-more": {
+      "manifest_sha256": "988980d0ae240e09afb8ce44a0bcfdfb377311712a60c21440680ac2bbdd572f",
+      "case_count": 31,
+      "commitment": "30c5ae6eb334f585bc2e5f60eb67145000cbad66f953d897bf2de555660c717a"
+    },
+    "paired/yizhan": {
+      "manifest_sha256": "e545d362d3dddb19a79f5d9cca6dc5f93a0e00acfe17ac891b7f08c48aceb386",
+      "case_count": 132,
+      "commitment": "d9becefd137d6703fd8b72111b1a111a39b3bfa86bbaacc0b5dad887c549656b"
+    },
+    "paired/xiaochengtu": {
+      "manifest_sha256": "bc5be8af9887b4c1f8cc24ed48b592d9b98fff7c297c0072da7df70c73f42ba9",
+      "case_count": 132,
+      "commitment": "6cde550585d2e05a7eb112508e9095aa417c9002d0c6290c3b40f588a1ffe66a"
+    },
+    "paired/yilin": {
+      "manifest_sha256": "6a8b6a05fe6f4ddec0ef5dd7770399e8a80505b264d89816c4f2f06a4ca988c9",
+      "case_count": 132,
+      "commitment": "771637438cd43a06287a25c9c3ab6b1012bae93df879b44411608ae925b30a48"
+    },
+    "paired/meihua_single": {
+      "manifest_sha256": "dad162e66aa301ec27adeb0379d9f07c93a6659a24e85a60ecff82a2af86e327",
+      "case_count": 56,
+      "commitment": "c4c52d545442622022b01e14b43479dd9dc9b113f72c15e25e6d8b8b4e97ca71"
+    },
+    "paired/daliuren": {
+      "manifest_sha256": "72546f522d6244b4239a90794435ec431bc627ece8b982dbabe9f71c2f1ecdd2",
+      "case_count": 51,
+      "commitment": "dc57e5e9d70afea599d42393beea660d68530787a2b4848e82409c86aafae27d"
+    },
+    "paired/xiaoliuren": {
+      "manifest_sha256": "9787a7fec441732857af5f7dc307ce27557d51bb51057a68e7decb44f14dbb64",
+      "case_count": 52,
+      "commitment": "e11aec772a04eb26615837643011858b563f767901e941fa73e72559b1de02ec"
+    },
+    "paired/meihua_time": {
+      "manifest_sha256": "ead62e158471f99baf96f734b1af66ac8193fec6b5b2d19dea2bcfcd9ac4b53d",
+      "case_count": 52,
+      "commitment": "729494c1d0f7dd5b9317f7b00968dec18f12e544196273f689a6c8c9f272cffc"
+    },
+    "paired/qimen_time": {
+      "manifest_sha256": "0388e475659518f16f1732b518f5aab9983a880039c6a225897d9729749f5a9a",
+      "case_count": 51,
+      "commitment": "270ac7746fcbe371acc912fe59eb8e417b4eef7984058fd235b443125bd5ec1f"
+    },
+    "paired/taiyi": {
+      "manifest_sha256": "623f5a6f2f3f1684ab894ab1d0f40daf081551a510655b176c304ba947c5ffb5",
+      "case_count": 60,
+      "commitment": "344944cdab3a1e35d4bcb7f92075d487bc2d3773765816b398706d7ee71f8ac2"
+    }
+  }
+}

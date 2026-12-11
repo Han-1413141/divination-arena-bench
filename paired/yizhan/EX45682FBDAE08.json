@@ -1,0 +1,1111 @@
+{
+  "case_id": "EX45682FBDAE08",
+  "method": "yizhan",
+  "form": {
+    "case": "EX45682FBDAE08",
+    "context": "项目款的申请材料已在月初提交，尚在等待签字。\n原盘年、月、日、时干支依次为壬寅、壬子、辛丑、乙未。\n【原题时间和历表】\n原盘未标公历年月日，有两个匹配历日。表中两种历法对照都保留。\n应期请给一个月支和一个日支，如另有确定的公历月日也可使用。下表按原盘起卦日为第0日，同列两种历法对照的正午月建；日期表只供查阅，不限定事发时间。\n第0日 辛丑（壬子月）、第1日 壬寅（壬子月）、第2日 癸卯（壬子月）、第3日 甲辰（壬子月）、第4日 乙巳（壬子月）、第5日 丙午（壬子月）、第6日 丁未（壬子月）、第7日 戊申（壬子月）\n第8日 己酉（癸丑或壬子月）、第9日 庚戌（癸丑或壬子月）、第10日 辛亥（癸丑或壬子月）、第11日 壬子（癸丑或壬子月）、第12日 癸丑（癸丑或壬子月）、第13日 甲寅（癸丑或壬子月）、第14日 乙卯（癸丑或壬子月）、第15日 丙辰（癸丑或壬子月）\n第16日 丁巳（癸丑或壬子月）、第17日 戊午（癸丑或壬子月）、第18日 己未（癸丑或壬子月）、第19日 庚申（癸丑或壬子月）、第20日 辛酉（癸丑或壬子月）、第21日 壬戌（癸丑或壬子月）、第22日 癸亥（癸丑或壬子月）、第23日 甲子（癸丑月）\n第24日 乙丑（癸丑月）、第25日 丙寅（癸丑月）、第26日 丁卯（癸丑月）、第27日 戊辰（癸丑月）、第28日 己巳（癸丑月）、第29日 庚午（癸丑月）、第30日 辛未（癸丑月）、第31日 壬申（癸丑月）\n第32日 癸酉（癸丑月）、第33日 甲戌（癸丑月）、第34日 乙亥（癸丑月）、第35日 丙子（癸丑月）、第36日 丁丑（癸丑月）、第37日 戊寅（癸丑月）、第38日 己卯（甲寅或癸丑月）、第39日 庚辰（甲寅或癸丑月）\n第40日 辛巳（甲寅或癸丑月）、第41日 壬午（甲寅或癸丑月）、第42日 癸未（甲寅或癸丑月）、第43日 甲申（甲寅或癸丑月）、第44日 乙酉（甲寅或癸丑月）、第45日 丙戌（甲寅或癸丑月）、第46日 丁亥（甲寅或癸丑月）、第47日 戊子（甲寅或癸丑月）\n第48日 己丑（甲寅或癸丑月）、第49日 庚寅（甲寅或癸丑月）、第50日 辛卯（甲寅或癸丑月）、第51日 壬辰（甲寅或癸丑月）、第52日 癸巳（甲寅月）、第53日 甲午（甲寅月）、第54日 乙未（甲寅月）、第55日 丙申（甲寅月）\n第56日 丁酉（甲寅月）、第57日 戊戌（甲寅月）、第58日 己亥（甲寅月）、第59日 庚子（甲寅月）、第60日 辛丑（甲寅月）",
+    "questions": [
+      {
+        "id": "EX45682FBDAE08Q",
+        "kind": "short",
+        "stem": "这笔项目款什么时候到账？",
+        "asked_unit": "按照原题所问的每个事实给一个判断"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "壬寅",
+    "year_branch": "寅",
+    "month_ganzhi": "壬子",
+    "month_branch": "子",
+    "day_ganzhi": "辛丑",
+    "day_branch": "丑",
+    "hour_ganzhi": "乙未",
+    "hour_branch": "未",
+    "xun": "甲午",
+    "xun_empty": [
+      "辰",
+      "巳"
+    ],
+    "days_until_next_xun": 3,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "癸丑"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_months": 2,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_months": 3,
+        "branch": "卯",
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_months": 4,
+        "branch": "辰",
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_months": 5,
+        "branch": "巳",
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_months": 6,
+        "branch": "午",
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_months": 7,
+        "branch": "未",
+        "ganzhi": "己未"
+      },
+      {
+        "offset_months": 8,
+        "branch": "申",
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_months": 9,
+        "branch": "酉",
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_months": 10,
+        "branch": "戌",
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_months": 11,
+        "branch": "亥",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_months": 12,
+        "branch": "子",
+        "ganzhi": "甲子"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 2,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 3,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 4,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 5,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 6,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 7,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 8,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 9,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 10,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 11,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_years": 12,
+        "branch": "寅",
+        "ganzhi": "甲寅"
+      }
+    ],
+    "competition_calendar": {
+      "calendar_timezone": "UTC+08:00",
+      "solar_month_convention": "各公历日正午的节令月建，交节日内各时刻可能分属两个月建。",
+      "basis": "原图只标四柱。按1900年至发题日检索相符公历日。",
+      "civil_date_ambiguous": true,
+      "relative_days_0_to_60": [
+        {
+          "offset_days": 0,
+          "day_ganzhi": "辛丑",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 1,
+          "day_ganzhi": "壬寅",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 2,
+          "day_ganzhi": "癸卯",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 3,
+          "day_ganzhi": "甲辰",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 4,
+          "day_ganzhi": "乙巳",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 5,
+          "day_ganzhi": "丙午",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 6,
+          "day_ganzhi": "丁未",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 7,
+          "day_ganzhi": "戊申",
+          "possible_month_ganzhi_at_noon": [
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 8,
+          "day_ganzhi": "己酉",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 9,
+          "day_ganzhi": "庚戌",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 10,
+          "day_ganzhi": "辛亥",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 11,
+          "day_ganzhi": "壬子",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 12,
+          "day_ganzhi": "癸丑",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 13,
+          "day_ganzhi": "甲寅",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 14,
+          "day_ganzhi": "乙卯",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 15,
+          "day_ganzhi": "丙辰",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 16,
+          "day_ganzhi": "丁巳",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 17,
+          "day_ganzhi": "戊午",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 18,
+          "day_ganzhi": "己未",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 19,
+          "day_ganzhi": "庚申",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 20,
+          "day_ganzhi": "辛酉",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 21,
+          "day_ganzhi": "壬戌",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 22,
+          "day_ganzhi": "癸亥",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑",
+            "壬子"
+          ]
+        },
+        {
+          "offset_days": 23,
+          "day_ganzhi": "甲子",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 24,
+          "day_ganzhi": "乙丑",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 25,
+          "day_ganzhi": "丙寅",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 26,
+          "day_ganzhi": "丁卯",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 27,
+          "day_ganzhi": "戊辰",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 28,
+          "day_ganzhi": "己巳",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 29,
+          "day_ganzhi": "庚午",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 30,
+          "day_ganzhi": "辛未",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 31,
+          "day_ganzhi": "壬申",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 32,
+          "day_ganzhi": "癸酉",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 33,
+          "day_ganzhi": "甲戌",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 34,
+          "day_ganzhi": "乙亥",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 35,
+          "day_ganzhi": "丙子",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 36,
+          "day_ganzhi": "丁丑",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 37,
+          "day_ganzhi": "戊寅",
+          "possible_month_ganzhi_at_noon": [
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 38,
+          "day_ganzhi": "己卯",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 39,
+          "day_ganzhi": "庚辰",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 40,
+          "day_ganzhi": "辛巳",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 41,
+          "day_ganzhi": "壬午",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 42,
+          "day_ganzhi": "癸未",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 43,
+          "day_ganzhi": "甲申",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 44,
+          "day_ganzhi": "乙酉",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 45,
+          "day_ganzhi": "丙戌",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 46,
+          "day_ganzhi": "丁亥",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 47,
+          "day_ganzhi": "戊子",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 48,
+          "day_ganzhi": "己丑",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 49,
+          "day_ganzhi": "庚寅",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 50,
+          "day_ganzhi": "辛卯",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 51,
+          "day_ganzhi": "壬辰",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅",
+            "癸丑"
+          ]
+        },
+        {
+          "offset_days": 52,
+          "day_ganzhi": "癸巳",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 53,
+          "day_ganzhi": "甲午",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 54,
+          "day_ganzhi": "乙未",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 55,
+          "day_ganzhi": "丙申",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 56,
+          "day_ganzhi": "丁酉",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 57,
+          "day_ganzhi": "戊戌",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 58,
+          "day_ganzhi": "己亥",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 59,
+          "day_ganzhi": "庚子",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        },
+        {
+          "offset_days": 60,
+          "day_ganzhi": "辛丑",
+          "possible_month_ganzhi_at_noon": [
+            "甲寅"
+          ]
+        }
+      ]
+    }
+  },
+  "casting": {
+    "line_order": "自初爻至上爻",
+    "values": [
+      8,
+      9,
+      7,
+      8,
+      7,
+      9
+    ],
+    "evidence": "根据原载本卦、之卦与动爻逐位回推。未记载实际投掷面或揲蓍操作。"
+  },
+  "chart": {
+    "version": "yizhan-1.0.0",
+    "method": "yizhan",
+    "input": {
+      "base_hex": "巽",
+      "changed_hex": "蹇",
+      "moving_lines": [
+        2,
+        6
+      ]
+    },
+    "base": {
+      "name": "巽",
+      "full_name": "巽为风",
+      "king_wen": 57,
+      "upper": "巽",
+      "upper_image": "风",
+      "lower": "巽",
+      "lower_image": "风",
+      "bits_bottom_up": "011011"
+    },
+    "nuclear": {
+      "name": "睽",
+      "full_name": "火泽睽",
+      "king_wen": 38,
+      "upper": "离",
+      "upper_image": "火",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110101"
+    },
+    "changed": {
+      "name": "蹇",
+      "full_name": "水山蹇",
+      "king_wen": 39,
+      "upper": "坎",
+      "upper_image": "水",
+      "lower": "艮",
+      "lower_image": "山",
+      "bits_bottom_up": "001010"
+    },
+    "complement": {
+      "name": "震",
+      "full_name": "震为雷",
+      "king_wen": 51,
+      "upper": "震",
+      "upper_image": "雷",
+      "lower": "震",
+      "lower_image": "雷",
+      "bits_bottom_up": "100100"
+    },
+    "reversed": {
+      "name": "兑",
+      "full_name": "兑为泽",
+      "king_wen": 58,
+      "upper": "兑",
+      "upper_image": "泽",
+      "lower": "兑",
+      "lower_image": "泽",
+      "bits_bottom_up": "110110"
+    },
+    "moving_positions": [
+      2,
+      6
+    ],
+    "lines": [
+      {
+        "position": 1,
+        "title": "初六",
+        "polarity": "阴",
+        "moving": false,
+        "usual_6_to_9_value": 8,
+        "changed_polarity": "阴",
+        "base_text": "進退，利武人之貞。",
+        "changed_text": "往蹇，來譽。"
+      },
+      {
+        "position": 2,
+        "title": "九二",
+        "polarity": "阳",
+        "moving": true,
+        "usual_6_to_9_value": 9,
+        "changed_polarity": "阴",
+        "base_text": "巽在牀下，用史巫紛若，吉无咎。",
+        "changed_text": "王臣蹇蹇，匪躬之故。"
+      },
+      {
+        "position": 3,
+        "title": "九三",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "頻巽，吝。",
+        "changed_text": "往蹇來反。"
+      },
+      {
+        "position": 4,
+        "title": "六四",
+        "polarity": "阴",
+        "moving": false,
+        "usual_6_to_9_value": 8,
+        "changed_polarity": "阴",
+        "base_text": "悔亡，田獲三品。",
+        "changed_text": "往蹇來連。"
+      },
+      {
+        "position": 5,
+        "title": "九五",
+        "polarity": "阳",
+        "moving": false,
+        "usual_6_to_9_value": 7,
+        "changed_polarity": "阳",
+        "base_text": "貞吉悔亡，无不利。无初有終，先庚三日，後庚三日，吉。",
+        "changed_text": "大蹇朋來。"
+      },
+      {
+        "position": 6,
+        "title": "上九",
+        "polarity": "阳",
+        "moving": true,
+        "usual_6_to_9_value": 9,
+        "changed_polarity": "阴",
+        "base_text": "巽在牀下，喪其資斧，貞凶。",
+        "changed_text": "往蹇來碩，吉；利見大人。"
+      }
+    ],
+    "relations": {
+      "base": [
+        {
+          "position": 1,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": false,
+          "central": true,
+          "paired_position": 5,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 2,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 3,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "position": 1,
+          "matches_position_polarity": false,
+          "central": false,
+          "paired_position": 4,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 5,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 1,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": false,
+              "soft_against_firm": null
+            },
+            {
+              "position": 3,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 6,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 2,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 4,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 1,
+          "response": false,
+          "neighbours": [
+            {
+              "position": 3,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            },
+            {
+              "position": 5,
+              "relative": "上邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "承刚"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "matches_position_polarity": true,
+          "central": true,
+          "paired_position": 2,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 4,
+              "relative": "下邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            },
+            {
+              "position": 6,
+              "relative": "上邻",
+              "polarity": "阴",
+              "opposite_polarities": true,
+              "soft_against_firm": null
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "matches_position_polarity": true,
+          "central": false,
+          "paired_position": 3,
+          "response": true,
+          "neighbours": [
+            {
+              "position": 5,
+              "relative": "下邻",
+              "polarity": "阳",
+              "opposite_polarities": true,
+              "soft_against_firm": "乘刚"
+            }
+          ]
+        }
+      ]
+    },
+    "texts": {
+      "source": "《周易》今本。卦辞、爻辞按中文维基文库固定修订，保留原繁体。",
+      "base_judgment": "小亨。利有攸往。利見大人。",
+      "changed_judgment": "利西南，不利東北；利見大人，貞吉。",
+      "base_lines": [
+        "進退，利武人之貞。",
+        "巽在牀下，用史巫紛若，吉无咎。",
+        "頻巽，吝。",
+        "悔亡，田獲三品。",
+        "貞吉悔亡，无不利。无初有終，先庚三日，後庚三日，吉。",
+        "巽在牀下，喪其資斧，貞凶。"
+      ],
+      "changed_lines": [
+        "往蹇，來譽。",
+        "王臣蹇蹇，匪躬之故。",
+        "往蹇來反。",
+        "往蹇來連。",
+        "大蹇朋來。",
+        "往蹇來碩，吉；利見大人。"
+      ],
+      "all_moving_special": null
+    }
+  },
+  "rule_version": {
+    "plugin_version": "yi-qimen/1.0",
+    "chart_version": "yizhan-1.0.0",
+    "rule": "《周易》今本，六九变爻。"
+  },
+  "text_attribution": {
+    "contributors": "中文维基文库《周易》各对应篇章贡献者",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "提取卦辞、爻辞，按爻序排列，去标记并保留原繁体；页面并列异体取首读。",
+    "sources": [
+      {
+        "title": "周易/巽",
+        "revid": 10644966,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=10644966",
+        "sha256_wikitext": "99a815af7cfac36d8d46784002467f6e70babf49e7fe4bb930976d0e78dc066c"
+      },
+      {
+        "title": "周易/蹇",
+        "revid": 2405036,
+        "url": "https://zh.wikisource.org/w/index.php?oldid=2405036",
+        "sha256_wikitext": "4fca7850987f383c2a66b195c5c35c5f39be0c41877c5607013d6a9858d7066b"
+      }
+    ]
+  }
+}

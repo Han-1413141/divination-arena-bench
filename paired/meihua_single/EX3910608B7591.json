@@ -1,0 +1,371 @@
+{
+  "case_id": "EX3910608B7591",
+  "method": "meihua_single",
+  "form": {
+    "case": "EX3910608B7591",
+    "context": "一名男子下周将参加事业单位考试。\n原盘年、月、日、时干支依次为庚子、甲申、壬寅、庚戌。\n【原题时间和历表】\n原盘未标公历年月日。1900年至发题日，四柱只对应公历2020-08-27。\n原问只说下周，未指定考试日。下周一至周日按序为2020-08-31 丙午、2020-09-01 丁未、2020-09-02 戊申、2020-09-03 己酉、2020-09-04 庚戌、2020-09-05 辛亥、2020-09-06 壬子。",
+    "questions": [
+      {
+        "id": "EX3910608B7591Q",
+        "kind": "binary",
+        "stem": "他能通过这次考试吗？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "庚子",
+    "year_branch": "子",
+    "month_ganzhi": "甲申",
+    "month_branch": "申",
+    "day_ganzhi": "壬寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "庚戌",
+    "hour_branch": "戌",
+    "xun": "甲午",
+    "xun_empty": [
+      "辰",
+      "巳"
+    ],
+    "days_until_next_xun": 2,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "甲寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 2,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 3,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_months": 4,
+        "branch": "子",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_months": 5,
+        "branch": "丑",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_months": 6,
+        "branch": "寅",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_months": 7,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_months": 8,
+        "branch": "辰",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_months": 9,
+        "branch": "巳",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_months": 10,
+        "branch": "午",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_months": 11,
+        "branch": "未",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_months": 12,
+        "branch": "申",
+        "ganzhi": "丙申"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 2,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 3,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 4,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 5,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 6,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 7,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 8,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 9,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 10,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 11,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 12,
+        "branch": "子",
+        "ganzhi": "壬子"
+      }
+    ],
+    "competition_calendar": {
+      "calendar_timezone": "UTC+08:00",
+      "solar_month_convention": "各公历日正午的节令月建，交节日内各时刻可能分属两个月建。",
+      "basis": "原图只标四柱。按1900年至发题日检索相符公历日。",
+      "civil_date_from_pillars": "2020-08-27",
+      "asked_week": [
+        {
+          "offset_days": 4,
+          "civil_date": "2020-08-31",
+          "day_ganzhi": "丙午",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 13
+        },
+        {
+          "offset_days": 5,
+          "civil_date": "2020-09-01",
+          "day_ganzhi": "丁未",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 14
+        },
+        {
+          "offset_days": 6,
+          "civil_date": "2020-09-02",
+          "day_ganzhi": "戊申",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 15
+        },
+        {
+          "offset_days": 7,
+          "civil_date": "2020-09-03",
+          "day_ganzhi": "己酉",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 16
+        },
+        {
+          "offset_days": 8,
+          "civil_date": "2020-09-04",
+          "day_ganzhi": "庚戌",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 17
+        },
+        {
+          "offset_days": 9,
+          "civil_date": "2020-09-05",
+          "day_ganzhi": "辛亥",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 18
+        },
+        {
+          "offset_days": 10,
+          "civil_date": "2020-09-06",
+          "day_ganzhi": "壬子",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 19
+        }
+      ]
+    }
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "升",
+    "target_hex": "井",
+    "base_bits": "011000",
+    "target_bits": "011010",
+    "moving_positions": [
+      5
+    ]
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "升",
+      "full_name": "地风升",
+      "bits_bottom_up": "011000",
+      "upper": "坤",
+      "lower": "巽"
+    },
+    "changed": {
+      "name": "井",
+      "full_name": "水风井",
+      "bits_bottom_up": "011010",
+      "upper": "坎",
+      "lower": "巽"
+    },
+    "moving_position": 5,
+    "mutual": {
+      "name": "归妹",
+      "full_name": "雷泽归妹",
+      "bits_bottom_up": "110100",
+      "upper": "震",
+      "lower": "兑"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "巽",
+        "element": "木",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "坤",
+        "element": "土",
+        "relation_to_body": "体克对方"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "对方克体"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "比和"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "坎",
+        "element": "水",
+        "relation_to_body": "对方生体"
+      }
+    },
+    "month_qi": {
+      "month_branch": "申",
+      "group": "秋",
+      "vigorous": [
+        "乾",
+        "兑"
+      ],
+      "weak": [
+        "震",
+        "巽"
+      ],
+      "source": "原盘月建，《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。辰戌丑未单列。"
+    },
+    "scope": "据同一原占已成六爻卦与唯一动位，列体、用、体互、用互、变用及生克。未采用梅花原生起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "《梅花易数》唯一动爻体用互变法，引用原六爻成卦。"
+  },
+  "rule_sources": [
+    "https://zh.wikisource.org/w/index.php?oldid=13881655",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+  ]
+}

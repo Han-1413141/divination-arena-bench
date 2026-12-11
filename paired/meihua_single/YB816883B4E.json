@@ -1,0 +1,307 @@
+{
+  "case_id": "YB816883B4E",
+  "method": "meihua_single",
+  "form": {
+    "case": "YB816883B4E",
+    "context": "女，参加购房摇号。\n原盘年、月、日、时干支依次为辛丑、丙申、戊戌、己未。",
+    "questions": [
+      {
+        "id": "YB816883B4EQ",
+        "kind": "binary",
+        "stem": "本次购房摇号中签了吗？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "丙申",
+    "month_branch": "申",
+    "day_ganzhi": "戊戌",
+    "day_branch": "戌",
+    "hour_ganzhi": "己未",
+    "hour_branch": "未",
+    "xun": "甲午",
+    "xun_empty": [
+      "辰",
+      "巳"
+    ],
+    "days_until_next_xun": 6,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "庚戌"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "酉",
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_months": 2,
+        "branch": "戌",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_months": 3,
+        "branch": "亥",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_months": 4,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_months": 5,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_months": 6,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 7,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 8,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 9,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 10,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 11,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 12,
+        "branch": "申",
+        "ganzhi": "戊申"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "中孚",
+    "target_hex": "节",
+    "base_bits": "110011",
+    "target_bits": "110010",
+    "moving_positions": [
+      6
+    ]
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "中孚",
+      "full_name": "风泽中孚",
+      "bits_bottom_up": "110011",
+      "upper": "巽",
+      "lower": "兑"
+    },
+    "changed": {
+      "name": "节",
+      "full_name": "水泽节",
+      "bits_bottom_up": "110010",
+      "upper": "坎",
+      "lower": "兑"
+    },
+    "moving_position": 6,
+    "mutual": {
+      "name": "颐",
+      "full_name": "山雷颐",
+      "bits_bottom_up": "100001",
+      "upper": "艮",
+      "lower": "震"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "兑",
+        "element": "金",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "巽",
+        "element": "木",
+        "relation_to_body": "体克对方"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "体克对方"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "艮",
+        "element": "土",
+        "relation_to_body": "对方生体"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "坎",
+        "element": "水",
+        "relation_to_body": "体生对方"
+      }
+    },
+    "month_qi": {
+      "month_branch": "申",
+      "group": "秋",
+      "vigorous": [
+        "乾",
+        "兑"
+      ],
+      "weak": [
+        "震",
+        "巽"
+      ],
+      "source": "原盘月建，《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。辰戌丑未单列。"
+    },
+    "scope": "据同一原占已成六爻卦与唯一动位，列体、用、体互、用互、变用及生克。未采用梅花原生起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "《梅花易数》唯一动爻体用互变法，引用原六爻成卦。"
+  },
+  "rule_sources": [
+    "https://zh.wikisource.org/w/index.php?oldid=13881655",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+  ]
+}

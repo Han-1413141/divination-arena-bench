@@ -1,0 +1,290 @@
+{
+  "case_id": "Y4A4FC75254",
+  "method": "yilin",
+  "form": {
+    "case": "Y4A4FC75254",
+    "context": "女，公司改革后重新选聘干部。\n原盘年、月、日、时干支依次为辛丑、戊戌、乙卯、壬午。",
+    "questions": [
+      {
+        "id": "Y4A4FC75254Q",
+        "kind": "binary",
+        "stem": "问事人能获选回到原岗位吗？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "戊戌",
+    "month_branch": "戌",
+    "day_ganzhi": "乙卯",
+    "day_branch": "卯",
+    "hour_ganzhi": "壬午",
+    "hour_branch": "午",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 9,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "己未"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "壬戌"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "丁卯"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "亥",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_months": 2,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_months": 3,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_months": 4,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 5,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 6,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 7,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 8,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 9,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 10,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 11,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 12,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ]
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "困",
+    "target_hex": "师",
+    "base_bits": "010110",
+    "target_bits": "010000",
+    "moving_positions": [
+      4,
+      5
+    ]
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "困",
+      "king_wen": 47,
+      "full_name": "泽水困",
+      "upper_trigram": "兑",
+      "lower_trigram": "坎",
+      "lines_bottom_up": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    "target": {
+      "name": "师",
+      "king_wen": 7,
+      "full_name": "地水师",
+      "upper_trigram": "坤",
+      "lower_trigram": "坎",
+      "lines_bottom_up": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      4,
+      5
+    ],
+    "source_chapter": 47,
+    "chapter_row": 8,
+    "hexagram_pair_numbers": [
+      47,
+      7
+    ],
+    "source_leaf": "KR3g0029_WYG_004-15b",
+    "printed_target": "師",
+    "header_note": null,
+    "reference_passage": "麞鹿遂牧飽歸其居還於次舎樂得自如",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "焦氏易林文渊阁四库本，按本卦与之卦检索林辞。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_004.txt#L273-L273",
+    "source_volume_sha256": "9d07448f8e2dc5b32b78f2c3010571482510b600144efdb5eef5a8c32f377ab1"
+  }
+}

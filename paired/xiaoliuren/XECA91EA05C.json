@@ -1,0 +1,539 @@
+{
+  "case_id": "XECA91EA05C",
+  "method": "xiaoliuren",
+  "form": {
+    "case": "XECA91EA05C",
+    "context": "一名申请人计划在所问日期办理开户。 原题指定在2019-08-30办理。",
+    "questions": [
+      {
+        "id": "XECA91EA05CQ",
+        "stem": "在所问日期去开户能成功吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "己亥",
+    "year_branch": "亥",
+    "month_ganzhi": "辛未",
+    "month_branch": "未",
+    "day_ganzhi": "壬戌",
+    "day_branch": "戌",
+    "hour_ganzhi": "庚戌",
+    "hour_branch": "戌",
+    "xun": "甲寅",
+    "xun_empty": [
+      "子",
+      "丑"
+    ],
+    "days_until_next_xun": 2,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "civil_date": "2019-07-25",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 2,
+        "civil_date": "2019-07-26",
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 3,
+        "civil_date": "2019-07-27",
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 4,
+        "civil_date": "2019-07-28",
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 5,
+        "civil_date": "2019-07-29",
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 6,
+        "civil_date": "2019-07-30",
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 7,
+        "civil_date": "2019-07-31",
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 8,
+        "civil_date": "2019-08-01",
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 9,
+        "civil_date": "2019-08-02",
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 10,
+        "civil_date": "2019-08-03",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 11,
+        "civil_date": "2019-08-04",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 12,
+        "civil_date": "2019-08-05",
+        "ganzhi": "甲戌"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "申",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_months": 2,
+        "branch": "酉",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_months": 3,
+        "branch": "戌",
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_months": 4,
+        "branch": "亥",
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_months": 5,
+        "branch": "子",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_months": 6,
+        "branch": "丑",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_months": 7,
+        "branch": "寅",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_months": 8,
+        "branch": "卯",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_months": 9,
+        "branch": "辰",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_months": 10,
+        "branch": "巳",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_months": 11,
+        "branch": "午",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_months": 12,
+        "branch": "未",
+        "ganzhi": "癸未"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "子",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_years": 2,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 3,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 4,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 5,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 6,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 7,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 8,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 9,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 10,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 11,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 12,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      }
+    ],
+    "cast_day_boundary": "原盘时刻未落在晚子时",
+    "reference_day_convention": "起卦公历日期后的第1至第60个自然日，按各日正午的干支排列。",
+    "reference_days_60": [
+      {
+        "offset_days": 1,
+        "civil_date": "2019-07-25",
+        "ganzhi": "癸亥"
+      },
+      {
+        "offset_days": 2,
+        "civil_date": "2019-07-26",
+        "ganzhi": "甲子"
+      },
+      {
+        "offset_days": 3,
+        "civil_date": "2019-07-27",
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 4,
+        "civil_date": "2019-07-28",
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 5,
+        "civil_date": "2019-07-29",
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 6,
+        "civil_date": "2019-07-30",
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 7,
+        "civil_date": "2019-07-31",
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 8,
+        "civil_date": "2019-08-01",
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 9,
+        "civil_date": "2019-08-02",
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 10,
+        "civil_date": "2019-08-03",
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 11,
+        "civil_date": "2019-08-04",
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 12,
+        "civil_date": "2019-08-05",
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 13,
+        "civil_date": "2019-08-06",
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 14,
+        "civil_date": "2019-08-07",
+        "ganzhi": "丙子"
+      },
+      {
+        "offset_days": 15,
+        "civil_date": "2019-08-08",
+        "ganzhi": "丁丑"
+      },
+      {
+        "offset_days": 16,
+        "civil_date": "2019-08-09",
+        "ganzhi": "戊寅"
+      },
+      {
+        "offset_days": 17,
+        "civil_date": "2019-08-10",
+        "ganzhi": "己卯"
+      },
+      {
+        "offset_days": 18,
+        "civil_date": "2019-08-11",
+        "ganzhi": "庚辰"
+      },
+      {
+        "offset_days": 19,
+        "civil_date": "2019-08-12",
+        "ganzhi": "辛巳"
+      },
+      {
+        "offset_days": 20,
+        "civil_date": "2019-08-13",
+        "ganzhi": "壬午"
+      },
+      {
+        "offset_days": 21,
+        "civil_date": "2019-08-14",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_days": 22,
+        "civil_date": "2019-08-15",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_days": 23,
+        "civil_date": "2019-08-16",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_days": 24,
+        "civil_date": "2019-08-17",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_days": 25,
+        "civil_date": "2019-08-18",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_days": 26,
+        "civil_date": "2019-08-19",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_days": 27,
+        "civil_date": "2019-08-20",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_days": 28,
+        "civil_date": "2019-08-21",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_days": 29,
+        "civil_date": "2019-08-22",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_days": 30,
+        "civil_date": "2019-08-23",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_days": 31,
+        "civil_date": "2019-08-24",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_days": 32,
+        "civil_date": "2019-08-25",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_days": 33,
+        "civil_date": "2019-08-26",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_days": 34,
+        "civil_date": "2019-08-27",
+        "ganzhi": "丙申"
+      },
+      {
+        "offset_days": 35,
+        "civil_date": "2019-08-28",
+        "ganzhi": "丁酉"
+      },
+      {
+        "offset_days": 36,
+        "civil_date": "2019-08-29",
+        "ganzhi": "戊戌"
+      },
+      {
+        "offset_days": 37,
+        "civil_date": "2019-08-30",
+        "ganzhi": "己亥"
+      },
+      {
+        "offset_days": 38,
+        "civil_date": "2019-08-31",
+        "ganzhi": "庚子"
+      },
+      {
+        "offset_days": 39,
+        "civil_date": "2019-09-01",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_days": 40,
+        "civil_date": "2019-09-02",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_days": 41,
+        "civil_date": "2019-09-03",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 42,
+        "civil_date": "2019-09-04",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 43,
+        "civil_date": "2019-09-05",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 44,
+        "civil_date": "2019-09-06",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 45,
+        "civil_date": "2019-09-07",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 46,
+        "civil_date": "2019-09-08",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 47,
+        "civil_date": "2019-09-09",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 48,
+        "civil_date": "2019-09-10",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 49,
+        "civil_date": "2019-09-11",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 50,
+        "civil_date": "2019-09-12",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 51,
+        "civil_date": "2019-09-13",
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 52,
+        "civil_date": "2019-09-14",
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_days": 53,
+        "civil_date": "2019-09-15",
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_days": 54,
+        "civil_date": "2019-09-16",
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_days": 55,
+        "civil_date": "2019-09-17",
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_days": 56,
+        "civil_date": "2019-09-18",
+        "ganzhi": "戊午"
+      },
+      {
+        "offset_days": 57,
+        "civil_date": "2019-09-19",
+        "ganzhi": "己未"
+      },
+      {
+        "offset_days": 58,
+        "civil_date": "2019-09-20",
+        "ganzhi": "庚申"
+      },
+      {
+        "offset_days": 59,
+        "civil_date": "2019-09-21",
+        "ganzhi": "辛酉"
+      },
+      {
+        "offset_days": 60,
+        "civil_date": "2019-09-22",
+        "ganzhi": "壬戌"
+      }
+    ],
+    "question_target_civil_date": "2019-08-30",
+    "source_cast_civil_date": "2019-07-24"
+  },
+  "chart": {
+    "hour_branch": "戌",
+    "palaces": [
+      "大安",
+      "留连",
+      "速喜",
+      "赤口",
+      "小吉",
+      "空亡"
+    ],
+    "month_palace": "空亡",
+    "day_palace": "速喜",
+    "hour_palace": "大安"
+  },
+  "rule_version": "《玉匣记》六壬时课，农历月、日、原时支顺数六宫。"
+}

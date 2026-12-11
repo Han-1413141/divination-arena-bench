@@ -1,0 +1,476 @@
+{
+  "case_id": "X018532E77F",
+  "method": "qimen_time",
+  "form": {
+    "case": "X018532E77F",
+    "context": "问事人有一笔项目款待收，专问过年前能否拿到。",
+    "questions": [
+      {
+        "id": "X018532E77FQ",
+        "stem": "项目款在问事人所说的年前到账了吗？",
+        "kind": "binary",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "辛丑",
+    "year_branch": "丑",
+    "month_ganzhi": "辛丑",
+    "month_branch": "丑",
+    "day_ganzhi": "甲子",
+    "day_branch": "子",
+    "hour_ganzhi": "辛未",
+    "hour_branch": "未",
+    "xun": "甲子",
+    "xun_empty": [
+      "戌",
+      "亥"
+    ],
+    "days_until_next_xun": 10,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "乙丑"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "丙寅"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "丁卯"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "戊辰"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "己巳"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "庚午"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "辛未"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "壬申"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "癸酉"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "甲戌"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "乙亥"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "丙子"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_months": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_months": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_months": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_months": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_months": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_months": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_months": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_months": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_months": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_months": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_months": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 2,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 3,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 4,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 5,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 6,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 7,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 8,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 9,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 10,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 11,
+        "branch": "子",
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_years": 12,
+        "branch": "丑",
+        "ganzhi": "癸丑"
+      }
+    ]
+  },
+  "chart": {
+    "school": "时家转盘，中五寄坤二，天禽随芮，值使加时干飞布暗干",
+    "ju_source": "按北京时间拆补定局",
+    "ganzhi": [
+      "辛丑",
+      "辛丑",
+      "甲子",
+      "辛未"
+    ],
+    "dun": "阳",
+    "ju": 2,
+    "xun_head": "甲子",
+    "concealed_jia_stem": "戊",
+    "hour_void": [
+      "戌",
+      "亥"
+    ],
+    "void_by_pillar": [
+      "辰巳",
+      "辰巳",
+      "戌亥",
+      "戌亥"
+    ],
+    "horse": "巳",
+    "horse_palace": 4,
+    "zhi_fu": {
+      "star": "天芮",
+      "palace": 2,
+      "before_hosting": 5
+    },
+    "zhi_shi": {
+      "door": "死",
+      "palace": 9,
+      "before_hosting": 9
+    },
+    "center_hosting": {
+      "earth_center_stem": "辛",
+      "earth_host_palace": 2,
+      "sky_center_star": "天禽",
+      "sky_center_stem": "辛",
+      "sky_host_palace": 2
+    },
+    "palaces": [
+      {
+        "palace": 1,
+        "earth_stem": "乙",
+        "sky_stem": "乙",
+        "hidden_stem": "壬",
+        "sky_god": "六合",
+        "earth_god": "六合",
+        "star": "天蓬",
+        "door": "生",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "坎",
+        "direction": "北",
+        "element": "水",
+        "branches": [
+          "子"
+        ],
+        "original_star": "天蓬",
+        "original_door": "休"
+      },
+      {
+        "palace": 2,
+        "earth_stem": "戊",
+        "sky_stem": "戊",
+        "hidden_stem": "癸",
+        "sky_god": "值符",
+        "earth_god": "值符",
+        "star": "天芮",
+        "door": "惊",
+        "hosted_earth_stem": "辛",
+        "hosted_sky_stem": "辛",
+        "hosted_star": "天禽",
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "坤",
+        "direction": "西南",
+        "element": "土",
+        "branches": [
+          "未",
+          "申"
+        ],
+        "original_star": "天芮",
+        "original_door": "死"
+      },
+      {
+        "palace": 3,
+        "earth_stem": "己",
+        "sky_stem": "己",
+        "hidden_stem": "丁",
+        "sky_god": "玄武",
+        "earth_god": "玄武",
+        "star": "天冲",
+        "door": "杜",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "震",
+        "direction": "东",
+        "element": "木",
+        "branches": [
+          "卯"
+        ],
+        "original_star": "天冲",
+        "original_door": "伤"
+      },
+      {
+        "palace": 4,
+        "earth_stem": "庚",
+        "sky_stem": "庚",
+        "hidden_stem": "丙",
+        "sky_god": "九地",
+        "earth_god": "九地",
+        "star": "天辅",
+        "door": "景",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": true,
+        "name": "巽",
+        "direction": "东南",
+        "element": "木",
+        "branches": [
+          "辰",
+          "巳"
+        ],
+        "original_star": "天辅",
+        "original_door": "杜"
+      },
+      {
+        "palace": 5,
+        "earth_stem": "辛",
+        "sky_stem": null,
+        "hidden_stem": "乙",
+        "sky_god": null,
+        "earth_god": null,
+        "star": null,
+        "door": null,
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "中",
+        "direction": "中央",
+        "element": "土",
+        "branches": [],
+        "original_star": "天禽",
+        "original_door": null
+      },
+      {
+        "palace": 6,
+        "earth_stem": "壬",
+        "sky_stem": "壬",
+        "hidden_stem": "戊",
+        "sky_god": "太阴",
+        "earth_god": "太阴",
+        "star": "天心",
+        "door": "休",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [
+          "戌",
+          "亥"
+        ],
+        "horse": false,
+        "name": "乾",
+        "direction": "西北",
+        "element": "金",
+        "branches": [
+          "戌",
+          "亥"
+        ],
+        "original_star": "天心",
+        "original_door": "开"
+      },
+      {
+        "palace": 7,
+        "earth_stem": "癸",
+        "sky_stem": "癸",
+        "hidden_stem": "己",
+        "sky_god": "螣蛇",
+        "earth_god": "螣蛇",
+        "star": "天柱",
+        "door": "开",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "兑",
+        "direction": "西",
+        "element": "金",
+        "branches": [
+          "酉"
+        ],
+        "original_star": "天柱",
+        "original_door": "惊"
+      },
+      {
+        "palace": 8,
+        "earth_stem": "丁",
+        "sky_stem": "丁",
+        "hidden_stem": "庚",
+        "sky_god": "白虎",
+        "earth_god": "白虎",
+        "star": "天任",
+        "door": "伤",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "艮",
+        "direction": "东北",
+        "element": "土",
+        "branches": [
+          "丑",
+          "寅"
+        ],
+        "original_star": "天任",
+        "original_door": "生"
+      },
+      {
+        "palace": 9,
+        "earth_stem": "丙",
+        "sky_stem": "丙",
+        "hidden_stem": "辛",
+        "sky_god": "九天",
+        "earth_god": "九天",
+        "star": "天英",
+        "door": "死",
+        "hosted_earth_stem": null,
+        "hosted_sky_stem": null,
+        "hosted_star": null,
+        "hour_void_branches": [],
+        "horse": false,
+        "name": "离",
+        "direction": "南",
+        "element": "火",
+        "branches": [
+          "午"
+        ],
+        "original_star": "天英",
+        "original_door": "景"
+      }
+    ],
+    "calendar": {
+      "time_basis": "UTC+08:00标准时，干支日23时换日，节气按交节时刻",
+      "ganzhi": [
+        "辛丑",
+        "辛丑",
+        "甲子",
+        "辛未"
+      ],
+      "term": "小寒",
+      "yuan": "上元",
+      "fu_tou": "甲子"
+    }
+  },
+  "rule_version": "时家奇门拆补转盘，中五寄坤二，天禽随芮。"
+}

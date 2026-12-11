@@ -17,3 +17,11 @@ jobs:
         run: python3 -B verify_suite.py
       - name: Verify the frozen 100-question pilot
         run: python3 -B pilot.py verify
+      - name: Verify all paired charts, question IDs and source hashes
+        run: python3 -B paired.py verify
+      - name: Verify shared calendrical features
+        run: python3 -B tests/check_shared_components.py
+      - name: Rebuild charts from public observations
+        run: |
+          python3 -B -m unittest discover -s rules -p 'test_rules.py'
+          python3 -B rules/rebuild.py verify

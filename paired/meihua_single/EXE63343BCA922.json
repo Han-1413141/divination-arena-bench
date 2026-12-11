@@ -1,0 +1,379 @@
+{
+  "case_id": "EXE63343BCA922",
+  "method": "meihua_single",
+  "form": {
+    "case": "EXE63343BCA922",
+    "context": "当事人想知道本年度是否有职称晋升机会。\n原盘年、月、日、时干支依次为庚子、壬午、丙午、辛卯。\n【原题时间和历表】\n原盘未标公历年月日。1900年至发题日，四柱只对应公历2020-07-02。\n问的是起卦当年的职称晋升。以下是该公历年各日正午的月建，全年流年干支已列在原盘。\n2020-01-01至2020-01-05 丙子、2020-01-06至2020-02-04 丁丑、2020-02-05至2020-03-04 戊寅、2020-03-05至2020-04-04 己卯、2020-04-05至2020-05-04 庚辰、2020-05-05至2020-06-05 辛巳、2020-06-06至2020-07-06 壬午、2020-07-07至2020-08-06 癸未、2020-08-07至2020-09-07 甲申、2020-09-08至2020-10-07 乙酉、2020-10-08至2020-11-06 丙戌、2020-11-07至2020-12-06 丁亥、2020-12-07至2020-12-31 戊子。",
+    "questions": [
+      {
+        "id": "EXE63343BCA922Q",
+        "kind": "binary",
+        "stem": "这一年当事人有机会晋升职称吗？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "庚子",
+    "year_branch": "子",
+    "month_ganzhi": "壬午",
+    "month_branch": "午",
+    "day_ganzhi": "丙午",
+    "day_branch": "午",
+    "hour_ganzhi": "辛卯",
+    "hour_branch": "卯",
+    "xun": "甲辰",
+    "xun_empty": [
+      "寅",
+      "卯"
+    ],
+    "days_until_next_xun": 8,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "甲寅"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "乙卯"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "丙辰"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "丁巳"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "戊午"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "未",
+        "ganzhi": "癸未"
+      },
+      {
+        "offset_months": 2,
+        "branch": "申",
+        "ganzhi": "甲申"
+      },
+      {
+        "offset_months": 3,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 4,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 5,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_months": 6,
+        "branch": "子",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_months": 7,
+        "branch": "丑",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_months": 8,
+        "branch": "寅",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_months": 9,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_months": 10,
+        "branch": "辰",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_months": 11,
+        "branch": "巳",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_months": 12,
+        "branch": "午",
+        "ganzhi": "甲午"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 2,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 3,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 4,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 5,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 6,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 7,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 8,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 9,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 10,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 11,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 12,
+        "branch": "子",
+        "ganzhi": "壬子"
+      }
+    ],
+    "competition_calendar": {
+      "calendar_timezone": "UTC+08:00",
+      "solar_month_convention": "各公历日正午的节令月建，交节日内各时刻可能分属两个月建。",
+      "basis": "原图只标四柱。按1900年至发题日检索相符公历日。",
+      "civil_date_from_pillars": "2020-07-02",
+      "solar_months_in_civil_year": [
+        {
+          "from_civil_date": "2020-01-01",
+          "month_ganzhi": "丙子",
+          "through_civil_date": "2020-01-05"
+        },
+        {
+          "from_civil_date": "2020-01-06",
+          "month_ganzhi": "丁丑",
+          "through_civil_date": "2020-02-04"
+        },
+        {
+          "from_civil_date": "2020-02-05",
+          "month_ganzhi": "戊寅",
+          "through_civil_date": "2020-03-04"
+        },
+        {
+          "from_civil_date": "2020-03-05",
+          "month_ganzhi": "己卯",
+          "through_civil_date": "2020-04-04"
+        },
+        {
+          "from_civil_date": "2020-04-05",
+          "month_ganzhi": "庚辰",
+          "through_civil_date": "2020-05-04"
+        },
+        {
+          "from_civil_date": "2020-05-05",
+          "month_ganzhi": "辛巳",
+          "through_civil_date": "2020-06-05"
+        },
+        {
+          "from_civil_date": "2020-06-06",
+          "month_ganzhi": "壬午",
+          "through_civil_date": "2020-07-06"
+        },
+        {
+          "from_civil_date": "2020-07-07",
+          "month_ganzhi": "癸未",
+          "through_civil_date": "2020-08-06"
+        },
+        {
+          "from_civil_date": "2020-08-07",
+          "month_ganzhi": "甲申",
+          "through_civil_date": "2020-09-07"
+        },
+        {
+          "from_civil_date": "2020-09-08",
+          "month_ganzhi": "乙酉",
+          "through_civil_date": "2020-10-07"
+        },
+        {
+          "from_civil_date": "2020-10-08",
+          "month_ganzhi": "丙戌",
+          "through_civil_date": "2020-11-06"
+        },
+        {
+          "from_civil_date": "2020-11-07",
+          "month_ganzhi": "丁亥",
+          "through_civil_date": "2020-12-06"
+        },
+        {
+          "from_civil_date": "2020-12-07",
+          "month_ganzhi": "戊子",
+          "through_civil_date": "2020-12-31"
+        }
+      ]
+    }
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "无妄",
+    "target_hex": "噬嗑",
+    "base_bits": "100111",
+    "target_bits": "100101",
+    "moving_positions": [
+      5
+    ]
+  },
+  "chart": {
+    "version": "meihua-completed-hexagram-1.0.0",
+    "base": {
+      "name": "无妄",
+      "full_name": "天雷无妄",
+      "bits_bottom_up": "100111",
+      "upper": "乾",
+      "lower": "震"
+    },
+    "changed": {
+      "name": "噬嗑",
+      "full_name": "火雷噬嗑",
+      "bits_bottom_up": "100101",
+      "upper": "离",
+      "lower": "震"
+    },
+    "moving_position": 5,
+    "mutual": {
+      "name": "渐",
+      "full_name": "风山渐",
+      "bits_bottom_up": "001011",
+      "upper": "巽",
+      "lower": "艮"
+    },
+    "mutual_basis": "本卦",
+    "mutual_lower_positions": [
+      2,
+      3,
+      4
+    ],
+    "mutual_upper_positions": [
+      3,
+      4,
+      5
+    ],
+    "roles": {
+      "body": {
+        "half": "lower",
+        "trigram": "震",
+        "element": "木",
+        "relation_to_body": "比和"
+      },
+      "use": {
+        "half": "upper",
+        "trigram": "乾",
+        "element": "金",
+        "relation_to_body": "对方克体"
+      },
+      "body_mutual": {
+        "half": "lower",
+        "trigram": "艮",
+        "element": "土",
+        "relation_to_body": "体克对方"
+      },
+      "use_mutual": {
+        "half": "upper",
+        "trigram": "巽",
+        "element": "木",
+        "relation_to_body": "比和"
+      },
+      "changed_use": {
+        "half": "upper",
+        "trigram": "离",
+        "element": "火",
+        "relation_to_body": "体生对方"
+      }
+    },
+    "month_qi": {
+      "month_branch": "午",
+      "group": "夏",
+      "vigorous": [
+        "离"
+      ],
+      "weak": [
+        "乾",
+        "兑"
+      ],
+      "source": "原盘月建，《梅花易数》卷一〈卦气旺〉、〈卦气衰〉。辰戌丑未单列。"
+    },
+    "scope": "据同一原占已成六爻卦与唯一动位，列体、用、体互、用互、变用及生克。未采用梅花原生起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "《梅花易数》唯一动爻体用互变法，引用原六爻成卦。"
+  },
+  "rule_sources": [
+    "https://zh.wikisource.org/w/index.php?oldid=13881655",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=109"
+  ]
+}

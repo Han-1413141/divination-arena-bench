@@ -1,0 +1,352 @@
+{
+  "case_id": "EX3910608B7591",
+  "method": "yilin",
+  "form": {
+    "case": "EX3910608B7591",
+    "context": "一名男子下周将参加事业单位考试。\n原盘年、月、日、时干支依次为庚子、甲申、壬寅、庚戌。\n【原题时间和历表】\n原盘未标公历年月日。1900年至发题日，四柱只对应公历2020-08-27。\n原问只说下周，未指定考试日。下周一至周日按序为2020-08-31 丙午、2020-09-01 丁未、2020-09-02 戊申、2020-09-03 己酉、2020-09-04 庚戌、2020-09-05 辛亥、2020-09-06 壬子。",
+    "questions": [
+      {
+        "id": "EX3910608B7591Q",
+        "kind": "binary",
+        "stem": "他能通过这次考试吗？",
+        "asked_unit": "是否"
+      }
+    ]
+  },
+  "calendar": {
+    "year_ganzhi": "庚子",
+    "year_branch": "子",
+    "month_ganzhi": "甲申",
+    "month_branch": "申",
+    "day_ganzhi": "壬寅",
+    "day_branch": "寅",
+    "hour_ganzhi": "庚戌",
+    "hour_branch": "戌",
+    "xun": "甲午",
+    "xun_empty": [
+      "辰",
+      "巳"
+    ],
+    "days_until_next_xun": 2,
+    "next_12_days": [
+      {
+        "offset_days": 1,
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_days": 2,
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_days": 3,
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_days": 4,
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_days": 5,
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_days": 6,
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_days": 7,
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_days": 8,
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_days": 9,
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_days": 10,
+        "ganzhi": "壬子"
+      },
+      {
+        "offset_days": 11,
+        "ganzhi": "癸丑"
+      },
+      {
+        "offset_days": 12,
+        "ganzhi": "甲寅"
+      }
+    ],
+    "next_12_months": [
+      {
+        "offset_months": 1,
+        "branch": "酉",
+        "ganzhi": "乙酉"
+      },
+      {
+        "offset_months": 2,
+        "branch": "戌",
+        "ganzhi": "丙戌"
+      },
+      {
+        "offset_months": 3,
+        "branch": "亥",
+        "ganzhi": "丁亥"
+      },
+      {
+        "offset_months": 4,
+        "branch": "子",
+        "ganzhi": "戊子"
+      },
+      {
+        "offset_months": 5,
+        "branch": "丑",
+        "ganzhi": "己丑"
+      },
+      {
+        "offset_months": 6,
+        "branch": "寅",
+        "ganzhi": "庚寅"
+      },
+      {
+        "offset_months": 7,
+        "branch": "卯",
+        "ganzhi": "辛卯"
+      },
+      {
+        "offset_months": 8,
+        "branch": "辰",
+        "ganzhi": "壬辰"
+      },
+      {
+        "offset_months": 9,
+        "branch": "巳",
+        "ganzhi": "癸巳"
+      },
+      {
+        "offset_months": 10,
+        "branch": "午",
+        "ganzhi": "甲午"
+      },
+      {
+        "offset_months": 11,
+        "branch": "未",
+        "ganzhi": "乙未"
+      },
+      {
+        "offset_months": 12,
+        "branch": "申",
+        "ganzhi": "丙申"
+      }
+    ],
+    "next_12_years": [
+      {
+        "offset_years": 1,
+        "branch": "丑",
+        "ganzhi": "辛丑"
+      },
+      {
+        "offset_years": 2,
+        "branch": "寅",
+        "ganzhi": "壬寅"
+      },
+      {
+        "offset_years": 3,
+        "branch": "卯",
+        "ganzhi": "癸卯"
+      },
+      {
+        "offset_years": 4,
+        "branch": "辰",
+        "ganzhi": "甲辰"
+      },
+      {
+        "offset_years": 5,
+        "branch": "巳",
+        "ganzhi": "乙巳"
+      },
+      {
+        "offset_years": 6,
+        "branch": "午",
+        "ganzhi": "丙午"
+      },
+      {
+        "offset_years": 7,
+        "branch": "未",
+        "ganzhi": "丁未"
+      },
+      {
+        "offset_years": 8,
+        "branch": "申",
+        "ganzhi": "戊申"
+      },
+      {
+        "offset_years": 9,
+        "branch": "酉",
+        "ganzhi": "己酉"
+      },
+      {
+        "offset_years": 10,
+        "branch": "戌",
+        "ganzhi": "庚戌"
+      },
+      {
+        "offset_years": 11,
+        "branch": "亥",
+        "ganzhi": "辛亥"
+      },
+      {
+        "offset_years": 12,
+        "branch": "子",
+        "ganzhi": "壬子"
+      }
+    ],
+    "competition_calendar": {
+      "calendar_timezone": "UTC+08:00",
+      "solar_month_convention": "各公历日正午的节令月建，交节日内各时刻可能分属两个月建。",
+      "basis": "原图只标四柱。按1900年至发题日检索相符公历日。",
+      "civil_date_from_pillars": "2020-08-27",
+      "asked_week": [
+        {
+          "offset_days": 4,
+          "civil_date": "2020-08-31",
+          "day_ganzhi": "丙午",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 13
+        },
+        {
+          "offset_days": 5,
+          "civil_date": "2020-09-01",
+          "day_ganzhi": "丁未",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 14
+        },
+        {
+          "offset_days": 6,
+          "civil_date": "2020-09-02",
+          "day_ganzhi": "戊申",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 15
+        },
+        {
+          "offset_days": 7,
+          "civil_date": "2020-09-03",
+          "day_ganzhi": "己酉",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 16
+        },
+        {
+          "offset_days": 8,
+          "civil_date": "2020-09-04",
+          "day_ganzhi": "庚戌",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 17
+        },
+        {
+          "offset_days": 9,
+          "civil_date": "2020-09-05",
+          "day_ganzhi": "辛亥",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 18
+        },
+        {
+          "offset_days": 10,
+          "civil_date": "2020-09-06",
+          "day_ganzhi": "壬子",
+          "solar_month_ganzhi_at_noon": "甲申",
+          "lunar_month": 7,
+          "lunar_day": 19
+        }
+      ]
+    }
+  },
+  "casting": {
+    "basis": "原六爻赛题公布的成卦，以下为原盘卦名、卦画与动位。",
+    "line_order": "自初爻至上爻，阳1阴0",
+    "base_hex": "升",
+    "target_hex": "井",
+    "base_bits": "011000",
+    "target_bits": "011010",
+    "moving_positions": [
+      5
+    ]
+  },
+  "chart": {
+    "method": "jiaoshi_yilin",
+    "method_name": "焦氏易林",
+    "schema_version": "old-oracles-1.0.0",
+    "base": {
+      "name": "升",
+      "king_wen": 46,
+      "full_name": "地风升",
+      "upper_trigram": "坤",
+      "lower_trigram": "巽",
+      "lines_bottom_up": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "target": {
+      "name": "井",
+      "king_wen": 48,
+      "full_name": "水风井",
+      "upper_trigram": "坎",
+      "lower_trigram": "巽",
+      "lines_bottom_up": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "six_values_bottom_up": null,
+    "differing_lines_bottom_up": [
+      5
+    ],
+    "source_chapter": 46,
+    "chapter_row": 48,
+    "hexagram_pair_numbers": [
+      46,
+      48
+    ],
+    "source_leaf": "KR3g0029_WYG_004-13b",
+    "printed_target": "井",
+    "header_note": null,
+    "reference_passage": "刻畫為飾毛嬙西施求事必得",
+    "unresolved_graphs": [],
+    "original_glyph_images": [],
+    "scope": "依原六爻本卦检篇、之卦检栏。静卦取本卦篇同卦栏。未采用值日或重新起卦。"
+  },
+  "rule_version": {
+    "version": "yi-pair-transfers-1.0.0",
+    "rule": "焦氏易林文渊阁四库本，按本卦与之卦检索林辞。"
+  },
+  "text_attribution": {
+    "work": "《焦氏易林》文渊阁四库全书本，旧题汉焦赣撰",
+    "contributors": "Kanseki Repository（漢籍リポジトリ）与 KR3g0029 录入者；外字字形由同机构 KR-Gaiji 提供",
+    "author_url": "https://github.com/kanripo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "applies_to": [
+      "chart.reference_passage",
+      "chart.printed_target",
+      "chart.original_glyph_images"
+    ],
+    "changes": "按篇与之卦选栏，合并跨行，去除夹注与录入标记，保留原题、异体及外字图形。",
+    "source_url": "https://github.com/kanripo/KR3g0029/blob/764e995ce74aa249081918ca1b0c23bbca62bec8/KR3g0029_004.txt#L238-L238",
+    "source_volume_sha256": "9d07448f8e2dc5b32b78f2c3010571482510b600144efdb5eef5a8c32f377ab1"
+  }
+}
