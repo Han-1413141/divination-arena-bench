@@ -1,0 +1,186 @@
+{
+  "schema": "public-upstream-byte-inventory/1",
+  "files": [
+    {
+      "path": "borealis/LICENSE",
+      "bytes": 1055,
+      "sha256": "d2374197359b1cff535bc2a71a29c204e848acf87a39b3fd0c943084b1a6534c",
+      "source": "https://raw.githubusercontent.com/aborealis/horary-astrology-study/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b/LICENSE",
+      "kind": "whole_upstream_file",
+      "license": "CC-BY-4.0",
+      "git_blob": "2c1efee47dc7583bbcf00e020ece81853d394665"
+    },
+    {
+      "path": "borealis/CITATION.cff",
+      "bytes": 1057,
+      "sha256": "38e53da1e93ab126051d288e5aabf6382e7fd025bc492e7c4ce2d90254690b12",
+      "source": "https://raw.githubusercontent.com/aborealis/horary-astrology-study/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b/CITATION.cff",
+      "kind": "whole_upstream_file",
+      "license": "CC-BY-4.0",
+      "git_blob": "fec39853499a937809ff35d585092a37f585c0df"
+    },
+    {
+      "path": "borealis/excerpts/case-4/question.txt",
+      "bytes": 86,
+      "sha256": "c7f65c895e3286ed5226bd944cf0b5a75701f3c51ff2c4ebf05f46f35c161375",
+      "source": "https://raw.githubusercontent.com/aborealis/horary-astrology-study/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b/README.md",
+      "kind": "literal_byte_range",
+      "license": "CC-BY-4.0",
+      "start": 6356,
+      "end_exclusive": 6442,
+      "source_sha256": "a2f00aaf42f98ac79cdacbe0e6158b1b20f650fbb7f7c390ed08a06eb9dc2ea0",
+      "upstream_case": 4
+    },
+    {
+      "path": "borealis/excerpts/case-4/chart-query.html.txt",
+      "bytes": 133,
+      "sha256": "3fb4f17059dd31e1257fb703a2ad4e1c758fe0c6ff922d336d7f2a39945e720d",
+      "source": "https://raw.githubusercontent.com/aborealis/horary-astrology-study/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b/README.md",
+      "kind": "literal_byte_range",
+      "license": "CC-BY-4.0",
+      "start": 6849,
+      "end_exclusive": 6982,
+      "source_sha256": "a2f00aaf42f98ac79cdacbe0e6158b1b20f650fbb7f7c390ed08a06eb9dc2ea0",
+      "upstream_case": 4
+    },
+    {
+      "path": "borealis/excerpts/case-8/question.txt",
+      "bytes": 30,
+      "sha256": "fc2c7a0750eb01356727bf38ada49339b04fe3e3e71014742bdb0158faa1c362",
+      "source": "https://raw.githubusercontent.com/aborealis/horary-astrology-study/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b/README.md",
+      "kind": "literal_byte_range",
+      "license": "CC-BY-4.0",
+      "start": 8747,
+      "end_exclusive": 8777,
+      "source_sha256": "a2f00aaf42f98ac79cdacbe0e6158b1b20f650fbb7f7c390ed08a06eb9dc2ea0",
+      "upstream_case": 8
+    },
+    {
+      "path": "borealis/excerpts/case-8/chart-query.html.txt",
+      "bytes": 134,
+      "sha256": "0f571921fa898d6661c2342b82039c51a16898d414cc2e9644fb16e52ee7852e",
+      "source": "https://raw.githubusercontent.com/aborealis/horary-astrology-study/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b/README.md",
+      "kind": "literal_byte_range",
+      "license": "CC-BY-4.0",
+      "start": 9356,
+      "end_exclusive": 9490,
+      "source_sha256": "a2f00aaf42f98ac79cdacbe0e6158b1b20f650fbb7f7c390ed08a06eb9dc2ea0",
+      "upstream_case": 8
+    },
+    {
+      "path": "muyen/LICENSE",
+      "bytes": 1593,
+      "sha256": "2b38ce172a74e4117ea48f2479524752aa26053828cc8cc7b14eaf78acbef016",
+      "source": "https://raw.githubusercontent.com/muyen/meihua-yishu/53d23e8a99bc7ba05702b599a06bc2afa384c88a/LICENSE",
+      "kind": "whole_upstream_file",
+      "license": "CC-BY-NC-SA-4.0",
+      "git_blob": "a61c49e232755670788628301bbb87673c20648f"
+    },
+    {
+      "path": "muyen/experiments/qualitative-match/events/event_registry_batch4.json",
+      "bytes": 30976,
+      "sha256": "f3d943b20e0e8eee0502c419a45ae97d387af3086c8b29b4efd9f2bf0696ea88",
+      "source": "https://raw.githubusercontent.com/muyen/meihua-yishu/53d23e8a99bc7ba05702b599a06bc2afa384c88a/experiments/qualitative-match/events/event_registry_batch4.json",
+      "kind": "whole_upstream_file",
+      "license": "CC-BY-NC-SA-4.0",
+      "git_blob": "1a4042da3037ec68cd072933884d9e567fb47b34"
+    },
+    {
+      "path": "muyen/experiments/qualitative-match/hexagrams/cast_batch4.py",
+      "bytes": 11092,
+      "sha256": "fecd49321635f7b973520b8a2c3dbcd337427106f004ae6df3c03064d6cbcd95",
+      "source": "https://raw.githubusercontent.com/muyen/meihua-yishu/53d23e8a99bc7ba05702b599a06bc2afa384c88a/experiments/qualitative-match/hexagrams/cast_batch4.py",
+      "kind": "whole_upstream_file",
+      "license": "CC-BY-NC-SA-4.0",
+      "git_blob": "091eaf86a063fc00dda0b0ffda0daec198cf6eab"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata-2025.3.dist-info/licenses/LICENSE",
+      "bytes": 592,
+      "sha256": "33e8e5002d3512d3fcc2282b995e6bad9d334781b9c5ac31843f404900e1f3b4",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "Apache-2.0 (tzdata distribution)",
+      "member": "tzdata-2025.3.dist-info/licenses/LICENSE",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata-2025.3.dist-info/licenses/licenses/LICENSE_APACHE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "Apache-2.0 (tzdata distribution)",
+      "member": "tzdata-2025.3.dist-info/licenses/licenses/LICENSE_APACHE",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata/zoneinfo/America/Chicago",
+      "bytes": 1754,
+      "sha256": "c27b739ff46a7df0594e120d725b439217e11e44ea9a50cdc49130383b5482e7",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "IANA public domain data; Python tzdata distribution Apache-2.0",
+      "member": "tzdata/zoneinfo/America/Chicago",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata/zoneinfo/Asia/Novosibirsk",
+      "bytes": 753,
+      "sha256": "2369f830212569df6c31cc8900073861d553e9ec1b851efd3a8000ba11097c26",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "IANA public domain data; Python tzdata distribution Apache-2.0",
+      "member": "tzdata/zoneinfo/Asia/Novosibirsk",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata/zoneinfo/Europe/Kirov",
+      "bytes": 735,
+      "sha256": "2aa5c67086cc193b8ea0a658046fb96e3ee457315b2b218c03df4f034e35e03d",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "IANA public domain data; Python tzdata distribution Apache-2.0",
+      "member": "tzdata/zoneinfo/Europe/Kirov",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata/zoneinfo/Europe/Kyiv",
+      "bytes": 558,
+      "sha256": "0589e80ddecebf9d3077898c12975d2be7393df2856ee9926c534763e1e26bf2",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "IANA public domain data; Python tzdata distribution Apache-2.0",
+      "member": "tzdata/zoneinfo/Europe/Kyiv",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata/zoneinfo/Europe/Moscow",
+      "bytes": 908,
+      "sha256": "ed2e0a099fb446b2416683438d3f56f9fc5a62a16c7549a7f59cbc935b364c8a",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "IANA public domain data; Python tzdata distribution Apache-2.0",
+      "member": "tzdata/zoneinfo/Europe/Moscow",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/tzdata/zoneinfo/Europe/Sofia",
+      "bytes": 592,
+      "sha256": "2d08c2f8e2642f84f365ca83f895287c3020d7ea89ba2ff6462e84a228b632e4",
+      "source": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+      "kind": "whole_wheel_member",
+      "license": "IANA public domain data; Python tzdata distribution Apache-2.0",
+      "member": "tzdata/zoneinfo/Europe/Sofia",
+      "container_sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    {
+      "path": "tzdata-2025.3/IANA-LICENSE",
+      "source": "https://data.iana.org/time-zones/tzdb-2025c/LICENSE",
+      "bytes": 252,
+      "sha256": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "kind": "whole_upstream_file",
+      "license": "IANA tzdata public domain notice"
+    }
+  ]
+}
