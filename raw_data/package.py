@@ -73,7 +73,7 @@ def pack(out):
     if (len(ids),slots)!=(249,290):raise ValueError("Unexpected case counts")
     for n in ("LICENSE.md","forms/pilot100.json"):
         cases[n]=checked_blob(n,allowed)
-    materials={n:checked_blob(n,allowed) for n in sorted(allowed) if n.startswith("raw_data/")}
+    materials={n:checked_blob(n,allowed) for n in sorted(allowed) if n.startswith("raw_data/") and not n.startswith("raw_data/field_sources/")}
     for n in ("LICENSE.md","CITATION.cff","results/human_reference.json","results/international_human_reference.json"):
         materials[n]=checked_blob(n,allowed)
     for n in sorted(allowed):

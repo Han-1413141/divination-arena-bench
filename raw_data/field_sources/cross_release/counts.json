@@ -1,0 +1,253 @@
+{
+  "commits": {
+    "v1.8.0": "8ab9a54b5cc1a7b4b509074e20408f5ac40c196c",
+    "sources-v1.8.0-r1": "1583dc06a8336d433b885fa5f9293b738f18d8f9",
+    "field-v0.1.0": "3d50a33cf068cafd9d5b9fa2323ec790fd342799",
+    "field-v0.2.0": "f3015c27e4df31bb24b8f6e7d48d818ac8d07deb"
+  },
+  "base": {
+    "packets": 249,
+    "sampling_event_groups": 245,
+    "scoring_slots": 290,
+    "shared_event_groups": {
+      "LNCFE8EB5E2AC": [
+        {
+          "case": "LN372246CC79",
+          "qid": "Q1",
+          "prompt": "这组人最后买下这套公寓了吗？",
+          "path": "supplements/lenormand-late/data/petit_lenormand/LN372246CC79.json",
+          "sha256": "495388d3ec607e992b7ecb24fadf28b7df805b5b880ebd86918309df26723553"
+        },
+        {
+          "case": "LN372246CC79",
+          "qid": "Q2",
+          "prompt": "他们在约定的第二天来看房了吗？",
+          "path": "supplements/lenormand-late/data/petit_lenormand/LN372246CC79.json",
+          "sha256": "495388d3ec607e992b7ecb24fadf28b7df805b5b880ebd86918309df26723553"
+        },
+        {
+          "case": "LNCC9D66004D",
+          "qid": "Q1",
+          "prompt": "这个家庭最终买的是眼前这套公寓吗？",
+          "path": "supplements/lenormand-late/data/petit_lenormand/LNCC9D66004D.json",
+          "sha256": "8c20278077a903a44ed14244e88d6a576a2930f00ed154b7aad890d920977ee0"
+        },
+        {
+          "case": "LNDE6B63D527",
+          "qid": "Q1",
+          "prompt": "合同会在原定的第二天签成吗？",
+          "path": "supplements/lenormand-late/data/petit_lenormand/LNDE6B63D527.json",
+          "sha256": "cc38dc26d61f0c2b2b246aa8966b0527f3d2a5cbccd33cab7b9e94a4acad004d"
+        }
+      ],
+      "LNCE573C5AA0E": [
+        {
+          "case": "LN136E7884A9",
+          "qid": "Q1",
+          "prompt": "提问者当天收到了所问的汇款吗？",
+          "path": "supplements/lenormand-late/data/petit_lenormand/LN136E7884A9.json",
+          "sha256": "534ed257927de1164dcaedbe8d4421d5f11e4d72e4965c2a10a638e990a5bbe6"
+        },
+        {
+          "case": "LN86B85DAD49",
+          "qid": "Q1",
+          "prompt": "这次跨国转账的款项实际收到了吗？",
+          "path": "supplements/lenormand-late/data/petit_lenormand/LN86B85DAD49.json",
+          "sha256": "ff983efcb5ccdddfb95a3a246ea5820b522ccc736e75c6009e1f6838b1db0b42"
+        }
+      ],
+      "RN-V18-EV-01": [
+        {
+          "case": "RN-2DEAC43455D2",
+          "qid": "Q1",
+          "prompt": "当事人是否在三月十五日之前订下这次旅行？",
+          "path": "supplements/runes-followup/data/runes/RN-2DEAC43455D2.json",
+          "sha256": "6dfea6b5eaea996143dc7efddae19b91c46c31fe949187f964fb71f0e1be92aa"
+        },
+        {
+          "case": "RN-B7CB79FEA6BF",
+          "qid": "Q1",
+          "prompt": "参加这次面试后，求职者收到了这家单位的聘用通知吗？",
+          "path": "supplements/runes-followup/data/runes/RN-B7CB79FEA6BF.json",
+          "sha256": "5d045b2946fa8cdfef0b0423e36da7bba9cc8a3dc27380cc2bb985cc2d462a6c"
+        }
+      ]
+    },
+    "other_slots": 282,
+    "shared_cluster_slots": 8,
+    "shared_distinct_question_targets_conditional": [
+      7,
+      8
+    ],
+    "distinct_question_targets_conditional": [
+      289,
+      290
+    ]
+  },
+  "field01": {
+    "sampling_event_groups": 43,
+    "native_or_alternate_packets": 47,
+    "presentation_rows": 50,
+    "registered_fact_targets": 45,
+    "repeated_target_views": {
+      "CF-E03/Q1": [
+        {
+          "case": "CF-LN-396",
+          "method": "petit_lenormand",
+          "edition": "italian-paired"
+        },
+        {
+          "case": "CF-FR-251",
+          "method": "french_cartomancy",
+          "edition": "italian-paired"
+        }
+      ],
+      "CF-E04/Q1": [
+        {
+          "case": "CF-FR-472",
+          "method": "french_cartomancy",
+          "edition": "italian-paired"
+        },
+        {
+          "case": "CF-TR-915",
+          "method": "tarot",
+          "edition": "italian-paired"
+        }
+      ],
+      "YO-A48B763E/Q1": [
+        {
+          "case": "YO-A48B763E",
+          "method": "yizhan_recorded",
+          "edition": "japan-zhucha/editions/yizhan"
+        },
+        {
+          "case": "YO-A48B763E",
+          "method": "runes",
+          "edition": "japan-zhucha/editions/runes"
+        }
+      ],
+      "RF-3F024C6DDADA/Q1": [
+        {
+          "case": "RF-3F024C6DDADA",
+          "method": "tarot",
+          "edition": "russian/physical"
+        },
+        {
+          "case": "RF-3F024C6DDADA",
+          "method": "tarot",
+          "edition": "russian/paired-round-reader"
+        }
+      ],
+      "RF-3F024C6DDADA/Q2": [
+        {
+          "case": "RF-3F024C6DDADA",
+          "method": "tarot",
+          "edition": "russian/physical"
+        },
+        {
+          "case": "RF-3F024C6DDADA",
+          "method": "tarot",
+          "edition": "russian/paired-round-reader"
+        }
+      ]
+    }
+  },
+  "field02": {
+    "presentation_rows": 313,
+    "relations": {
+      "原案方法": 90,
+      "原卦重排": 219,
+      "旧实占卷同案重排": 4
+    },
+    "native_new_events_and_question_targets": 90,
+    "known_old_event_ids": [
+      "HX4D45C9672D",
+      "HX7764E3C111",
+      "HX9D4BE60302",
+      "HXC1073F6CAD"
+    ],
+    "native_events_by_source": {
+      "community": 66,
+      "tianji": 5,
+      "japan": 8,
+      "regional-cards": 11
+    }
+  },
+  "cross_release_checks": {
+    "native_ids_in_common_between_base_and_supplements": [],
+    "italian_source_topics_field01": [
+      "2312",
+      "5084",
+      "5185",
+      "5201",
+      "5248",
+      "5264",
+      "5372",
+      "5430",
+      "5440",
+      "56",
+      "6429",
+      "6485",
+      "6486",
+      "6655",
+      "6656",
+      "6679",
+      "6805",
+      "6900",
+      "6903",
+      "6904",
+      "6917",
+      "6932",
+      "988"
+    ],
+    "italian_source_topics_field02": [
+      "1210",
+      "1223",
+      "1274",
+      "1336",
+      "1592",
+      "2008",
+      "2698",
+      "3798",
+      "4764",
+      "5391",
+      "5647"
+    ],
+    "shared_italian_topic_ids": [],
+    "tianji_field01_original_slots": [
+      "TJL-5977531-2",
+      "TJL-5982575-2",
+      "TJL-5984567-3",
+      "TJL-5992150-1"
+    ],
+    "tianji_field02_original_slots": [
+      "TJL-5978057-2",
+      "TJL-5978057-3",
+      "TJL-5978343-2",
+      "TJL-5978631-2",
+      "TJL-5981449-2"
+    ],
+    "shared_tianji_slots_field01_field02": [],
+    "matched_tianji_image_hashes_all_three": [],
+    "earlier_source_or_inspection_image_hashes_checked": 141,
+    "community_original_topic_check": {
+      "compared_tag": "field-v0.1.0",
+      "commit": "3d50a33cf068cafd9d5b9fa2323ec790fd342799",
+      "distinct_source_topics": 66,
+      "scanned_git_blobs": 1592,
+      "shared_exact_topics": {},
+      "scope": "按四个站点的原主题编号比较。来源论文、方法介绍与题目记录分别解释；跨网站转载同一件事仍可能无法识别。"
+    },
+    "japan_prior_match_check": []
+  },
+  "totals": {
+    "registered_sampling_groups": 378,
+    "registered_scoring_positions_without_method_reissues": 425,
+    "question_target_range_if_only_known_ambiguity": [
+      424,
+      425
+    ],
+    "unique_atomic_real_world_facts": null,
+    "globally_certified_independent_events": null
+  }
+}

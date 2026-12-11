@@ -1,0 +1,182 @@
+{
+  "checked_date": "2026-12-11",
+  "model_evaluation_performed": false,
+  "new_scored_items": 0,
+  "meaning_of_null": "原始数量未公开、未逐项统计或不适用。逐条语义见正文。",
+  "rows": [
+    {
+      "id": "lingshu-liuren",
+      "unit": "原书个案",
+      "reported": 50,
+      "public_detail": 6,
+      "url": "https://www.asklingshu.com/bench/liuren",
+      "status": "已测",
+      "model_hits_as_published": 31,
+      "score_reproduced_by_us": false,
+      "champion_accuracy": null
+    },
+    {
+      "id": "lingshu-liuyao",
+      "unit": "古籍题",
+      "reported": 82,
+      "public_detail": 4,
+      "url": "https://www.asklingshu.com/bench/liuyao",
+      "status": "封卷",
+      "public_detail_unit": "有盘面的样题；无公开成绩",
+      "champion_accuracy": null
+    },
+    {
+      "id": "lingshu-meihua",
+      "unit": "原书题",
+      "reported": 50,
+      "public_detail": null,
+      "url": "https://www.asklingshu.com/bench/meihua",
+      "status": "封卷"
+    },
+    {
+      "id": "lingshu-cezi",
+      "unit": "原书题",
+      "reported": 40,
+      "public_detail": null,
+      "url": "https://www.asklingshu.com/bench/cezi",
+      "status": "封卷"
+    },
+    {
+      "id": "lingshu-tarot",
+      "unit": "原书题",
+      "reported": 37,
+      "public_detail": null,
+      "url": "https://www.asklingshu.com/bench/tarot",
+      "status": "封卷"
+    },
+    {
+      "id": "lingshu-multimethod",
+      "unit": "合参题",
+      "reported": 30,
+      "public_detail": null,
+      "url": "https://www.asklingshu.com/bench/zhanbu-hecan",
+      "status": "封卷",
+      "unique_vs_other_sets": null
+    },
+    {
+      "id": "lingshu-qimen",
+      "unit": "登记题",
+      "reported": 80,
+      "public_detail": null,
+      "url": "https://www.asklingshu.com/bench/qimen",
+      "status": "待考"
+    },
+    {
+      "id": "yihaiguanyao",
+      "unit": "擂台帖",
+      "reported": 2,
+      "public_detail": 2,
+      "url": "https://www.yihaiguanyao.com/arena",
+      "archive_with_chart": 1,
+      "entrants": 1,
+      "site_wins": 2,
+      "entrant_appearances": 2,
+      "verified_outcome_and_champion_items": 0,
+      "champion_accuracy": null,
+      "terms": "https://www.yihaiguanyao.com/terms"
+    },
+    {
+      "id": "yipan-arena-unresolved",
+      "unit": "名称线索",
+      "reported": null,
+      "public_detail": null,
+      "url": null,
+      "organizer_status": "未定位到主办方与原始赛事档案",
+      "champion_accuracy": null
+    },
+    {
+      "id": "wang-tarot",
+      "unit": "问题与三牌组合",
+      "reported": 30,
+      "public_detail": null,
+      "url": "https://doi.org/10.54097/tsgsb994",
+      "model_draws": 300,
+      "sheet_cells": 420,
+      "reference": "作者记录的三级人类解释",
+      "article_rights": "CC BY-NC 4.0"
+    },
+    {
+      "id": "huang-daily",
+      "unit": "作者编码的事件符合项",
+      "reported": 309,
+      "public_detail": null,
+      "url": "https://doi.org/10.5281/zenodo.20437516",
+      "observation_days": 85,
+      "author_coded_matches": 296,
+      "independent_querents": null,
+      "champion_accuracy": null,
+      "article_rights": "CC BY-SA 4.0"
+    },
+    {
+      "id": "huang-appendix-m",
+      "unit": "专项问事标题",
+      "reported": 8,
+      "public_detail": 8,
+      "url": "https://osf.io/zrkg5",
+      "public_detail_unit": "附录所列问事，包括五个游戏问题；非八个独立问事人",
+      "appendix_pages": 9,
+      "subject_counts": {
+        "游戏奖励": 5,
+        "辞职或再就业": 2,
+        "资格考试": 1
+      },
+      "osf_project_created": "2026-05-20",
+      "project_license_field": null,
+      "public_metadata_sha256": "8ceeb6b37b9f5c1722a017f12483b90b0afac845bcb95ba8a1d53b044c9ada00"
+    },
+    {
+      "id": "crazycreate-liuyao",
+      "unit": "项目作者报告的六壬排盘对照输入",
+      "reported": 384,
+      "public_detail": null,
+      "url": "https://github.com/Crazycreate/liuyao/tree/a43983b2bf77b48be7e9d668012127e15ec6a0d1",
+      "rights_readme": "MIT，自述",
+      "license_file_in_tree": false,
+      "scored_real_world_cases": null
+    },
+    {
+      "id": "aborealis",
+      "unit": "原研究应期个案",
+      "reported": 11,
+      "public_detail": 9,
+      "url": "https://github.com/aborealis/horary-astrology-study/tree/3398b857b8886c627ae2d3f1cc89a95d7b01ec0b",
+      "already_represented_cases": 9,
+      "new_cases": 0,
+      "data_rights": "CC BY 4.0"
+    },
+    {
+      "id": "opencode-tianji",
+      "unit": "古籍基准条目",
+      "reported": 346,
+      "public_detail": 346,
+      "url": "https://github.com/Mxm-sys/opencode-tianji/blob/c7e42021d303bcca48019334180b2808f546d0be/benchmark/report.md",
+      "reconstructed": 236,
+      "kinship_found": 217,
+      "scoring": "所取用神的六亲在盘中出现"
+    },
+    {
+      "id": "read2017",
+      "unit": "已知生平事件",
+      "reported": 46,
+      "public_detail": null,
+      "url": "https://github.com/read2017/ai-divination-benchmark/tree/dd3ec1c3d05d2453433071b04a6be239766dfa4a",
+      "persons": 24,
+      "tools": 12,
+      "redistribution": "仓库未对全部内容授予开放再许可"
+    },
+    {
+      "id": "muyen-batch4",
+      "unit": "作者预登记事件",
+      "reported": 60,
+      "public_detail": null,
+      "url": "https://github.com/muyen/meihua-yishu/blob/f9ef1bf4bf0a76636b1f8389a22e1288a57dda50/experiments/qualitative-match/protocol_batch4_amendment_01.md",
+      "known_frozen_source_overlap": 16,
+      "our_frozen_modern_items": 94
+    }
+  ]
+}

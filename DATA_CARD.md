@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+**[查看三版逐案题源和原始数据](raw_data/field_sources/)** · [386 份原始观测](raw_data/field_sources/cases.jsonl) · [赛事百题逐项出处](raw_data/field_sources/contest100.csv) · [早期 Astra 百题的资料和成绩](raw_data/field_sources/legacy_pilot/) · [下载组织者资料包](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-field-v0.2.0)
+
 [新增的真实问事与赛事附卷](field_editions/)收录 43 个事件、45 个不同事实问题，含新取得的冠军原答、跨牌法同案和逐案原始观测。原有 v1.8.0 和固定百题保持冻结。
 
 **[原始数据与题源](raw_data/README.md)** · [32 个分卷逐组出处](raw_data/catalog/README.md) · [249 案原始观测](raw_data/observations/cases.jsonl) · [上游原件和许可](raw_data/upstream/README.md) · [下载完整数据](https://github.com/Han-1413141/divination-arena-bench/releases/tag/sources-v1.8.0-r1)
