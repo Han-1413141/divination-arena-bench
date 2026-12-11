@@ -27,7 +27,7 @@
 
 资料收录者在拆卷前已更正“只让人看一个部件”的旧译。上游七案清单、正式六案及单案缺图档分别绑定摘要。该改动未改变提问或判据。[分卷来源](../supplements/russian-physical-targets/provenance.json)
 
-程序按问题和原序查牌，保留牌位、原答的朝向及未标方向。韦特组可以查韦特–史密斯的牌义。原答同场使用的 Illuminati 塔罗另列三牌。幽灵塔罗及其他具名异版未引入未经核定的图像或专用释义。小雷诺曼按 36 图符查阅，具体印本未载时不假定某一版本的扑克牌角标。满月神谕卡只用于图片诊断，按已核原名提供词义。[幽灵塔罗出版资料](https://www.loscarabeo.com/products/ghost-tarot) · [Illuminati 塔罗出版资料](https://www.loscarabeo.com/en/products/illuminati-tarot) · [年轮塔罗出版资料](https://www.loscarabeo.com/en/products/tarocchi-delle-stagioni)
+程序按问题和原序查牌，保留牌位、原答的朝向及未标方向。韦特组可以查韦特–史密斯的牌义。原答同场使用的 Illuminati 塔罗另列三牌。幽灵塔罗及其他不同版本的原牌保留原名。能够对应到标准牌名的，各牌附韦特–史密斯体系的基本义、延伸义和来源，明确标出参考体系。具体版本的原画和手册未取得。小雷诺曼按 36 图符查阅，具体印本未载时不假定某一版本的扑克牌角标。图片诊断的一道满月神谕卡题保留三个原报牌名；这三张牌的手册释义尚待核实。[幽灵塔罗出版资料](https://www.loscarabeo.com/products/ghost-tarot) · [Illuminati 塔罗出版资料](https://www.loscarabeo.com/en/products/illuminati-tarot) · [年轮塔罗出版资料](https://www.loscarabeo.com/en/products/tarocchi-delle-stagioni)
 
 两套题源均为公开档案，存在训练记忆与反查风险。公开材料限本项目重写的匿名中文题面、结构化盘和必要事实。未见原赛事、论坛或图床向本库授予原帖、图片、牌面美术、榜单或参与者全文答卷的开放转载许可。模型用的单案输入没有揭晓链接。[«Спасатели» 比赛版](https://spasateli.ucoz.ru/forum/53) · [本库权利说明](../LICENSE.md)
 

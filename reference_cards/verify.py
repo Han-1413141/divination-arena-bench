@@ -11,6 +11,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 sys.path.insert(0,str(ROOT))
 from reference_cards import card_entry, explain_unit, inventory, MOON_WORDS
+from reference_cards import recorded_forum
 
 
 def assertions():
@@ -64,7 +65,8 @@ def measure(manifests):
             if r.get("sha256") and sha!=r["sha256"]:raise ValueError("单案文件 SHA-256 不符")
             if sha in seen:continue
             seen.add(sha);unit=json.loads(raw)
-            out=explain_unit(unit);method=out["method"]
+            reader = recorded_forum.explain_unit if man.get("edition") in recorded_forum.EDITIONS else explain_unit
+            out=reader(unit);method=out["method"]
             methods[method]+=1
             assert set(out["by_question"])=={q["id"] for q in unit["form"]["questions"]}
             for q,groups in out["by_question"].items():
@@ -90,7 +92,7 @@ def main():
     report=dict(status="passed",catalogue={"tarot":78,"petit_lenormand":36,"moon_oracle_title_glosses":5},
                 checked=measure(files),invariance_to_case_id_question_text_and_options=True,model_submissions=0)
     message=json.dumps(report,ensure_ascii=False,indent=2)
-    if args.save:(HERE/"validation.json").write_text(message+"\n",encoding="utf8")
+    if args.save:(HERE/"validation.json").write_bytes((message+"\n").encode("utf8"))
     print(message)
 
 

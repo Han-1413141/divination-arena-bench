@@ -52,6 +52,9 @@ class NativeAdditions(unittest.TestCase):
         self.assertEqual(len(second["cards"]), 3)
         self.assertEqual(second["deck_as_recorded"], "Tarot Illuminati")
         self.assertNotIn("image", second["cards"][0])
+        for card in second["cards"]:
+            self.assertTrue(card["waite_smith_comparison"]["core_meaning"])
+            self.assertTrue(card["waite_smith_comparison"]["extended_meaning"])
         edition = bench.Edition(PHYSICAL)
         alternate = rotated_question(edition, case, "Q1")["paper"]
         self.assertEqual(alternate["chart"], session.lookup(["chart"]))

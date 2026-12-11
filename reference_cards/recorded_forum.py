@@ -13,17 +13,27 @@ def _named_tarot(draw, deck):
     for item in draw:
         entry = card_entry("tarot", item["card"], item.get("orientation_as_reported"), deck)
         # 各版同名牌的画面、构图和罗马编号均可能不同。
-        card = {k: entry[k] for k in ("source_card", "orientation", "name_zh", "name_en") if k in entry}
+        card = {k: entry[k] for k in ("source_card", "orientation", "resolution", "key", "name_zh", "name_en") if k in entry}
+        if entry.get("resolution") == "identified":
+            card["waite_smith_comparison"] = {key: entry[key] for key in (
+                "core_meaning", "extended_meaning", "source_ids", "reading_for_orientation",
+                "orientation_alternatives",
+            ) if key in entry}
         card["position_as_recorded"] = item.get("position")
         result.append(card)
-    return {"deck_as_recorded": deck, "scope": "按原答牌名、原位与朝向。该具体印本的图面和解读未核定。", "cards": result}
+    return {"deck_as_recorded": deck, "scope": "保留原牌名、牌位和朝向。可对应的标准牌名附韦特–史密斯同名牌的基本义和延伸义。本牌组的原版图面和手册另待核定。", "cards": result}
 
 
 def _groups(tradition, chart):
     deck = chart["deck"]
     draw = chart["cards_in_source_order"]
     if tradition != "tarot":
-        return explain_chart(tradition, chart)
+        groups = explain_chart(tradition, chart)
+        if tradition == "moon_oracle":
+            for group in groups:
+                for card in group["cards"]:
+                    card.setdefault("resolution", "recorded_title_only_no_edition_gloss")
+        return groups
     if "Tarot Illuminati" in deck and "韦特" in deck:
         waite, illuminati = [], []
         for item in draw:
