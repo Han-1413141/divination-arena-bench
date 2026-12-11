@@ -1,0 +1,446 @@
+{
+  "case_id": "HR-F5CE6E832",
+  "question": "当事人的月经周期不规律，近期预计来潮。自问占时刻起，到本次月经开始相隔多久？",
+  "observation_window": {
+    "value": 168,
+    "unit": "hours"
+  },
+  "answer_request": "请给出从问占时刻到事件发生的单一时长，用所给单位；可用小数。无法回答时填 null。",
+  "answer_format": {
+    "elapsed": "number or null",
+    "unit": "hours"
+  },
+  "chart": {
+    "positions": {
+      "Sun": {
+        "longitude": 222.136157,
+        "sign": "Scorpio",
+        "sign_degree": 12.136157,
+        "ruler": "Mars",
+        "modality": "fixed",
+        "element": "water",
+        "latitude": 0.000286,
+        "daily_longitude_speed": 1.0019482,
+        "retrograde": false,
+        "ecliptic_house": 4,
+        "house_type": "angular",
+        "distance_to_next_cusp_deg": 14.53275,
+        "mundane_house": 4,
+        "mundane_house_fraction": 4.73013,
+        "speed_percent_of_OLGA_reference": 101.654,
+        "dignity_lords": {
+          "domicile": "Mars",
+          "exaltation": null,
+          "detriment": "Venus",
+          "fall": "Moon"
+        },
+        "antiscion": {
+          "longitude": 317.863843,
+          "sign": "Aquarius",
+          "sign_degree": 17.863843,
+          "ruler": "Saturn",
+          "modality": "fixed",
+          "element": "air"
+        },
+        "solar_elongation_abs_deg": 0.0
+      },
+      "Moon": {
+        "longitude": 126.388518,
+        "sign": "Leo",
+        "sign_degree": 6.388518,
+        "ruler": "Sun",
+        "modality": "fixed",
+        "element": "fire",
+        "latitude": 5.156564,
+        "daily_longitude_speed": 12.0233133,
+        "retrograde": false,
+        "ecliptic_house": 12,
+        "house_type": "cadent",
+        "distance_to_next_cusp_deg": 0.77583,
+        "mundane_house": 12,
+        "mundane_house_fraction": 12.6657,
+        "speed_percent_of_OLGA_reference": 91.249,
+        "dignity_lords": {
+          "domicile": "Sun",
+          "exaltation": null,
+          "detriment": "Saturn",
+          "fall": null
+        },
+        "antiscion": {
+          "longitude": 53.611482,
+          "sign": "Taurus",
+          "sign_degree": 23.611482,
+          "ruler": "Venus",
+          "modality": "fixed",
+          "element": "earth"
+        },
+        "solar_elongation_abs_deg": 95.74764
+      },
+      "Mercury": {
+        "longitude": 231.690386,
+        "sign": "Scorpio",
+        "sign_degree": 21.690386,
+        "ruler": "Mars",
+        "modality": "fixed",
+        "element": "water",
+        "latitude": -0.935175,
+        "daily_longitude_speed": 1.5473175,
+        "retrograde": false,
+        "ecliptic_house": 4,
+        "house_type": "angular",
+        "distance_to_next_cusp_deg": 4.97852,
+        "mundane_house": 4,
+        "mundane_house_fraction": 4.88617,
+        "speed_percent_of_OLGA_reference": 127.111,
+        "dignity_lords": {
+          "domicile": "Mars",
+          "exaltation": null,
+          "detriment": "Venus",
+          "fall": "Moon"
+        },
+        "antiscion": {
+          "longitude": 308.309614,
+          "sign": "Aquarius",
+          "sign_degree": 8.309614,
+          "ruler": "Saturn",
+          "modality": "fixed",
+          "element": "air"
+        },
+        "solar_elongation_abs_deg": 9.55423
+      },
+      "Venus": {
+        "longitude": 176.155811,
+        "sign": "Virgo",
+        "sign_degree": 26.155811,
+        "ruler": "Mercury",
+        "modality": "mutable",
+        "element": "earth",
+        "latitude": 0.902108,
+        "daily_longitude_speed": 1.0705544,
+        "retrograde": false,
+        "ecliptic_house": 3,
+        "house_type": "cadent",
+        "distance_to_next_cusp_deg": 13.26575,
+        "mundane_house": 3,
+        "mundane_house_fraction": 3.57942,
+        "speed_percent_of_OLGA_reference": 102.856,
+        "dignity_lords": {
+          "domicile": "Mercury",
+          "exaltation": "Mercury",
+          "detriment": "Jupiter",
+          "fall": "Venus"
+        },
+        "antiscion": {
+          "longitude": 3.844189,
+          "sign": "Aries",
+          "sign_degree": 3.844189,
+          "ruler": "Mars",
+          "modality": "cardinal",
+          "element": "fire"
+        },
+        "solar_elongation_abs_deg": 45.98035
+      },
+      "Mars": {
+        "longitude": 226.21865,
+        "sign": "Scorpio",
+        "sign_degree": 16.21865,
+        "ruler": "Mars",
+        "modality": "fixed",
+        "element": "water",
+        "latitude": 0.01817,
+        "daily_longitude_speed": 0.6951442,
+        "retrograde": false,
+        "ecliptic_house": 4,
+        "house_type": "angular",
+        "distance_to_next_cusp_deg": 10.45026,
+        "mundane_house": 4,
+        "mundane_house_fraction": 4.80727,
+        "speed_percent_of_OLGA_reference": 122.687,
+        "dignity_lords": {
+          "domicile": "Mars",
+          "exaltation": null,
+          "detriment": "Venus",
+          "fall": "Moon"
+        },
+        "antiscion": {
+          "longitude": 313.78135,
+          "sign": "Aquarius",
+          "sign_degree": 13.78135,
+          "ruler": "Saturn",
+          "modality": "fixed",
+          "element": "air"
+        },
+        "solar_elongation_abs_deg": 4.08249
+      },
+      "Jupiter": {
+        "longitude": 40.287462,
+        "sign": "Taurus",
+        "sign_degree": 10.287462,
+        "ruler": "Venus",
+        "modality": "fixed",
+        "element": "earth",
+        "latitude": -1.409837,
+        "daily_longitude_speed": -0.1358138,
+        "retrograde": true,
+        "ecliptic_house": 10,
+        "house_type": "angular",
+        "distance_to_next_cusp_deg": 16.38144,
+        "mundane_house": 10,
+        "mundane_house_fraction": 10.7256,
+        "speed_percent_of_OLGA_reference": 102.098,
+        "dignity_lords": {
+          "domicile": "Venus",
+          "exaltation": "Moon",
+          "detriment": "Mars",
+          "fall": null
+        },
+        "antiscion": {
+          "longitude": 139.712538,
+          "sign": "Leo",
+          "sign_degree": 19.712538,
+          "ruler": "Sun",
+          "modality": "fixed",
+          "element": "fire"
+        },
+        "solar_elongation_abs_deg": 178.1513
+      },
+      "Saturn": {
+        "longitude": 330.513883,
+        "sign": "Pisces",
+        "sign_degree": 0.513883,
+        "ruler": "Jupiter",
+        "modality": "mutable",
+        "element": "water",
+        "latitude": -1.733199,
+        "daily_longitude_speed": 0.0009319,
+        "retrograde": false,
+        "ecliptic_house": 8,
+        "house_type": "succedent",
+        "distance_to_next_cusp_deg": 12.06969,
+        "mundane_house": 8,
+        "mundane_house_fraction": 8.2853,
+        "speed_percent_of_OLGA_reference": 1.345,
+        "dignity_lords": {
+          "domicile": "Jupiter",
+          "exaltation": "Venus",
+          "detriment": "Mercury",
+          "fall": "Mercury"
+        },
+        "antiscion": {
+          "longitude": 209.486117,
+          "sign": "Libra",
+          "sign_degree": 29.486117,
+          "ruler": "Venus",
+          "modality": "cardinal",
+          "element": "air"
+        },
+        "solar_elongation_abs_deg": 108.37773
+      }
+    },
+    "houses": [
+      {
+        "house": 1,
+        "longitude": 127.164351,
+        "sign": "Leo",
+        "sign_degree": 7.164351,
+        "ruler": "Sun",
+        "modality": "fixed",
+        "element": "fire",
+        "type": "angular"
+      },
+      {
+        "house": 2,
+        "longitude": 144.690873,
+        "sign": "Leo",
+        "sign_degree": 24.690873,
+        "ruler": "Sun",
+        "modality": "fixed",
+        "element": "fire",
+        "type": "succedent"
+      },
+      {
+        "house": 3,
+        "longitude": 162.58357,
+        "sign": "Virgo",
+        "sign_degree": 12.58357,
+        "ruler": "Mercury",
+        "modality": "mutable",
+        "element": "earth",
+        "type": "cadent"
+      },
+      {
+        "house": 4,
+        "longitude": 189.421563,
+        "sign": "Libra",
+        "sign_degree": 9.421563,
+        "ruler": "Venus",
+        "modality": "cardinal",
+        "element": "air",
+        "type": "angular"
+      },
+      {
+        "house": 5,
+        "longitude": 236.668906,
+        "sign": "Scorpio",
+        "sign_degree": 26.668906,
+        "ruler": "Mars",
+        "modality": "fixed",
+        "element": "water",
+        "type": "succedent"
+      },
+      {
+        "house": 6,
+        "longitude": 281.854273,
+        "sign": "Capricorn",
+        "sign_degree": 11.854273,
+        "ruler": "Saturn",
+        "modality": "cardinal",
+        "element": "earth",
+        "type": "cadent"
+      },
+      {
+        "house": 7,
+        "longitude": 307.164351,
+        "sign": "Aquarius",
+        "sign_degree": 7.164351,
+        "ruler": "Saturn",
+        "modality": "fixed",
+        "element": "air",
+        "type": "angular"
+      },
+      {
+        "house": 8,
+        "longitude": 324.690873,
+        "sign": "Aquarius",
+        "sign_degree": 24.690873,
+        "ruler": "Saturn",
+        "modality": "fixed",
+        "element": "air",
+        "type": "succedent"
+      },
+      {
+        "house": 9,
+        "longitude": 342.58357,
+        "sign": "Pisces",
+        "sign_degree": 12.58357,
+        "ruler": "Jupiter",
+        "modality": "mutable",
+        "element": "water",
+        "type": "cadent"
+      },
+      {
+        "house": 10,
+        "longitude": 9.421563,
+        "sign": "Aries",
+        "sign_degree": 9.421563,
+        "ruler": "Mars",
+        "modality": "cardinal",
+        "element": "fire",
+        "type": "angular"
+      },
+      {
+        "house": 11,
+        "longitude": 56.668906,
+        "sign": "Taurus",
+        "sign_degree": 26.668906,
+        "ruler": "Venus",
+        "modality": "fixed",
+        "element": "earth",
+        "type": "succedent"
+      },
+      {
+        "house": 12,
+        "longitude": 101.854273,
+        "sign": "Cancer",
+        "sign_degree": 11.854273,
+        "ruler": "Moon",
+        "modality": "cardinal",
+        "element": "water",
+        "type": "cadent"
+      }
+    ],
+    "ascendant": {
+      "longitude": 127.164351,
+      "sign": "Leo",
+      "sign_degree": 7.164351,
+      "ruler": "Sun",
+      "modality": "fixed",
+      "element": "fire"
+    },
+    "midheaven": {
+      "longitude": 9.421563,
+      "sign": "Aries",
+      "sign_degree": 9.421563,
+      "ruler": "Mars",
+      "modality": "cardinal",
+      "element": "fire"
+    },
+    "convention": "Tropical apparent geocentric ecliptic. Regiomontanus. Ecliptic house uses the published cusp longitudes without a cusp orb.",
+    "day_chart": false,
+    "lots": {
+      "Pars of Fortune": {
+        "longitude": 31.416712,
+        "sign": "Taurus",
+        "sign_degree": 1.416712,
+        "ruler": "Venus",
+        "modality": "fixed",
+        "element": "earth"
+      },
+      "Pars of Marriage": {
+        "longitude": 258.172891,
+        "sign": "Sagittarius",
+        "sign_degree": 18.172891,
+        "ruler": "Jupiter",
+        "modality": "mutable",
+        "element": "fire"
+      },
+      "Pars of Divorce": {
+        "longitude": 208.110052,
+        "sign": "Libra",
+        "sign_degree": 28.110052,
+        "ruler": "Venus",
+        "modality": "cardinal",
+        "element": "air"
+      },
+      "Pars of Dismissal": {
+        "longitude": 148.665188,
+        "sign": "Leo",
+        "sign_degree": 28.665188,
+        "ruler": "Sun",
+        "modality": "fixed",
+        "element": "fire"
+      },
+      "Pars of Surgery": {
+        "longitude": 22.869118,
+        "sign": "Aries",
+        "sign_degree": 22.869118,
+        "ruler": "Mars",
+        "modality": "cardinal",
+        "element": "fire"
+      }
+    },
+    "true_lunar_nodes": {
+      "North Node": {
+        "longitude": 24.746597,
+        "sign": "Aries",
+        "sign_degree": 24.746597,
+        "ruler": "Mars",
+        "modality": "cardinal",
+        "element": "fire"
+      },
+      "South Node": {
+        "longitude": 204.746597,
+        "sign": "Libra",
+        "sign_degree": 24.746597,
+        "ruler": "Venus",
+        "modality": "cardinal",
+        "element": "air"
+      }
+    }
+  },
+  "chart_tables": {
+    "exact_aspects": "aspects.json",
+    "stations_and_solar_boundaries": "transitions.json"
+  },
+  "reading_guide": "角度、星座、行星实际速度和宫位均已计算。两张表给出问占前7日至后35日的天文接触、方向或日距阈值变化。表中的实际天文日数不是问题的事件时长；需要自行判断相关星体、象征性的度数和时间单位。"
+}
