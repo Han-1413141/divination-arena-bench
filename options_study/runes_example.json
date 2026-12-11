@@ -1,0 +1,145 @@
+{
+  "format": "single-question-cyclic-v1",
+  "edition": "supplements/contest-overall-winner",
+  "manifest_sha256": "ab14fdc0271f3f58d6f22feb256f8c0e1c40d5c0fd2f7f2bb9e2d8cd43abfdcd",
+  "case_filter": [
+    "EV-EA6646BBC5"
+  ],
+  "cases": [
+    {
+      "case": "EV-EA6646BBC5",
+      "method": "runes",
+      "targets": {
+        "Q01": [
+          "EV-EA6646BBC5/primary",
+          "EV-EA6646BBC5/Q01/1",
+          "EV-EA6646BBC5/Q01/2",
+          "EV-EA6646BBC5/Q01/3",
+          "EV-EA6646BBC5/Q01/4",
+          "EV-EA6646BBC5/Q01/5",
+          "EV-EA6646BBC5/Q01/6"
+        ],
+        "Q02": [
+          "EV-EA6646BBC5/primary",
+          "EV-EA6646BBC5/Q02/1",
+          "EV-EA6646BBC5/Q02/2",
+          "EV-EA6646BBC5/Q02/3",
+          "EV-EA6646BBC5/Q02/4"
+        ],
+        "Q03": [
+          "EV-EA6646BBC5/primary",
+          "EV-EA6646BBC5/Q03/1",
+          "EV-EA6646BBC5/Q03/2",
+          "EV-EA6646BBC5/Q03/3",
+          "EV-EA6646BBC5/Q03/4",
+          "EV-EA6646BBC5/Q03/5",
+          "EV-EA6646BBC5/Q03/6"
+        ]
+      }
+    }
+  ],
+  "runs": {
+    "EV-EA6646BBC5/primary": {
+      "case": "EV-EA6646BBC5",
+      "question": null,
+      "offset": 0,
+      "paper_sha256": "b9853a1cfe81cfdc0651afa4ea003a79f9091d948a2f8d54eaa899757d0622f4"
+    },
+    "EV-EA6646BBC5/Q01/1": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q01",
+      "offset": 1,
+      "paper_sha256": "709f3122c9ca516b9a925991a860b5d3f0182ca07215304c4faeb02ce1fcbe8b"
+    },
+    "EV-EA6646BBC5/Q01/2": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q01",
+      "offset": 2,
+      "paper_sha256": "27d62e654e1c97d3b4874565f1ccc22a8d39c4b4e4645c457b4d611a18385b46"
+    },
+    "EV-EA6646BBC5/Q01/3": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q01",
+      "offset": 3,
+      "paper_sha256": "e6da9474955677114377fc9992d09f5246aca499cbf0adc2a4220f5c42be681d"
+    },
+    "EV-EA6646BBC5/Q01/4": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q01",
+      "offset": 4,
+      "paper_sha256": "c8cb60f356f7cac790da0b18245ba946996c262f32884474b9e4e6f5e4bad577"
+    },
+    "EV-EA6646BBC5/Q01/5": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q01",
+      "offset": 5,
+      "paper_sha256": "40d414c01d19762f0ee5efdea53d9448172f82152e08cfbecad606a48f4d38e2"
+    },
+    "EV-EA6646BBC5/Q01/6": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q01",
+      "offset": 6,
+      "paper_sha256": "915c11ff8eb1ec9e657c90f9216b390f1d2914c52add9b4a67aa75880803944c"
+    },
+    "EV-EA6646BBC5/Q02/1": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q02",
+      "offset": 1,
+      "paper_sha256": "075229fcbafb4451430f18ad7ee3b5be6d15d77710260f75e7e15f2718ae7a45"
+    },
+    "EV-EA6646BBC5/Q02/2": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q02",
+      "offset": 2,
+      "paper_sha256": "624708ca4a48f84366a5f36454921b59d5fabff6c836b97c194c494dbe1f3bca"
+    },
+    "EV-EA6646BBC5/Q02/3": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q02",
+      "offset": 3,
+      "paper_sha256": "691d51a4fd5f0b2ac9cc129e876078a1120a585e1c39435399951e4f19f9fcac"
+    },
+    "EV-EA6646BBC5/Q02/4": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q02",
+      "offset": 4,
+      "paper_sha256": "dceb9bce564997c1a759e49a1143e86d73c4bc16032fdcb57cf8ce5e978e5848"
+    },
+    "EV-EA6646BBC5/Q03/1": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q03",
+      "offset": 1,
+      "paper_sha256": "2efa8a93431257ff3d77bf82aef8882609637cd0cfc4e075ba5d83005f9c400a"
+    },
+    "EV-EA6646BBC5/Q03/2": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q03",
+      "offset": 2,
+      "paper_sha256": "fe5f4924d24f3dd378340d5481dea00f1885fc4d4417047aefba759ac19f26ae"
+    },
+    "EV-EA6646BBC5/Q03/3": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q03",
+      "offset": 3,
+      "paper_sha256": "530df5606bb1d22116941445a598d8951fb81ed34ae02d91c54cb233ecf4098a"
+    },
+    "EV-EA6646BBC5/Q03/4": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q03",
+      "offset": 4,
+      "paper_sha256": "16036059366e783256bc41d2851c60023466f75ea0bcf4cbcb4baad31838d3a6"
+    },
+    "EV-EA6646BBC5/Q03/5": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q03",
+      "offset": 5,
+      "paper_sha256": "a110eb2f67877edb4ba269c502adf76a389cda3fcf54b8e3ed4996b865f0d123"
+    },
+    "EV-EA6646BBC5/Q03/6": {
+      "case": "EV-EA6646BBC5",
+      "question": "Q03",
+      "offset": 6,
+      "paper_sha256": "43a5654aec6fdac1e4cc9c7eee53e4b3a4b5b21537005551789aae8785acf0c8"
+    }
+  }
+}
