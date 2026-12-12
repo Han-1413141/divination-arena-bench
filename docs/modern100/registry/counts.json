@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "modern_events": 1272,
+  "modern_events": 1397,
   "base_era_counts": {
     "modern": 366,
     "undated": 45
@@ -36,7 +36,8 @@
     "field-v0.21.0": 129,
     "field-v0.22.0": 85,
     "field-v0.23.0": 71,
-    "field-v0.24.0": 72
+    "field-v0.24.0": 72,
+    "field-v0.25.0": 125
   },
   "events_by_native_method": {
     "abandoned_oracle": 2,
@@ -47,13 +48,14 @@
     "daliuren": 103,
     "facile_sibilla_regionale": 1,
     "french_cartomancy": 9,
-    "is.raml": 13,
+    "is.raml": 18,
     "jinkoujue": 34,
     "jyotish_prashna": 2,
     "kipper": 20,
     "kp_prashna": 21,
     "liuyao": 184,
-    "lot_oracle": 71,
+    "lot_oracle": 135,
+    "luzu_taiji_shengsheng": 2,
     "meihua": 104,
     "napoletane": 4,
     "oracle_cards": 1,
@@ -65,14 +67,15 @@
     "taiyi_hourly": 3,
     "tarot": 105,
     "tsyganskiy_orakul_unspecified_edition": 8,
-    "vera_sibilla": 47,
+    "vera_sibilla": 72,
     "western_horary": 100,
-    "wordtell": 25,
+    "wordtell": 50,
     "xiaoliuren_extended_six_palaces": 1,
     "xiaoliuren_jiang": 11,
     "xiaoliuren_number_cast": 1,
     "ximo_star_marker_shefu": 12,
-    "yizhan": 114
+    "yizhan": 114,
+    "zhuge_shenshu": 4
   },
   "gap_to_100_by_native_method": {
     "abandoned_oracle": 98,
@@ -83,13 +86,14 @@
     "daliuren": 0,
     "facile_sibilla_regionale": 99,
     "french_cartomancy": 91,
-    "is.raml": 87,
+    "is.raml": 82,
     "jinkoujue": 66,
     "jyotish_prashna": 98,
     "kipper": 80,
     "kp_prashna": 79,
     "liuyao": 0,
-    "lot_oracle": 29,
+    "lot_oracle": 0,
+    "luzu_taiji_shengsheng": 98,
     "meihua": 0,
     "napoletane": 96,
     "oracle_cards": 99,
@@ -101,14 +105,15 @@
     "taiyi_hourly": 97,
     "tarot": 0,
     "tsyganskiy_orakul_unspecified_edition": 92,
-    "vera_sibilla": 53,
+    "vera_sibilla": 28,
     "western_horary": 0,
-    "wordtell": 75,
+    "wordtell": 50,
     "xiaoliuren_extended_six_palaces": 99,
     "xiaoliuren_jiang": 89,
     "xiaoliuren_number_cast": 99,
     "ximo_star_marker_shefu": 88,
-    "yizhan": 0
+    "yizhan": 0,
+    "zhuge_shenshu": 96
   },
   "events_documented_in_multiple_native_methods": 5,
   "base_strict_champion_question_count": 132

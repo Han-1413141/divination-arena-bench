@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[第 25 批](field_round25/)新增 125 宗，共 [1,397 宗现代事件](docs/modern100/registry/)，36 个原始术数标签，9 个达到百宗。新增诸葛神数、吕祖太极生生神数。[中文庙签百题](study_resources/native_lots_100/)提供带释义、仅原签和仅题干选项三种条件。公开资料包含逐案出处、实录盘面及判分程序，标准答案单独保管。
+
 [第 24 批](field_round24/)新增 72 宗，累计 [1,272 宗现代事件](docs/modern100/registry/)，34 个原始术数标签。新增[西洋卜问百题及 84 宗印度问占同题对照](study_resources/horary_comparison/)。[铁版神数与邵子神数](study_resources/tieban_extended/)按原刊算例独立列出，未计入断事题。
 
 [第 23 批](field_round23/)新增 71 宗现代问事和练习，包含斯拉夫刻符。累计 [1,200 宗现代事件](docs/modern100/registry/)，32 个原始术数标签，8 个达到百宗。[梅花原卦百题](study_resources/native_meihua_100/)可逐案比较五种读法，50 宗有可对照的历史答帖。[天机变占百题](study_resources/qimeng_100/)可比较程序选出卦爻辞前后的断事准确率。

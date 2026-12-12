@@ -149,6 +149,12 @@ jobs:
         run: python3 -X utf8 -B study_resources/native_meihua_100/verify.py
       - name: Verify Qimeng passage selection and 100 matched questions
         run: python3 -X utf8 -B study_resources/qimeng_100/verify.py
+      - name: Verify field 25 questions and the recorded methods
+        run: |
+          python3 -X utf8 -B field_round25/verify.py
+          python3 -X utf8 -B field_round25/check_numbers.py
+      - name: Verify Chinese temple lot questions and matched controls
+        run: python3 -X utf8 -B study_resources/native_lots_100/verify.py
       - name: Verify field 24 card spreads, lots and Jin Kou Jue
         run: python3 -X utf8 -B field_round24/verify.py
       - name: Compare native Western and time-matched Indian question charts
