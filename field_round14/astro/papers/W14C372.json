@@ -1,0 +1,454 @@
+{
+  "case_id": "W14C372",
+  "event_group": "W14C372",
+  "method": "western_horary",
+  "form": {
+    "context": "问事人把一张用于分担房屋保险的支票寄给姐姐，等了几周仍未到达。",
+    "question_id": "W14C372Q",
+    "stem": "原来寄出的那张支票后来怎样？",
+    "options": [
+      "一直未到，需要另寄一张",
+      "最终送到，原支票可用"
+    ]
+  },
+  "chart": {
+    "basis": {
+      "mode": "computed_from_time_place",
+      "engine": "Astronomy Engine 2.1.19",
+      "utc": "2025-11-14T03:11:00+00:00",
+      "latitude": 43.033333,
+      "longitude": -87.9,
+      "time_role": "question",
+      "house_system": "Regiomontanus",
+      "zodiac": "tropical_geocentric_true_ecliptic_of_date",
+      "speed": "中心差分 ±0.01 日"
+    },
+    "positions": {
+      "Sun": {
+        "longitude_deg": 231.9970572,
+        "sign": "天蝎",
+        "degree_in_sign": 21.9970572,
+        "domicile_ruler": "Mars",
+        "latitude_deg": 4.5406336802387444e-05,
+        "house_by_longitude": 4,
+        "speed_deg_per_day": 1.0067433,
+        "motion": "direct"
+      },
+      "Moon": {
+        "longitude_deg": 164.3576207,
+        "sign": "处女",
+        "degree_in_sign": 14.3576207,
+        "domicile_ruler": "Mercury",
+        "latitude_deg": 0.15905408410739053,
+        "house_by_longitude": 2,
+        "speed_deg_per_day": 12.4426727,
+        "motion": "direct"
+      },
+      "Mercury": {
+        "longitude_deg": 245.361719,
+        "sign": "射手",
+        "degree_in_sign": 5.361719,
+        "domicile_ruler": "Jupiter",
+        "latitude_deg": -1.4605320160726898,
+        "house_by_longitude": 5,
+        "speed_deg_per_day": -0.7082747,
+        "motion": "retrograde"
+      },
+      "Venus": {
+        "longitude_deg": 219.0097489,
+        "sign": "天蝎",
+        "degree_in_sign": 9.0097489,
+        "domicile_ruler": "Mars",
+        "latitude_deg": 1.2291269083060339,
+        "house_by_longitude": 4,
+        "speed_deg_per_day": 1.2544303,
+        "motion": "direct"
+      },
+      "Mars": {
+        "longitude_deg": 246.9149762,
+        "sign": "射手",
+        "degree_in_sign": 6.9149762,
+        "domicile_ruler": "Jupiter",
+        "latitude_deg": -0.5158685111099608,
+        "house_by_longitude": 5,
+        "speed_deg_per_day": 0.7258376,
+        "motion": "direct"
+      },
+      "Jupiter": {
+        "longitude_deg": 115.1417253,
+        "sign": "巨蟹",
+        "degree_in_sign": 25.1417253,
+        "domicile_ruler": "Moon",
+        "latitude_deg": 0.11627499702275532,
+        "house_by_longitude": 12,
+        "speed_deg_per_day": -0.0081626,
+        "motion": "retrograde"
+      },
+      "Saturn": {
+        "longitude_deg": 355.3302548,
+        "sign": "双鱼",
+        "degree_in_sign": 25.3302548,
+        "domicile_ruler": "Jupiter",
+        "latitude_deg": -2.426000617456659,
+        "house_by_longitude": 9,
+        "speed_deg_per_day": -0.0247194,
+        "motion": "retrograde"
+      }
+    },
+    "angles": {
+      "asc": {
+        "longitude_deg": 120.9237423,
+        "sign": "狮子",
+        "degree_in_sign": 0.9237423,
+        "domicile_ruler": "Sun"
+      },
+      "mc": {
+        "longitude_deg": 14.4817743,
+        "sign": "白羊",
+        "degree_in_sign": 14.4817743,
+        "domicile_ruler": "Mars"
+      }
+    },
+    "house_cusps": [
+      {
+        "house": 1,
+        "longitude_deg": 120.9237423,
+        "sign": "狮子",
+        "degree_in_sign": 0.9237423,
+        "domicile_ruler": "Sun"
+      },
+      {
+        "house": 2,
+        "longitude_deg": 142.5941581,
+        "sign": "狮子",
+        "degree_in_sign": 22.5941581,
+        "domicile_ruler": "Sun"
+      },
+      {
+        "house": 3,
+        "longitude_deg": 164.9209403,
+        "sign": "处女",
+        "degree_in_sign": 14.9209403,
+        "domicile_ruler": "Mercury"
+      },
+      {
+        "house": 4,
+        "longitude_deg": 194.4817743,
+        "sign": "天秤",
+        "degree_in_sign": 14.4817743,
+        "domicile_ruler": "Venus"
+      },
+      {
+        "house": 5,
+        "longitude_deg": 234.9322899,
+        "sign": "天蝎",
+        "degree_in_sign": 24.9322899,
+        "domicile_ruler": "Mars"
+      },
+      {
+        "house": 6,
+        "longitude_deg": 273.4903476,
+        "sign": "摩羯",
+        "degree_in_sign": 3.4903476,
+        "domicile_ruler": "Saturn"
+      },
+      {
+        "house": 7,
+        "longitude_deg": 300.9237423,
+        "sign": "水瓶",
+        "degree_in_sign": 0.9237423,
+        "domicile_ruler": "Saturn"
+      },
+      {
+        "house": 8,
+        "longitude_deg": 322.5941581,
+        "sign": "水瓶",
+        "degree_in_sign": 22.5941581,
+        "domicile_ruler": "Saturn"
+      },
+      {
+        "house": 9,
+        "longitude_deg": 344.9209403,
+        "sign": "双鱼",
+        "degree_in_sign": 14.9209403,
+        "domicile_ruler": "Jupiter"
+      },
+      {
+        "house": 10,
+        "longitude_deg": 14.4817743,
+        "sign": "白羊",
+        "degree_in_sign": 14.4817743,
+        "domicile_ruler": "Mars"
+      },
+      {
+        "house": 11,
+        "longitude_deg": 54.9322899,
+        "sign": "金牛",
+        "degree_in_sign": 24.9322899,
+        "domicile_ruler": "Venus"
+      },
+      {
+        "house": 12,
+        "longitude_deg": 93.4903476,
+        "sign": "巨蟹",
+        "degree_in_sign": 3.4903476,
+        "domicile_ruler": "Moon"
+      }
+    ],
+    "orb_degrees": 6.0,
+    "aspect_pairs": [
+      {
+        "bodies": [
+          "Sun",
+          "Moon"
+        ],
+        "separation_deg": 67.6394365,
+        "nearest_major_aspect": "六合",
+        "angle_deg": 60,
+        "difference_deg": 7.6394365,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Mercury"
+        ],
+        "separation_deg": 13.3646618,
+        "nearest_major_aspect": "合",
+        "angle_deg": 0,
+        "difference_deg": 13.3646618,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Venus"
+        ],
+        "separation_deg": 12.9873083,
+        "nearest_major_aspect": "合",
+        "angle_deg": 0,
+        "difference_deg": 12.9873083,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Mars"
+        ],
+        "separation_deg": 14.917919,
+        "nearest_major_aspect": "合",
+        "angle_deg": 0,
+        "difference_deg": 14.917919,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Jupiter"
+        ],
+        "separation_deg": 116.8553318,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 3.1446682,
+        "within_orb": true,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Saturn"
+        ],
+        "separation_deg": 123.3331977,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 3.3331977,
+        "within_orb": true,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mercury"
+        ],
+        "separation_deg": 81.0040983,
+        "nearest_major_aspect": "四分",
+        "angle_deg": 90,
+        "difference_deg": 8.9959017,
+        "within_orb": false,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Venus"
+        ],
+        "separation_deg": 54.6521283,
+        "nearest_major_aspect": "六合",
+        "angle_deg": 60,
+        "difference_deg": 5.3478717,
+        "within_orb": true,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mars"
+        ],
+        "separation_deg": 82.5573555,
+        "nearest_major_aspect": "四分",
+        "angle_deg": 90,
+        "difference_deg": 7.4426445,
+        "within_orb": false,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Jupiter"
+        ],
+        "separation_deg": 49.2158953,
+        "nearest_major_aspect": "六合",
+        "angle_deg": 60,
+        "difference_deg": 10.7841047,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Saturn"
+        ],
+        "separation_deg": 169.0273658,
+        "nearest_major_aspect": "冲",
+        "angle_deg": 180,
+        "difference_deg": 10.9726342,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Mercury",
+          "Venus"
+        ],
+        "separation_deg": 26.35197,
+        "nearest_major_aspect": "合",
+        "angle_deg": 0,
+        "difference_deg": 26.35197,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Mercury",
+          "Mars"
+        ],
+        "separation_deg": 1.5532573,
+        "nearest_major_aspect": "合",
+        "angle_deg": 0,
+        "difference_deg": 1.5532573,
+        "within_orb": true,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Mercury",
+          "Jupiter"
+        ],
+        "separation_deg": 130.2199936,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 10.2199936,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Mercury",
+          "Saturn"
+        ],
+        "separation_deg": 109.9685359,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 10.0314641,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Venus",
+          "Mars"
+        ],
+        "separation_deg": 27.9052273,
+        "nearest_major_aspect": "合",
+        "angle_deg": 0,
+        "difference_deg": 27.9052273,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Venus",
+          "Jupiter"
+        ],
+        "separation_deg": 103.8680236,
+        "nearest_major_aspect": "四分",
+        "angle_deg": 90,
+        "difference_deg": 13.8680236,
+        "within_orb": false,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Venus",
+          "Saturn"
+        ],
+        "separation_deg": 136.3205059,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 16.3205059,
+        "within_orb": false,
+        "motion": "applying"
+      },
+      {
+        "bodies": [
+          "Mars",
+          "Jupiter"
+        ],
+        "separation_deg": 131.7732509,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 11.7732509,
+        "within_orb": false,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Mars",
+          "Saturn"
+        ],
+        "separation_deg": 108.4152786,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 11.5847214,
+        "within_orb": false,
+        "motion": "separating"
+      },
+      {
+        "bodies": [
+          "Jupiter",
+          "Saturn"
+        ],
+        "separation_deg": 119.8114705,
+        "nearest_major_aspect": "三分",
+        "angle_deg": 120,
+        "difference_deg": 0.1885295,
+        "within_orb": true,
+        "motion": "applying"
+      }
+    ]
+  }
+}

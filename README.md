@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[现代实占第十四批](field_round14/)新增 17 宗，累计 727 宗现代原案、29 种术数。西洋卜问 89 宗，小雷诺曼 57 宗。[题源与许可](field_round14/RIGHTS.md) · [现代同案换盘增补](study_resources/modern_time_comparison_v2/)。
+
 [现代实占第十三批](field_round13/)新增 44 宗，累计 710 宗现代原案、29 个原始术数标签。西洋卜问与 KP 补充结构化盘面，奇门、梅花、金口诀等附复算字段或原盘。[逐案题源和许可](field_round13/RIGHTS.md) · [跨版登记](docs/modern100/registry/) · [断事对照固定百题](study_resources/mixed_fact_trial/)。
 
 [现代实占第十二批](field_round12/)新增 37 宗，累计 666 宗现代原案、28 个原始术数标签。现有[原生易占固定百题](study_resources/native_yi_100/)和[原生塔罗固定百题](study_resources/native_tarot_100/)，西洋和印度 KP 共补齐[78 份原盘的结构化助查](study_resources/horary_field_support/)。 [逐案题源和许可](field_round12/RIGHTS.md) · [跨版登记](docs/modern100/registry/)

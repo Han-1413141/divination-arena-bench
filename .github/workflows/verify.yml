@@ -97,6 +97,14 @@ jobs:
           python3 -X utf8 -B field_round13/minority/bench.py verify
           python3 -X utf8 -B study_resources/mixed_fact_trial/trial.py verify
           python3 -X utf8 -B study_resources/mixed_fact_trial/verify_readback.py
+          python3 -X utf8 -B study_resources/mixed_fact_trial/verify_accuracy.py
+      - name: Verify field v0.14 and expanded time-chart crossover
+        run: |
+          python3 -X utf8 -B field_round14/paper.py verify
+          python3 -X utf8 -B field_round14/screening/occult_research/verify.py
+          python3 -X utf8 -B field_round14/astro/exam.py verify
+          python3 -X utf8 -B field_round14/europe/case_cli.py verify
+          python3 -X utf8 -B study_resources/modern_time_comparison_v2/exam.py verify
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

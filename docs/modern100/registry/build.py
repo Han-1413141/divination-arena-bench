@@ -45,6 +45,7 @@ HISTORICAL_RELEASE_COUNTS = {
     "field-v0.11.0": 76,
     "field-v0.12.0": 37,
     "field-v0.13.0": 44,
+    "field-v0.14.0": 17,
 }
 
 
@@ -300,6 +301,20 @@ def collect() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         if case["era"] == "modern":
             rows.append(event(release, case["id"], [case["id"]], [case["method"]], minority,
                               evidence_layer=case["evidence"]))
+
+    release = "field-v0.14.0"
+    folder = "field_round14"
+    astronomy = f"{folder}/astro/source_index.json"
+    astro_rows = read(astronomy)["cases"]
+    for row in western_and_indian(f"{folder}/astro", release):
+        case_id = row["case_ids"][0]
+        publication = astro_rows[case_id]["source"]["publication"]
+        row["analysis_groups"] = [f"practice_archive:{publication}"]
+        rows.append(row)
+    europe = f"{folder}/europe/source_index.json"
+    for case_id in read(europe):
+        rows.append(event(release, case_id, [case_id], ["petit_lenormand"], europe,
+                          evidence_layer="public_reader_and_later_outcome"))
 
     events_seen = set()
     cases_seen: dict[str, str] = {}
