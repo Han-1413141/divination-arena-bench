@@ -1,5 +1,7 @@
 # 各术数现代原盘百案进度
 
+[第二十批](../../field_round20/)新增 44 宗现代原案，含奇门 20、梅花 12、大六壬 11、金口诀 1。累计 [915 宗现代事件、31 个原始术数标签](registry/)。[同一时间卦的纳甲和小成图](../../study_resources/timed_hexagrams/)另覆盖 104 宗已登记事件。
+
 [第十九批](../../field_round19/)新增 38 宗小雷诺曼。[小雷诺曼固定百题](../../study_resources/native_lenormand/)另附两组各 8 宗。全库 [871 宗现代事件](registry/)，5 个原始术数标签达到百宗。
 
 [第十八批小雷诺曼](../../field_round18/)新增 12 宗，该术数累计 78 宗。全库已有 [833 宗现代事件](registry/)。[同案换盘比较](../../study_resources/clock_matched/)可比较四法 23 宗或五法 15 宗。

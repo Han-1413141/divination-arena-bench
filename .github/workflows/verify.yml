@@ -126,6 +126,12 @@ jobs:
         run: python3 -X utf8 -B field_round18/verify.py
       - name: Reconstruct all 116 Lenormand events and check fixed hundred independently
         run: python3 -X utf8 -B study_resources/native_lenormand/verify.py
+      - name: Verify modern field 20 native charts, transfers and isolated request fixtures
+        run: python3 -X utf8 -B field_round20/verify.py
+      - name: Check the two alternative readings of 104 time hexagrams
+        run: |
+          python3 -X utf8 -B study_resources/timed_hexagrams/exam.py verify
+          python3 -X utf8 -B study_resources/timed_hexagrams/exam.py rederive
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations
