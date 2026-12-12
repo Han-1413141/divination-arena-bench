@@ -1,5 +1,7 @@
 # 按原案时代使用的换盘与研究材料
 
+[第 24 批](../field_round24/)新增 72 宗，累计 [1,272 宗现代事件](../docs/modern100/registry/)，34 个原始术数标签。新增[西洋卜问百题及 84 宗印度问占同题对照](../study_resources/horary_comparison/)。[铁版神数与邵子神数](../study_resources/tieban_extended/)按原刊算例独立列出，未计入断事题。
+
 [第 23 批](../field_round23/)新增 71 宗现代问事和练习，包含斯拉夫刻符。累计 [1,200 宗现代事件](../docs/modern100/registry/)，32 个原始术数标签，8 个达到百宗。[梅花原卦百题](../study_resources/native_meihua_100/)可逐案比较五种读法，50 宗有可对照的历史答帖。[天机变占百题](../study_resources/qimeng_100/)可比较程序选出卦爻辞前后的断事准确率。
 
 [第 22 批](../field_round22/)新增 85 宗，含 3 道有冠军牌面与揭晓照片的藏物赛题。累计 [1,129 宗现代事件](../docs/modern100/registry/)，7 个原始术数标签达到百宗。可独立使用[大六壬原课百题](../study_resources/daliuren_100/)和[天机联赛四法百题](../study_resources/tianji_strict_100/)。天机六爻原赛冠军在固定百题上合计命中 71 题。

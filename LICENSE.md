@@ -1,5 +1,7 @@
 # 权利说明
 
+[第 24 批题源和许可](field_round24/RIGHTS.md)列明中文论坛、签诗、意大利和俄语资料范围。[问占对照](study_resources/horary_comparison/)继承原卷条款。[铁版神数与邵子神数](study_resources/tieban_extended/sources.json)只给程序、校例及来源。
+
 [第 23 批来源和许可](field_round23/RIGHTS.md)涵盖中、俄文论坛和印度 KP 问盘。[梅花原卦百题](study_resources/native_meihua_100/)与[天机变占百题](study_resources/qimeng_100/)按来源沿用原卷署名和许可。
 
 [第 22 批题源与许可](field_round22/RIGHTS.md)覆盖论坛原课、实物赛与牌义资料。[天机固定百题](study_resources/tianji_strict_100/)和[大六壬原课百题](study_resources/daliuren_100/)沿用各原卷许可。新增易林校录按 CC BY-SA 4.0 共享。

@@ -1,0 +1,114 @@
+{
+  "scope": "rule_reference_only",
+  "modern_scored": 0,
+  "tianyuan": {
+    "source": [
+      "TY221",
+      "TY223",
+      "NJ"
+    ],
+    "same_as_existing_example": "TY",
+    "input": {
+      "pillars": [
+        "甲午",
+        "丁丑",
+        "戊寅",
+        "辛酉"
+      ]
+    },
+    "printed": {
+      "horizontal": [
+        6714,
+        9238,
+        6972,
+        1346
+      ],
+      "vertical": [
+        6729,
+        null,
+        null,
+        null
+      ]
+    },
+    "recomputed": {
+      "horizontal": [
+        6714,
+        9236,
+        6972,
+        1346
+      ],
+      "vertical": [
+        6729,
+        7722,
+        1543,
+        4456
+      ]
+    },
+    "conflict": "原刊表列酉配乾六，日时合号末位也取六。地支横号正文末位为八。保留原值，规则计算依表取六。"
+  },
+  "shaozi": {
+    "source": [
+      "SZ77"
+    ],
+    "same_as_existing_source_example": "SZ2 壬午年女命",
+    "input": {
+      "pillars": [
+        "壬午",
+        "丁未",
+        "庚辰",
+        "辛巳"
+      ],
+      "sex": "女",
+      "father_age_at_birth": 28,
+      "mother_age_at_birth": 27,
+      "lunar_month": 6,
+      "lunar_day": 14,
+      "leap_month": false,
+      "target_domain": "chart_fixture"
+    },
+    "printed": {
+      "heaven_number": 34,
+      "earth_number": 34,
+      "heaven_code": 4522,
+      "earth_code": 3562,
+      "person_code": 9544,
+      "postnatal": "归妹",
+      "moving_line": 4,
+      "changed": "临"
+    },
+    "temperament": {
+      "element": "土",
+      "element_number": 5,
+      "total": 9549,
+      "modulus": 12,
+      "remainder": 9,
+      "moving_line": 4,
+      "hexagram": "升",
+      "sound": "邦",
+      "hex_number": 508,
+      "qi_number": 9060,
+      "article": 9568
+    },
+    "ancestral_property": {
+      "element": "土",
+      "element_number": 35,
+      "total": 9579,
+      "month_branch": "未",
+      "printed_rule": {
+        "modulus": 5,
+        "remainder": 4,
+        "hexagram": "咸"
+      },
+      "printed_example": {
+        "modulus": 12,
+        "remainder": 3,
+        "hexagram": "咸"
+      },
+      "sound": "疑",
+      "hex_number": 702,
+      "qi_number": 8080,
+      "article": 8782
+    },
+    "conflict": "第76页正文除五，例题除十二。第77页附表11土栏余三、余四均得咸。本例两法同号，一般情形不能据此选定除数。第75页开头两次写天数，按下文算式和四柱复算分别列天数、地数。"
+  }
+}

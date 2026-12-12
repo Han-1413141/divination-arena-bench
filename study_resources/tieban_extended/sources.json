@@ -1,0 +1,82 @@
+{
+  "checked": "2026-12-12",
+  "hash_basis": "sha256为解压后原始网页或PDF字节，blob_sha1为GitHub文件对象。",
+  "sources": [
+    {
+      "id": "TY221",
+      "title": "卓宏《鐵版神數第一數》，香港《新玄機》221期，2015年11月",
+      "url": "https://fengshui-magazine.com.hk/No.221-Nov15/A97.htm",
+      "sha256": "2396546abe5fe5ee3efba2c1ba34fa8cbf1e1569d8418415998ae486ccaf51a3",
+      "location": "第二至五节，天干、地支、后天卦数、爻值。旧来源 TY。"
+    },
+    {
+      "id": "TY223",
+      "title": "卓宏《陳堯寬老師講鐵版命運之網》，香港《新玄機》223期，2016年1月",
+      "url": "https://fengshui-magazine.com.hk/No.223-Jan16/A97.htm",
+      "sha256": "ae60a7e5fa83656d958a0f2a2388157e17a412cf23e99b81afdc509f447a71ca",
+      "location": "取數秘訣之一、之二。沿用221期命例，给出四条横数、年柱纵数及其余三柱同法的明文。"
+    },
+    {
+      "id": "NJ",
+      "title": "王洪绪《卜筮正宗全书》卷一纳甲装卦歌",
+      "url": "https://www.shidianguji.com/zh/book/HY1439/chapter/1m70sj2412d5v",
+      "location": "沿用原项目 birth_support/sources/iron.json 的 NJ 和 core/iron_numbers.py 的纳支次序。未把原刊没列的三个纵数当作刊载值。"
+    },
+    {
+      "id": "SZ77",
+      "title": "《陳摶神數秘旨》象山圖書繁体本，公开副本，77页",
+      "url": "https://chinesemetaphysicsbook.weebly.com/uploads/2/7/2/3/27235209/1.pdf#page=75",
+      "sha256": "0af6f7a144be2eb4917b6963aa9af34fb7dfa0bfb87cc2c65768fcdd0022d71f",
+      "location": "按PDF页码，第72页父母年龄、74页人命数、75页壬午女命与性情、76页附表9至10及祖业原例、77页附表11至13。只核这一个数例的表位，不转录表。"
+    },
+    {
+      "id": "DT",
+      "title": "台湾 DestinyNet 命理网《鐵板神數驗證區》，2003-07-21",
+      "url": "https://destiny.to/ubbthreads/topic/25822",
+      "location": "主帖 #257250 明示从已知事实逆推。父母、手足、婚姻等均已作输入，不取个人记录。"
+    },
+    {
+      "id": "CF",
+      "title": "《邵子神数命理演习测例》",
+      "url": "https://chinafengshui.com/forum.php?extra=page%3D1&mobile=no&mod=viewthread&tid=173",
+      "location": "转用另一论坛四柱，列出多条号码，但读取的公开页面显示零回复。无当事人逐项揭晓，也无可核的同版父母起数资料。仅按网页索引阅读，直连证书验证失败。"
+    },
+    {
+      "id": "YH",
+      "title": "元亨利贞论坛《邵子神数 看八字》",
+      "url": "https://bbs.china95.net/thread-3240351-1-1.html",
+      "location": "征答启事和版面引导，未见成案。"
+    },
+    {
+      "id": "AI",
+      "title": "chenmisss/mingli-benchmark",
+      "url": "https://github.com/chenmisss/mingli-benchmark",
+      "location": "README 摘要和3.1节。明确复用 BaziQA 2021—2025 年全球算命师大赛 200 题、41 命主，铁板-v1/v2 属实验条件。未下载题卷或答案。"
+    },
+    {
+      "id": "GH",
+      "title": "pyqq4bs4xy-sys/tbss-ts-lib",
+      "url": "https://github.com/pyqq4bs4xy-sys/tbss-ts-lib",
+      "blob_sha1": {
+        "LICENSE": "9f2adbc5e484a711486b82ea9c883e6f82736e79",
+        "docs/sources.md": "51ea4a3148f6f78d585f5734ebdb1e2ee40d75e1"
+      },
+      "location": "许可证写作 CC BY-NC 4.0，来源说明称上游未注明许可证，未逐字核刊本。汇编的取数表与田园派资料亦未确认为同版。未导入代码、条文或注释。"
+    },
+    {
+      "id": "GH2",
+      "title": "yayran111/tiebanshenshu",
+      "url": "https://github.com/yayran111/tiebanshenshu",
+      "blob_sha1": {
+        "README.md": "ae442b9483603ba926031dd063259a8f3ae8d73a"
+      },
+      "location": "README 按代码 MIT、文档 CC BY 4.0 等区分范围，明示完整规则、完整条文和客户命书未开源。未导入材料。"
+    },
+    {
+      "id": "WB",
+      "title": "一站《鐵板神數》",
+      "url": "https://www.all1station.com/tieban",
+      "location": "页面说将第一数推广到四柱，提醒其转录本与刊例的6825有异文。用于比较实现范围，未取条文。"
+    }
+  ]
+}
