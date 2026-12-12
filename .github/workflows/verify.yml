@@ -168,6 +168,10 @@ jobs:
         run: |
           python3 -X utf8 -B field_round32/reference/selftest.py --public-root .
           python3 -X utf8 -B field_round32/verify.py
+      - name: Check rune answers, timing and card-free controls
+        run: |
+          python3 -X utf8 -B field_round33/verify.py
+          python3 -X utf8 -B field_round33/open/verify.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
