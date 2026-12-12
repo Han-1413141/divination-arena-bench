@@ -1,5 +1,7 @@
 # 权利说明
 
+[第十五批权利说明](field_round15/RIGHTS.md)列出两组来源、原始观测与公开分发范围。
+
 [第九批资料权利](field_round9/RIGHTS.md)分别说明自制挡图、KanRepo《焦氏易林》校录、Unicode 与 IDS 字形字段，以及现代原文件和答卷的边界。
 
 [现代实占第八批](field_round8/RIGHTS.md)分列原场资料、匿名结构化观测及查盘规则。日本 9 案的《焦氏易林》摘编与所附外字图使用原录文的 CC BY-SA 4.0 许可。

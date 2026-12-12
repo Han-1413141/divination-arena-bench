@@ -105,6 +105,12 @@ jobs:
           python3 -X utf8 -B field_round14/astro/exam.py verify
           python3 -X utf8 -B field_round14/europe/case_cli.py verify
           python3 -X utf8 -B study_resources/modern_time_comparison_v2/exam.py verify
+      - name: Verify field v0.15 and the native Western hundred
+        run: |
+          python3 -X utf8 -B field_round15/astro/exam.py verify
+          python3 -X utf8 -B field_round15/europe/exam.py verify
+          python3 -X utf8 -B study_resources/native_western_100/routes.py verify
+          python3 -X utf8 -B study_resources/native_western_100/routes.py legacy-index > /dev/null
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

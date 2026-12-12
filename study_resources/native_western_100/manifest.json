@@ -1,0 +1,2475 @@
+{
+  "edition": "western-horary-modern-100-v1",
+  "primary_order_counts": {
+    "reverse": 42,
+    "source": 42
+  },
+  "rows": {
+    "AH47DC9E12": {
+      "analysis_groups": [],
+      "event_id": "AH47DC9E12",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "8fc8b8c5a154d5519dc9f1c53d5a56669e9147922b453454eec2482df013ea70"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "24a9c33451f5ff5e20dfea507ae0111dce0a224f5f7281da96067b13d9f33128",
+      "verification": {
+        "house_assignments_checked_against_source": 14,
+        "observed_house_systems": 2
+      }
+    },
+    "AH8A50D28C": {
+      "analysis_groups": [],
+      "event_id": "AH8A50D28C",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "ed80379748c5901feaca6874ad85125762f60311433b7cc25caab9346178a328"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "13d17c4654fc738c0a6b10e8297e5ca26773f950c7e4ba7c6a816ee30ddde145",
+      "verification": {
+        "house_assignments_checked_against_source": 14,
+        "observed_house_systems": 2
+      }
+    },
+    "F15WH01": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH01",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "734cdd075967548163b33701f77599f43fb2d7b1ca6dfe506c6beabe8cb627ad"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "e89f949425fa0840f387cb7e09e8586e81beb4302c09d89964597c56a13df731"
+        }
+      },
+      "original_question_id": "F15WH01Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "b9518fb8c885239c728c3ad9af82676e4278c8e9a3a798978e52dfea78751840",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH02": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH02",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "dde0e3a4dac34d18e0de09ce11f64e9ce5e887b86f9ec3d0d9953d155c6e10ff"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "694f3e262fc76f7886abf103a0dada51ae691f1ea1db80a93ac919e04fde2b96"
+        }
+      },
+      "original_question_id": "F15WH02Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "e1a470b1683f60cdc39961cad8d7f413815eb629c4a040b16a6b46f0695dec43",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH03": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH03",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "0af3df7e3a5432a8e4390e68e1bbdaf1681ac23b06e3525d072f1e7e3bb611c5"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "8c388cff7bea94338f354053d65c059b3bf801792e9ed917bfa94a844f596aef"
+        }
+      },
+      "original_question_id": "F15WH03Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "593aa917d56539379271c3e9c661d6e3e75bdf1a32b5adb840e0c847fc9865b8",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH04": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH04",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "81a6cd0c48505af8b35ff189d432ce8c89799d6471e44c891b5782c61d05a203"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "1614fcf2bff1218b9d1c0a4a59946bb0fa7be183ac541131f011330344df58b1"
+        }
+      },
+      "original_question_id": "F15WH04Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "ad40b0577830961cc37cda3c15947765b3284469cb7ba98c9dbb2c321af9d029",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH05": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH05",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "1bd4b318cdf3fd9456597c76b1cd3c12e717758b1e379d4db29744ca2d9d5b2f"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "52079722a12aba5e3c6a8d3b82a5b9f3e61fcef0fdc8f9920bc00c3c52ce0827"
+        }
+      },
+      "original_question_id": "F15WH05Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "ca5543a5ac01ad183f0468a3413e5d8677ec32b0773f3e02d93dfddcf7a0eb94",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH06": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH06",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "e1d3e2fec682aa5ec3d8209ecb089a0925d725d41b018f9c774d4a33916ddc41"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "2b0de34a89e8757fd73e3b7c1e03755d4e9205852e1dfdb3a0dfe6ae7a9380e4"
+        }
+      },
+      "original_question_id": "F15WH06Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "603ac1003bfb8ae66ced6225dfd7209fb440134fa04460f29b09359587d0539f",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH07": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH07",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "535ca1899ac656e63a5e6495926f598222f1a48c7a4d03a199a8b391d89d54b9"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "b1000c237e31ff903eae3e0037b1249d596a4f1ecd2c8f661e7abf94798b052c"
+        }
+      },
+      "original_question_id": "F15WH07Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "903d01c213e13d8e52b41b597e363f6624401153bb5d436c1e7a15d700ecf746",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH08": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH08",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "8a33d3190c616f8856d5d497f38e5cd9f663d7ad225ed146c79bba73c61c1f32"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "b4e9681682ce8dd54fd2830156affcf1e90f20362646bd5a75e4135bc3520482"
+        }
+      },
+      "original_question_id": "F15WH08Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "db00f9f97659185ac2b7e07cfd1d96b77e29518e815bcec236ae5d45ba101c8b",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH09": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH09",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "64fa9615ca8902d920cf1d6355bd94a2aa2d056a8e7c54e5d1f7b8e1f419e73d"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "4602711abf2ffe0b319746e73432f3e36aee9b75c4409eeab7712ecf77427535"
+        }
+      },
+      "original_question_id": "F15WH09Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "5f467321df6d5bcc2dec4b80cfb3c2b70ebbfddd6f99cea39d2bc47df52662a5",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH10": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "F15WH10",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "2695684c88e7ab9d8dd6b63b139176d296ce48260108c3b77df31acdbd3b04cf"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "fb1ee3eb613a5cf68d15326efafdda780132c096f45326a5c26b3b0b0341786c"
+        }
+      },
+      "original_question_id": "F15WH10Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "ba91acd45743940fce6d11ef0f0395ca823ea93e1de5b69b27967c63f40b1d9a",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "F15WH11": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "F15WH11",
+      "evidence": "retrospective_report",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "6d35ff0d6ab1e3ee2d52d13428aec28b6a210412f21a09e6a77c0f65ccd34de5"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "e4b86bc7535466ca6661e291ccaa7be7197ed1362f326c475772dc88247723ed"
+        }
+      },
+      "original_question_id": "F15WH11Q",
+      "scorer": "field_round15/astro/exam.py",
+      "source_index": "field_round15/astro/manifest.json",
+      "source_key_commitment": "13816dbbf48f14220396baf3cbe162cf8d1d5f235234fb8ba5fda9bcfce93647",
+      "source_release": "field-v0.15.0",
+      "source_sha256": "989f14ca4fdebdda1f62dbc9f49f29291ebe7ed66ce523d151b2f38c28f3f371",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H065C7A0": {
+      "analysis_groups": [],
+      "event_id": "H065C7A0",
+      "evidence": "archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "9834fa2c44d762dc35eca93491a0401689106c56352e0b6a94f4ed0905e60430"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "931e0744637584a053f218526229863d324c5053518a8e19044c7834d3be0b5a"
+        }
+      },
+      "original_question_id": "H065C7A0Q",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "5d1b654ea52017f13836f84255056ddf80d29b2f2c370d961cdc37dc44e8f1a2",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H067A35D": {
+      "analysis_groups": [],
+      "event_id": "H067A35D",
+      "evidence": "archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "bc8ef44843b4ad9d6fe0bcc31880189e1bcf685a4f66a15315958925c85036be"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "3f7eb12b451e14961dea5122984a858a0c1573d6b51ca2cef78a44f77341413d"
+        }
+      },
+      "original_question_id": "H067A35DQ",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "27991716ecd1e00baca0b0fd42c95b6116e4082a135b4e41989190e69a1d26d4",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H069BAE3": {
+      "analysis_groups": [],
+      "event_id": "H069BAE3",
+      "evidence": "archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "6b9f9612b7667e9ce550a2d38867c29eae6b403837aa9a26ef9fa4f38cac9754"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "0f1504d1fa8bc52c8424e30edead584663eec24a1d01c4c01395a1fc87241452"
+        }
+      },
+      "original_question_id": "H069BAE3Q",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "0cb13af592f738adf05791e3fbb03530d6e1c62db4b8c1d9977e111137335129",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H06AD627": {
+      "analysis_groups": [],
+      "event_id": "H06AD627",
+      "evidence": "archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "92467ac32791b31810fa0ccec60bad2bf5a7c7084327482557a95a9b6e60b04a"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "9b9fd6f6e42709b63bf557146f55978ed287964e2fd805f489a441ff7a19271f"
+        }
+      },
+      "original_question_id": "H06AD627Q",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "f5f833b0457f333ba7e43755527cacff6708e52dfb31870c8635eb801de2f544",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H06C6D84": {
+      "analysis_groups": [],
+      "event_id": "H06C6D84",
+      "evidence": "archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "ab9a2ff439f6aa295e27d4ac5fd0beb3d7eb1425f22965b37f1bbc272c233b99"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "001d1684b90c9747c540268d9cb6eef92562554616f108219b69421009ace88a"
+        }
+      },
+      "original_question_id": "H06C6D84Q",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "5bb06208fd4a768ac292c272e6a3ffb71f8a04ace1e5fc2409a1e88c4f0bca71",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H06ED903": {
+      "analysis_groups": [],
+      "event_id": "H06ED903",
+      "evidence": "forum_before_feedback",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "10aabb22eca31877075cfe87143c259ea6e8c8a7fec3e56842fe5967f3502462"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "5d6c2d8f2174d3b5fcb34f9b7ef238980040736f7853bc4522023f529bbaa913"
+        }
+      },
+      "original_question_id": "H06ED903Q",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "d3039bd9b4c06e623848c25baa6f71e4d0c256ac73a22742ef3fd6938575ae61",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H06Q7A91": {
+      "analysis_groups": [],
+      "event_id": "H06Q7A91",
+      "evidence": "archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "a1fd4825ed4e7878a1c031975de76c09e3a152b324039db020735cef715c5456"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "8f239b0849c02560245688b1792c40ffa8d669ce4e840477204abc97e4cffd56"
+        }
+      },
+      "original_question_id": "H06Q7A91Q",
+      "scorer": "field_round6/western_horary/exam.py",
+      "source_index": "field_round6/western_horary/manifest.json",
+      "source_key_commitment": "f5a4237b7ef750a9dab28c04cacdc9d475687a2bdc7cea12a437aa0e7a4129c5",
+      "source_release": "field-v0.6.0",
+      "source_sha256": "f33537f83ba15c4ea2052710cb7d080b6d9c00bdefe5fa0684b26669a0d9018b",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H073C98": {
+      "analysis_groups": [],
+      "event_id": "H073C98",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "c8ff407e423f734069bfeb9e6b599b4ef23339583459644f30f0ce055bd190c5"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "a65e4483566e530dfc39583697c897fb7fee7b1317ad37b3ad4a92b5af1685ef"
+        }
+      },
+      "original_question_id": "H073C98Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "ed86cbf4de975b285e53cdc6e1e143c07e9aa3be1d5e309be9bb08509d93f770",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H077AF2": {
+      "analysis_groups": [],
+      "event_id": "H077AF2",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "aad146793d11df4ef915be4b43904e242d8dff4ed9a64a67cacfa8f4859a51dc"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "a26cec7737e3eb0e9a9967bdce5a1ccc945ec32a20fad9b4078d17962c9ce0ca"
+        }
+      },
+      "original_question_id": "H077AF2Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "2f58faab88e33f74fd28a3c146380fc600bad9f708fc9cf09ac20f466be3955e",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H078D77": {
+      "analysis_groups": [],
+      "event_id": "H078D77",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "69833d041ff8406479574156fb057fd09ccbea4e40b12c4f9b93fd24e9f5c46f"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "809eef5385672f6f63568717f0da5b00f534907f9f3ddfee997897806b6c3901"
+        }
+      },
+      "original_question_id": "H078D77Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "9104d2df542b7bd73a7ab58cc7b6415c02915bc5726b928eba0f8f15d970f3fc",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H07AD08": {
+      "analysis_groups": [],
+      "event_id": "H07AD08",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "4fb3e5604e7232d254f4733060d532cf4e1529b4c808707f64e5a5ca2ebfd588"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "ddc7e2a4d652e2acd3d7b4d5f4f5e61e0014c8d21789093b1bf15bcb71a1f632"
+        }
+      },
+      "original_question_id": "H07AD08Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "c8947f814628b581aebaba66c398f6aff336437d881571f7a7a7ec573d460f77",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H07B104": {
+      "analysis_groups": [],
+      "event_id": "H07B104",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "4bda0fa473040459d83c9a8218457821a09385dfc818ae457e3d2157b0fce78c"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "e54f5e24000c22117f53f8325027699820c6cbc4c6b0d907b956332b9aa38513"
+        }
+      },
+      "original_question_id": "H07B104Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "1965fd4b200323b3c3ed8b27d118e2a230229a299caaffe3e70edd80ee4e207c",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H07E376": {
+      "analysis_groups": [],
+      "event_id": "H07E376",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "bc2109ee028825cbbec24a0c168497ec2f04b14cb3d1735fe30ef2c1a465e4bd"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "19c89a6c1258f85401ec0b7d23b94cafb51fcf60e87d8422431fd588fe1a3972"
+        }
+      },
+      "original_question_id": "H07E376Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "e67d5ccc98014084acccadd8d40a350b5bfc23f3574b2da021d78389d98a94b2",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H07FE38": {
+      "analysis_groups": [],
+      "event_id": "H07FE38",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "91b899543b9cfa52c9b997cc75c57be8570d35402caec5abbf41230bbdc3f1f6"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "91809e3780f7bc98021459eec7f1c1935cba4f74b286c28c822d209c2e248248"
+        }
+      },
+      "original_question_id": "H07FE38Q",
+      "scorer": "field_round7/astro/exam.py",
+      "source_index": "field_round7/astro/manifest.json",
+      "source_key_commitment": "fdee144d26af1556709033716b5646590e95741cc3d4cf385ca11758d30e0d62",
+      "source_release": "field-v0.7.0",
+      "source_sha256": "fc4cfd30df212523e441e0bb0a4dad6e3aa6c77bf1472423312b2bc8f8d2d993",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H08A791": {
+      "analysis_groups": [],
+      "event_id": "H08A791",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "ebf77cd7a6eacde50cafab65c65e0da896825543f684575617d15337d1c76b22"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "8398d41798df6341aa7d57c6c2dcfb77da0ec0f0e6b8d4a3360f11f1877b440e"
+        }
+      },
+      "original_question_id": "H08A791Q",
+      "scorer": "field_round8/astro/exam.py",
+      "source_index": "field_round8/astro/manifest.json",
+      "source_key_commitment": "2989c3cff7f593107cddb4246387584c1a25fed126b59bb5beee8086cac4c113",
+      "source_release": "field-v0.8.0",
+      "source_sha256": "c17b0b015643227e7c4d9b655492e4b162ab03435e2cf76d88942a6a07145220",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H08C634": {
+      "analysis_groups": [],
+      "event_id": "H08C634",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "d89c622d6bb9988fc176cd7d88a8803f644aff01f1859636cfd9abc414e5ca22"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "aab0ff1a29183ab087a7554d44284aab25512dbf5c89ba25867fd46d9f89f76b"
+        }
+      },
+      "original_question_id": "H08C634Q",
+      "scorer": "field_round8/astro/exam.py",
+      "source_index": "field_round8/astro/manifest.json",
+      "source_key_commitment": "2989c3cff7f593107cddb4246387584c1a25fed126b59bb5beee8086cac4c113",
+      "source_release": "field-v0.8.0",
+      "source_sha256": "26edcb7f8eb896906aa0f69c8b1e350352f5d71da3f771da4d0604c5cb74bfd0",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H08E351": {
+      "analysis_groups": [],
+      "event_id": "H08E351",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "399a21e8bf3495f23b9a400e48c9b41cc336dd49491b7dfef208d01194ce7b11"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "ead4449a280546068bac37c1e93df793b37c9ddbbfb565bdc1bdc5c282ad066a"
+        }
+      },
+      "original_question_id": "H08E351Q",
+      "scorer": "field_round8/astro/exam.py",
+      "source_index": "field_round8/astro/manifest.json",
+      "source_key_commitment": "2989c3cff7f593107cddb4246387584c1a25fed126b59bb5beee8086cac4c113",
+      "source_release": "field-v0.8.0",
+      "source_sha256": "8acec390044a7dd6709a9a9080fd22ed478edd5e337755e53b4c4944fbab026f",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H09A432": {
+      "analysis_groups": [],
+      "event_id": "H09A432",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "e272321eaa1a54296780d09fc89d08743f92d83f4f4b9a1bc8cb0a55b92a3b0c"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "4f2a82dc2942874049476a006722bbd1b95d7e2388ffced9b72e00154cb1d414"
+        }
+      },
+      "original_question_id": "H09A432Q",
+      "scorer": "field_round9/astro/exam.py",
+      "source_index": "field_round9/astro/manifest.json",
+      "source_key_commitment": "14bc3c20f32ae57741c21dd3628953df3931056e0ea6af961cd50049a0713e60",
+      "source_release": "field-v0.9.0",
+      "source_sha256": "8968f16977f6e26542ee5685b54e23dc3591ed7813a911f041a2ce1be804ebe1",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H09BB29": {
+      "analysis_groups": [],
+      "event_id": "H09BB29",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "f18500972dac7472dc3159b41265562957e28c810f88d2b8683665304fe84b42"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "39c072813ad5d44219f07a809b8a9804c294aa360114908c549d2a47adf7bff8"
+        }
+      },
+      "original_question_id": "H09BB29Q",
+      "scorer": "field_round9/astro/exam.py",
+      "source_index": "field_round9/astro/manifest.json",
+      "source_key_commitment": "14bc3c20f32ae57741c21dd3628953df3931056e0ea6af961cd50049a0713e60",
+      "source_release": "field-v0.9.0",
+      "source_sha256": "00d05563e0512c9bc2ec39370404586306345a748cf1541200ed5126b794412d",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H09F24C": {
+      "analysis_groups": [],
+      "event_id": "H09F24C",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "2916c93002517142bab116ba6ed0c34f113a1b90791a034346009575d2844c0f"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "19c4138c231892f9c78f77ac120bc49ddd1660c8fd2b381f7cd62c86ee1fed2a"
+        }
+      },
+      "original_question_id": "H09F24CQ",
+      "scorer": "field_round9/astro/exam.py",
+      "source_index": "field_round9/astro/manifest.json",
+      "source_key_commitment": "14bc3c20f32ae57741c21dd3628953df3931056e0ea6af961cd50049a0713e60",
+      "source_release": "field-v0.9.0",
+      "source_sha256": "c386d05a482edaa49185d64c463063f4a4f976ed59a91f44c6718e3a74ed2bb3",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H101DF4": {
+      "analysis_groups": [],
+      "event_id": "H101DF4",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "6bd32dc92e60db4a78864aa4f0d17c54f4ae93cd1d42f7065af961559659eeb8"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "db00eea31902ad9c0dc7a4d108fea8e3c8872f2cd4d1f6bed50fb66d873676c8"
+        }
+      },
+      "original_question_id": "H101DF4Q",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "e50f5da1caf4b4d90a03a677aa4c2d554258ddad6cd6ea48628c5e0bd45d161e",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H10A182": {
+      "analysis_groups": [],
+      "event_id": "H10A182",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "ab05d62d98c8f4b9ca97fa04a9bfdf0a2d79d3bf45ef960c0d66650c1dad7139"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "1ee546d5ff9911d15406c6714e01c575d85c67c6239acf1457c5f22ce9eb3164"
+        }
+      },
+      "original_question_id": "H10A182Q",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "57546e41faded0909bc2aca9d8f5a7596cb3cc37f594e5fa333286e0522513c0",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H10B392": {
+      "analysis_groups": [],
+      "event_id": "H10B392",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "b957cedcdbe051ca93245b66783b88ce5bc3c4e9d1aacdd3face30d7a6aec492"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "40bd5069ca110e0e86538ec99cad50c435fafd13c753073478503d5cc9122cb5"
+        }
+      },
+      "original_question_id": "H10B392Q",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "5e547297d432aee8f9ac1e681c9c97cf135cec696235e4d8ddf5f7e5a8c19dde",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H10C5BA": {
+      "analysis_groups": [],
+      "event_id": "H10C5BA",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "5649ecc476b097ad0f09a64aed7b66a865c7d0c4f3daa047649ea8180000bb63"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "d4098ae70b8c11cdc7a01c0f69a4c7f28bbb7264b3be24967d9fa74de082e838"
+        }
+      },
+      "original_question_id": "H10C5BAQ",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "dcb7d4ffa0d83d0d9d5602e3d6127622bd796272f9fb76b959b2a2002ac45aa5",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H10DE91": {
+      "analysis_groups": [],
+      "event_id": "H10DE91",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "14fefd2730b469ad40a01f0b36d51f9f4002165817b2404155274e44ffc0931f"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "292135e2e496fe7c5b15aa579052957ff0a88a900f50d671881a0d9b6f2bcd76"
+        }
+      },
+      "original_question_id": "H10DE91Q",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "108fb6252ee30c15c9676c245983312b6a9167b3916fd32b7fe04367f64f22c4",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H10EF23": {
+      "analysis_groups": [],
+      "event_id": "H10EF23",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "02df250f341aedc38b10fd6318fb8e2c6a4fa781442503399323892aa65ee409"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "59643a4fed2855ac3362146659029bbf8093e48c018ae8370dcafa3c7e60937b"
+        }
+      },
+      "original_question_id": "H10EF23Q",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "7a68016f20c78be77a1e769b4c74e49b419c8d699b4c2b6cd3e46d48863553eb",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H10FC03": {
+      "analysis_groups": [],
+      "event_id": "H10FC03",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "7c48f02d37079581fa1f04447fb46c8af3702d76def8cd1ec2af558e1a1e61a1"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "507ad65a7c8f2ec3fe6b10a8ffc87f60667ef832aec7677352d58896ffe492ca"
+        }
+      },
+      "original_question_id": "H10FC03Q",
+      "scorer": "field_round10/astro/exam.py",
+      "source_index": "field_round10/astro/manifest.json",
+      "source_key_commitment": "28944549a98767a0f8c35291a98377ec1a2d4d9b4b216f6e4d1bd0deae932c84",
+      "source_release": "field-v0.10.0",
+      "source_sha256": "025db7d84233683613f3ede281cbe821ead8eeb33afd12f9c488146211bd3293",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H11A402": {
+      "analysis_groups": [],
+      "event_id": "H11A402",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "e0d7bc88fad8f138ff25cee31c9eaf865b3d57b5a6f45d171a6b9a764d48b045"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "a234a10ee07cd95d6e3aa8cfad7c7c9a54a6a1043cd367e413d1925942c26ee9"
+        }
+      },
+      "original_question_id": "H11A402Q",
+      "scorer": "field_round11/astro/exam.py",
+      "source_index": "field_round11/astro/manifest.json",
+      "source_key_commitment": "1e2db12bba41522e988eb52a3ef58d8c1d7c24a102d8df72648b49b349c92ea4",
+      "source_release": "field-v0.11.0",
+      "source_sha256": "cc95c6a26b997092d7e32a5d1828cacfedf5d2e24d5ef5b230e2554092ab48b9",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H11C02F": {
+      "analysis_groups": [],
+      "event_id": "H11C02F",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "59ab6208bcc225deca2807002959c16b5c6c787e3b0549e738c6038ed9239ba7"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "5d7e91b55ea82991fb5cfb0c5482071d76776c78a1f913f5d4b3cfcf1c316a3c"
+        }
+      },
+      "original_question_id": "H11C02FQ",
+      "scorer": "field_round11/astro/exam.py",
+      "source_index": "field_round11/astro/manifest.json",
+      "source_key_commitment": "1e2db12bba41522e988eb52a3ef58d8c1d7c24a102d8df72648b49b349c92ea4",
+      "source_release": "field-v0.11.0",
+      "source_sha256": "fccf224e3be81f07d374b218aa51220ee38066ed926bd2551da6ddf298df1bec",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H11DB56": {
+      "analysis_groups": [],
+      "event_id": "H11DB56",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "09edd12410705155663feb8f4ee87f41897a7442a5cd84e34248ffe9f1e2f10a"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "a9f4ed38dcaea9330a0632f74ae1c38241a838c05cf83f054c281a8223f689b5"
+        }
+      },
+      "original_question_id": "H11DB56Q",
+      "scorer": "field_round11/astro/exam.py",
+      "source_index": "field_round11/astro/manifest.json",
+      "source_key_commitment": "1e2db12bba41522e988eb52a3ef58d8c1d7c24a102d8df72648b49b349c92ea4",
+      "source_release": "field-v0.11.0",
+      "source_sha256": "da8823e082449413fa9e2bb8129c081dc29a0be50ccaf254012e5d2bc21748b1",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H11E043": {
+      "analysis_groups": [],
+      "event_id": "H11E043",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "5ac2668d49ba6922c63d90f77196edf923fbb5bc38148159505fb9ae2352a08e"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "8e9c5ff51511b9aae7f7f5daa54385c8558c74370cc4e0fadf305144ec4f898d"
+        }
+      },
+      "original_question_id": "H11E043Q",
+      "scorer": "field_round11/astro/exam.py",
+      "source_index": "field_round11/astro/manifest.json",
+      "source_key_commitment": "1e2db12bba41522e988eb52a3ef58d8c1d7c24a102d8df72648b49b349c92ea4",
+      "source_release": "field-v0.11.0",
+      "source_sha256": "ab05f60a59fa6988f9c8c41c08c5e830253d52de62eefed62aaa74d6671073df",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H11FC82": {
+      "analysis_groups": [],
+      "event_id": "H11FC82",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "c392989c791cdd23fcca1f09b51897f706afc95709ff3875b117210124ffaa26"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "543b2bf45fe7a33dc22037f5227e5c4398872b026bc33f7e76164238b99545a7"
+        }
+      },
+      "original_question_id": "H11FC82Q",
+      "scorer": "field_round11/astro/exam.py",
+      "source_index": "field_round11/astro/manifest.json",
+      "source_key_commitment": "1e2db12bba41522e988eb52a3ef58d8c1d7c24a102d8df72648b49b349c92ea4",
+      "source_release": "field-v0.11.0",
+      "source_sha256": "33e739b3feaa1af827bd875ae56d8dea7d9d5c5f0c68d8729aa2e2f28b5b9e5d",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12A4BF": {
+      "analysis_groups": [],
+      "event_id": "H12A4BF",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "a0d4daeffed6f39b3b01f5bd85f701985e39b9ec25b988f979995e687e341f86"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "41742b627ce221fef3b6f52e2573178bc37e02c73303fa3db72c3584e30e8e41"
+        }
+      },
+      "original_question_id": "H12A4BFQ",
+      "scorer": "field_round12/astro/exam.py",
+      "source_index": "field_round12/astro/manifest.json",
+      "source_key_commitment": "635154ca31ce4861f5e9afee26b4d1218b6f2b1c3569dd139251990dc94bf4ca",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "863c5d8921f0a39e403cf2eb724e532199c09d9ff4d3ccead34af08b18a14825",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12B0DA": {
+      "analysis_groups": [],
+      "event_id": "H12B0DA",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "65de17fca6a4d31d33fdfcef81a0cfc8fc26b2bfbd1a6be25184699bc5d39eab"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "44d351d7dba62129b456831b1a396a92c47ee3e0a0748fe103c93ca2b2b80de1"
+        }
+      },
+      "original_question_id": "H12B0DAQ",
+      "scorer": "field_round12/astro/exam.py",
+      "source_index": "field_round12/astro/manifest.json",
+      "source_key_commitment": "635154ca31ce4861f5e9afee26b4d1218b6f2b1c3569dd139251990dc94bf4ca",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "54bc978fe37bb0a108c46a53376e17f1e02ad08ba87c3c39126bc642b2993d6c",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12C761": {
+      "analysis_groups": [],
+      "event_id": "H12C761",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "c647ba115b9aa4b85e78ccf60683ee9b2703e9cc7625cfdfa88685b71f756fea"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "936240746ef7a3eaf5df081077b79df0dfc25a9079d9b1ec6b4d7223aef6cf28"
+        }
+      },
+      "original_question_id": "H12C761Q",
+      "scorer": "field_round12/astro/exam.py",
+      "source_index": "field_round12/astro/manifest.json",
+      "source_key_commitment": "635154ca31ce4861f5e9afee26b4d1218b6f2b1c3569dd139251990dc94bf4ca",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "1bcd5a0f9907f8d1352c1fbaf82d76f3584d1188cae1529edee471eb5ec58f7c",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12D529": {
+      "analysis_groups": [],
+      "event_id": "H12D529",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "465b79e2e6c79429ea55a5b443e3f658da09a85d9a7ecab3017cd66069874faf"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "36a1a4384e84273413f89c5d9cc37151ff892d855ca8de97e32f27213060c000"
+        }
+      },
+      "original_question_id": "H12D529Q",
+      "scorer": "field_round12/astro/exam.py",
+      "source_index": "field_round12/astro/manifest.json",
+      "source_key_commitment": "635154ca31ce4861f5e9afee26b4d1218b6f2b1c3569dd139251990dc94bf4ca",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "5539944d449f734120478d327edaa1e220e6c9fd3263e3c6ef3facf0cec84efe",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12F32B": {
+      "analysis_groups": [],
+      "event_id": "H12F32B",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "92fa721a4de154c2fe19d5607c75166a82a90ca5b0ee37331b16aa1ed8c9217e"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "70367f2f05f1b1136c247fcf70149deb5fab484c13922779548ef228b7796d79"
+        }
+      },
+      "original_question_id": "H12F32BQ",
+      "scorer": "field_round12/astro/exam.py",
+      "source_index": "field_round12/astro/manifest.json",
+      "source_key_commitment": "635154ca31ce4861f5e9afee26b4d1218b6f2b1c3569dd139251990dc94bf4ca",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "2613bc2c3a49d2024f475e0877e41c911dcae13a97b28e96f5d048c412c03d74",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12G63E": {
+      "analysis_groups": [],
+      "event_id": "H12G63E",
+      "evidence": "prospective_forum",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "32f36382c50f265cd95788dc63129b4db16dc6ae1b83bcfe927d076493e607a5"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "cef2b6742bcfc20881f0941316e2acd5ededf4179f927f2e4bf35bf68be68e8d"
+        }
+      },
+      "original_question_id": "H12G63EQ",
+      "scorer": "field_round12/astro/exam.py",
+      "source_index": "field_round12/astro/manifest.json",
+      "source_key_commitment": "635154ca31ce4861f5e9afee26b4d1218b6f2b1c3569dd139251990dc94bf4ca",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "750d1e70296cd560e30049272545be91e5f4c3ddb01528540bf946957641c515",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12J984": {
+      "analysis_groups": [],
+      "event_id": "H12J984",
+      "evidence": "blind_forum_exercise",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "ba9fd81ca5f539b6d8db11472cf293a3fa3183a8eb89a21cbef76e8eb2b5226c"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "85c28522261ee81054a811e6f9337795b630afef71e115d99a51a07a5d261895"
+        }
+      },
+      "original_question_id": "H12J984Q",
+      "scorer": "field_round12/astro/supplement/exam.py",
+      "source_index": "field_round12/astro/supplement/manifest.json",
+      "source_key_commitment": "f9e5dbc753883123292e072017d6214ec32e72e1112918a4f966d919313fd488",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "7d000df9e53b4d2d9dd75db33a5d8453c453bf1a5adb0e22848df2f421df2b01",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12K221": {
+      "analysis_groups": [],
+      "event_id": "H12K221",
+      "evidence": "prospective_forum",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "9089f2c069f4afdf94ddcb9fd20ac9d5548b0b443bdf333980e7a2a4239cb508"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "9750322fd36d8f78914c95fdc60eba2bc3f37b2d331ea1576d92116e2b8153e7"
+        }
+      },
+      "original_question_id": "H12K221Q",
+      "scorer": "field_round12/astro/supplement/exam.py",
+      "source_index": "field_round12/astro/supplement/manifest.json",
+      "source_key_commitment": "f9e5dbc753883123292e072017d6214ec32e72e1112918a4f966d919313fd488",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "2b62ed0bbdd353dc0b2036befa08768f47262e0a35b53075896220c1f610a45d",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "H12L43A": {
+      "analysis_groups": [],
+      "event_id": "H12L43A",
+      "evidence": "forum_retrospective",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "07e6c5cdbef2f308528dabc15afe24d7fe29c54a9ddc02c13a66c5e23ebf6a6e"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "9ccc824a5ea1025a84ad61f74718907e563ff1ffc2603fa003d81a97c24cbe1a"
+        }
+      },
+      "original_question_id": "H12L43AQ",
+      "scorer": "field_round12/astro/supplement/exam.py",
+      "source_index": "field_round12/astro/supplement/manifest.json",
+      "source_key_commitment": "f9e5dbc753883123292e072017d6214ec32e72e1112918a4f966d919313fd488",
+      "source_release": "field-v0.12.0",
+      "source_sha256": "cbc59e28a5dcdac716e69fc631e48a94a1481606e383bbf92f98c7148335fd4f",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "HF18525A385": {
+      "analysis_groups": [],
+      "event_id": "horary/HF18525A385",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "26fdf03759fd396e865438dd56c09f16535e8fa48190af8094818b89e8c19317"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "3cd6177312b90593777eeea11a700bae2b045406823dada4913ab797ddbf981d"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_round3/horary/exam.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.3.0",
+      "source_sha256": "4ecfc8fac1a13119dc3863f85af7258b20ed435d226cecd203f1e86bbef48c23",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HF7802347C7": {
+      "analysis_groups": [],
+      "event_id": "horary/HF7802347C7",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "5085097ff3dd1029c935e089dadc8d64275bd7b8cfd8b6ac27db0d967f7b6de2"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "a07714edef066a03d23486b9f815f59465c1eb61f643e2c84eb00060facf6ffe"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_round3/horary/exam.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.3.0",
+      "source_sha256": "81b3cc813c92df1d77bb657534ae4acde63ba67f90a95f38b097a3278189ac09",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HF8515E3070": {
+      "analysis_groups": [],
+      "event_id": "horary/HF8515E3070",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "caa3339bfa7917e5b38c19b9bb94a2046e95f0410216b3861d4466382367ad6f"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "2dbad6e472f76f27c1f5a7b69f85bec0b1d3f64f3e6fef5542e771ff6e85b2af"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_round3/horary/exam.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.3.0",
+      "source_sha256": "55f46f465d4f46b4bffda7a64ff18ee9a553d2eef6907a5f4fbdf057246a5685",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HFCF0E2B53C": {
+      "analysis_groups": [],
+      "event_id": "horary/HFCF0E2B53C",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "67e217c34bca3bbb6938c6cfcd7ca8d746b9740074268104fb18911de81e7445"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "1dd7449a622206dcedf55a90d181413a9e482fa4331c266d043345fd3262832f"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_round3/horary/exam.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.3.0",
+      "source_sha256": "c6d6d8416fb7437425acba87eefe4463d03b588480ac5f5eb0fa973b62216000",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HFDEC9C9C73": {
+      "analysis_groups": [],
+      "event_id": "horary/HFDEC9C9C73",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "44b5758ef6986d1d384a0f802e1fc72e84adcef5334723f2860f4e77bb7bdfdc"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "1d3ee07b8f4347d6f76bb9b3dcacd72e8af00b8068a809194fa480a48b20ae2b"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_round3/horary/exam.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.3.0",
+      "source_sha256": "47dc2cdf210e6fb512b8a3749f053e9630f565e7b5c1755704474628321af407",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HW0704174FB": {
+      "analysis_groups": [],
+      "event_id": "HW0704174FB",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "cb91881b978d5a3c6d0acfe6f8b21ebd8e77c107a2250ea3b01094d001c4c691"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "5a14ec86a06eb9884579d60c49bd8feb1ebdcf3f1f9d34b18114d013daa7a39e",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HW123CBEFEE": {
+      "analysis_groups": [],
+      "event_id": "HW123CBEFEE",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "fd3bf6274ff7f7995bb581917f806f6e37aea9491b1c0369773c73b412d9c1c8"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "8ccbef78f053f998f2b65964f7e44649e6fdc873574d1b0950d6eec9472c06e9",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HW197D49688": {
+      "analysis_groups": [],
+      "event_id": "HW197D49688",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "b13fb1444dad30334001b50c5557b3a1397b603edee9c29d5f39bd470250c5e0"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "a6ab530b45fc2a98021a0b4c9085259facb8c1ef3178789cdf23928515568b09",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HW4B5C59A0C": {
+      "analysis_groups": [],
+      "event_id": "HW4B5C59A0C",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "082b5b692adf01a1b092535024cfec1b9669a9d1376bbd261b0e05de12ed7015"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "7757dabf5328ba7695d5b388e78ff423d835547f8cf77ad9e5a73faff82e6ae0",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HW9EA4323DF": {
+      "analysis_groups": [],
+      "event_id": "HW9EA4323DF",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "4530f2d4fc76fcb4d87a16f19774d45f2d404961c9044789b0df5e4f91e6872b"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "359a63854adc0f2a623b12aa7267b7231b427a00b4c63acdb700f0a3ae6d9a4b",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HWB1AFEA58E": {
+      "analysis_groups": [],
+      "event_id": "HWB1AFEA58E",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "964354f06bfe2c0c6140cba295c7befd867429b85656d312d2d1341913ae7c4f"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "63d06036f2df6e5fcad513928e4ebe37698c5fbae8dab44ed4c789dd9331d915",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HWCFDB78751": {
+      "analysis_groups": [],
+      "event_id": "HWCFDB78751",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "45a40f8e2d4ecd1daf9642d85d3c2da57e85aab5613b6de7bdbc53fe03d1f7fe"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "bench.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "v1.8.0",
+      "source_sha256": "53d118aa9d8905b9fc6e510a8af41b1d96081aeaf45c033f8b8346a3e4fef269",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HX1C68A1B9A6": {
+      "analysis_groups": [],
+      "event_id": "HX1C68A1B9A6",
+      "evidence": "contemporary_participant",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "7408be6c35eb2cfeb7a2be73b5874df09f119dfeb050c1caab9622ae0bf3fa84"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "2304da660cd96d34dffc98728865cf58711fbde83284a315380ac7a6716b52e9",
+      "verification": {
+        "house_assignments_checked_against_source": 14,
+        "observed_house_systems": 2
+      }
+    },
+    "HX3CE5A44643": {
+      "analysis_groups": [],
+      "event_id": "HX3CE5A44643",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "9914c5b6f9a7f001f67137afdc7daee7e0d25c3f7d620a5822c879a52a38f41a"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "d83dcef6469e8e9dea145799e284e0704640d5685633bfb210cddc6301964295",
+      "verification": {
+        "house_assignments_checked_against_source": 14,
+        "observed_house_systems": 2
+      }
+    },
+    "HX4D45C9672D": {
+      "analysis_groups": [],
+      "event_id": "HX4D45C9672D",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "8c6ae11a6b23c1c1d56f6bb2b35859b7abd32681e022062555660ad21e0ecbf9"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "e8669b185f745848e1506db1acd92822b00beed7d7f5a561e6c732c65e644d51",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HX7764E3C111": {
+      "analysis_groups": [],
+      "event_id": "HX7764E3C111",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "800a56a3d26faf6366ec687e693304f6177be5b00869e2fd02505ff0d42b5593"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "6c1dd27f40c291e2758344ac8a78b09eea4fb7d1c0ae95e8dc5de7e45b8d42ab",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HX9D4BE60302": {
+      "analysis_groups": [],
+      "event_id": "HX9D4BE60302",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "e47f196640cc83a6dbc0a6291a6f06dbfcddf282a121e0924ef8da5bb7841596"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "cc30de6fb12628985527c602ffc994ba90f3bfa68fffed99ae1b72ab837260aa",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HXC1073F6CAD": {
+      "analysis_groups": [],
+      "event_id": "HXC1073F6CAD",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "7eb19d7479f71995dda77251b2ffd6f110d9984d45ec73b3a280f01a201ff08f"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "03dece7387a69cc61c960e8e632f9deab3d60cb93affc530488d628c9b291361",
+      "verification": {
+        "house_assignments_checked_against_source": 21,
+        "observed_house_systems": 3
+      }
+    },
+    "HXCE7EDC8234": {
+      "analysis_groups": [],
+      "event_id": "HXCE7EDC8234",
+      "evidence": "cast_date",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "4202da7fc138f0c93a61cb81e2de2b86e9aed8550d49746c0fc8ac68fd59a9e6"
+        }
+      },
+      "original_question_id": "Q1",
+      "scorer": "field_editions/horary/arena_core.py",
+      "source_index": "era_sets/sets/modern/manifest.jsonl",
+      "source_release": "field-v0.1.0",
+      "source_sha256": "318a31bf850d23ebce4f9daddbace1c0786adb20543ac5003a41c27976bd9600",
+      "verification": {
+        "house_assignments_checked_against_source": 14,
+        "observed_house_systems": 2
+      }
+    },
+    "W13A71D": {
+      "analysis_groups": [],
+      "event_id": "W13A71D",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "8cdfdba1510d6b210153ee982a39560f049462a4bf7a1ee666f7eafa507760a5"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "18701692034695770443abe8f3b25d1b3809e75684e12fe78dba0b9af1d6cbd3"
+        }
+      },
+      "original_question_id": "W13A71DQ",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "ff8668bea953ae25c533e96dbc63253f1f2d6b0c2323146cae21de8959212a42",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13B420": {
+      "analysis_groups": [],
+      "event_id": "W13B420",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "2b57c3f4e3d80cdc97e7e72d270ad57df5a27afe0d23087d157ed1b980cde3dc"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "9327c5b30dce9f4e133ef31b5741dadfca8de4dccc56ac0b57529d0479f5a402"
+        }
+      },
+      "original_question_id": "W13B420Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "08c0ad6cd025da85bb6bf7da376daf84b4f5ce1c36172e8b06ddeba61507c3ba",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13CFF4": {
+      "analysis_groups": [],
+      "event_id": "W13CFF4",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "87e13bb238d5fc721a2bf618dee0411a0c579b6b3b70ad288acbc39cb170df11"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "4d252f5238d594e1c951dd54c7cd482d45e827c7c9cd9a67517a8e41b0cc4b56"
+        }
+      },
+      "original_question_id": "W13CFF4Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "4c55cb24090b392664ca3367126657d6a33faedee564abcf49242aec09a79cc7",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13E73C": {
+      "analysis_groups": [],
+      "event_id": "W13E73C",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "d2640582422c4480c4232a2f6eafeff0f1111fc12360f65f39b2549086ac1972"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "d4d348ea6d1a8f6746ac2dc28b5f034c8a9d238236f7a94944f909a8fa3cf9b7"
+        }
+      },
+      "original_question_id": "W13E73CQ",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "6f57c91ceaae2d48b5ebfb4a9714e2f09b8d9a68cbdfd55d1fef4dc014593848",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13F566": {
+      "analysis_groups": [],
+      "event_id": "W13F566",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "35f42500b7301ba39299b4a67154656ef7fa67d40c6253fcd91e0db90e9d9c0a"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "5de434b5fab4ba9619e331657021dace564d71b7eae6b3c8afb85a5651050390"
+        }
+      },
+      "original_question_id": "W13F566Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "57732b507d73a8bbae3d6e8928e1483c81a1e1be403e9f4064d35401147fc968",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13G1BD": {
+      "analysis_groups": [],
+      "event_id": "W13G1BD",
+      "evidence": "prospective_publication",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "efc94ed26615d56abe9236e3d708e962cabc55cf0d509ebfa1a4ddefa03a6d65"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "81ac3317667956077dcb725e60b0bc9354c6ffc1264a254514e99a9112d832be"
+        }
+      },
+      "original_question_id": "W13G1BDQ",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "af36a259117a95ac00b12a00155a9d96a9f39695d8d1dd0d2e23d37510a83d31",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13H056": {
+      "analysis_groups": [],
+      "event_id": "W13H056",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "ec8d1310e46305b1fd5db516eac145bbb3efa39e541d966b609f23ace44a4c81"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "87cad53d6e51d54af73a7d84147a1fb769b6d52b3799442152bf0a79c9b75ba2"
+        }
+      },
+      "original_question_id": "W13H056Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "8ba50a565710980160ecbbf44856ca850e1363bcaa48d1c91b835d28a48f2d14",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13JCC9": {
+      "analysis_groups": [],
+      "event_id": "W13JCC9",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "356b19943cae29e29437566f6ff88bacbe537beaed14d88da751234ac8dc0fc9"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "cd1867aaa64ec55749c84ad4735d7e9ecdbf4ee79f391ade5a02c70f089866d2"
+        }
+      },
+      "original_question_id": "W13JCC9Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "9c23c6ac6f4869af4a824203aa0a8413cb4f9d4532d789a906cb10cd56af1b84",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13K21A": {
+      "analysis_groups": [],
+      "event_id": "W13K21A",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "7b8f677c7d81c350d576db040366c0eea9e162fd4c060f1bebc0e976f93ab0c7"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "f7fbabc2c751448486b617d24cffd074bf5690b3ed7bfc9c53e4b1f32185bbb2"
+        }
+      },
+      "original_question_id": "W13K21AQ",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "5dfc2777d4fb4ce75448491ec0af442e8ae9ab05d1b6dfccd93fda163fc16db1",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13LAC8": {
+      "analysis_groups": [],
+      "event_id": "W13LAC8",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "3774f74753afba08617c6cfe324c3043e217a253dcbe6b1dbc90f981b29a03e8"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "2f8c12ec7ca40eba3e763424fa15b40db8440f071e17894b6a603997dbcdd2c8"
+        }
+      },
+      "original_question_id": "W13LAC8Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "a827013929a5eda6cb99d5d4f20b3f32fcfd397be5b5c2731bc9411367c1d88b",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13M3A7": {
+      "analysis_groups": [],
+      "event_id": "W13M3A7",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "aaa0ce51d689ad0ca9025c7bfa4f75faeb6a4c0d9f410c675c2a7e408974a49d"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "5977b8b3f3e9e240b7cb41782ceaf32b0759a033b44cabea0143c0e940319835"
+        }
+      },
+      "original_question_id": "W13M3A7Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "f5fc0301912eab610e0da57d766b736ef08cc72393c385124c79c63cbdf09fb6",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13N77E": {
+      "analysis_groups": [],
+      "event_id": "W13N77E",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "636f7232755023f762179cfaae970d6e4f07dd6d91db178fa7b8b37b21b51375"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "601926b5e7dd22b6a61e5fffa9bee00b2686f6c14bab9b3736fe3646bdda2511"
+        }
+      },
+      "original_question_id": "W13N77EQ",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "1ac17d3955914e99921dacaacb57aa9cfea319ceeb684741b990fdc12b1811be",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W13P460": {
+      "analysis_groups": [],
+      "event_id": "W13P460",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "a4f6a6b3edaf9c221824fa75366b6b78e879e2d40fcca4a6ec9bd8a260f51ddc"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "51997d0ab5c8ccdb6567421f8079836b23aa0a68f7b431b0bbf46323d52d35a8"
+        }
+      },
+      "original_question_id": "W13P460Q",
+      "scorer": "field_round13/astro/exam.py",
+      "source_index": "field_round13/astro/manifest.json",
+      "source_key_commitment": "a547cf904c62ce46e09892ed99dfc83c5d57dfe0608013add87a4195e4990e3f",
+      "source_release": "field-v0.13.0",
+      "source_sha256": "9c135f1846e55f3272e4838faad7dc107bc217b40630c2902124541e82359c44",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14A1CB": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14A1CB",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "2c06e283d87a5bfa393cf82c94a7ef735ec64f112d31c6ddff3c3466cd4546ac"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "14c1316fcc28d82ef24aa9d6b30b0fc0f32270765ae8828b22d730bbf988e4c1"
+        }
+      },
+      "original_question_id": "W14A1CBQ",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "d2b67773593164173c769c2a786ed490527436b9a2ef3d42ee8ab864e61d84bc",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14A208": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "W14A208",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "3394b15a96e7b5343a2bca2ba38984bb325f4f3caf62eab1cc90a9629ffe2d5a"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "82fc189d4180455b7ab2eab8fab8eb0505a371cc3e07e66e18fe308164c7af27"
+        }
+      },
+      "original_question_id": "W14A208Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "adb2c0e32dfb8df9ac7bce3e46c25b2f6ba3d1ba62a0fb8fcec83d5065e882d0",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14AB16": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "W14AB16",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "ee19527b6b80136c86e36098a6289a6fea69c8c493ce297f78cea104447a49aa"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "4fb725d081f9b684003d32cbdbae2a8b1488f43a72575e86d08f44e78496b667"
+        }
+      },
+      "original_question_id": "W14AB16Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "301461327f9858c2062c4e22e26b7e98335886169d84428ae086ecb905087260",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14AB39": {
+      "analysis_groups": [
+        "practice_archive:Taalumot"
+      ],
+      "event_id": "W14AB39",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "8e39c780afa319a3be6eb9b5a9dd1a117c0ed2312af8fc1043c1478851100ac1"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "f9b81e29b523d23305678386e1febfe42beab504f9f75012a596e353457dd2b4"
+        }
+      },
+      "original_question_id": "W14AB39Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "51e52dc5c84025a6fc777b1dc9b0c17f301b7364cd318ed6344170e2d66950e3",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14AF29": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14AF29",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "4e0b11f81ebe84f03698e6d848507845a84a78d31fd29c5d5afb010b93d64d94"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "99c72dcf957b77ff027926acb78db0828462cbe0eec338e4c8eaef0d3e304873"
+        }
+      },
+      "original_question_id": "W14AF29Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "4fcb7867ccdd38a0b15f794a3c05ee0ccab2d2753f1e698205969009ca810a3e",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14B10D": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14B10D",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "9c9b39fd597f70a7f2c972dae31d8ffbcc5670dd775837d80897c74bd9ecba8f"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "4c1b0cc8b41ec2b63ee96d99ec68b95c5bfc45503d8a81ec7f519f0f1dc414c0"
+        }
+      },
+      "original_question_id": "W14B10DQ",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "b7d2d2d185950dfc23ec2c634abc31e7510beabd9d4cde71fc577dcdfce24433",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14BEC2": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14BEC2",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "37edea01c52d895d1f5c86e005a7308b692d4f2079776af95c85637973563d47"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "93d696ff296bf4b1bbe320568a28857e99578bb29c57d7437c1243112f0bcd32"
+        }
+      },
+      "original_question_id": "W14BEC2Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "53f20a311496dc694ea9bb7739fc66438cdf219edd311abac6da6806ba287716",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14C372": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14C372",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "6851587186f20f14b3431453b818cbcdf2222f2d22dac6fda1e8b6fb5b9a2e61"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "4c4838e3c32eb2f4a961d481bc5c958808d85af6dd3a0816ff2ec4db7c9b3e77"
+        }
+      },
+      "original_question_id": "W14C372Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "1c8157594c7aa62c7ccbc0222c7169fa37e159f4a055cdba551dec46e05b6b87",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14CB74": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14CB74",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "e01d4549ceb34f82e920cc6f5bc7bbeaf3e99cb40c80f7c36df10965e02a5875"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "394f59ce21a37257c915dfb242f68207cb72c1edfb4f7dd77a3d92e92898ffd7"
+        }
+      },
+      "original_question_id": "W14CB74Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "b4de2af8989531036175d6658aa8e1ff0de6e0dc30cd757e7316e6828972b438",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14DA80": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14DA80",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "2ca12c93e8a0b8eec480cdf3cb4ef9bb97975b50a3ccb49060af08a6c4717720"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "1fccf783dc6331dfb9b670952c024cff19ffa13429acf56ac62b9db4427b1136"
+        }
+      },
+      "original_question_id": "W14DA80Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "1ef655285779b1e3305059387bfadbe92dd8596dc0b88dee01f2e1f321135465",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14E183": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14E183",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "8fe8cd88dd13587e7e95333f8ebbc1de0c1186b63cb0a3833952769cafc44f39"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "e10e090af01da16d11d992aff41fc8d06a85fd2c5e76cb9a04dac0d36ebf490f"
+        }
+      },
+      "original_question_id": "W14E183Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "f3d1d8827ab22c45c8282563a79249a0d8f361def942d8e37733e07454fd1056",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14E94B": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14E94B",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": true,
+          "sha256": "7d38371f216e7f46c1838c581e5c5915da834f7c31bc3b49351ed92343037263"
+        },
+        "reordered": {
+          "reverse": false,
+          "sha256": "728cbff9b42bdfaa12c4f020cc374e19f350ded47181746ec75555100d67af48"
+        }
+      },
+      "original_question_id": "W14E94BQ",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "4660018e06642fc8715cbb3b1f6a705382c83df103ea1c35d8c02becb6394321",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14F114": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14F114",
+      "evidence": "prior_publication_reported_by_author",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "969f0d6b36e6f31e38c8c6aa70bb984d3ddef1e7d5ff25ee53901cf07e3f7efa"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "52ed670d14e2a4c49f13404db6dd0af59bb6d74d26bc0cb5f4afb7cd4f8b1d66"
+        }
+      },
+      "original_question_id": "W14F114Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "fd1896d3f98701eaf1c0db9e931a0cc774118429ae8d7dc029975c1d23969e8c",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    },
+    "W14F9D4": {
+      "analysis_groups": [
+        "practice_archive:The Sun's Joy"
+      ],
+      "event_id": "W14F9D4",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "reverse": false,
+          "sha256": "7aa3d8e3732e4ec12648ffac4433e02fd0935947e75fcbc2ab5b2ab60c1eebfe"
+        },
+        "reordered": {
+          "reverse": true,
+          "sha256": "1022cec2ec265163b5a5d5f33bbd988d3aa07820aa76766d2cd4c7808656edcb"
+        }
+      },
+      "original_question_id": "W14F9D4Q",
+      "scorer": "field_round14/astro/exam.py",
+      "source_index": "field_round14/astro/manifest.json",
+      "source_key_commitment": "77f7f13a294955a6619b242844c3b8d939fec37a2d6272b92f5b51a08bde8a2c",
+      "source_release": "field-v0.14.0",
+      "source_sha256": "3660d39b81eeb7ff597ad02d65aabf9a264275faeca1901ee51a31e51d5cc99e",
+      "verification": {
+        "house_assignments_checked_against_source": 7,
+        "observed_house_systems": 1
+      }
+    }
+  },
+  "selection": "all native modern Western horary through field-v0.15.0"
+}
