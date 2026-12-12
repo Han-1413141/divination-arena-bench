@@ -1,5 +1,7 @@
 # 权利说明
 
+[第二十一批资料使用范围](field_round21/RIGHTS.md)列出原盘、传统签诗和反馈来源。[林辞及爻辞署名](study_resources/single_line_readings/)沿用 CC BY-SA 4.0。
+
 [第二十批使用范围](field_round20/RIGHTS.md)包括匿名重述、原始盘面事实及爻辞署名。旧案时间卦换盘沿用各原版权利条件。
 
 [小雷诺曼第十九批来源及使用范围](field_round19/README.md)列有 6 个现代公开渠道。

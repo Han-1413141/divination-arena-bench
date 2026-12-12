@@ -132,6 +132,13 @@ jobs:
         run: |
           python3 -X utf8 -B study_resources/timed_hexagrams/exam.py verify
           python3 -X utf8 -B study_resources/timed_hexagrams/exam.py rederive
+      - name: Check single moving lines and historical event coverage
+        run: |
+          python3 -X utf8 -B study_resources/single_line_readings/exam.py verify
+      - name: Verify field 21 isolated requests and chart variants
+        run: python3 -X utf8 -B field_round21/verify.py
+      - name: Check native Qimen and eight and nine method cohorts
+        run: python3 -X utf8 -B study_resources/clock_matched_v2/verify.py
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations
