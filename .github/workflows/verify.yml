@@ -172,6 +172,9 @@ jobs:
         run: |
           python3 -X utf8 -B field_round33/verify.py
           python3 -X utf8 -B field_round33/open/verify.py
+      - name: Verify Polish rune exercises and the workshop reference set
+        run: |
+          python3 -X utf8 -B field_round34/verify.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
