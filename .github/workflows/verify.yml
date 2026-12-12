@@ -154,6 +154,11 @@ jobs:
           python3 -X utf8 -B field_round29/verify.py
           python3 -X utf8 -B field_round29/open/verify.py
           python3 -X utf8 -B field_round29/baselines.py
+      - name: Verify playing card crosswalks and account-weighted scoring
+        run: |
+          python3 -X utf8 -B field_round30/reference/test_french29.py
+          python3 -X utf8 -B field_round30/verify.py
+          python3 -X utf8 -B field_round30/baselines.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
