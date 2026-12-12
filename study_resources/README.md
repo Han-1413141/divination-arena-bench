@@ -1,5 +1,7 @@
 # 按原案时代使用的换盘与研究材料
 
+[第 22 批](../field_round22/)新增 85 宗，含 3 道有冠军牌面与揭晓照片的藏物赛题。累计 [1,129 宗现代事件](../docs/modern100/registry/)，7 个原始术数标签达到百宗。可独立使用[大六壬原课百题](../study_resources/daliuren_100/)和[天机联赛四法百题](../study_resources/tianji_strict_100/)。天机六爻原赛冠军在固定百题上合计命中 71 题。
+
 [原盘奇门及多法同题百宗](clock_matched_v2/)沿用四个版本。另有[单动爻的两种读法](single_line_readings/)及[第二十一批](../field_round21/)的新原盘。
 
 [同一时间卦的两种读法](timed_hexagrams/)覆盖 104 宗旧案，另有[第二十批 44 宗原盘与分组换盘](../field_round20/)。

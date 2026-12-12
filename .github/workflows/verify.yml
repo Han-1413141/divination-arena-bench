@@ -139,6 +139,12 @@ jobs:
         run: python3 -X utf8 -B field_round21/verify.py
       - name: Check native Qimen and eight and nine method cohorts
         run: python3 -X utf8 -B study_resources/clock_matched_v2/verify.py
+      - name: Verify the 100 league questions and four presentations
+        run: python3 -X utf8 -B study_resources/tianji_strict_100/exam.py verify
+      - name: Check native Da Liu Ren cohort
+        run: python3 -X utf8 -B study_resources/daliuren_100/verify.py
+      - name: Verify field 22 isolated requests, spreads and charts
+        run: python3 -X utf8 -B field_round22/verify.py
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

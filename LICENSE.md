@@ -1,5 +1,7 @@
 # 权利说明
 
+[第 22 批题源与许可](field_round22/RIGHTS.md)覆盖论坛原课、实物赛与牌义资料。[天机固定百题](study_resources/tianji_strict_100/)和[大六壬原课百题](study_resources/daliuren_100/)沿用各原卷许可。新增易林校录按 CC BY-SA 4.0 共享。
+
 [第二十一批资料使用范围](field_round21/RIGHTS.md)列出原盘、传统签诗和反馈来源。[林辞及爻辞署名](study_resources/single_line_readings/)沿用 CC BY-SA 4.0。
 
 [第二十批使用范围](field_round20/RIGHTS.md)包括匿名重述、原始盘面事实及爻辞署名。旧案时间卦换盘沿用各原版权利条件。

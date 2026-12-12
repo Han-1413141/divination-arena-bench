@@ -1,5 +1,7 @@
 # 各术数现代原盘百案进度
 
+[第 22 批](../../field_round22/)新增 85 宗，含 3 道有冠军牌面与揭晓照片的藏物赛题。累计 [1,129 宗现代事件](../../docs/modern100/registry/)，7 个原始术数标签达到百宗。可独立使用[大六壬原课百题](../../study_resources/daliuren_100/)和[天机联赛四法百题](../../study_resources/tianji_strict_100/)。天机六爻原赛冠军在固定百题上合计命中 71 题。
+
 [第二十一批](../../field_round21/)新增 129 宗，累计 [1,044 宗现代断事](registry/)，六个原始术数标签达到百宗。可直接使用[原盘奇门百题、八法和九法同题百案](../../study_resources/clock_matched_v2/)。另有[周易动爻与焦氏易林](../../study_resources/single_line_readings/)两卷。
 
 [第二十批](../../field_round20/)新增 44 宗现代原案，含奇门 20、梅花 12、大六壬 11、金口诀 1。累计 [915 宗现代事件、31 个原始术数标签](registry/)。[同一时间卦的纳甲和小成图](../../study_resources/timed_hexagrams/)另覆盖 104 宗已登记事件。
