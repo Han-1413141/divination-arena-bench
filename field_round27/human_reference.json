@@ -1,0 +1,115 @@
+{
+  "account_linked": {
+    "accuracy": 0.13846153846153847,
+    "correct": 9,
+    "total": 65
+  },
+  "events": 100,
+  "excluded_reasons": {
+    "host_selected": 42,
+    "joint_best": 9,
+    "unranked": 1,
+    "一人参加，无同场对手": 1,
+    "主问为个人梦境": 1,
+    "主问询问当事人的担心": 1,
+    "原问称已见报": 1,
+    "原题允许两项且问题直接在问牌名": 1,
+    "另存原生选择题": 12,
+    "可由公众熟悉的文学作品推知": 1,
+    "可由公开天文事件和日期推断": 1,
+    "揭晓的年龄有两个可能值": 1,
+    "涉公开影视内容": 3,
+    "涉公开戏剧内容": 1,
+    "涉公开文学作品": 1,
+    "涉公开牌组原画": 1,
+    "涉及亲属异象回忆": 1,
+    "涉及公开网络人物": 1,
+    "涉知名历史人物": 1,
+    "牌号与牌名冲突": 4,
+    "牌名与目标直接相同": 1,
+    "独立复核未纳入": 1,
+    "答帖有可见编辑": 7,
+    "问题直接在问牌名": 1
+  },
+  "groups": {
+    "host": {
+      "account": 84,
+      "display_name": 16
+    },
+    "respondent": {
+      "account": 77,
+      "display_name": 23
+    }
+  },
+  "hosts": 43,
+  "human": {
+    "accuracy": 0.12,
+    "correct": 12,
+    "total": 100
+  },
+  "human_archive_sha256": {
+    "packet_1.jsonl": "6262d708e92faa53f04ccc38e2733bc9c0b15e89bf223fd5761e6f0edbb8eebe",
+    "packet_2.jsonl": "e142d81e545fe5164311310cccfa2f15643746ba42077936503f7305a0779fdf",
+    "packet_3.jsonl": "f19967eccc19f901a93d17f3c198c11370a0235c89932c868473430927b5b427",
+    "votes_1.json": "f47e1c4e21b228d2bcd24f5d9140055b0c018c19fc51911000ae664e1c14d585",
+    "votes_2.json": "d9daccf997f9af2eb8a0ffaecf80dcdc8438e3f35667bcddaf39cc3527bdf6e1",
+    "votes_3.json": "3c3f836f68a32a7bccaeaf8678608fdd1a0a5f56156ec0cf5d75ab4093fd710c"
+  },
+  "labels": {
+    "hit": 12,
+    "miss": 55,
+    "partial": 33
+  },
+  "manifest_sha256": "c1f63f3189c761f48018daa5912cfbd6caac8d36b8fbc4fc3f566853f0cffc8c",
+  "max_by_host": 11,
+  "max_by_reader": 12,
+  "opening_edit": 8,
+  "orientation": {
+    "reversed": 43,
+    "unmarked": 500,
+    "upright": 3
+  },
+  "rank_subsets": {
+    "most_hits_and_successor": {
+      "accuracy": 0.16666666666666666,
+      "correct": 1,
+      "total": 6
+    },
+    "sole_recipient": {
+      "accuracy": 0.11702127659574468,
+      "correct": 11,
+      "total": 94
+    }
+  },
+  "reader_method": "two independent gpt-6.3-astra high annotations of original Polish replies; third annotation for discrepancies",
+  "readers": 41,
+  "selection": {
+    "most_hits_and_successor": 6,
+    "sole_recipient": 94
+  },
+  "source_total": 195,
+  "stage": "historical_forum_coding",
+  "strict_agreement": {
+    "compared": 100,
+    "identical": 100
+  },
+  "third_reviewed": 5,
+  "three_level_agreement": {
+    "compared": 100,
+    "identical": 95
+  },
+  "units": 300,
+  "years": {
+    "2013": 9,
+    "2014": 9,
+    "2015": 36,
+    "2016": 10,
+    "2017": 15,
+    "2018": 7,
+    "2019": 4,
+    "2020": 1,
+    "2021": 5,
+    "2022": 3,
+    "2023": 1
+  }
+}

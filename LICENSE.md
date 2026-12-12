@@ -1,5 +1,7 @@
 # 权利说明
 
+[第 27 批题源与许可](field_round27/RIGHTS.md)列明 Dobry Tarot 的题帖、原答、主持人揭晓及署名依据。本批只公开中文重述、必需的原牌字段、匿名来源索引和程序。
+
 [第 26 批来源和许可](field_round26/RIGHTS.md)说明论坛证据、编写题目和 Unicode 字表的使用范围。[测字百题](study_resources/native_wordtell_100/)沿用相应原卷的许可。
 
 [第 25 批来源与许可](field_round25/RIGHTS.md)列出原帖、传统签文、字形与署名依据。[签占百题](study_resources/native_lots_100/)沿用各原卷的权利范围。原页和图片的权利归原作者。
