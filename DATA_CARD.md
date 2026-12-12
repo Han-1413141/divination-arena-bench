@@ -1,5 +1,7 @@
 # 数据卡 · v1.8.0
 
+[第十八批小雷诺曼](field_round18/)新增 12 宗，该术数累计 78 宗。全库已有 [833 宗现代事件](docs/modern100/registry/)。[同案换盘比较](study_resources/clock_matched/)可比较四法 23 宗或五法 15 宗。
+
 [现代实占第十七批](field_round17/)新增 52 宗，累计 [821 宗现代事件、31 个原始术数标签](docs/modern100/registry/)。14 宗另附 64 张[同案换盘](study_resources/clock_replay/)，换盘与换序均不增加案数。
 
 [现代实占第十六批](field_round16/)新增 26 宗，累计 769 宗现代事件、30 个原始术数标签。另有同案换盘 43 份，按东八区假设单列。[现代六爻冠军逐项复核](docs/modern100/HUMAN_REFERENCE.md)合计 73/102（71.57%）。[逐案来源和权利](field_round16/RIGHTS.md) · [各术数覆盖](docs/modern100/registry/)。
