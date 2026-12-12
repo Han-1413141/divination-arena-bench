@@ -1,0 +1,738 @@
+[
+  {
+    "case_id": "F17K001",
+    "chart": {
+      "central_position": "第3行第2张（第8张）",
+      "layout": "周占，五行三列。按行自上而下，各行从左到右。",
+      "qs": [],
+      "rows": [
+        [
+          32,
+          13,
+          4
+        ],
+        [
+          25,
+          10,
+          21
+        ],
+        [
+          12,
+          16,
+          15
+        ],
+        [
+          14,
+          29,
+          28
+        ],
+        [
+          8,
+          24,
+          3
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "工作碰到挫折，也没有外出安排",
+      "B": "工作进展不错，还安排了短程活动",
+      "C": "工作进展不错，但原有活动临时取消",
+      "D": "工作停滞，安排了一次长途奔波"
+    },
+    "question": "这一周截至周末回报时，工作和外出情况如何？",
+    "reference": {
+      "cards": {
+        "10": {
+          "meaning_zh": "出行、移动或进展",
+          "name_de": "Reise",
+          "name_zh": "旅行"
+        },
+        "12": {
+          "meaning_zh": "较年轻的女性、轻松生活或享受",
+          "name_de": "Reiches Mädchen",
+          "name_zh": "富家姑娘"
+        },
+        "13": {
+          "meaning_zh": "资助、财务、提供帮助的人",
+          "name_de": "Reicher guter Herr",
+          "name_zh": "富有的好先生"
+        },
+        "14": {
+          "meaning_zh": "令人失望或难过的消息",
+          "name_de": "Traurige Nachricht",
+          "name_zh": "坏消息"
+        },
+        "15": {
+          "meaning_zh": "好感、友情、和睦或顺利",
+          "name_de": "Guter Ausgang in der Liebe",
+          "name_zh": "感情的好结果"
+        },
+        "16": {
+          "meaning_zh": "想法、盘算或关注",
+          "name_de": "Seine Gedanken",
+          "name_zh": "他的想法"
+        },
+        "21": {
+          "meaning_zh": "私下的事、熟悉的环境",
+          "name_de": "Wohnzimmer",
+          "name_zh": "客厅"
+        },
+        "24": {
+          "meaning_zh": "损失、缺失或减少",
+          "name_de": "Diebstahl",
+          "name_zh": "失窃"
+        },
+        "25": {
+          "meaning_zh": "认可、成就或晋升",
+          "name_de": "Zu hohen Ehren kommen",
+          "name_zh": "获得荣誉"
+        },
+        "28": {
+          "meaning_zh": "等待、期望或延时",
+          "name_de": "Erwartung",
+          "name_zh": "期待"
+        },
+        "29": {
+          "meaning_zh": "受限、阻碍或停顿",
+          "name_de": "Gefängnis",
+          "name_zh": "监狱"
+        },
+        "3": {
+          "meaning_zh": "关系、承诺或协议",
+          "name_de": "Ehestandskarte",
+          "name_zh": "婚姻"
+        },
+        "32": {
+          "meaning_zh": "烦恼、麻烦或挫折",
+          "name_de": "Kummer und Widerwärtigkeiten",
+          "name_zh": "烦恼与不顺"
+        },
+        "4": {
+          "meaning_zh": "聚会、会谈、人与人会合",
+          "name_de": "Zusammenkunft",
+          "name_zh": "会面"
+        },
+        "8": {
+          "meaning_zh": "误判、隐瞒或阻碍",
+          "name_de": "Falsche Person",
+          "name_zh": "不诚实的人"
+        }
+      },
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K002",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        8
+      ],
+      "rows": [
+        [
+          21,
+          33,
+          17
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "在家休息，并想了想原本考虑的变化",
+      "B": "外出接待朋友，并落实原本考虑的变化",
+      "C": "赴约处理工作，并敲定一项新的计划",
+      "D": "去办手续，当场得到确认结果"
+    },
+    "question": "当事人当天的下午主要怎么度过？",
+    "reference": {
+      "cards": {
+        "17": {
+          "meaning_zh": "礼物、好意或机会",
+          "name_de": "Geschenk bekommen",
+          "name_zh": "收到礼物"
+        },
+        "21": {
+          "meaning_zh": "私下的事、熟悉的环境",
+          "name_de": "Wohnzimmer",
+          "name_zh": "客厅"
+        },
+        "33": {
+          "meaning_zh": "顾虑、悲观或思虑",
+          "name_de": "Trübe Gedanken",
+          "name_zh": "阴郁的想法"
+        },
+        "8": {
+          "meaning_zh": "误判、隐瞒或阻碍",
+          "name_de": "Falsche Person",
+          "name_zh": "不诚实的人"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K003",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        35,
+        8
+      ],
+      "qs_note": "原发布帖列8，随后解读并列35和8。",
+      "rows": [
+        [
+          5,
+          26,
+          4
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "如期见面",
+      "B": "提前见面",
+      "C": "往后推到次日",
+      "D": "直接取消而未改约"
+    },
+    "question": "一场原先定在当天的会面，最终怎么安排？",
+    "reference": {
+      "cards": {
+        "26": {
+          "meaning_zh": "顺利、好运或有利机会",
+          "name_de": "Großes Glück",
+          "name_zh": "大好运"
+        },
+        "35": {
+          "meaning_zh": "较长的过程、距离或延后",
+          "name_de": "Ein langer Weg",
+          "name_zh": "漫长的路"
+        },
+        "4": {
+          "meaning_zh": "聚会、会谈、人与人会合",
+          "name_de": "Zusammenkunft",
+          "name_zh": "会面"
+        },
+        "5": {
+          "meaning_zh": "稳重男性、熟人或支持者",
+          "name_de": "Guter Herr",
+          "name_zh": "好先生"
+        },
+        "8": {
+          "meaning_zh": "误判、隐瞒或阻碍",
+          "name_de": "Falsche Person",
+          "name_zh": "不诚实的人"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K004",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        11
+      ],
+      "rows": [
+        [
+          21,
+          10,
+          25
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "按原计划外出，并收到一笔款项",
+      "B": "留在家里，没有安排外出",
+      "C": "只处理已安排的事务，取消了外出",
+      "D": "临时安排了原本没计划的活动，并花了不少钱"
+    },
+    "question": "当事人当天做了什么安排？",
+    "reference": {
+      "cards": {
+        "10": {
+          "meaning_zh": "出行、移动或进展",
+          "name_de": "Reise",
+          "name_zh": "旅行"
+        },
+        "11": {
+          "meaning_zh": "所得、收益或达成目标",
+          "name_de": "Viel Geld gewinnen",
+          "name_zh": "进一大笔钱"
+        },
+        "21": {
+          "meaning_zh": "私下的事、熟悉的环境",
+          "name_de": "Wohnzimmer",
+          "name_zh": "客厅"
+        },
+        "25": {
+          "meaning_zh": "认可、成就或晋升",
+          "name_de": "Zu hohen Ehren kommen",
+          "name_zh": "获得荣誉"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K005",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        7
+      ],
+      "rows": [
+        [
+          29,
+          1,
+          22
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "没有收到消息",
+      "B": "收到了消息，发信人不属于自己的亲近圈子",
+      "C": "收到了消息，来自自己的伴侣",
+      "D": "收到了消息，来自经常联络的亲友"
+    },
+    "question": "当事人当天收到消息了吗？",
+    "reference": {
+      "cards": {
+        "1": {
+          "meaning_zh": "问事人、伴侣或相关男性",
+          "name_de": "Hauptperson (männlich)",
+          "name_zh": "男性主角"
+        },
+        "22": {
+          "meaning_zh": "制服、纪律或明确要求",
+          "name_de": "Militärperson",
+          "name_zh": "军人"
+        },
+        "29": {
+          "meaning_zh": "受限、阻碍或停顿",
+          "name_de": "Gefängnis",
+          "name_zh": "监狱"
+        },
+        "7": {
+          "meaning_zh": "正面消息、来信或文书",
+          "name_de": "Angenehmer Brief",
+          "name_zh": "愉快的信"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K006",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        8
+      ],
+      "rows": [
+        [
+          33,
+          32,
+          6
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "做了几小时园艺，日终心情不错",
+      "B": "和朋友当面谈心后，仍旧为原来的事烦恼",
+      "C": "主要在外处理工作，回家后反复思考原来的事",
+      "D": "大半天在室内休息，日终还觉得烦闷"
+    },
+    "question": "关于当事人这一天的活动和心情，哪一项符合回报？",
+    "reference": {
+      "cards": {
+        "32": {
+          "meaning_zh": "烦恼、麻烦或挫折",
+          "name_de": "Kummer und Widerwärtigkeiten",
+          "name_zh": "烦恼与不顺"
+        },
+        "33": {
+          "meaning_zh": "顾虑、悲观或思虑",
+          "name_de": "Trübe Gedanken",
+          "name_zh": "阴郁的想法"
+        },
+        "6": {
+          "meaning_zh": "成熟女性、朋友或帮助者",
+          "name_de": "Gute Dame",
+          "name_zh": "好女士"
+        },
+        "8": {
+          "meaning_zh": "误判、隐瞒或阻碍",
+          "name_de": "Falsche Person",
+          "name_zh": "不诚实的人"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K007",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        11
+      ],
+      "rows": [
+        [
+          34,
+          25,
+          24
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "计划办完，但有一份材料始终找不到",
+      "B": "材料都齐，但只办成了一部分",
+      "C": "计划办完，所需材料也都找到了",
+      "D": "一直缺材料，计划也没有办完"
+    },
+    "question": "当天安排的文书任务和所需材料，最后是什么情况？",
+    "reference": {
+      "cards": {
+        "11": {
+          "meaning_zh": "所得、收益或达成目标",
+          "name_de": "Viel Geld gewinnen",
+          "name_zh": "进一大笔钱"
+        },
+        "24": {
+          "meaning_zh": "损失、缺失或减少",
+          "name_de": "Diebstahl",
+          "name_zh": "失窃"
+        },
+        "25": {
+          "meaning_zh": "认可、成就或晋升",
+          "name_de": "Zu hohen Ehren kommen",
+          "name_zh": "获得荣誉"
+        },
+        "34": {
+          "meaning_zh": "工作、任务或投入",
+          "name_de": "Arbeit, Beschäftigung",
+          "name_zh": "工作"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K008",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        19
+      ],
+      "rows": [
+        [
+          2,
+          4,
+          13
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "原约照常，并与银行工作人员当面交谈",
+      "B": "原约照常，与银行工作人员只通了电话",
+      "C": "原约推迟，且没有联络银行工作人员",
+      "D": "原约推迟，与银行工作人员只通了电话"
+    },
+    "question": "当天原定的见面和与银行工作人员的沟通，分别发生了什么？",
+    "reference": {
+      "cards": {
+        "13": {
+          "meaning_zh": "资助、财务、提供帮助的人",
+          "name_de": "Reicher guter Herr",
+          "name_zh": "富有的好先生"
+        },
+        "19": {
+          "meaning_zh": "结束、告一段落或转折",
+          "name_de": "Ein Todesfall",
+          "name_zh": "死亡"
+        },
+        "2": {
+          "meaning_zh": "问事人、伴侣或相关女性",
+          "name_de": "Hauptperson (weiblich)",
+          "name_zh": "女性主角"
+        },
+        "4": {
+          "meaning_zh": "聚会、会谈、人与人会合",
+          "name_de": "Zusammenkunft",
+          "name_zh": "会面"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K009",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        11
+      ],
+      "rows": [
+        [
+          20,
+          25,
+          29
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "多次遇到阻碍，最后办成了",
+      "B": "到场后一次就顺利办成",
+      "C": "受阻，改约以后办理",
+      "D": "发现文件无需签字，取消办理"
+    },
+    "question": "当事人出门办理的文件签字，当天进展如何？",
+    "reference": {
+      "cards": {
+        "11": {
+          "meaning_zh": "所得、收益或达成目标",
+          "name_de": "Viel Geld gewinnen",
+          "name_zh": "进一大笔钱"
+        },
+        "20": {
+          "meaning_zh": "居所、家人或稳定",
+          "name_de": "Haus",
+          "name_zh": "房屋"
+        },
+        "25": {
+          "meaning_zh": "认可、成就或晋升",
+          "name_de": "Zu hohen Ehren kommen",
+          "name_zh": "获得荣誉"
+        },
+        "29": {
+          "meaning_zh": "受限、阻碍或停顿",
+          "name_de": "Gefängnis",
+          "name_zh": "监狱"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K010",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        20
+      ],
+      "rows": [
+        [
+          10,
+          6,
+          4
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "女医生在线回复，女性朋友到访",
+      "B": "女性医生与女性朋友都未联系上",
+      "C": "到诊室见了女医生，与远方女性朋友通过电子邮件联络",
+      "D": "女医生上门诊视，随后当面会见远方女性朋友"
+    },
+    "question": "当天与两位女性的联系采取了什么形式？",
+    "reference": {
+      "cards": {
+        "10": {
+          "meaning_zh": "出行、移动或进展",
+          "name_de": "Reise",
+          "name_zh": "旅行"
+        },
+        "20": {
+          "meaning_zh": "居所、家人或稳定",
+          "name_de": "Haus",
+          "name_zh": "房屋"
+        },
+        "4": {
+          "meaning_zh": "聚会、会谈、人与人会合",
+          "name_de": "Zusammenkunft",
+          "name_zh": "会面"
+        },
+        "6": {
+          "meaning_zh": "成熟女性、朋友或帮助者",
+          "name_de": "Gute Dame",
+          "name_zh": "好女士"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K011",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        14,
+        5
+      ],
+      "rows": [
+        [
+          28,
+          17,
+          32
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "办成所求事项，并确定后续日期",
+      "B": "当天没有收到回复",
+      "C": "直接得知事项已经终止",
+      "D": "有回复，只提供了两个新的联络地址"
+    },
+    "question": "一封被寄予厚望的邮件给当事人带来什么进展？",
+    "reference": {
+      "cards": {
+        "14": {
+          "meaning_zh": "令人失望或难过的消息",
+          "name_de": "Traurige Nachricht",
+          "name_zh": "坏消息"
+        },
+        "17": {
+          "meaning_zh": "礼物、好意或机会",
+          "name_de": "Geschenk bekommen",
+          "name_zh": "收到礼物"
+        },
+        "28": {
+          "meaning_zh": "等待、期望或延时",
+          "name_de": "Erwartung",
+          "name_zh": "期待"
+        },
+        "32": {
+          "meaning_zh": "烦恼、麻烦或挫折",
+          "name_de": "Kummer und Widerwärtigkeiten",
+          "name_zh": "烦恼与不顺"
+        },
+        "5": {
+          "meaning_zh": "稳重男性、熟人或支持者",
+          "name_de": "Guter Herr",
+          "name_zh": "好先生"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K012",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        14
+      ],
+      "rows": [
+        [
+          33,
+          23,
+          21
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "她在家中收到亲友的坏消息",
+      "B": "她在工作中需要把坏消息告诉客户",
+      "C": "她收到一封正式的拒绝信",
+      "D": "她从客户口中听到坏消息"
+    },
+    "question": "当天的坏消息涉及谁告知谁？",
+    "reference": {
+      "cards": {
+        "14": {
+          "meaning_zh": "令人失望或难过的消息",
+          "name_de": "Traurige Nachricht",
+          "name_zh": "坏消息"
+        },
+        "21": {
+          "meaning_zh": "私下的事、熟悉的环境",
+          "name_de": "Wohnzimmer",
+          "name_zh": "客厅"
+        },
+        "23": {
+          "meaning_zh": "裁定、决定或需要权衡的事项",
+          "name_de": "Gericht",
+          "name_zh": "法庭"
+        },
+        "33": {
+          "meaning_zh": "顾虑、悲观或思虑",
+          "name_de": "Trübe Gedanken",
+          "name_zh": "阴郁的想法"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  },
+  {
+    "case_id": "F17K013",
+    "chart": {
+      "layout": "横排三张，从左至右",
+      "qs": [
+        10
+      ],
+      "rows": [
+        [
+          31,
+          14,
+          1
+        ]
+      ]
+    },
+    "method": "kipper",
+    "options": {
+      "A": "来自上司，令她一时措手不及，后来得以处理",
+      "B": "来自旧日伴侣，事情当天没能处理",
+      "C": "来自客户，后来确认是误传",
+      "D": "没有收到这一类消息"
+    },
+    "question": "当事人当天与消息有关的经历符合哪一项？",
+    "reference": {
+      "cards": {
+        "1": {
+          "meaning_zh": "问事人、伴侣或相关男性",
+          "name_de": "Hauptperson (männlich)",
+          "name_zh": "男性主角"
+        },
+        "10": {
+          "meaning_zh": "出行、移动或进展",
+          "name_de": "Reise",
+          "name_zh": "旅行"
+        },
+        "14": {
+          "meaning_zh": "令人失望或难过的消息",
+          "name_de": "Traurige Nachricht",
+          "name_zh": "坏消息"
+        },
+        "31": {
+          "meaning_zh": "暂时不适或短期停顿",
+          "name_de": "Kurze Krankheit",
+          "name_zh": "短暂疾病"
+        }
+      },
+      "qs_definition": "QS 是论坛作者按牌号计算后另报的提示牌，保留帖中取值。",
+      "qs_note": "qs 单列原解读中出现的合计牌，未列则为空。"
+    }
+  }
+]

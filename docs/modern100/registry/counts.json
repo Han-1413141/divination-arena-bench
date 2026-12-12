@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "modern_events": 769,
+  "modern_events": 821,
   "base_era_counts": {
     "modern": 366,
     "undated": 45
@@ -28,7 +28,8 @@
     "field-v0.13.0": 44,
     "field-v0.14.0": 17,
     "field-v0.15.0": 16,
-    "field-v0.16.0": 26
+    "field-v0.16.0": 26,
+    "field-v0.17.0": 52
   },
   "events_by_native_method": {
     "astrology_dice": 1,
@@ -40,15 +41,15 @@
     "is.raml": 13,
     "jinkoujue": 7,
     "jyotish_prashna": 2,
-    "kipper": 7,
+    "kipper": 20,
     "kp_prashna": 18,
     "liuyao": 184,
-    "lot_oracle": 13,
+    "lot_oracle": 26,
     "meihua": 4,
     "napoletane": 4,
     "oracle_cards": 1,
     "petit_lenormand": 66,
-    "qimen": 13,
+    "qimen": 27,
     "runes": 16,
     "symbolon": 4,
     "taiyi_hourly": 3,
@@ -60,6 +61,7 @@
     "xiaoliuren_extended_six_palaces": 1,
     "xiaoliuren_jiang": 11,
     "xiaoliuren_number_cast": 1,
+    "ximo_star_marker_shefu": 12,
     "yizhan": 114
   },
   "gap_to_100_by_native_method": {
@@ -72,15 +74,15 @@
     "is.raml": 87,
     "jinkoujue": 93,
     "jyotish_prashna": 98,
-    "kipper": 93,
+    "kipper": 80,
     "kp_prashna": 82,
     "liuyao": 0,
-    "lot_oracle": 87,
+    "lot_oracle": 74,
     "meihua": 96,
     "napoletane": 96,
     "oracle_cards": 99,
     "petit_lenormand": 34,
-    "qimen": 87,
+    "qimen": 73,
     "runes": 84,
     "symbolon": 96,
     "taiyi_hourly": 97,
@@ -92,6 +94,7 @@
     "xiaoliuren_extended_six_palaces": 99,
     "xiaoliuren_jiang": 89,
     "xiaoliuren_number_cast": 99,
+    "ximo_star_marker_shefu": 88,
     "yizhan": 0
   },
   "events_documented_in_multiple_native_methods": 5,

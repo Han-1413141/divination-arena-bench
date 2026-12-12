@@ -117,6 +117,10 @@ jobs:
           python3 -X utf8 -B field_round16/time/build.py --verify
           python3 -X utf8 -B field_round16/exam.py verify
           python3 -X utf8 -B field_round16/verify.py
+      - name: Rebuild modern time charts and verify field 17 single-case protocol
+        run: |
+          python3 -X utf8 -B study_resources/clock_replay/check.py
+          python3 -X utf8 -B field_round17/verify.py
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations
