@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[第 23 批](field_round23/)新增 71 宗现代问事和练习，包含斯拉夫刻符。累计 [1,200 宗现代事件](docs/modern100/registry/)，32 个原始术数标签，8 个达到百宗。[梅花原卦百题](study_resources/native_meihua_100/)可逐案比较五种读法，50 宗有可对照的历史答帖。[天机变占百题](study_resources/qimeng_100/)可比较程序选出卦爻辞前后的断事准确率。
+
 [第 22 批](field_round22/)新增 85 宗，含 3 道有冠军牌面与揭晓照片的藏物赛题。累计 [1,129 宗现代事件](docs/modern100/registry/)，7 个原始术数标签达到百宗。可独立使用[大六壬原课百题](study_resources/daliuren_100/)和[天机联赛四法百题](study_resources/tianji_strict_100/)。天机六爻原赛冠军在固定百题上合计命中 71 题。
 
 [第二十一批](field_round21/)新增 129 宗，累计 [1,044 宗现代断事](docs/modern100/registry/)，六个原始术数标签达到百宗。可直接使用[原盘奇门百题、八法和九法同题百案](study_resources/clock_matched_v2/)。另有[周易动爻与焦氏易林](study_resources/single_line_readings/)两卷。

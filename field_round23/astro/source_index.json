@@ -1,0 +1,119 @@
+{
+  "schema": "field23-astro-source-index-v1",
+  "cases": {
+    "P23C51A": {
+      "case_id": "P23C51A",
+      "source": {
+        "publication": "IndiaDivine.org",
+        "url": "https://www.indiadivine.org/content/topic/1434515-horary-for-property/",
+        "locator": "金奈，取城市代表点。根据 8 月 16 日回帖所引读者的制盘时刻和城市重排，沿用题主报数。题主早先上传的另一盘附件未取到。"
+      },
+      "records": [
+        {
+          "url": "https://www.indiadivine.org/content/topic/1434515-horary-for-property/",
+          "retrieved_page_sha256": "4b73616254f8727d740de6d04b2aeda68243fa04f90e67b6b76c19c05bc54063",
+          "posts": [
+            {
+              "id": "elComment_6089963",
+              "utc": "2004-08-15T10:34:00Z"
+            },
+            {
+              "id": "elComment_6089967",
+              "utc": "2004-08-16T23:04:00Z"
+            }
+          ]
+        },
+        {
+          "url": "https://www.indiadivine.org/content/topic/1434542-horary-for-property-i-was-wrong/",
+          "retrieved_page_sha256": "9ff1985eb7cf6726c02c18a03004922d625c9cd31a9bb19ae4f5d5375d178f4e",
+          "posts": [
+            {
+              "id": "elComment_6090053",
+              "utc": "2004-08-27T17:11:00Z"
+            }
+          ]
+        }
+      ],
+      "original_observations": "原回帖记月亮的星座主、星宿主、次主依次为太阳、计都、太阳，月在五宫，第四宫次主为金星。重排相符。",
+      "reconstruction": {
+        "horary_number": 5,
+        "datetime": "2004-08-16T13:49:57+05:30",
+        "latitude": 13.083333333333334,
+        "longitude": 80.26666666666667,
+        "ayanamsa": "Krishnamurti_original",
+        "ayanamsa_arcsec": 85769,
+        "node_type": "mean"
+      }
+    },
+    "P23F7D0": {
+      "case_id": "P23F7D0",
+      "source": {
+        "publication": "IndiaDivine.org",
+        "url": "https://www.indiadivine.org/content/topic/1434364-case-study-kp-horary-custody-of-grandson/",
+        "locator": "勒克瑙，原帖经纬度中的点号按度分分隔符解释。原帖明确省略行星及宫头全表。"
+      },
+      "records": [
+        {
+          "url": "https://www.indiadivine.org/content/topic/1434364-case-study-kp-horary-custody-of-grandson/",
+          "retrieved_page_sha256": "8e473e1c4655ba03992a63e86c8992e508ee15d72b1d6774dea846f341ffa8b6",
+          "posts": [
+            {
+              "id": "elComment_6089580",
+              "utc": "2003-09-23T08:05:00Z"
+            }
+          ]
+        }
+      ],
+      "original_observations": "原载报数上升白羊 21°53′20″，第一、十一宫次主依次为土星、罗睺。重排相符。",
+      "reconstruction": {
+        "horary_number": 16,
+        "datetime": "2003-09-14T17:26:00+05:30",
+        "latitude": 26.85,
+        "longitude": 80.93333333333334,
+        "ayanamsa": "Krishnamurti_original",
+        "ayanamsa_arcsec": 85723,
+        "node_type": "mean"
+      }
+    },
+    "P23A497": {
+      "case_id": "P23A497",
+      "source": {
+        "publication": "IndiaDivine.org",
+        "url": "https://www.indiadivine.org/content/topic/1435175-kp-horary-case-retrogradation/",
+        "locator": "原帖以度分列出勒克瑙一带的坐标，按印度标准时间处理。采用原帖岁差 23°50′21″。同日另一版为同一问。"
+      },
+      "records": [
+        {
+          "url": "https://www.indiadivine.org/content/topic/1435175-kp-horary-case-retrogradation/",
+          "retrieved_page_sha256": "e5c4e27bf07ff89f0bfb37436dc785eada001e341560503a5853f3b3e099ad8d",
+          "posts": [
+            {
+              "id": "elComment_6092577",
+              "utc": "2005-04-09T10:55:00Z"
+            }
+          ]
+        },
+        {
+          "url": "https://www.indiadivine.org/content/topic/1478633-horary-chart-retrogradation-of-planet-and-wrong-prediction/",
+          "retrieved_page_sha256": "923481fdd0080226e3bb518de9266db2979a225cefeac34bf2681579801662de",
+          "posts": [
+            {
+              "id": "elComment_6195335",
+              "utc": "2005-04-09T11:06:00Z"
+            }
+          ]
+        }
+      ],
+      "original_observations": "原载第一宫次主太阳、第十一宫次主金星与重排相符。原文另给自然上升 204°25′，与重排相差 0.0479°，不将其当作报数上升。",
+      "reconstruction": {
+        "horary_number": 37,
+        "datetime": "2005-03-31T21:09:00+05:30",
+        "latitude": 26.85,
+        "longitude": 80.93333333333334,
+        "ayanamsa": "Krishnamurti_as_printed",
+        "ayanamsa_arcsec": 85821,
+        "node_type": "mean"
+      }
+    }
+  }
+}

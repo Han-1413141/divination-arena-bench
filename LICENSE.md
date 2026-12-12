@@ -1,5 +1,7 @@
 # 权利说明
 
+[第 23 批来源和许可](field_round23/RIGHTS.md)涵盖中、俄文论坛和印度 KP 问盘。[梅花原卦百题](study_resources/native_meihua_100/)与[天机变占百题](study_resources/qimeng_100/)按来源沿用原卷署名和许可。
+
 [第 22 批题源与许可](field_round22/RIGHTS.md)覆盖论坛原课、实物赛与牌义资料。[天机固定百题](study_resources/tianji_strict_100/)和[大六壬原课百题](study_resources/daliuren_100/)沿用各原卷许可。新增易林校录按 CC BY-SA 4.0 共享。
 
 [第二十一批资料使用范围](field_round21/RIGHTS.md)列出原盘、传统签诗和反馈来源。[林辞及爻辞署名](study_resources/single_line_readings/)沿用 CC BY-SA 4.0。
