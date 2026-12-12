@@ -1,0 +1,21 @@
+{
+  "answer_rule": "比较选项内容，仅一个选择得分。弃答与格式错误计零，缺失或中断待处理。",
+  "forms_per_question": 2,
+  "methods": {
+    "liuyao": 36,
+    "western_horary": 40,
+    "yijing": 40
+  },
+  "primary_order": "main",
+  "skills": [
+    "理解",
+    "辨析",
+    "推理",
+    "应用"
+  ],
+  "source_groups": 86,
+  "source_overlap": "hold_entire_group",
+  "split": "test_only",
+  "track": "knowledge",
+  "version": "knowledge-v0.1.0"
+}

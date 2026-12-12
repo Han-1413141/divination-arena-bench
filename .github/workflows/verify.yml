@@ -14,6 +14,8 @@ jobs:
           python-version: '3.12'
       - name: Install pinned calendar dependency for reconstruction
         run: python3 -m pip install -r chart_plugins/requirements.txt
+      - name: Verify isolated knowledge papers, position swaps and receipt integrity
+        run: python3 -B knowledge/edition1/verify.py
       - name: Test scoring and input isolation on synthetic cases
         run: python3 -B -m unittest discover -s tests -p 'test_*.py' -v
       - name: Verify original observation sources and upstream file bytes

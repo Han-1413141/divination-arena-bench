@@ -1,0 +1,74 @@
+{
+  "liuyao": {
+    "expected_if_longest": 0.2175925925925926,
+    "expected_if_shortest": 0.2824074074074074,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 9,
+        "B": 9,
+        "C": 9,
+        "D": 9
+      }
+    },
+    "n": 36,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 9,
+        "B": 9,
+        "C": 9,
+        "D": 9
+      }
+    },
+    "uniform_expectation": 0.25
+  },
+  "western_horary": {
+    "expected_if_longest": 0.19166666666666668,
+    "expected_if_shortest": 0.26666666666666666,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  },
+  "yijing": {
+    "expected_if_longest": 0.2791666666666667,
+    "expected_if_shortest": 0.20416666666666666,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  }
+}
