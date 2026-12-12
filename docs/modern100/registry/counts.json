@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "modern_events": 2005,
+  "modern_events": 2102,
   "base_era_counts": {
     "modern": 366,
     "undated": 45
@@ -49,17 +49,18 @@
     "field-v0.34.0": 40,
     "field-v0.35.0": 13,
     "field-v0.36.0": 21,
-    "field-v0.37.0": 61
+    "field-v0.37.0": 61,
+    "field-v0.38.0": 97
   },
   "events_by_native_method": {
     "abandoned_oracle": 2,
     "altai_witch_oracle": 1,
     "astrology_dice": 62,
-    "baraja_espanola": 7,
+    "baraja_espanola": 104,
     "corti_damore": 1,
     "daliuren": 103,
     "facile_sibilla_regionale": 1,
-    "french_cartomancy": 109,
+    "french_cartomancy": 110,
     "is.raml": 31,
     "jinkoujue": 107,
     "jyotish_prashna": 2,
@@ -93,7 +94,7 @@
     "abandoned_oracle": 98,
     "altai_witch_oracle": 99,
     "astrology_dice": 38,
-    "baraja_espanola": 93,
+    "baraja_espanola": 0,
     "corti_damore": 99,
     "daliuren": 0,
     "facile_sibilla_regionale": 99,
@@ -127,6 +128,6 @@
     "yizhan": 0,
     "zhuge_shenshu": 96
   },
-  "events_documented_in_multiple_native_methods": 5,
+  "events_documented_in_multiple_native_methods": 6,
   "base_strict_champion_question_count": 132
 }
