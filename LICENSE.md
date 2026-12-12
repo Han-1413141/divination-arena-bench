@@ -1,5 +1,7 @@
 # 权利说明
 
+[第十六批题源与使用范围](field_round16/RIGHTS.md)列明六壬、金口诀、小雷诺曼与欧洲地占各组材料。
+
 [第十五批权利说明](field_round15/RIGHTS.md)列出两组来源、原始观测与公开分发范围。
 
 [第九批资料权利](field_round9/RIGHTS.md)分别说明自制挡图、KanRepo《焦氏易林》校录、Unicode 与 IDS 字形字段，以及现代原文件和答卷的边界。

@@ -1,0 +1,37 @@
+{
+  "method": "is.raml",
+  "tradition": "欧洲地占（Western geomancy）",
+  "notation": "四行点自上而下。1 表示一点，2 表示两点。四母原始整数的最低位对应首行，比特 1 为一点，比特 0 为两点。",
+  "shield_order": "依次为四母、四女、四侄、右证人、左证人、裁判、调解者。盾盘图上从右侧开始数母一。",
+  "derivation": {
+    "daughters": "女一取四母各自的首行，女二取第二行，依此类推。",
+    "addition": "两个点形逐行相加。同为一或同为二时写两点，一和二相遇时写一点。",
+    "nieces": "母一与母二、母三与母四、女一与女二、女三与女四，按此顺序派生四侄。",
+    "court": "侄一与侄二生成右证人，侄三与侄四生成左证人。两证人生成裁判，母一与裁判生成调解者。",
+    "houses": "本组按盾盘前十二位顺序映射 H1 到 H12。H1 是问事人。四个末位用于判断过程和结局。"
+  },
+  "reading_notes": {
+    "figures": "下表为常见联想，同一符在不同题型或宫位的作用会变化。",
+    "houses": "H1 问事人；H2 动产、收入；H3 近程、消息；H4 房屋、土地、事情收尾；H5 子女、娱乐；H6 工作事务、雇员；H7 对方、合作或竞争；H8 对方财物与共有款项；H9 远行与求学；H10 职业、身份；H11 朋友；H12 隐蔽事物和限制。",
+    "turned_houses": "从代表所问对象的宫位作为该对象的一宫重新计数，例如对方的财物常取其二宫。",
+    "chart_relationships": "可结合主事符所在宫位、重复出现的位置、两符间的连接以及证人与裁判判断。"
+  },
+  "figures": [
+    {"figure":"Via","marks":"1111","association":"路径、变化、移动"},
+    {"figure":"Cauda Draconis","marks":"1112","association":"结束、退出、释放"},
+    {"figure":"Puer","marks":"1121","association":"主动、急切、争执"},
+    {"figure":"Fortuna Minor","marks":"1122","association":"外力帮助、短期优势"},
+    {"figure":"Puella","marks":"1211","association":"和缓、配合、修饰"},
+    {"figure":"Amissio","marks":"1212","association":"失去、支出、放手"},
+    {"figure":"Carcer","marks":"1221","association":"约束、停留、封闭"},
+    {"figure":"Laetitia","marks":"1222","association":"喜悦、上升、舒展"},
+    {"figure":"Caput Draconis","marks":"2111","association":"进入、开始、向前发展"},
+    {"figure":"Conjunctio","marks":"2112","association":"接触、汇合、联络"},
+    {"figure":"Acquisitio","marks":"2121","association":"取得、增加、收入"},
+    {"figure":"Rubeus","marks":"2122","association":"激烈、失序、冲突"},
+    {"figure":"Fortuna Major","marks":"2211","association":"持续的优势、支持、成果"},
+    {"figure":"Albus","marks":"2212","association":"清明、平静、消息和文书"},
+    {"figure":"Tristitia","marks":"2221","association":"沉重、忧虑、延滞"},
+    {"figure":"Populus","marks":"2222","association":"众人、环境、响应"}
+  ]
+}

@@ -1,0 +1,447 @@
+[
+  {
+    "case_id": "LN16-BF537C9858F2",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "有联系",
+      "B": "没有联系"
+    },
+    "question_zh": "问事人想知道，她在意的那个人今天还会联系她吗？线上文字交流也算联系。",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "熊",
+            "number": 15,
+            "position": 1
+          },
+          {
+            "name_zh": "戒指",
+            "number": 25,
+            "position": 2
+          },
+          {
+            "name_zh": "鞭子",
+            "number": 11,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      }
+    ],
+    "task": "event_specific"
+  },
+  {
+    "case_id": "LN16-83BB6DADF285",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "和朋友吃饭，并收到一份礼物",
+      "B": "与家人逛街，并买到想要已久的个人用品",
+      "C": "赴一个公开聚会，并认识一位新朋友",
+      "D": "在家收到录取消息，并和家人庆祝"
+    },
+    "question_zh": "问事人问，今天有哪些事让她特别高兴？事情已经发生，答手出牌解读时不知道答案。",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "十字架",
+            "number": 36,
+            "position": 1
+          },
+          {
+            "name_zh": "狗",
+            "number": 18,
+            "position": 2
+          },
+          {
+            "name_zh": "四叶草",
+            "number": 2,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      }
+    ],
+    "task": "hidden_fact_exercise"
+  },
+  {
+    "case_id": "LN16-DFB89DDB5707",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "下雨，多人聚会取消",
+      "B": "一位女性朋友带孩子来访",
+      "C": "和一位朋友照常开车在附近转转、聊天",
+      "D": "临时接到陌生人的正式聚会邀请并赴约"
+    },
+    "question_zh": "问事人抽取当天的牌，关注当天会发生怎样的社交活动。以下哪项最符合当天实际发生的事？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "戒指",
+            "number": 25,
+            "position": 1
+          },
+          {
+            "name_zh": "狗",
+            "number": 18,
+            "position": 2
+          },
+          {
+            "name_zh": "云",
+            "number": 6,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "书",
+            "number": 26,
+            "position": 1
+          },
+          {
+            "name_zh": "花园",
+            "number": 20,
+            "position": 2
+          },
+          {
+            "name_zh": "花束",
+            "number": 9,
+            "position": 3
+          }
+        ],
+        "role": "derived_cards"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "孩子",
+            "number": 13,
+            "position": 1
+          }
+        ],
+        "role": "main_sum"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "镰刀",
+            "number": 10,
+            "position": 1
+          }
+        ],
+        "role": "derived_sum"
+      }
+    ],
+    "task": "daily_event_adapted"
+  },
+  {
+    "case_id": "LN16-846D00618724",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "只恢复聊天，没有见面",
+      "B": "对方没有再联系，也没有见面",
+      "C": "在一项预定团体活动中远远见到对方",
+      "D": "对方重新邀约，两人临时见了面"
+    },
+    "question_zh": "问事人关注当天能否和自己在意的人见面。对方先前已经取消约定。到当天结束，两人是否见了面？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "星星",
+            "number": 16,
+            "position": 1
+          },
+          {
+            "name_zh": "船",
+            "number": 3,
+            "position": 2
+          },
+          {
+            "name_zh": "男人",
+            "number": 28,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "鹳",
+            "number": 17,
+            "position": 1
+          },
+          {
+            "name_zh": "树",
+            "number": 5,
+            "position": 2
+          },
+          {
+            "name_zh": "太阳",
+            "number": 31,
+            "position": 3
+          }
+        ],
+        "role": "derived_cards"
+      }
+    ],
+    "task": "event_specific"
+  },
+  {
+    "case_id": "LN16-10664318B208",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "和一位女性朋友去了酒吧",
+      "B": "独自回家，没有再出门",
+      "C": "和一位男性朋友到公园散步",
+      "D": "原定外出活动取消，在家接待客人"
+    },
+    "question_zh": "问事人抽取当天的牌，关注当天是否与一名女性出门到公共场所。她下班后实际做了什么？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "船",
+            "number": 3,
+            "position": 1
+          },
+          {
+            "name_zh": "蛇",
+            "number": 7,
+            "position": 2
+          },
+          {
+            "name_zh": "花园",
+            "number": 20,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "房屋",
+            "number": 4,
+            "position": 1
+          },
+          {
+            "name_zh": "花束",
+            "number": 9,
+            "position": 2
+          },
+          {
+            "name_zh": "老鼠",
+            "number": 23,
+            "position": 3
+          }
+        ],
+        "role": "derived_cards"
+      }
+    ],
+    "task": "daily_event_adapted"
+  },
+  {
+    "case_id": "LN16-C276D1621BBD",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "一份用人单位的合同",
+      "B": "一所大学发来的课程成绩通知",
+      "C": "家属发来的公开活动邀请",
+      "D": "一封机构发来的申请拒信"
+    },
+    "question_zh": "问事人抽取当日牌，并询问自己是否会收到一份合同。当天实际收到的消息是什么？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "塔",
+            "number": 19,
+            "position": 1
+          },
+          {
+            "name_zh": "戒指",
+            "number": 25,
+            "position": 2
+          },
+          {
+            "name_zh": "信",
+            "number": 27,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "花园",
+            "number": 20,
+            "position": 1
+          },
+          {
+            "name_zh": "信",
+            "number": 27,
+            "position": 2
+          },
+          {
+            "name_zh": "百合",
+            "number": 30,
+            "position": 3
+          }
+        ],
+        "role": "derived_cards"
+      }
+    ],
+    "task": "daily_event_adapted"
+  },
+  {
+    "case_id": "LN16-D4D36FEAFF85",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "有联系",
+      "B": "没有联系"
+    },
+    "question_zh": "问事人想知道，她在意的那个人今天会主动联系她吗？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "信",
+            "number": 27,
+            "position": 1
+          },
+          {
+            "name_zh": "十字架",
+            "number": 36,
+            "position": 2
+          },
+          {
+            "name_zh": "月亮",
+            "number": 32,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "男人",
+            "number": 28,
+            "position": 1
+          },
+          {
+            "name_zh": "花束",
+            "number": 9,
+            "position": 2
+          },
+          {
+            "name_zh": "锚",
+            "number": 35,
+            "position": 3
+          }
+        ],
+        "role": "derived_cards"
+      }
+    ],
+    "task": "event_specific"
+  },
+  {
+    "case_id": "LN16-209A91AF5EF4",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "有",
+      "B": "没有"
+    },
+    "question_zh": "问事人看到这组日牌，猜今天会收到一条带来好消息的通知。当天有这样的消息吗？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "信",
+            "number": 27,
+            "position": 1
+          },
+          {
+            "name_zh": "四叶草",
+            "number": 2,
+            "position": 2
+          },
+          {
+            "name_zh": "骑士",
+            "number": 1,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "锚",
+            "number": 35,
+            "position": 1
+          },
+          {
+            "name_zh": "鸟",
+            "number": 12,
+            "position": 2
+          }
+        ],
+        "role": "jumper_cards"
+      }
+    ],
+    "task": "event_specific"
+  },
+  {
+    "case_id": "LN16-EC323A1F499F",
+    "method": "Petit Lenormand",
+    "options": {
+      "A": "停止交流",
+      "B": "只和问事人交谈，回避其他人",
+      "C": "照常交流",
+      "D": "与问事人因分歧发生争执并中断交流"
+    },
+    "question_zh": "问事人抽出当天的牌，觉得某位女性可能遇到阻碍。她当天与问事人及身边一群人的交流情况如何？",
+    "spread": [
+      {
+        "cards": [
+          {
+            "name_zh": "女人",
+            "number": 29,
+            "position": 1
+          },
+          {
+            "name_zh": "熊",
+            "number": 15,
+            "position": 2
+          },
+          {
+            "name_zh": "山",
+            "number": 21,
+            "position": 3
+          }
+        ],
+        "role": "main"
+      },
+      {
+        "cards": [
+          {
+            "name_zh": "鞭子",
+            "number": 11,
+            "position": 1
+          }
+        ],
+        "role": "jumper_cards"
+      }
+    ],
+    "task": "daily_event_adapted"
+  }
+]

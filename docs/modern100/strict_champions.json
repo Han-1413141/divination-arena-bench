@@ -1,0 +1,82 @@
+{
+  "method": "liuyao",
+  "era": "modern",
+  "criterion": "strict",
+  "registry_sha256": "0812855ef29fca77e126d802e74895c572628fb8aa9f24daf1f3b23769c654cc",
+  "events": 102,
+  "questions": 102,
+  "correct": 73,
+  "accuracy": 0.7156862745098039,
+  "by_edition": [
+    {
+      "edition": ".",
+      "manifest_sha256": "575a2ae756b59eabd5d854fdab58fb777c477288b957fce91b865569d7b9bfec",
+      "commitment_file": "forms/extended_scorebook_commitments.json",
+      "commitment": "6562cedba735fa894c608ae40d9272266216bc5d56652de12aae7c94a361463a",
+      "questions": 49,
+      "correct": 43
+    },
+    {
+      "edition": "editions/liuyao-24",
+      "manifest_sha256": "010e40d91bf5fd94e2e9f89429b6729d59edad67ffb8e21d8e697ee50465c5b1",
+      "commitment_file": "forms/extended_scorebook_commitments.json",
+      "commitment": "995bc9ec0c98d869279c5d7f58dd35c35d22cd127335ffaf675e6223e95554ed",
+      "questions": 11,
+      "correct": 10
+    },
+    {
+      "edition": "editions/liuyao-additional",
+      "manifest_sha256": "dcc3ce20b70d1f9e138f9f2a8e3b12672e6248e578c1c1713bba5574054b6d24",
+      "commitment_file": "forms/extended_scorebook_commitments.json",
+      "commitment": "f7d1d35f67f954e27dbc9c5616d38bee51c7d903eb03331fc90e0eb672e3bd00",
+      "questions": 10,
+      "correct": 10
+    },
+    {
+      "edition": "editions/liuyao-more",
+      "manifest_sha256": "988980d0ae240e09afb8ce44a0bcfdfb377311712a60c21440680ac2bbdd572f",
+      "commitment_file": "forms/extended_scorebook_commitments.json",
+      "commitment": "30c5ae6eb334f585bc2e5f60eb67145000cbad66f953d897bf2de555660c717a",
+      "questions": 22,
+      "correct": 8
+    },
+    {
+      "edition": "editions/liuyao-ranked-recovered",
+      "manifest_sha256": "aa8b092e475d0e04ae7eae892c88c42d9b64cfcabe41286b2d1fb1f9a69f7edf",
+      "commitment_file": "forms/extended_scorebook_commitments.json",
+      "commitment": "a8c04ad27dae1230fa33a899e139b9800f7fd7035c5b3086d261110c2d039a13",
+      "questions": 2,
+      "correct": 0
+    },
+    {
+      "edition": "field_editions/tianji",
+      "manifest_sha256": "fa0dc52d5dc4fef5b668242f18a5cdfaea981be7f499731f7add341d5fddefdd",
+      "commitment_file": "field_editions/tianji/handoff.json",
+      "commitment": "3fe7760b61071f5074e2fd4ab5894089d035f01c666a988d3b7dd19b9623684a",
+      "questions": 2,
+      "correct": 1
+    },
+    {
+      "edition": "field_followups/tianji/edition",
+      "manifest_sha256": "b85e3b0c945bffe14b4ec382233461258d089f9e76ac60e3735641a890670b0c",
+      "commitment_file": "field_followups/tianji/freeze.json",
+      "commitment": "39873fea7576cb6a6b6b2de30557cda75130a02d3853c0874a3217be46a9a448",
+      "questions": 5,
+      "correct": 1
+    },
+    {
+      "edition": "field_round3/tianji/edition",
+      "manifest_sha256": "5c520016caf6aef341e8cb3d6ca3869c47c1593b01ce8aeaacc7fa08acd0f825",
+      "commitment_file": "field_round3/tianji/freeze.json",
+      "commitment": "8086d1eb7c0d648ff2003f06567f79c0f2f991b96336eeb41e2b876997e11392",
+      "questions": 1,
+      "correct": 0
+    }
+  ],
+  "paired_subset": {
+    "total_events": 100,
+    "covered": 94,
+    "correct": 71,
+    "accuracy_on_covered": 0.7553191489361702
+  }
+}

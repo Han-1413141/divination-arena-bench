@@ -111,6 +111,12 @@ jobs:
           python3 -X utf8 -B field_round15/europe/exam.py verify
           python3 -X utf8 -B study_resources/native_western_100/routes.py verify
           python3 -X utf8 -B study_resources/native_western_100/routes.py legacy-index > /dev/null
+      - name: Verify field v0.16 and original competition references
+        run: |
+          python3 -X utf8 -B docs/modern100/strict_champions.py
+          python3 -X utf8 -B field_round16/time/build.py --verify
+          python3 -X utf8 -B field_round16/exam.py verify
+          python3 -X utf8 -B field_round16/verify.py
       - name: Verify independent field editions and their source observations
         run: python3 -B field_followups/verify.py
       - name: Verify original field editions and their source observations

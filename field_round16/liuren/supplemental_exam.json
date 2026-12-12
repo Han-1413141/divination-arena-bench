@@ -1,0 +1,42 @@
+[
+  {
+    "id": "F16-XL-01",
+    "method": "xiaoliuren_number_cast",
+    "group": "F16-XLR-01",
+    "evidence_layer": "author_retrospective",
+    "question": "有人在家里搜寻两张遗失的证件卡片未果，怀疑也可能在外出旅行中遗失。交流会当天再次寻找的结果是什么？",
+    "options": {
+      "A": "仍未找到",
+      "B": "两张都在家中找到",
+      "C": "在家中仅找到一张",
+      "D": "两张都在家外找到"
+    },
+    "native_chart": {
+      "cast_numbers": [
+        3,
+        5,
+        7
+      ],
+      "palace_sequence": [
+        "大安",
+        "留连",
+        "速喜",
+        "赤口",
+        "小吉",
+        "空亡"
+      ],
+      "stages": [
+        "速喜",
+        "大安",
+        "大安"
+      ],
+      "counting": "前一宫作为下一段计数的第一位"
+    },
+    "chart_lookup": {
+      "cast_date_reported": "2010-06-05",
+      "cast_clock": null,
+      "cast_input": "书页数字357",
+      "calendar_required": false
+    }
+  }
+]

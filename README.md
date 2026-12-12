@@ -1,5 +1,7 @@
 # Divination Arena Bench · 赛事断事基准
 
+[现代实占第十六批](field_round16/)新增 26 宗，累计 769 宗现代事件、30 个原始术数标签。另有同案换盘 43 份，按东八区假设单列。[现代六爻冠军逐项复核](docs/modern100/HUMAN_REFERENCE.md)合计 73/102（71.57%）。[逐案来源和权利](field_round16/RIGHTS.md) · [各术数覆盖](docs/modern100/registry/)。
+
 [现代实占第十五批](field_round15/)新增西洋卜问 11 宗和意大利 Vera Sibilla 5 宗，累计 743 宗现代原案、29 个原始术数标签。[西洋卜问固定百题](study_resources/native_western_100/)含 84 道选择和 16 道短答。[逐案来源与权利](field_round15/RIGHTS.md) · [各术数数量](docs/modern100/registry/)。
 
 [现代实占第十四批](field_round14/)新增 17 宗，累计 727 宗现代原案、29 种术数。西洋卜问 89 宗，小雷诺曼 57 宗。[题源与许可](field_round14/RIGHTS.md) · [现代同案换盘增补](study_resources/modern_time_comparison_v2/)。

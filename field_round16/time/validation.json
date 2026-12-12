@@ -1,0 +1,632 @@
+{
+  "schema": "field16-time-v1",
+  "strict_cases": [],
+  "assumed_utc08_cases": [
+    "F16-LR-01",
+    "F16-LR-02",
+    "F16-LR-03",
+    "F16-LR-04",
+    "F16-LR-05",
+    "F16-LR-06",
+    "F16-JK-01",
+    "F16-JK-02",
+    "F16-JK-03"
+  ],
+  "source_time_basis": "九宗公开首帖和主卷原盘有公历分钟及四柱。首帖未见明确采用的时区或起课地。论坛 GMT+8 仅作统一换算假设。",
+  "method_counts": {
+    "daliuren": 9,
+    "qimen_time": 9,
+    "xiaoliuren": 9,
+    "meihua_time": 9,
+    "taiyi": 7
+  },
+  "views": 43,
+  "lunar_python_version": "1.4.8",
+  "rule_versions": {
+    "daliuren": "《六壬大全》九宗门，按中气换将，卯至申支用昼贵；沿原盘日柱。",
+    "xiaoliuren": "《玉匣记》六壬时课，农历月、日、原时支顺数六宫。",
+    "meihua_time": "《梅花易数》卷一，农历年支、月、日、时起卦。",
+    "qimen_time": "时家奇门拆补转盘，中五寄坤二，天禽随芮。",
+    "taiyi": "太乙时计，冬至后阳遁、夏至后阴遁。仅收十个核心字段与《太乙秘书》核对无异文、无缺项的局。"
+  },
+  "rules_sha256": {
+    "sources/github_publication/time_new_normalized/build.py": "b720a27d956af4acdc749f3f50b32e00ec629ed470ecbf7b0a52e82d099a0d00",
+    "sources/github_publication/time_transfers/export_normalized.py": "6c96fb938e07dfa15d589ca222a0387ba24e24b9761074437ace1c576b1ecc40",
+    "chart_plugins/three_styles.py": "b75e3d527fd1400421fa8a8721ece031255236dc1e3e4d0ba05ade6a4b9321f6",
+    "chart_plugins/yi_qimen.py": "373ceb8e983f11fae229205f145be28ea5447fcd607f2861c75a7645fd3267cc"
+  },
+  "cases": {
+    "F16-LR-01": {
+      "original_method": "daliuren",
+      "recorded_cast_minute": "2023-05-12 18:51",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "癸卯",
+        "丁巳",
+        "庚午",
+        "乙酉"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "立夏",
+      "previous_midterm": "谷雨",
+      "lunar_year": 2023,
+      "lunar_year_branch": "卯",
+      "lunar_month": 3,
+      "lunar_day": 23,
+      "lunar_leap_month": false,
+      "month_general_recorded": "酉",
+      "month_general_at_midterm": "酉",
+      "month_general_matches": true,
+      "native_clock_note": null,
+      "native_comparison": {
+        "uniform_rule_comparison": {
+          "void_matches": true,
+          "different_plate_branches": [],
+          "different_plate_generals": [
+            "子",
+            "丑",
+            "寅",
+            "卯",
+            "巳",
+            "午",
+            "未",
+            "申",
+            "酉",
+            "亥"
+          ],
+          "different_lesson_branches": [],
+          "different_lesson_generals": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "different_transmission_branches": [],
+          "different_transmission_generals": [
+            1,
+            2,
+            3
+          ],
+          "different_transmission_hidden_stems": []
+        },
+        "matching_noble_settings_for_diagnosis_only": [
+          {
+            "noble_rule": "liuren_daquan",
+            "day_night": "day"
+          },
+          {
+            "noble_rule": "xingli_kaoyuan",
+            "day_night": "night"
+          }
+        ]
+      },
+      "taiyi_dun": "阳",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-LR-01.json",
+      "chart_sha256": "2f812ccf82cd2a69d2c7f6c962c84307957d9da7cebd30ebb8f65e3f635d0790"
+    },
+    "F16-LR-02": {
+      "original_method": "daliuren",
+      "recorded_cast_minute": "2023-11-07 11:52",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "癸卯",
+        "壬戌",
+        "己巳",
+        "庚午"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "霜降",
+      "previous_midterm": "霜降",
+      "lunar_year": 2023,
+      "lunar_year_branch": "卯",
+      "lunar_month": 9,
+      "lunar_day": 24,
+      "lunar_leap_month": false,
+      "month_general_recorded": "卯",
+      "month_general_at_midterm": "卯",
+      "month_general_matches": true,
+      "native_clock_note": null,
+      "native_comparison": {
+        "uniform_rule_comparison": {
+          "void_matches": true,
+          "different_plate_branches": [],
+          "different_plate_generals": [
+            "子",
+            "丑",
+            "寅",
+            "卯",
+            "辰",
+            "巳",
+            "午",
+            "未",
+            "申",
+            "酉",
+            "戌",
+            "亥"
+          ],
+          "different_lesson_branches": [],
+          "different_lesson_generals": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "different_transmission_branches": [],
+          "different_transmission_generals": [
+            1,
+            2,
+            3
+          ],
+          "different_transmission_hidden_stems": []
+        },
+        "matching_noble_settings_for_diagnosis_only": [
+          {
+            "noble_rule": "liuren_daquan",
+            "day_night": "night"
+          },
+          {
+            "noble_rule": "xingli_kaoyuan",
+            "day_night": "day"
+          }
+        ]
+      },
+      "taiyi_dun": "阴",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [
+          "strike_spirit_name"
+        ],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": false,
+        "formal_core_chart_blocked": true
+      },
+      "omitted": {
+        "taiyi": "taiyi_text_disagreement"
+      },
+      "chart_path": "charts/F16-LR-02.json",
+      "chart_sha256": "8973e3506f27d360132fc63f9ce25faa98497c7092f5dd4d01d3ea1dd8e58d0c"
+    },
+    "F16-LR-03": {
+      "original_method": "daliuren",
+      "recorded_cast_minute": "2024-12-22 18:27",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "甲辰",
+        "丙子",
+        "庚申",
+        "乙酉"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "冬至",
+      "previous_midterm": "冬至",
+      "lunar_year": 2024,
+      "lunar_year_branch": "辰",
+      "lunar_month": 11,
+      "lunar_day": 22,
+      "lunar_leap_month": false,
+      "month_general_recorded": "丑",
+      "month_general_at_midterm": "丑",
+      "month_general_matches": true,
+      "native_clock_note": null,
+      "native_comparison": {
+        "uniform_rule_comparison": {
+          "void_matches": true,
+          "different_plate_branches": [],
+          "different_plate_generals": [
+            "丑",
+            "寅",
+            "卯",
+            "辰",
+            "巳",
+            "未",
+            "申",
+            "酉",
+            "戌",
+            "亥"
+          ],
+          "different_lesson_branches": [],
+          "different_lesson_generals": [
+            1,
+            3
+          ],
+          "different_transmission_branches": [],
+          "different_transmission_generals": [
+            2,
+            3
+          ],
+          "different_transmission_hidden_stems": []
+        },
+        "matching_noble_settings_for_diagnosis_only": [
+          {
+            "noble_rule": "liuren_daquan",
+            "day_night": "day"
+          },
+          {
+            "noble_rule": "xingli_kaoyuan",
+            "day_night": "night"
+          }
+        ]
+      },
+      "taiyi_dun": "阳",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-LR-03.json",
+      "chart_sha256": "c20836a8d5ade02d343ffd19e0c8a453d6a7016cd328caede22793b9974a71ed"
+    },
+    "F16-LR-04": {
+      "original_method": "daliuren",
+      "recorded_cast_minute": "2025-08-17 20:41",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "乙巳",
+        "甲申",
+        "戊午",
+        "壬戌"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "立秋",
+      "previous_midterm": "大暑",
+      "lunar_year": 2025,
+      "lunar_year_branch": "巳",
+      "lunar_month": 6,
+      "lunar_day": 24,
+      "lunar_leap_month": true,
+      "month_general_recorded": "午",
+      "month_general_at_midterm": "午",
+      "month_general_matches": true,
+      "native_clock_note": null,
+      "native_comparison": {
+        "uniform_rule_comparison": {
+          "void_matches": true,
+          "different_plate_branches": [],
+          "different_plate_generals": [],
+          "different_lesson_branches": [],
+          "different_lesson_generals": [],
+          "different_transmission_branches": [],
+          "different_transmission_generals": [],
+          "different_transmission_hidden_stems": []
+        },
+        "matching_noble_settings_for_diagnosis_only": [
+          {
+            "noble_rule": "liuren_daquan",
+            "day_night": "night"
+          },
+          {
+            "noble_rule": "xingli_kaoyuan",
+            "day_night": "night"
+          }
+        ]
+      },
+      "taiyi_dun": "阴",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-LR-04.json",
+      "chart_sha256": "dec3d92ecdf762c84e11f7130d53cd990fd55e20360ccfc2fdd3bdc4f1bd5f9b"
+    },
+    "F16-LR-05": {
+      "original_method": "daliuren",
+      "recorded_cast_minute": "2025-01-25 08:25",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "甲辰",
+        "丁丑",
+        "甲午",
+        "戊辰"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "大寒",
+      "previous_midterm": "大寒",
+      "lunar_year": 2024,
+      "lunar_year_branch": "辰",
+      "lunar_month": 12,
+      "lunar_day": 26,
+      "lunar_leap_month": false,
+      "month_general_recorded": "子",
+      "month_general_at_midterm": "子",
+      "month_general_matches": true,
+      "native_clock_note": null,
+      "native_comparison": {
+        "uniform_rule_comparison": {
+          "void_matches": true,
+          "different_plate_branches": [],
+          "different_plate_generals": [],
+          "different_lesson_branches": [],
+          "different_lesson_generals": [],
+          "different_transmission_branches": [],
+          "different_transmission_generals": [],
+          "different_transmission_hidden_stems": []
+        },
+        "matching_noble_settings_for_diagnosis_only": [
+          {
+            "noble_rule": "liuren_daquan",
+            "day_night": "day"
+          },
+          {
+            "noble_rule": "xingli_kaoyuan",
+            "day_night": "night"
+          }
+        ]
+      },
+      "taiyi_dun": "阳",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 7,
+        "different_fields": [],
+        "unattested_fields": [
+          "host_general",
+          "guest_general",
+          "host_assistant"
+        ],
+        "core_fields_agree_in_this_edition": false,
+        "formal_core_chart_blocked": true
+      },
+      "omitted": {
+        "taiyi": "taiyi_text_disagreement"
+      },
+      "chart_path": "charts/F16-LR-05.json",
+      "chart_sha256": "443281803ca3200fe006ead6a76e600ac73fa86e6999f85458c0ea48b378588a"
+    },
+    "F16-LR-06": {
+      "original_method": "daliuren",
+      "recorded_cast_minute": "2025-06-20 13:25",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "乙巳",
+        "壬午",
+        "庚申",
+        "癸未"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "芒种",
+      "previous_midterm": "小满",
+      "lunar_year": 2025,
+      "lunar_year_branch": "巳",
+      "lunar_month": 5,
+      "lunar_day": 25,
+      "lunar_leap_month": false,
+      "month_general_recorded": "申",
+      "month_general_at_midterm": "申",
+      "month_general_matches": true,
+      "native_clock_note": null,
+      "native_comparison": {
+        "uniform_rule_comparison": {
+          "void_matches": true,
+          "different_plate_branches": [],
+          "different_plate_generals": [
+            "子",
+            "丑",
+            "寅",
+            "辰",
+            "巳",
+            "午",
+            "未",
+            "申",
+            "戌",
+            "亥"
+          ],
+          "different_lesson_branches": [],
+          "different_lesson_generals": [
+            1,
+            3
+          ],
+          "different_transmission_branches": [],
+          "different_transmission_generals": [
+            1,
+            2,
+            3
+          ],
+          "different_transmission_hidden_stems": []
+        },
+        "matching_noble_settings_for_diagnosis_only": [
+          {
+            "noble_rule": "liuren_daquan",
+            "day_night": "night"
+          },
+          {
+            "noble_rule": "xingli_kaoyuan",
+            "day_night": "day"
+          }
+        ]
+      },
+      "taiyi_dun": "阳",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-LR-06.json",
+      "chart_sha256": "89828f4f9aca49d86331dea184638e326f46aa3682bc2e365307e3eb63257910"
+    },
+    "F16-JK-01": {
+      "original_method": "jinkoujue",
+      "recorded_cast_minute": "2023-07-08 20:09",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "癸卯",
+        "己未",
+        "丁卯",
+        "庚戌"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "小暑",
+      "previous_midterm": "夏至",
+      "lunar_year": 2023,
+      "lunar_year_branch": "卯",
+      "lunar_month": 5,
+      "lunar_day": 21,
+      "lunar_leap_month": false,
+      "month_general_recorded": "午",
+      "month_general_at_midterm": "未",
+      "month_general_matches": false,
+      "native_clock_note": null,
+      "native_comparison": {
+        "using_recorded_month_general_and_earth_branch": {
+          "human_stem": true,
+          "noble_spirit": true,
+          "general_spirit": true,
+          "earth_branch": true,
+          "used_line": true,
+          "void_branches": true
+        }
+      },
+      "taiyi_dun": "阴",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-JK-01.json",
+      "chart_sha256": "401d37d8da599140c380a3ea0b3b8296dacf378f1a0ab45aec39bf07fb1e6e34"
+    },
+    "F16-JK-02": {
+      "original_method": "jinkoujue",
+      "recorded_cast_minute": "2024-07-01 22:59",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "甲辰",
+        "庚午",
+        "丙寅",
+        "己亥"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "夏至",
+      "previous_midterm": "夏至",
+      "lunar_year": 2024,
+      "lunar_year_branch": "辰",
+      "lunar_month": 5,
+      "lunar_day": 26,
+      "lunar_leap_month": false,
+      "month_general_recorded": "未",
+      "month_general_at_midterm": "未",
+      "month_general_matches": true,
+      "native_clock_note": "原课显示22:59，发帖显示22:53，均在亥时，按原显示留存。",
+      "native_comparison": {
+        "using_recorded_month_general_and_earth_branch": {
+          "human_stem": true,
+          "noble_spirit": true,
+          "general_spirit": true,
+          "earth_branch": true,
+          "used_line": true,
+          "void_branches": true
+        }
+      },
+      "taiyi_dun": "阴",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-JK-02.json",
+      "chart_sha256": "ecd14189d317debe66b8926774a27c3d5da525323237e9ff60219e841c1fe1e0",
+      "next_minute_boundary_diagnostic": {
+        "civil_time": "2024-07-01T23:00:00+08:00",
+        "midnight_day_pillar": "丙寅",
+        "23h_four_pillars": [
+          "甲辰",
+          "庚午",
+          "丁卯",
+          "庚子"
+        ]
+      }
+    },
+    "F16-JK-03": {
+      "original_method": "jinkoujue",
+      "recorded_cast_minute": "2024-02-08 14:38",
+      "source_cast_timezone": null,
+      "source_cast_location": null,
+      "utc_offset_hypothesis": "+08:00",
+      "four_pillars_recorded_and_reproduced": [
+        "甲辰",
+        "丙寅",
+        "壬寅",
+        "丁未"
+      ],
+      "day_pillar_at_midnight_and_23h_boundaries_agrees": true,
+      "previous_solar_term": "立春",
+      "previous_midterm": "大寒",
+      "lunar_year": 2023,
+      "lunar_year_branch": "卯",
+      "lunar_month": 12,
+      "lunar_day": 29,
+      "lunar_leap_month": false,
+      "month_general_recorded": "亥",
+      "month_general_at_midterm": "子",
+      "month_general_matches": false,
+      "native_clock_note": null,
+      "native_comparison": {
+        "using_recorded_month_general_and_earth_branch": {
+          "human_stem": true,
+          "noble_spirit": true,
+          "general_spirit": true,
+          "earth_branch": true,
+          "used_line": true,
+          "void_branches": true
+        }
+      },
+      "taiyi_dun": "阳",
+      "taiyi_source_check": {
+        "edition": "太乙秘书公开录文",
+        "compared_fields": 10,
+        "different_fields": [],
+        "unattested_fields": [],
+        "core_fields_agree_in_this_edition": true,
+        "formal_core_chart_blocked": false
+      },
+      "omitted": {},
+      "chart_path": "charts/F16-JK-03.json",
+      "chart_sha256": "ca8e767c4980e508038ed4f2b4b7a30ede5240028f39b0febc135da67bfb72d1"
+    }
+  }
+}
