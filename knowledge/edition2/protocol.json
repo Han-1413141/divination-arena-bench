@@ -1,0 +1,20 @@
+{
+  "answer_rule": "比较选项内容，仅一个选择得分。弃答与格式错误计零，缺失或中断待处理。",
+  "forms_per_question": 2,
+  "methods": {
+    "tarot": 40,
+    "western_geomancy": 40
+  },
+  "primary_order": "main",
+  "skills": [
+    "理解",
+    "辨析",
+    "推理",
+    "应用"
+  ],
+  "source_groups": 34,
+  "source_overlap": "hold_entire_group",
+  "split": "test_only",
+  "track": "knowledge",
+  "version": "knowledge-v0.2.0"
+}

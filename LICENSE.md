@@ -1,5 +1,7 @@
 # 权利说明
 
+[知识卷 2 的来源与使用范围](knowledge/edition2/SOURCES.md)区分公版原著、现代录文与重新编写的题目。
+
 [占星骰子的赛前时钟与官方赛果](field_round37/RIGHTS.md)列明原表定位及摘录范围。
 
 [KP 报数问事的刊物及数值核对](field_round36/RIGHTS.md)列明卷期、页码、制盘时刻、转宫和许可范围。

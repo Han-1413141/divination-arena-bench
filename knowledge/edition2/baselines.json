@@ -1,0 +1,50 @@
+{
+  "tarot": {
+    "expected_if_longest": 0.23125,
+    "expected_if_shortest": 0.23541666666666666,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  },
+  "western_geomancy": {
+    "expected_if_longest": 0.225,
+    "expected_if_shortest": 0.22083333333333335,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  }
+}
