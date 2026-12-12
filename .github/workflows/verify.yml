@@ -149,6 +149,10 @@ jobs:
         run: python3 -X utf8 -B study_resources/native_meihua_100/verify.py
       - name: Verify Qimeng passage selection and 100 matched questions
         run: python3 -X utf8 -B study_resources/qimeng_100/verify.py
+      - name: Verify the modern Chinese character consultations
+        run: python3 -X utf8 -B field_round26/verify.py
+      - name: Verify the matched 100-character study
+        run: python3 -X utf8 -B study_resources/native_wordtell_100/verify.py
       - name: Verify field 25 questions and the recorded methods
         run: |
           python3 -X utf8 -B field_round25/verify.py
