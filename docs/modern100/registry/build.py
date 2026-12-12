@@ -50,6 +50,7 @@ HISTORICAL_RELEASE_COUNTS = {
     "field-v0.16.0": 26,
     "field-v0.17.0": 52,
     "field-v0.18.0": 12,
+    "field-v0.19.0": 38,
 }
 
 
@@ -343,6 +344,11 @@ def collect() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     index = "field_round18/source_index.json"
     for case_id, record in read(index).items():
         rows.append(event("field-v0.18.0", case_id, [case_id], [record["method"]], index,
+                          evidence_layer=record["layer"], analysis_groups=[record["cluster"]]))
+
+    index = "field_round19/source_index.json"
+    for case_id, record in read(index).items():
+        rows.append(event("field-v0.19.0", case_id, [case_id], [record["method"]], index,
                           evidence_layer=record["layer"], analysis_groups=[record["cluster"]]))
 
     events_seen = set()
