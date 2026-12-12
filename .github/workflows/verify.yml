@@ -180,6 +180,10 @@ jobs:
       - name: Verify 31 four-mother pairs and Western geomancy outcome items
         run: |
           python3 -X utf8 -B field_round35/verify.py
+      - name: Verify numbered KP charts, transferred house cusps and exact outcome months
+        run: |
+          python3 -X utf8 -B field_round36/verify.py
+          python3 -X utf8 -B field_round36/timing/verify.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
