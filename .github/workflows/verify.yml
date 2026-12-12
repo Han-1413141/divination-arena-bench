@@ -164,6 +164,10 @@ jobs:
           python3 -X utf8 -B field_round31/verify.py
           python3 -X utf8 -B study_resources/native_jinkou_100/test_legacy.py
           python3 -X utf8 -B study_resources/native_jinkou_100/verify.py
+      - name: Verify Kipper placements, prior editions and open-answer inputs
+        run: |
+          python3 -X utf8 -B field_round32/reference/selftest.py --public-root .
+          python3 -X utf8 -B field_round32/verify.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
