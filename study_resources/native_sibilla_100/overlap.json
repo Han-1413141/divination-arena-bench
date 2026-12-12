@@ -1,0 +1,960 @@
+{
+  "distinct_body_count_per_provider": 630,
+  "duplicate_papers": {
+    "02a441776c6d95eb21b9ee6fdcf4213cc3f4a06c612e8d9ec169eae41472ae0b": [
+      {
+        "case_id": "F26S013",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "e81787c0eb5281619749fde9b8a56d0e04fa1fc70b4714ebbe4317d8bdb77bd1",
+          "step": "2a2a8d9d1554252d86632b2962ad728f28d51cda48a5d42fe014ad12db8c7a3f"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S013",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "e81787c0eb5281619749fde9b8a56d0e04fa1fc70b4714ebbe4317d8bdb77bd1",
+          "step": "2a2a8d9d1554252d86632b2962ad728f28d51cda48a5d42fe014ad12db8c7a3f"
+        },
+        "view": "native"
+      }
+    ],
+    "040434960be0c577d240adb9571ba6b55f16381ab42a4cac7591ba2e799e226f": [
+      {
+        "case_id": "F26S034",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "fa0783914cb86298e23177632d3647e2e256a1ecc27ab2a147cf10f96da6136c",
+          "step": "e6d2211afa5da2bde149099440ecf2d6022f63f950a0f1e561d0ec7cb9826a4f"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S034",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "fa0783914cb86298e23177632d3647e2e256a1ecc27ab2a147cf10f96da6136c",
+          "step": "e6d2211afa5da2bde149099440ecf2d6022f63f950a0f1e561d0ec7cb9826a4f"
+        },
+        "view": "native"
+      }
+    ],
+    "11eaf98123604bd165f2404296fdbed35b9054206b19e476a82b589d9dce56ce": [
+      {
+        "case_id": "F26S006",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "59762a618bf93236a8111e587e9d0fba6586c6e413d82eb8412376774775fbe0",
+          "step": "70521421a3b65b553cf9ff9da3a8b57812efaddee8d77e683a0f17408a448f6d"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S006",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "59762a618bf93236a8111e587e9d0fba6586c6e413d82eb8412376774775fbe0",
+          "step": "70521421a3b65b553cf9ff9da3a8b57812efaddee8d77e683a0f17408a448f6d"
+        },
+        "view": "native"
+      }
+    ],
+    "12bcc22196adc252fc7d9d03220161d67ce99c35f29e3082e343c0278e1b3883": [
+      {
+        "case_id": "F26S031",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "f180973552c4dabbd7756988d083cc7976ddaf22e0ceae7fd5a38f09cb4e18ad",
+          "step": "fbd43b8d1e19b3baa4693cc52185dd7d34c384c5370580dce332acbaf59698b3"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S031",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "f180973552c4dabbd7756988d083cc7976ddaf22e0ceae7fd5a38f09cb4e18ad",
+          "step": "fbd43b8d1e19b3baa4693cc52185dd7d34c384c5370580dce332acbaf59698b3"
+        },
+        "view": "native"
+      }
+    ],
+    "180f3b0f6e5c5e144c810bb2995eb789b33ee002f21df67117c8c28da081ef01": [
+      {
+        "case_id": "F26S014",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "a6f53d3e4332e6f078fc0ede9f9c6a0d545f6ad648c46b79f64debaa60eef913",
+          "step": "a48d08138b43d63a70a668da8d54cef18f3ae5a73cc481ec1b088bc619a2ad26"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S014",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "a6f53d3e4332e6f078fc0ede9f9c6a0d545f6ad648c46b79f64debaa60eef913",
+          "step": "a48d08138b43d63a70a668da8d54cef18f3ae5a73cc481ec1b088bc619a2ad26"
+        },
+        "view": "native"
+      }
+    ],
+    "1a783d74c9afc480ab4c1982fdd278a0925de0bb6904df7da8ae1ec6aa35b81b": [
+      {
+        "case_id": "F26S031",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "8cd777ad65770c082cfab49bc6c3649158cc8a33525879c104003696fa8001b6",
+          "step": "605fa759ed4dfe987c7f6503e356671ad6da2d127f1246631359f50904a83d33"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S031",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "8cd777ad65770c082cfab49bc6c3649158cc8a33525879c104003696fa8001b6",
+          "step": "605fa759ed4dfe987c7f6503e356671ad6da2d127f1246631359f50904a83d33"
+        },
+        "view": "native"
+      }
+    ],
+    "22f8c7c313d4c255d8e69a04e113fe38a30ff7da9ac476ccaa81d61f0aaa81d1": [
+      {
+        "case_id": "F26S011",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "2e5102b171af1735fd2804db2254138cbc433a6874180e6c3ad9ea3b0c95be82",
+          "step": "74f5e723380a0c0ec97c3493c3ca78bd41c2058fdd8639c64d2dba61836e44f3"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S011",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "2e5102b171af1735fd2804db2254138cbc433a6874180e6c3ad9ea3b0c95be82",
+          "step": "74f5e723380a0c0ec97c3493c3ca78bd41c2058fdd8639c64d2dba61836e44f3"
+        },
+        "view": "native"
+      }
+    ],
+    "2db383a38e1aac8f1e10e3ab352c5a6466dc023e5ba3c2bd81389d1ccb1ae1a7": [
+      {
+        "case_id": "F26S023",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "495e1f2e84765131663bc6ac2fc1f57d4cc13539e4d59f35c1485cf1a65cd801",
+          "step": "63d4fad8e12a8e4ac8eb1a7aeb0e8f265963fe1732dfd1507d66055eeee7fa84"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S023",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "495e1f2e84765131663bc6ac2fc1f57d4cc13539e4d59f35c1485cf1a65cd801",
+          "step": "63d4fad8e12a8e4ac8eb1a7aeb0e8f265963fe1732dfd1507d66055eeee7fa84"
+        },
+        "view": "native"
+      }
+    ],
+    "2dfed772d8baefa63b85fbb1a1369c0c1d07517b733867487353373216a78774": [
+      {
+        "case_id": "F26S008",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "596187acecf793ebd17314d30adb0aa0a4c14c50112673b464fd7e9673f8d345",
+          "step": "e594d2b7d2785034c970510838c5eda1cdae6f7c90b103590f3da628c6d2b566"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S008",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "596187acecf793ebd17314d30adb0aa0a4c14c50112673b464fd7e9673f8d345",
+          "step": "e594d2b7d2785034c970510838c5eda1cdae6f7c90b103590f3da628c6d2b566"
+        },
+        "view": "native"
+      }
+    ],
+    "34a944752270ec20bced65438650cd367070006ec07fcccfe2abe18439882954": [
+      {
+        "case_id": "F26S008",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "5b3c7a211fda4536c92cbe8a08547a8e7a9da7ddb5c1939bfc15dc768925c1ec",
+          "step": "0b6a275e0b065226271d34ed032eee969a743337256ac2735957c839878f9a2e"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S008",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "5b3c7a211fda4536c92cbe8a08547a8e7a9da7ddb5c1939bfc15dc768925c1ec",
+          "step": "0b6a275e0b065226271d34ed032eee969a743337256ac2735957c839878f9a2e"
+        },
+        "view": "native"
+      }
+    ],
+    "4a265376e110e5984effcf7f16953c50f7d125c6615bfc7c4e62e154e269fa98": [
+      {
+        "case_id": "F26S001",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "01db8504bf2d3b6420d430578085d50337de113dde4f869af3a2e215601ed9da",
+          "step": "f65e6f862a92adc088575c6cb8246fb9cad6e8f3270880931f23d0c27eecde0a"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S001",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "01db8504bf2d3b6420d430578085d50337de113dde4f869af3a2e215601ed9da",
+          "step": "f65e6f862a92adc088575c6cb8246fb9cad6e8f3270880931f23d0c27eecde0a"
+        },
+        "view": "native"
+      }
+    ],
+    "550cfecf614f91b3063007671d671b23321fe4371994b01c6e78f2f4793cb9a1": [
+      {
+        "case_id": "F28S001",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "a69d648c285adf94f0ef92e40023e30911684b4aba2fe8345ff54a7f881e2442",
+          "step": "88d1f6c0e2aef8c334b779056e0f5bef6f27a79aa6963d4179d987f919b72a8b"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F28S001",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "a69d648c285adf94f0ef92e40023e30911684b4aba2fe8345ff54a7f881e2442",
+          "step": "88d1f6c0e2aef8c334b779056e0f5bef6f27a79aa6963d4179d987f919b72a8b"
+        },
+        "view": "native"
+      }
+    ],
+    "5a9e2b8f7e832dec0e4ba28dc9802d8b5447c44490048e27090951390b29f550": [
+      {
+        "case_id": "F26S016",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "c0444fb28526a04a48fadcfde7b73c233a4098ee7cffd7d8a09e301783bdda20",
+          "step": "570f2d0b6cfc88860e74adef77df5cc6a1e10dc7632474cf427aa45db60ada3b"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S016",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "c0444fb28526a04a48fadcfde7b73c233a4098ee7cffd7d8a09e301783bdda20",
+          "step": "570f2d0b6cfc88860e74adef77df5cc6a1e10dc7632474cf427aa45db60ada3b"
+        },
+        "view": "native"
+      }
+    ],
+    "5ac555dbdac7fff7729b2e5fa4701d1e57a0ec65d9fb5ed752c55bca24e35a2a": [
+      {
+        "case_id": "F26S019",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "021f7ee32ec2f4b71f10d27f2378d74a46d037185f973f453f3aa270e07b1707",
+          "step": "8d9bd0bda53c6040a12b964ff85b8082c0139fb282cc7b65de211dfcc6b30351"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S019",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "021f7ee32ec2f4b71f10d27f2378d74a46d037185f973f453f3aa270e07b1707",
+          "step": "8d9bd0bda53c6040a12b964ff85b8082c0139fb282cc7b65de211dfcc6b30351"
+        },
+        "view": "native"
+      }
+    ],
+    "6682942e88b1ce0e136c114bcc53c62c2d6c1a3b22f3c0c378e2615850b8c6b9": [
+      {
+        "case_id": "F26S004",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "fabbac2530cd5c90d65500b0dbeaa03882e75b3a793222f6541496ccd87f311b",
+          "step": "0896f7785a3df253fd2289ffe69c9fa7b367837e5ca269ce189429c7ad447aec"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S004",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "fabbac2530cd5c90d65500b0dbeaa03882e75b3a793222f6541496ccd87f311b",
+          "step": "0896f7785a3df253fd2289ffe69c9fa7b367837e5ca269ce189429c7ad447aec"
+        },
+        "view": "native"
+      }
+    ],
+    "6f118e94d5ba757af81074779b2566080584b7f1e783a991d515eddc214ad538": [
+      {
+        "case_id": "F28S002",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "f9e820ca6ce270a0ef1720fc3be19cbc67609f34db6840c6c4f496116e88d1f7",
+          "step": "feb012235c9455f69cdd1801907ba44cb0c9dc53e8aa52dacffcc53bba27eb2c"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F28S002",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "f9e820ca6ce270a0ef1720fc3be19cbc67609f34db6840c6c4f496116e88d1f7",
+          "step": "feb012235c9455f69cdd1801907ba44cb0c9dc53e8aa52dacffcc53bba27eb2c"
+        },
+        "view": "native"
+      }
+    ],
+    "6f7c430100bb841cdf93cd5aa002aba0a17b47328398c5eb7cbc2c7aad9cea67": [
+      {
+        "case_id": "F26S028",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "d2a92ce439c235640c73897d092056fd106f3626a8e956305aa13a697f8c3c34",
+          "step": "85bbd395c806b47e11f5e6ad2b6ac305f4cd814fc725abeb6cc7f23fa9da5132"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S028",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "d2a92ce439c235640c73897d092056fd106f3626a8e956305aa13a697f8c3c34",
+          "step": "85bbd395c806b47e11f5e6ad2b6ac305f4cd814fc725abeb6cc7f23fa9da5132"
+        },
+        "view": "native"
+      }
+    ],
+    "8160bede4ed9cd5eca28ec7c06ff6ef0ab4ea2dc90084e5064cfffb5f05a5634": [
+      {
+        "case_id": "F26S034",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "28bc3e95921bd397045580fbeeb8864afc7854117dd6b7807b822340585a13dd",
+          "step": "ccfba8253ec47a7dc1da7ad20d24f6ebb4f564ade2ce2e114d636461fef756cd"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S034",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "28bc3e95921bd397045580fbeeb8864afc7854117dd6b7807b822340585a13dd",
+          "step": "ccfba8253ec47a7dc1da7ad20d24f6ebb4f564ade2ce2e114d636461fef756cd"
+        },
+        "view": "native"
+      }
+    ],
+    "81ef2964897ffbfc0e25b5e13063c636c8be5a35b95dd267fe32a2a7a2f4472a": [
+      {
+        "case_id": "F26S002",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "3c4934005a32abc57d086826c19fe546934c84f41e9e9ed593b417b8c4ed3d9f",
+          "step": "9e2e521be71d76703e56620dab2ddce29a1584e7d59a113e731283d556609d4a"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S002",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "3c4934005a32abc57d086826c19fe546934c84f41e9e9ed593b417b8c4ed3d9f",
+          "step": "9e2e521be71d76703e56620dab2ddce29a1584e7d59a113e731283d556609d4a"
+        },
+        "view": "native"
+      }
+    ],
+    "84e550a8c90784acfc492c806a67c9fe749ff14be435f9565e0db98e13175cb5": [
+      {
+        "case_id": "F26S003",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "196db72e501a5f2a582ff0e13732aea46609de58be1e0ecdfa6a1b7dcc789221",
+          "step": "f6092bf4503051f3bdd7ce5a0ac95dd4f0c013ca1beb8725bb57e7cd4a53d28d"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S003",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "196db72e501a5f2a582ff0e13732aea46609de58be1e0ecdfa6a1b7dcc789221",
+          "step": "f6092bf4503051f3bdd7ce5a0ac95dd4f0c013ca1beb8725bb57e7cd4a53d28d"
+        },
+        "view": "native"
+      }
+    ],
+    "8fa584c81e86c292344a841913ec8a77ad578c0d9ec692f60bf253bf4b9b3ce6": [
+      {
+        "case_id": "F26S015",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "2d4eaca2e04c438da8eae5f0c13db67d8c4724825deb8b273d1fcd033250f280",
+          "step": "52ac9385b4240bf1d981855e6a6de187a299457b3dae4729f93f3cec642a4860"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S015",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "2d4eaca2e04c438da8eae5f0c13db67d8c4724825deb8b273d1fcd033250f280",
+          "step": "52ac9385b4240bf1d981855e6a6de187a299457b3dae4729f93f3cec642a4860"
+        },
+        "view": "native"
+      }
+    ],
+    "a01cdb97676dc3cf953ab716d76d18980f0dc3b28fac7ff2214c3b94f76fd597": [
+      {
+        "case_id": "F26S004",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "dfaac0c71a69ce7af80b6b5947834c0308879626423400f113751be3737bc750",
+          "step": "42c39122da0d40b8dbf4d6e95a3cd313db7ebbd3027393d705d3008777ce6aa7"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S004",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "dfaac0c71a69ce7af80b6b5947834c0308879626423400f113751be3737bc750",
+          "step": "42c39122da0d40b8dbf4d6e95a3cd313db7ebbd3027393d705d3008777ce6aa7"
+        },
+        "view": "native"
+      }
+    ],
+    "a234ccc929a555a483117e63c9128b97369eab7353fd10145fd86b26ff01be5e": [
+      {
+        "case_id": "F26S027",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "7703049c65b5fd372e5c82d7c196212b851b22f96bd04df2922f3f5fb11ecd5d",
+          "step": "24931660bd51677b062f6d5a8d1782021b39ce2648cc4bc8a389eb80227c154e"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S027",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "7703049c65b5fd372e5c82d7c196212b851b22f96bd04df2922f3f5fb11ecd5d",
+          "step": "24931660bd51677b062f6d5a8d1782021b39ce2648cc4bc8a389eb80227c154e"
+        },
+        "view": "native"
+      }
+    ],
+    "a3d566ae0997056cf10b8c28d14983315125607ee1335cd43a66019fc94d1f19": [
+      {
+        "case_id": "F26S007",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "e0c35296bcf187a808d0635aef885e6e5203614b4ff5d35b7c679581ef95d86f",
+          "step": "bad6d9b2c5940e0d7b338ca3acbc028c91046128390977284e69157c58ab626b"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S007",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "e0c35296bcf187a808d0635aef885e6e5203614b4ff5d35b7c679581ef95d86f",
+          "step": "bad6d9b2c5940e0d7b338ca3acbc028c91046128390977284e69157c58ab626b"
+        },
+        "view": "native"
+      }
+    ],
+    "aec3b61d9db702f88b8ab07150ff2273fe4800190976e535d4de94f14a89bc8e": [
+      {
+        "case_id": "F26S007",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "84f6444ae706529cd8daeaeb3f471f7a9fc369ed353c77a1af1749dff5d50638",
+          "step": "485f009cf3f8679fa68ed6211eecb557dedfce24ee22e85c0ae7b3a8f1fedd72"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S007",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "84f6444ae706529cd8daeaeb3f471f7a9fc369ed353c77a1af1749dff5d50638",
+          "step": "485f009cf3f8679fa68ed6211eecb557dedfce24ee22e85c0ae7b3a8f1fedd72"
+        },
+        "view": "native"
+      }
+    ],
+    "b470959221bfc6a14706ff288e1d292e8c5fe64fbf671e444d7295b3fabcd2bb": [
+      {
+        "case_id": "F28S002",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "3c6a07f98babaa4a6ac9299551274a4ff35f68ba2bca410692cfdd7029ef0764",
+          "step": "9927888bea35687fd8415aef911e9250f6c9320e17c876d2c2b4d901dc220634"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F28S002",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "3c6a07f98babaa4a6ac9299551274a4ff35f68ba2bca410692cfdd7029ef0764",
+          "step": "9927888bea35687fd8415aef911e9250f6c9320e17c876d2c2b4d901dc220634"
+        },
+        "view": "native"
+      }
+    ],
+    "b65dd2404b5877c83f2e756347bf0116fb455a34852bad2f12685719eee9af34": [
+      {
+        "case_id": "F26S030",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "fc6a60934135a6c86874c5d6311636cf16d1547967d94c67b6b9b6df1c4b2745",
+          "step": "b7b1dbcdca6f9ad68651f99221ffa4f97f8901f048274860ee2585995c1f0503"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S030",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "fc6a60934135a6c86874c5d6311636cf16d1547967d94c67b6b9b6df1c4b2745",
+          "step": "b7b1dbcdca6f9ad68651f99221ffa4f97f8901f048274860ee2585995c1f0503"
+        },
+        "view": "native"
+      }
+    ],
+    "b6c5db4900ae346c347e5e8dbb991b82c8136a39a6c54deb2289d407bd5b8070": [
+      {
+        "case_id": "F26S011",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "5e8396f1cb31e76c48df87c6ebf862e30cefe8750cd1b5c20b135dd66f083dbc",
+          "step": "ef65c501c9b4591d67ff1fe76fb3bd0067e9066a8043e5de51656285cdf9d67e"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S011",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "5e8396f1cb31e76c48df87c6ebf862e30cefe8750cd1b5c20b135dd66f083dbc",
+          "step": "ef65c501c9b4591d67ff1fe76fb3bd0067e9066a8043e5de51656285cdf9d67e"
+        },
+        "view": "native"
+      }
+    ],
+    "bc907c33c3de44d95ec188ded6c69f6459b87935bcbbaf6b6dc5fb6207a1aad1": [
+      {
+        "case_id": "F28S003",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "d67e7efefc66c619fd159031bc4b122f12e38f2ece2035e9013b06058f406d7f",
+          "step": "d5c53d5653ada653a22b11d8026713c7fc54bbbddf4acbc5138e193c3447e12a"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F28S003",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "d67e7efefc66c619fd159031bc4b122f12e38f2ece2035e9013b06058f406d7f",
+          "step": "d5c53d5653ada653a22b11d8026713c7fc54bbbddf4acbc5138e193c3447e12a"
+        },
+        "view": "native"
+      }
+    ],
+    "c3dd98a244b1e516d7b5c11a82a0329129e06294f91d1709a380d2b8f2898222": [
+      {
+        "case_id": "F26S001",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "fd43c35f55804a89d60df918786ade3e6df37a77bae5e4dbccc2ac0406802077",
+          "step": "669b9018e9c5cd4a35ccef8c6774f0567470df594343041919a1f31eb3c4579b"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S001",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "fd43c35f55804a89d60df918786ade3e6df37a77bae5e4dbccc2ac0406802077",
+          "step": "669b9018e9c5cd4a35ccef8c6774f0567470df594343041919a1f31eb3c4579b"
+        },
+        "view": "native"
+      }
+    ],
+    "ca4b422d72b941cdf075fcf14b95a8e67e96f44bc139e59650d6876bc6422779": [
+      {
+        "case_id": "F26S003",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "7de7a5d2dbc72ac2b92bc2bd91a34957c13663f968dd80b89c82a2a2d1020840",
+          "step": "2b881d8597f70db0e3a944248c353ebab4231267ff52b0714a18e65428bdd7b4"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S003",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "7de7a5d2dbc72ac2b92bc2bd91a34957c13663f968dd80b89c82a2a2d1020840",
+          "step": "2b881d8597f70db0e3a944248c353ebab4231267ff52b0714a18e65428bdd7b4"
+        },
+        "view": "native"
+      }
+    ],
+    "d8d77b62e535dc171e7840b1df4c9ec1dae5c1a843a387d2def0bb84dfb9df91": [
+      {
+        "case_id": "F26S014",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "d27aaac2cc1df3e1706c459c3299f6b951d7ed1c38983f48c01b848e5131909c",
+          "step": "d5f3f89dbcae21cf3cbe70c190c7552fb913809f12aa47edc68d958a26492152"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S014",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "d27aaac2cc1df3e1706c459c3299f6b951d7ed1c38983f48c01b848e5131909c",
+          "step": "d5f3f89dbcae21cf3cbe70c190c7552fb913809f12aa47edc68d958a26492152"
+        },
+        "view": "native"
+      }
+    ],
+    "d907fcbcd6fd2e1fcf8d8c63b31adb147818f386ae73056e3d913c2ab92646ec": [
+      {
+        "case_id": "F28S003",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "d2de3e1b98b3e95f7107081fc310d0c1fbc9a43af3d72b1fdcae5fe483d1eb09",
+          "step": "ce60caee5ee2c068b0728735bda401f3c79fa3228009b7c1b9008f584a4474ac"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F28S003",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "d2de3e1b98b3e95f7107081fc310d0c1fbc9a43af3d72b1fdcae5fe483d1eb09",
+          "step": "ce60caee5ee2c068b0728735bda401f3c79fa3228009b7c1b9008f584a4474ac"
+        },
+        "view": "native"
+      }
+    ],
+    "dbccac192c2f295d0415187036878b5883300a4840cb51d11d527ee70df764aa": [
+      {
+        "case_id": "F26S028",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "e8943f47d4d9025d15f5cab0b1153e9d651d158006639008fc12502fc607ab86",
+          "step": "e20c322b481473099c22137190f0d2ad330a1cd5b1b998032d98f66fe3982375"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S028",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "e8943f47d4d9025d15f5cab0b1153e9d651d158006639008fc12502fc607ab86",
+          "step": "e20c322b481473099c22137190f0d2ad330a1cd5b1b998032d98f66fe3982375"
+        },
+        "view": "native"
+      }
+    ],
+    "dc1a3bac18d2750f1a50d7169b137fea3617f4593ff09e5c0b23cc4bfa7a9d3b": [
+      {
+        "case_id": "F26S006",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "1de286846a363fb4467f736560694b8ef485faae27dd30e4fafd560e0937c27b",
+          "step": "872073c094e26485684242507ed3a45a4dda7d47c593b391212b6a2f8072085f"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S006",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "1de286846a363fb4467f736560694b8ef485faae27dd30e4fafd560e0937c27b",
+          "step": "872073c094e26485684242507ed3a45a4dda7d47c593b391212b6a2f8072085f"
+        },
+        "view": "native"
+      }
+    ],
+    "e333f77eac5de5bc810ac062fe63f63dacf42e5a4774b25670e64d9e877962b4": [
+      {
+        "case_id": "F26S019",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "1e2e5977a1ffdf37ca3122b3685a2ac8ef2147466b52b3f89493f5a687d29fe6",
+          "step": "0dcb985168961ae3e3bdf99c1bbc0c0d8d8a3ff924d6f0c0c2dfb526a2981878"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S019",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "1e2e5977a1ffdf37ca3122b3685a2ac8ef2147466b52b3f89493f5a687d29fe6",
+          "step": "0dcb985168961ae3e3bdf99c1bbc0c0d8d8a3ff924d6f0c0c2dfb526a2981878"
+        },
+        "view": "native"
+      }
+    ],
+    "e4661c44c615aa7123311337118379f9c401cd3744c271ace060a591cd081f0b": [
+      {
+        "case_id": "F26S013",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "a4b505ad034861209a73a630c38a0a35b7e5c3c2c08ca2ede585b760b0df58b9",
+          "step": "fa9da1bd296392fe51985f814fe44414745d0c74ff4b017868a16d05ec62e08b"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S013",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "a4b505ad034861209a73a630c38a0a35b7e5c3c2c08ca2ede585b760b0df58b9",
+          "step": "fa9da1bd296392fe51985f814fe44414745d0c74ff4b017868a16d05ec62e08b"
+        },
+        "view": "native"
+      }
+    ],
+    "e660326b6cff16906e87226587abfb8c953d54820f20f82080b262ef05411a04": [
+      {
+        "case_id": "F26S023",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "d122e30a021b4d7a6572d73a5d2424d28fdcdc4ff0b346a1586124d4d8853773",
+          "step": "a88425edeecaeaa42556601167914500956a0a7af018433c30203e8fd4a5d139"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S023",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "d122e30a021b4d7a6572d73a5d2424d28fdcdc4ff0b346a1586124d4d8853773",
+          "step": "a88425edeecaeaa42556601167914500956a0a7af018433c30203e8fd4a5d139"
+        },
+        "view": "native"
+      }
+    ],
+    "ec59845bbe8bf37316f25c68604d0186a587ff8d6dd46ea89962ada0f11f0832": [
+      {
+        "case_id": "F26S016",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "44cd23d69fe0dce0f0b46b5e5b2709bf873b81954aa7274655e46d235311cdd5",
+          "step": "63ea8f258380010a43659fdb92e2460c5c17950b2c7c507d127ccec9b4990fdc"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S016",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "44cd23d69fe0dce0f0b46b5e5b2709bf873b81954aa7274655e46d235311cdd5",
+          "step": "63ea8f258380010a43659fdb92e2460c5c17950b2c7c507d127ccec9b4990fdc"
+        },
+        "view": "native"
+      }
+    ],
+    "edb8141ee4d532afd90f9649141677dde4395cc0de2da6e7f786b273bfbdc39a": [
+      {
+        "case_id": "F28S001",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "6b337d4509353b4da9a07e675567dd57d99bf3dc71f0a3fc41b6be5e23d62ce8",
+          "step": "ee6e4a8c8682b358b727421ba84ee018bc8e8ca827d19d693f8e61334f39ca22"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F28S001",
+        "edition": "native-sibilla-100-v1",
+        "order": "reordered",
+        "requests": {
+          "astra": "6b337d4509353b4da9a07e675567dd57d99bf3dc71f0a3fc41b6be5e23d62ce8",
+          "step": "ee6e4a8c8682b358b727421ba84ee018bc8e8ca827d19d693f8e61334f39ca22"
+        },
+        "view": "native"
+      }
+    ],
+    "f44ebbfcf1147b14a9e065ef1500a2d10c48027fedb871251806181ad7f839fe": [
+      {
+        "case_id": "F26S015",
+        "edition": "field-v0.28.0",
+        "order": "reordered",
+        "requests": {
+          "astra": "4d0be56c7bdaf8692836d512f962b2566c1e4915dad6e50e948df33a82b5f311",
+          "step": "fab384006694201556fa65b517deaf54fa18792ce515100fe0fea06623688b97"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S015",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "4d0be56c7bdaf8692836d512f962b2566c1e4915dad6e50e948df33a82b5f311",
+          "step": "fab384006694201556fa65b517deaf54fa18792ce515100fe0fea06623688b97"
+        },
+        "view": "native"
+      }
+    ],
+    "f6610bb17c49d8cc7511e02fb5ecab61c2b9b3f37fb70ce2397c34e6f35c953a": [
+      {
+        "case_id": "F26S002",
+        "edition": "field-v0.28.0",
+        "order": "baseline",
+        "requests": {
+          "astra": "e381cc390d35168d3e2d091f1cc9ffa7ced70bb832bad9e70dd262f46213b271",
+          "step": "ae2932c9d85efb511d195f4dc478ab4898a8dc1cea65ef0059c17c9eeac12a56"
+        },
+        "view": "native"
+      },
+      {
+        "case_id": "F26S002",
+        "edition": "native-sibilla-100-v1",
+        "order": "baseline",
+        "requests": {
+          "astra": "e381cc390d35168d3e2d091f1cc9ffa7ced70bb832bad9e70dd262f46213b271",
+          "step": "ae2932c9d85efb511d195f4dc478ab4898a8dc1cea65ef0059c17c9eeac12a56"
+        },
+        "view": "native"
+      }
+    ]
+  },
+  "matching_event_ids": [
+    "F26S001",
+    "F26S002",
+    "F26S003",
+    "F26S004",
+    "F26S005",
+    "F26S006",
+    "F26S007",
+    "F26S008",
+    "F26S009",
+    "F26S010",
+    "F26S011",
+    "F26S012",
+    "F26S013",
+    "F26S014",
+    "F26S015",
+    "F26S016",
+    "F26S017",
+    "F26S019",
+    "F26S023",
+    "F26S027",
+    "F26S028",
+    "F26S030",
+    "F26S031",
+    "F26S033",
+    "F26S034",
+    "F28S001",
+    "F28S002",
+    "F28S003",
+    "F28S004"
+  ]
+}

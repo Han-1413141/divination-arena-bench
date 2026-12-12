@@ -1,0 +1,5332 @@
+[
+  {
+    "case_id": "F26S001",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "BELVEDERE",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "MORTE",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "BAMBINO",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "DONNA DI SERVIZIO",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "SUPERBIA",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "按时交上",
+      "B": "未按时交上"
+    },
+    "question": "明天是提交论文的最后一天。问事人能在截止日期前交上论文吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "等待中的人或消息临近",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H03",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "BELVEDERE",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Belvedere",
+          "title_zh": "眺望台"
+        },
+        {
+          "common_zh": "某事告终、关系终止",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S05",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+          "reported_card": "MORTE",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Morte",
+          "title_zh": "死亡"
+        },
+        {
+          "common_zh": "开端、初步计划",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D07",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "BAMBINO",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Bambino",
+          "title_zh": "孩子"
+        },
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "DONNA DI SERVIZIO",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        },
+        {
+          "common_zh": "自负或重外表；另有正位取获胜的读法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C02",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": "牌面着重虚荣。",
+          "reported_card": "SUPERBIA",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Superbia",
+          "title_zh": "骄傲"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S002",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Denaro",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Dottore",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Imeneo",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Costanza",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegrezza al cuore",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "未通过",
+      "B": "通过"
+    },
+    "question": "问事人申请了一个只录取前三十人的免费课程。她能通过选拔吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "财物和资源",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H06",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Denaro",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Denaro",
+          "title_zh": "钱财"
+        },
+        {
+          "common_zh": "专业人士、求助",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C13",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "Dottore",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Dottore",
+          "title_zh": "医生"
+        },
+        {
+          "common_zh": "正式结合、签约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C01",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "Imeneo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegrezza al cuore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S003",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Belvedere",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "omaggio preziosi",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Imeneo",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amica",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "L'Amatrice",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "感情交往",
+      "B": "工作合作"
+    },
+    "question": "问事人占问从十二月中旬到年底的情况，想分辨牌中预示的机会涉及哪一方面。他后来收到的邀约属于哪一类？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "等待中的人或消息临近",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H03",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Belvedere",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Belvedere",
+          "title_zh": "眺望台"
+        },
+        {
+          "common_zh": "赠予、提议",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D08",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": "牌面另提劝告和阻碍。",
+          "reported_card": "omaggio preziosi",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Omaggio di preziosi",
+          "title_zh": "贵重赠礼"
+        },
+        {
+          "common_zh": "正式结合、签约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C01",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "Imeneo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻"
+        },
+        {
+          "common_zh": "友谊、倾听",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C04",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Amica",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Amica",
+          "title_zh": "女友人"
+        },
+        {
+          "common_zh": "涉及感情的女性",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H12",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "L'Amatrice",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "L’Amatrice",
+          "title_zh": "女恋人"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S004",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "SUPERBIA",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "DONNA DI SERVIZIO",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "STANZA",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "会再约她",
+      "B": "不会再约她"
+    },
+    "question": "问事人与一名男子见面，想知道两人是否有机会继续来往。见面后不久，男方会主动再约她吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "自负或重外表；另有正位取获胜的读法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C02",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": "牌面着重虚荣。",
+          "reported_card": "SUPERBIA",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Superbia",
+          "title_zh": "骄傲"
+        },
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "DONNA DI SERVIZIO",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        },
+        {
+          "common_zh": "私人空间、私下商谈",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D01",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "STANZA",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Stanza",
+          "title_zh": "房间"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S005",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Lettera",
+          "order": 1,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Fedelta'",
+          "order": 2,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Riunione",
+          "order": 3,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Nemica",
+          "order": 4,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Belvedere",
+          "order": 5,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "明显针对她，态度敌对",
+      "B": "主动找她热情攀谈",
+      "C": "对她没有特别的言行"
+    },
+    "question": "问事人近期会在工作地点遇到一位女同事。对方碰见问事人时，会怎样对待她？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "消息、文件",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D02",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Lettera",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Lettera",
+          "title_zh": "信"
+        },
+        {
+          "common_zh": "守信、持久的感情",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H09",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "Fedelta'",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Fedeltà",
+          "title_zh": "忠诚"
+        },
+        {
+          "common_zh": "重逢、和解",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C08",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "Riunione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "La Riunione",
+          "title_zh": "重聚"
+        },
+        {
+          "common_zh": "敌意、谗言",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S12",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "Nemica",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Nemica",
+          "title_zh": "女敌人"
+        },
+        {
+          "common_zh": "等待中的人或消息临近",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H03",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Belvedere",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Belvedere",
+          "title_zh": "眺望台"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S006",
+    "chart": {
+      "layout": "依原帖顺序列牌。第 2、5 张后有 >，第 6 张前有 <，与正逆位分开记录。 unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Disgrazia",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amica",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Militare",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Dottore",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amatrice",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Letterato",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Nemico",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "接到并完成",
+      "B": "未接到并完成"
+    },
+    "question": "问事人想知道到年底工作方面会不会有起色。到首次报告工作变动时，他是否接到并完成了新的工作任务？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "突变、损失",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S07",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Disgrazia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Disgrazia",
+          "title_zh": "灾祸"
+        },
+        {
+          "common_zh": "友谊、倾听",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C04",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Amica",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Amica",
+          "title_zh": "女友人"
+        },
+        {
+          "common_zh": "意志、权威",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S10",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Militare",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Militare",
+          "title_zh": "军人"
+        },
+        {
+          "common_zh": "专业人士、求助",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C13",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "Dottore",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Dottore",
+          "title_zh": "医生"
+        },
+        {
+          "common_zh": "涉及感情的女性",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H12",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "Amatrice",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "L’Amatrice",
+          "title_zh": "女恋人"
+        },
+        {
+          "common_zh": "学业、智识工作",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H07",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Letterato",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家"
+        },
+        {
+          "common_zh": "对手、阻挠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S11",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "Nemico",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Il nemico",
+          "title_zh": "男敌人"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S007",
+    "chart": {
+      "layout": "按首帖逐张文字解读的顺序录入，前两张明标 R。 unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "messaggero",
+          "order": 1,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "letterat",
+          "order": 2,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Domestico",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "能",
+      "B": "不能"
+    },
+    "question": "问事人从上周五起就在等一个答复，项目因此难以继续。今天能等到答复吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "中间人、消息送达",
+          "directional_gloss_zh": "消息延迟",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "D11",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "messaggero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Messaggiero",
+          "title_zh": "信使"
+        },
+        {
+          "common_zh": "学业、智识工作",
+          "directional_gloss_zh": "犹豫",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "H07",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "letterat",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家"
+        },
+        {
+          "common_zh": "身边的男性助手或同事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C11",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": "此版牌面也给这位男仆赋有敌意。",
+          "reported_card": "Domestico",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Domestico",
+          "title_zh": "男仆"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S008",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "amica",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "casa",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "consolante sorpresa",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "收到这类联系",
+      "B": "没有收到这类联系"
+    },
+    "question": "一笔应退给问事人的钱被误退给了她的室友。问事人接下来会收到室友主动联系，商量怎样把钱还给她吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "友谊、倾听",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C04",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "amica",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Amica",
+          "title_zh": "女友人"
+        },
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        },
+        {
+          "common_zh": "不期而至的收获",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C06",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "consolante sorpresa",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Consolante sorpresa",
+          "title_zh": "令人欣慰的意外"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S009",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "DONNA DI SERVIZIO",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "BAMBINO",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "ALLEGREZZA AL CUORE",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "SPERANZA",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "MALINCONIA",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "VIAGGIO",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "STANZA",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "有出行也有消息",
+      "B": "只有出行",
+      "C": "只有消息",
+      "D": "两者都没有"
+    },
+    "question": "问事人占问下一周的情况。就她关心的出行和重要消息而言，那一周有什么进展？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "DONNA DI SERVIZIO",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        },
+        {
+          "common_zh": "开端、初步计划",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D07",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "BAMBINO",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Bambino",
+          "title_zh": "孩子"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "ALLEGREZZA AL CUORE",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        },
+        {
+          "common_zh": "期盼、转机",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H08",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "SPERANZA",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Speranza",
+          "title_zh": "希望"
+        },
+        {
+          "common_zh": "怀旧、失落",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D05",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "MALINCONIA",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Malinconia",
+          "title_zh": "惆怅"
+        },
+        {
+          "common_zh": "出行、迁动",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C03",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "VIAGGIO",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Viaggio",
+          "title_zh": "旅行"
+        },
+        {
+          "common_zh": "私人空间、私下商谈",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D01",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "STANZA",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Stanza",
+          "title_zh": "房间"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S010",
+    "chart": {
+      "layout": "同一问题的初抽、重抽各四张，分别依原序列牌。 unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Vedovo",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Dottore",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Sacerdote",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Nemica",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Nemica",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "重抽"
+        },
+        {
+          "name_as_reported": "Vedovo",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "重抽"
+        },
+        {
+          "name_as_reported": "Gelosia",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "重抽"
+        },
+        {
+          "name_as_reported": "Costanza",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "重抽"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "亲人去世",
+      "B": "商业经营中断",
+      "C": "伴侣分手",
+      "D": "因病住院"
+    },
+    "question": "一位女士请朋友占问近况之后的发展，并就同一问题重抽一次。第一次回访报告的是哪一类变故？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "失去、孤单",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S03",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Vedovo",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vedovo",
+          "title_zh": "鳏夫"
+        },
+        {
+          "common_zh": "专业人士、求助",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C13",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "Dottore",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Dottore",
+          "title_zh": "医生"
+        },
+        {
+          "common_zh": "有威信的顾问、律法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S13",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "Sacerdote",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sacerdote",
+          "title_zh": "祭司"
+        },
+        {
+          "common_zh": "敌意、谗言",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S12",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "Nemica",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Nemica",
+          "title_zh": "女敌人"
+        },
+        {
+          "common_zh": "敌意、谗言",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S12",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "重抽",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "Nemica",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Nemica",
+          "title_zh": "女敌人"
+        },
+        {
+          "common_zh": "失去、孤单",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S03",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "重抽",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Vedovo",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vedovo",
+          "title_zh": "鳏夫"
+        },
+        {
+          "common_zh": "猜疑、妒意",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S08",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "重抽",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "Gelosia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Gelosia",
+          "title_zh": "嫉妒"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "重抽",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S011",
+    "chart": {
+      "layout": "按女候选人这一组列牌。首帖说明狗朝向男仆和女友，男仆未看狗，女友看向狗。 unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "l'amica",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "domestico",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "fedelta",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "不满意",
+      "B": "满意"
+    },
+    "question": "问事人筹备一个新项目，需要请人协助。针对其中一位女候选人，他想知道自己是否会满意她的工作成果。",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "友谊、倾听",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C04",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "l'amica",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Amica",
+          "title_zh": "女友人"
+        },
+        {
+          "common_zh": "身边的男性助手或同事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C11",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": "此版牌面也给这位男仆赋有敌意。",
+          "reported_card": "domestico",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Domestico",
+          "title_zh": "男仆"
+        },
+        {
+          "common_zh": "守信、持久的感情",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H09",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "fedelta",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Fedeltà",
+          "title_zh": "忠诚"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S012",
+    "chart": {
+      "layout": "按首帖列牌。问事人在讨论中说明末牌的马头朝左，面向 Costanza。 unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Disgrazia",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Consolante sorpresa",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegrezza al cuore",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Costanza",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Viaggio",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "争吵增多",
+      "B": "争吵频率持平",
+      "C": "争吵减少"
+    },
+    "question": "问事人与同居伴侣近期矛盾较多。到了十一月，她怎样形容两人争吵的变化？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "突变、损失",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S07",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Disgrazia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Disgrazia",
+          "title_zh": "灾祸"
+        },
+        {
+          "common_zh": "不期而至的收获",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C06",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Consolante sorpresa",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Consolante sorpresa",
+          "title_zh": "令人欣慰的意外"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegrezza al cuore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        },
+        {
+          "common_zh": "出行、迁动",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C03",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Viaggio",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Viaggio",
+          "title_zh": "旅行"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S013",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Imeneo",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Giovane fanciulla",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegrezza al cuore",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Sacerdote",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Superbia",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "玩得很开心",
+      "B": "感觉很扫兴"
+    },
+    "question": "问事人最近心情很低落，今晚要和朋友们一起去听一场小型音乐会。她自己觉得这一晚过得如何？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "正式结合、签约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C01",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "Imeneo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻"
+        },
+        {
+          "common_zh": "年轻女子、事情初起",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C12",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": "老版另提心意易变。",
+          "reported_card": "Giovane fanciulla",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Giovine Fanciulla",
+          "title_zh": "少女"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegrezza al cuore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        },
+        {
+          "common_zh": "有威信的顾问、律法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S13",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "Sacerdote",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sacerdote",
+          "title_zh": "祭司"
+        },
+        {
+          "common_zh": "自负或重外表；另有正位取获胜的读法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C02",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": "牌面着重虚荣。",
+          "reported_card": "Superbia",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Superbia",
+          "title_zh": "骄傲"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S014",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "imeneo",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "consolante sorpresa",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "dottore",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "享受假期，玩得开心",
+      "B": "旅途不顺，体验很差"
+    },
+    "question": "问事人周一要和家人出发度假。回来后，她如何评价这次假期？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "正式结合、签约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C01",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "imeneo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻"
+        },
+        {
+          "common_zh": "不期而至的收获",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C06",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "consolante sorpresa",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Consolante sorpresa",
+          "title_zh": "令人欣慰的意外"
+        },
+        {
+          "common_zh": "专业人士、求助",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C13",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "dottore",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Dottore",
+          "title_zh": "医生"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S015",
+    "chart": {
+      "layout": "按原帖列牌先后，切牌与主牌分列。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "casa",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "amore",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "conversazione",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "fortuna",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "ammalato",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "superbia",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "donna servizio",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "觉得扫兴",
+      "B": "觉得愉快"
+    },
+    "question": "一位女士今晚第一次和一名男子约会。她对当晚的相处感受如何？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        },
+        {
+          "common_zh": "情意、亲密关系",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H04",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "amore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情"
+        },
+        {
+          "common_zh": "约见、商谈",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H01",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "conversazione",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Conversazione",
+          "title_zh": "交谈"
+        },
+        {
+          "common_zh": "意外的机会、成功",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C05",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "牌面明确将成功一义限于正位。",
+          "reported_card": "fortuna",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Fortuna",
+          "title_zh": "好运"
+        },
+        {
+          "common_zh": "精力衰退、事情停滞",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S04",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "ammalato",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Ammalato",
+          "title_zh": "病人"
+        },
+        {
+          "common_zh": "自负或重外表；另有正位取获胜的读法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C02",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": "牌面着重虚荣。",
+          "reported_card": "superbia",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Superbia",
+          "title_zh": "骄傲"
+        },
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "donna servizio",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S016",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "disperato per gelosia",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "costanza",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "prigione",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "costanza",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "casa",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "morte",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "mercante",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "裁减人员",
+      "B": "改变工作方式并提高产量，未裁员",
+      "C": "维持原有工作方式和人员配置"
+    },
+    "question": "公司通知员工，雇主将在周一下午宣布一些事情。那次谈话中，公司对这组员工提出了什么安排？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "猜疑、妒意",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S08",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "disperato per gelosia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Gelosia",
+          "title_zh": "嫉妒"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        },
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        },
+        {
+          "common_zh": "某事告终、关系终止",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S05",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+          "reported_card": "morte",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Morte",
+          "title_zh": "死亡"
+        },
+        {
+          "common_zh": "交易、营生",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D13",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": "原牌的商人也有不可信的一面。",
+          "reported_card": "mercante",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Mercante",
+          "title_zh": "商人"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S017",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Gelosia",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "morte",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "fortuna",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "bambino",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "conversazione",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "人在外面，没法查看消息",
+      "B": "已经读到，决定不再来往",
+      "C": "已经回复，回信没有送达"
+    },
+    "question": "问事人几个月没有主动联系一名男子，最近发消息却找不到他。按男方后来的说法，他当时为什么没有回复？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "猜疑、妒意",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S08",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "Gelosia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Gelosia",
+          "title_zh": "嫉妒"
+        },
+        {
+          "common_zh": "某事告终、关系终止",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S05",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+          "reported_card": "morte",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Morte",
+          "title_zh": "死亡"
+        },
+        {
+          "common_zh": "意外的机会、成功",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C05",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "牌面明确将成功一义限于正位。",
+          "reported_card": "fortuna",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Fortuna",
+          "title_zh": "好运"
+        },
+        {
+          "common_zh": "开端、初步计划",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D07",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "bambino",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Bambino",
+          "title_zh": "孩子"
+        },
+        {
+          "common_zh": "约见、商谈",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H01",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "conversazione",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Conversazione",
+          "title_zh": "交谈"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S018",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Leggerezza",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Vedovo",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Pensiero",
+          "order": 3,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Dispiacere",
+          "order": 4,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amante",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amore",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Gran Consolazione",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "工作安排",
+      "B": "恋爱关系",
+      "C": "家中事务"
+    },
+    "question": "问事人最近忙于工作和家事，抽牌问这一周过得怎样。她回报的那件意外之事发生在哪一方面？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "草率、态度易变",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C10",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Leggerezza",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Leggerezza",
+          "title_zh": "轻率"
+        },
+        {
+          "common_zh": "失去、孤单",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S03",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Vedovo",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vedovo",
+          "title_zh": "鳏夫"
+        },
+        {
+          "common_zh": "筹划、作决定",
+          "directional_gloss_zh": "心存疑问",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "D06",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Pensiero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Pensiero",
+          "title_zh": "思考"
+        },
+        {
+          "common_zh": "令人难过的消息",
+          "directional_gloss_zh": "短暂的不快",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "S01",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "Dispiacere",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Dispiacere",
+          "title_zh": "悲伤"
+        },
+        {
+          "alternatives": [
+            {
+              "common_zh": "涉及感情的男性",
+              "directional_gloss_zh": null,
+              "directional_school": null,
+              "id": "H11",
+              "orientation": "unknown",
+              "rank": 11,
+              "reference_face_note_zh": null,
+              "suit": "cuori",
+              "suit_zh": "红心",
+              "title_it": "L’Amante",
+              "title_zh": "男恋人"
+            },
+            {
+              "common_zh": "涉及感情的女性",
+              "directional_gloss_zh": null,
+              "directional_school": null,
+              "id": "H12",
+              "orientation": "unknown",
+              "rank": 12,
+              "reference_face_note_zh": null,
+              "suit": "cuori",
+              "suit_zh": "红心",
+              "title_it": "L’Amatrice",
+              "title_zh": "女恋人"
+            }
+          ],
+          "id": null,
+          "index": 5,
+          "match": "edition_ambiguous",
+          "orientation": "unknown",
+          "position": "主牌",
+          "reported_card": "Amante"
+        },
+        {
+          "common_zh": "情意、亲密关系",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H04",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Amore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情"
+        },
+        {
+          "common_zh": "满足、安定",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C07",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Gran Consolazione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Gran consolazione",
+          "title_zh": "莫大安慰"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S019",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Pensiero",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Casa",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Prigione",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "想复合",
+      "B": "不想复合"
+    },
+    "question": "一位女士和男友分手，朋友代她问男方是否想复合。到回访时，男方明确表达了什么意愿？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "筹划、作决定",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D06",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Pensiero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Pensiero",
+          "title_zh": "思考"
+        },
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "Prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S021",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "ammalato",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "riunione",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "donna di servizio",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "仍在交往",
+      "B": "已分手"
+    },
+    "question": "一位母亲替女儿问，外部困难会不会影响女儿和男友继续交往。起牌约两个月后，两人还在交往吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "精力衰退、事情停滞",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S04",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "ammalato",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Ammalato",
+          "title_zh": "病人"
+        },
+        {
+          "common_zh": "重逢、和解",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C08",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "riunione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "La Riunione",
+          "title_zh": "重聚"
+        },
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "donna di servizio",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S022",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Sospiri",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amore",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Costanza",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Conversazione",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Falsità",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Lettera",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Denaro",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Mercante",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Casa",
+          "order": 9,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "已经开始恋爱",
+      "B": "仅有工作往来"
+    },
+    "question": "一名母亲想了解女儿和新认识的一名男子会不会发展恋情。到她第一次回报两人交往的详情时，双方是什么关系？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "挂念、等待",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S06",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Sospiri",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sospiri",
+          "title_zh": "叹息"
+        },
+        {
+          "common_zh": "情意、亲密关系",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H04",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Amore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        },
+        {
+          "common_zh": "约见、商谈",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H01",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "Conversazione",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Conversazione",
+          "title_zh": "交谈"
+        },
+        {
+          "common_zh": "欺骗、话不由衷",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D04",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Falsità",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Falsità",
+          "title_zh": "虚假"
+        },
+        {
+          "common_zh": "消息、文件",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D02",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Lettera",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Lettera",
+          "title_zh": "信"
+        },
+        {
+          "common_zh": "财物和资源",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H06",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Denaro",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Denaro",
+          "title_zh": "钱财"
+        },
+        {
+          "common_zh": "交易、营生",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D13",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": "原牌的商人也有不可信的一面。",
+          "reported_card": "Mercante",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Mercante",
+          "title_zh": "商人"
+        },
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 9,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S023",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "prigione",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "letterato",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "sacerdote",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "手头一项搁置的文稿工作",
+      "B": "纸牌课程的学习",
+      "C": "和友人的关系"
+    },
+    "question": "问事人在周末为自己抽了三张日牌，没有限定主题。他在当次就寝前的回报中，提到哪方面有了进展？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "学业、智识工作",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H07",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "letterato",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家"
+        },
+        {
+          "common_zh": "有威信的顾问、律法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S13",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "sacerdote",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sacerdote",
+          "title_zh": "祭司"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S024",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "nemico",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "domestico",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "messaggero",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "已拿到核算明细",
+      "B": "对方尚未核算"
+    },
+    "question": "问事人正在等公寓楼一笔分期费用的明细。起牌约六天后，她回报了什么进展？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "对手、阻挠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S11",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "nemico",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Il nemico",
+          "title_zh": "男敌人"
+        },
+        {
+          "common_zh": "身边的男性助手或同事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C11",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": "此版牌面也给这位男仆赋有敌意。",
+          "reported_card": "domestico",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Domestico",
+          "title_zh": "男仆"
+        },
+        {
+          "common_zh": "中间人、消息送达",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D11",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "messaggero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Messaggiero",
+          "title_zh": "信使"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S025",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Superbia",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Gran consolazione",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Artista",
+          "order": 3,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Falsità",
+          "order": 4,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Vedovo",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Amante",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegrezza al cuore",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "已经解决",
+      "B": "仍未解决"
+    },
+    "question": "一位女士与服务方有多年口头约定，对方突然要求支付原价三倍的费用。她找了律师。到十二月下旬回访时，原来的收费纠纷解决了吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "自负或重外表；另有正位取获胜的读法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C02",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": "牌面着重虚荣。",
+          "reported_card": "Superbia",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Superbia",
+          "title_zh": "骄傲"
+        },
+        {
+          "common_zh": "满足、安定",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C07",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Gran consolazione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Gran consolazione",
+          "title_zh": "莫大安慰"
+        },
+        {
+          "common_zh": "学业、智识工作",
+          "directional_gloss_zh": "犹豫",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "H07",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Artista",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家"
+        },
+        {
+          "common_zh": "欺骗、话不由衷",
+          "directional_gloss_zh": "真相显露",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "D04",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Falsità",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Falsità",
+          "title_zh": "虚假"
+        },
+        {
+          "common_zh": "失去、孤单",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S03",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Vedovo",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vedovo",
+          "title_zh": "鳏夫"
+        },
+        {
+          "alternatives": [
+            {
+              "common_zh": "涉及感情的男性",
+              "directional_gloss_zh": null,
+              "directional_school": null,
+              "id": "H11",
+              "orientation": "unknown",
+              "rank": 11,
+              "reference_face_note_zh": null,
+              "suit": "cuori",
+              "suit_zh": "红心",
+              "title_it": "L’Amante",
+              "title_zh": "男恋人"
+            },
+            {
+              "common_zh": "涉及感情的女性",
+              "directional_gloss_zh": null,
+              "directional_school": null,
+              "id": "H12",
+              "orientation": "unknown",
+              "rank": 12,
+              "reference_face_note_zh": null,
+              "suit": "cuori",
+              "suit_zh": "红心",
+              "title_it": "L’Amatrice",
+              "title_zh": "女恋人"
+            }
+          ],
+          "id": null,
+          "index": 6,
+          "match": "edition_ambiguous",
+          "orientation": "unknown",
+          "position": "主牌",
+          "reported_card": "Amante"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegrezza al cuore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S026",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "malinconia",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "dispiacere",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "fortuna",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "gran consolazione",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "falsità",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "dottore",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "donna di servizio",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "gran signore",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "imeneo",
+          "order": 9,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "已恢复交谈，女方认为尚未完全和好",
+      "B": "一直没有恢复交谈",
+      "C": "已恢复交谈，女方认为已完全和好"
+    },
+    "question": "一对异性朋友在周三晚上因信任问题争吵。女方托人问一周内能否和好。到下周一回访时，两人的关系如何？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "怀旧、失落",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D05",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "malinconia",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Malinconia",
+          "title_zh": "惆怅"
+        },
+        {
+          "common_zh": "令人难过的消息",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S01",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "dispiacere",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Dispiacere",
+          "title_zh": "悲伤"
+        },
+        {
+          "common_zh": "意外的机会、成功",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C05",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "牌面明确将成功一义限于正位。",
+          "reported_card": "fortuna",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Fortuna",
+          "title_zh": "好运"
+        },
+        {
+          "common_zh": "满足、安定",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C07",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "gran consolazione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Gran consolazione",
+          "title_zh": "莫大安慰"
+        },
+        {
+          "common_zh": "欺骗、话不由衷",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D04",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "falsità",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Falsità",
+          "title_zh": "虚假"
+        },
+        {
+          "common_zh": "专业人士、求助",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C13",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "dottore",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Dottore",
+          "title_zh": "医生"
+        },
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "donna di servizio",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        },
+        {
+          "common_zh": "有影响力的帮助者",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H13",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "gran signore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Gran Signore",
+          "title_zh": "大人物"
+        },
+        {
+          "common_zh": "正式结合、签约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C01",
+          "index": 9,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "imeneo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S027",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Omaggio di preziosi",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "关系"
+        },
+        {
+          "name_as_reported": "malinconia",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "关系"
+        },
+        {
+          "name_as_reported": "prigione",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "关系"
+        },
+        {
+          "name_as_reported": "sacerdote",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "关系"
+        },
+        {
+          "name_as_reported": "amore",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "关系"
+        },
+        {
+          "name_as_reported": "Superbia",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "后续发展"
+        },
+        {
+          "name_as_reported": "conversazione",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "后续发展"
+        },
+        {
+          "name_as_reported": "riunione",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "后续发展"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "关系恶化",
+      "B": "相处缓和",
+      "C": "相处没有变化"
+    },
+    "question": "问事人想知道她和姨妈的关系会怎样发展。两个月后，她如何评价双方的相处？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "赠予、提议",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D08",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "关系",
+          "rank": 8,
+          "reference_face_note_zh": "牌面另提劝告和阻碍。",
+          "reported_card": "Omaggio di preziosi",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Omaggio di preziosi",
+          "title_zh": "贵重赠礼"
+        },
+        {
+          "common_zh": "怀旧、失落",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D05",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "关系",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "malinconia",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Malinconia",
+          "title_zh": "惆怅"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "关系",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "有威信的顾问、律法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S13",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "关系",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "sacerdote",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sacerdote",
+          "title_zh": "祭司"
+        },
+        {
+          "common_zh": "情意、亲密关系",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H04",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "关系",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "amore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情"
+        },
+        {
+          "common_zh": "自负或重外表；另有正位取获胜的读法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C02",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "后续发展",
+          "rank": 2,
+          "reference_face_note_zh": "牌面着重虚荣。",
+          "reported_card": "Superbia",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Superbia",
+          "title_zh": "骄傲"
+        },
+        {
+          "common_zh": "约见、商谈",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H01",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "后续发展",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "conversazione",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Conversazione",
+          "title_zh": "交谈"
+        },
+        {
+          "common_zh": "重逢、和解",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C08",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "后续发展",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "riunione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "La Riunione",
+          "title_zh": "重聚"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S028",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "bambino",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "mercante",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "artista",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "imeneo",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "messaggero",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "casa",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "结果位"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "有人提出",
+      "B": "无人提出"
+    },
+    "question": "问事人所在单位的管理和同事关系日渐混乱。她问情况还有没有转机。到首次回访时，有没有同事提出具体的改进想法？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "开端、初步计划",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D07",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "bambino",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Bambino",
+          "title_zh": "孩子"
+        },
+        {
+          "common_zh": "交易、营生",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D13",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 13,
+          "reference_face_note_zh": "原牌的商人也有不可信的一面。",
+          "reported_card": "mercante",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Mercante",
+          "title_zh": "商人"
+        },
+        {
+          "common_zh": "学业、智识工作",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H07",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "artista",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家"
+        },
+        {
+          "common_zh": "正式结合、签约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C01",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "imeneo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Imeneo",
+          "title_zh": "婚姻"
+        },
+        {
+          "common_zh": "中间人、消息送达",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D11",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "messaggero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Messaggiero",
+          "title_zh": "信使"
+        },
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "结果位",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S029",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "vedovo",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "amatrice",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "disgrazia",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "继续等对方，尚未复合",
+      "B": "已经和男方复合",
+      "C": "放弃等待，不再回应男方"
+    },
+    "question": "两人三年前分手。男方另有女友，仍不时联系前任。女方想知道还能否复合。到第一次回访时，女方决定怎样做？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "失去、孤单",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S03",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "vedovo",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vedovo",
+          "title_zh": "鳏夫"
+        },
+        {
+          "common_zh": "涉及感情的女性",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H12",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "amatrice",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "L’Amatrice",
+          "title_zh": "女恋人"
+        },
+        {
+          "common_zh": "突变、损失",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S07",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "disgrazia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Disgrazia",
+          "title_zh": "灾祸"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S030",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Prigione",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegrezza al Cuore",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Riunione",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegria",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Omaggio",
+          "order": 5,
+          "orientation_reported": "reversed",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "原来的困难一直没有缓解",
+      "B": "当初的难关已过去，后来又有问题",
+      "C": "当初的难关已过去，此后一直顺利"
+    },
+    "question": "有人代一对恋人问感情能否继续。约两个月后，回报中怎样描述这段感情经历的难关？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "Prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegrezza al Cuore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        },
+        {
+          "common_zh": "重逢、和解",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C08",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "Riunione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "La Riunione",
+          "title_zh": "重聚"
+        },
+        {
+          "common_zh": "聚会、喜事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C09",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegria",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Allegria",
+          "title_zh": "欢庆"
+        },
+        {
+          "common_zh": "赠予、提议",
+          "directional_gloss_zh": "价值有限",
+          "directional_school": "Il Crogiuolo (2026)",
+          "id": "D08",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "reversed",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": "牌面另提劝告和阻碍。",
+          "reported_card": "Omaggio",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Omaggio di preziosi",
+          "title_zh": "贵重赠礼"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S031",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Casa",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "Prigione",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "切牌"
+        },
+        {
+          "name_as_reported": "Vecchia",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Fanciulla",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Speranza",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Ammalato",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Maritata",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Consolazione",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Letterato",
+          "order": 9,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "已经见面",
+      "B": "仍未见面"
+    },
+    "question": "一位女士请朋友代问，自己和心仪男子的关系会怎样发展。到一个多月后的回访时，两人是否见过面？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "家人、居所",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H02",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Casa",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Casa",
+          "title_zh": "房屋"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "切牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "Prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "经验、往事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S02",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Vecchia",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vecchia Signora",
+          "title_zh": "年长妇人"
+        },
+        {
+          "common_zh": "年轻女子、事情初起",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C12",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": "老版另提心意易变。",
+          "reported_card": "Fanciulla",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Giovine Fanciulla",
+          "title_zh": "少女"
+        },
+        {
+          "common_zh": "期盼、转机",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H08",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "Speranza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Speranza",
+          "title_zh": "希望"
+        },
+        {
+          "common_zh": "精力衰退、事情停滞",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S04",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "Ammalato",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Ammalato",
+          "title_zh": "病人"
+        },
+        {
+          "common_zh": "成熟、有担当的女性",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D12",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 12,
+          "reference_face_note_zh": "老版牌面将此人物与嫉妒相联。",
+          "reported_card": "Maritata",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna maritata",
+          "title_zh": "已婚女子"
+        },
+        {
+          "common_zh": "满足、安定",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C07",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Consolazione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Gran consolazione",
+          "title_zh": "莫大安慰"
+        },
+        {
+          "common_zh": "学业、智识工作",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H07",
+          "index": 9,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "Letterato",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Artista",
+          "title_zh": "艺术家"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S033",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Vecchia signora",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "过去"
+        },
+        {
+          "name_as_reported": "Morte",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "过去"
+        },
+        {
+          "name_as_reported": "militare",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "过去"
+        },
+        {
+          "name_as_reported": "Lettera",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "现在"
+        },
+        {
+          "name_as_reported": "amore",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "现在"
+        },
+        {
+          "name_as_reported": "ruota fortuna",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "现在"
+        },
+        {
+          "name_as_reported": "Viaggio",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "近期"
+        },
+        {
+          "name_as_reported": "prigione",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "近期"
+        },
+        {
+          "name_as_reported": "Servo",
+          "order": 9,
+          "orientation_reported": "unknown",
+          "role": "近期"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "只有旧爱",
+      "B": "只有新认识的人",
+      "C": "新认识的人和旧爱都有",
+      "D": "两者都没有"
+    },
+    "question": "问事人在五月初抽牌看当月运势，也想了解感情方面的消息。她六月初回顾五月时，提到谁向她表达了交往意愿？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "经验、往事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S02",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "过去",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Vecchia signora",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vecchia Signora",
+          "title_zh": "年长妇人"
+        },
+        {
+          "common_zh": "某事告终、关系终止",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S05",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "过去",
+          "rank": 5,
+          "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+          "reported_card": "Morte",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Morte",
+          "title_zh": "死亡"
+        },
+        {
+          "common_zh": "意志、权威",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S10",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "过去",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "militare",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Militare",
+          "title_zh": "军人"
+        },
+        {
+          "common_zh": "消息、文件",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D02",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "现在",
+          "rank": 2,
+          "reference_face_note_zh": null,
+          "reported_card": "Lettera",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Lettera",
+          "title_zh": "信"
+        },
+        {
+          "common_zh": "情意、亲密关系",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H04",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "现在",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "amore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情"
+        },
+        {
+          "common_zh": "意外的机会、成功",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C05",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "现在",
+          "rank": 5,
+          "reference_face_note_zh": "牌面明确将成功一义限于正位。",
+          "reported_card": "ruota fortuna",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Fortuna",
+          "title_zh": "好运"
+        },
+        {
+          "common_zh": "出行、迁动",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C03",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "近期",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Viaggio",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Viaggio",
+          "title_zh": "旅行"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "近期",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "身边的男性助手或同事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C11",
+          "index": 9,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "近期",
+          "rank": 11,
+          "reference_face_note_zh": "此版牌面也给这位男仆赋有敌意。",
+          "reported_card": "Servo",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Domestico",
+          "title_zh": "男仆"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F26S034",
+    "chart": {
+      "layout": "按原帖列牌先后，保留原分组。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "L'Amatrice",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "过去"
+        },
+        {
+          "name_as_reported": "Dispiacere",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "过去"
+        },
+        {
+          "name_as_reported": "Sospiri",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "过去"
+        },
+        {
+          "name_as_reported": "il nemico",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "现在"
+        },
+        {
+          "name_as_reported": "prigione",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "现在"
+        },
+        {
+          "name_as_reported": "sacerdote",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "现在"
+        },
+        {
+          "name_as_reported": "messaggiero",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "未来"
+        },
+        {
+          "name_as_reported": "amore",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "未来"
+        },
+        {
+          "name_as_reported": "domestico",
+          "order": 9,
+          "orientation_reported": "unknown",
+          "role": "未来"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "明确道过歉",
+      "B": "没有明确道歉"
+    },
+    "question": "问事人与一位男性朋友因误会争吵，之后有一阵子没见面。到十月初回访时，男方有没有明确向她道歉？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "涉及感情的女性",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H12",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "过去",
+          "rank": 12,
+          "reference_face_note_zh": null,
+          "reported_card": "L'Amatrice",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "L’Amatrice",
+          "title_zh": "女恋人"
+        },
+        {
+          "common_zh": "令人难过的消息",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S01",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "过去",
+          "rank": 1,
+          "reference_face_note_zh": null,
+          "reported_card": "Dispiacere",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Dispiacere",
+          "title_zh": "悲伤"
+        },
+        {
+          "common_zh": "挂念、等待",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S06",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "过去",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "Sospiri",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sospiri",
+          "title_zh": "叹息"
+        },
+        {
+          "common_zh": "对手、阻挠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S11",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "现在",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "il nemico",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Il nemico",
+          "title_zh": "男敌人"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "现在",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "prigione",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        },
+        {
+          "common_zh": "有威信的顾问、律法",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S13",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "现在",
+          "rank": 13,
+          "reference_face_note_zh": null,
+          "reported_card": "sacerdote",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sacerdote",
+          "title_zh": "祭司"
+        },
+        {
+          "common_zh": "中间人、消息送达",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D11",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "未来",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "messaggiero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Messaggiero",
+          "title_zh": "信使"
+        },
+        {
+          "common_zh": "情意、亲密关系",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H04",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "未来",
+          "rank": 4,
+          "reference_face_note_zh": null,
+          "reported_card": "amore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Amore",
+          "title_zh": "爱情"
+        },
+        {
+          "common_zh": "身边的男性助手或同事",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C11",
+          "index": 9,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "未来",
+          "rank": 11,
+          "reference_face_note_zh": "此版牌面也给这位男仆赋有敌意。",
+          "reported_card": "domestico",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Domestico",
+          "title_zh": "男仆"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F28S001",
+    "chart": {
+      "layout": "按原帖顺序列牌。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "morte",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "bambino",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "allegrezza al cuore",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "会提出合作邀请",
+      "B": "不会提出合作邀请"
+    },
+    "question": "问事人正在找工作。她提到的那位熟人会在未来六个月内向她提出工作上的合作邀请吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "某事告终、关系终止",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S05",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": "此牌另有局面改变的印刷提示。",
+          "reported_card": "morte",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Morte",
+          "title_zh": "死亡"
+        },
+        {
+          "common_zh": "开端、初步计划",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D07",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 7,
+          "reference_face_note_zh": null,
+          "reported_card": "bambino",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Bambino",
+          "title_zh": "孩子"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "allegrezza al cuore",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F28S002",
+    "chart": {
+      "layout": "按原帖顺序列牌。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "SOSPIRI",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "BELVEDERE",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "PRIGIONE",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "没有怀孕",
+      "B": "已经怀孕"
+    },
+    "question": "问事人想知道自己在抽牌时是否已经怀孕。她当时怀孕了吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "挂念、等待",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S06",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 6,
+          "reference_face_note_zh": null,
+          "reported_card": "SOSPIRI",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Sospiri",
+          "title_zh": "叹息"
+        },
+        {
+          "common_zh": "等待中的人或消息临近",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H03",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "BELVEDERE",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Belvedere",
+          "title_zh": "眺望台"
+        },
+        {
+          "common_zh": "限制、束缚",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S09",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "PRIGIONE",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Prigione",
+          "title_zh": "监牢"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F28S003",
+    "chart": {
+      "layout": "先抽五张询问关系走向，再抽三张确认能否成为恋人。两次均按原序列牌。unknown 表示原文未标明朝向。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Belvedere",
+          "order": 1,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "messaggero",
+          "order": 2,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Viaggio",
+          "order": 3,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Omaggio di preziosi",
+          "order": 4,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Donna di servizio",
+          "order": 5,
+          "orientation_reported": "unknown",
+          "role": "初抽"
+        },
+        {
+          "name_as_reported": "Vedovo",
+          "order": 6,
+          "orientation_reported": "unknown",
+          "role": "复抽"
+        },
+        {
+          "name_as_reported": "omaggio di preziosi",
+          "order": 7,
+          "orientation_reported": "unknown",
+          "role": "复抽"
+        },
+        {
+          "name_as_reported": "costanza",
+          "order": 8,
+          "orientation_reported": "unknown",
+          "role": "复抽"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "会成为恋人",
+      "B": "没有成为恋人"
+    },
+    "question": "问事人想知道自己和一名男子能否发展成恋人。两人这次会开始交往吗？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "等待中的人或消息临近",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H03",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Belvedere",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Belvedere",
+          "title_zh": "眺望台"
+        },
+        {
+          "common_zh": "中间人、消息送达",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D11",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 11,
+          "reference_face_note_zh": null,
+          "reported_card": "messaggero",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Messaggiero",
+          "title_zh": "信使"
+        },
+        {
+          "common_zh": "出行、迁动",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C03",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Viaggio",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "Viaggio",
+          "title_zh": "旅行"
+        },
+        {
+          "common_zh": "赠予、提议",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D08",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 8,
+          "reference_face_note_zh": "牌面另提劝告和阻碍。",
+          "reported_card": "Omaggio di preziosi",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Omaggio di preziosi",
+          "title_zh": "贵重赠礼"
+        },
+        {
+          "common_zh": "帮忙、馈赠",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D03",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "初抽",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Donna di servizio",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Donna di servizio",
+          "title_zh": "女佣"
+        },
+        {
+          "common_zh": "失去、孤单",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "S03",
+          "index": 6,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "复抽",
+          "rank": 3,
+          "reference_face_note_zh": null,
+          "reported_card": "Vedovo",
+          "suit": "picche",
+          "suit_zh": "黑桃",
+          "title_it": "Vedovo",
+          "title_zh": "鳏夫"
+        },
+        {
+          "common_zh": "赠予、提议",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D08",
+          "index": 7,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "复抽",
+          "rank": 8,
+          "reference_face_note_zh": "牌面另提劝告和阻碍。",
+          "reported_card": "omaggio di preziosi",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Omaggio di preziosi",
+          "title_zh": "贵重赠礼"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 8,
+          "match": "reference_lookup",
+          "orientation": "unknown",
+          "position": "复抽",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  },
+  {
+    "case_id": "F28S004",
+    "chart": {
+      "layout": "原帖说明只用正位，按抽牌先后列出五张主牌。",
+      "recorded_draw": [
+        {
+          "name_as_reported": "Omaggio",
+          "order": 1,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Riunione",
+          "order": 2,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Costanza",
+          "order": 3,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Deliranti",
+          "order": 4,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        },
+        {
+          "name_as_reported": "Allegrezza",
+          "order": 5,
+          "orientation_reported": "upright",
+          "role": "主牌"
+        }
+      ]
+    },
+    "method": "vera_sibilla",
+    "options": {
+      "A": "远郊的 A 校",
+      "B": "远郊的 B 校，她最想去的学校",
+      "C": "老城区的 L 校",
+      "D": "老城区的 V 校"
+    },
+    "question": "问事人申请到本市四所学校之一工作。两所在老城区，两所在远郊。她最希望去的学校排在志愿表第二位，也是她以前待过的学校。她会被分配到哪一所？",
+    "reference": {
+      "observations": [
+        {
+          "common_zh": "赠予、提议",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D08",
+          "index": 1,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": "牌面另提劝告和阻碍。",
+          "reported_card": "Omaggio",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "Omaggio di preziosi",
+          "title_zh": "贵重赠礼"
+        },
+        {
+          "common_zh": "重逢、和解",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "C08",
+          "index": 2,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 8,
+          "reference_face_note_zh": null,
+          "reported_card": "Riunione",
+          "suit": "fiori",
+          "suit_zh": "梅花",
+          "title_it": "La Riunione",
+          "title_zh": "重聚"
+        },
+        {
+          "common_zh": "坚持、长久",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H10",
+          "index": 3,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 10,
+          "reference_face_note_zh": null,
+          "reported_card": "Costanza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Costanza",
+          "title_zh": "恒心"
+        },
+        {
+          "common_zh": "混乱、失去节制",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "D09",
+          "index": 4,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 9,
+          "reference_face_note_zh": null,
+          "reported_card": "Deliranti",
+          "suit": "quadri",
+          "suit_zh": "方块",
+          "title_it": "I Deliranti",
+          "title_zh": "失态的人们"
+        },
+        {
+          "common_zh": "庆贺、订约",
+          "directional_gloss_zh": null,
+          "directional_school": null,
+          "id": "H05",
+          "index": 5,
+          "match": "reference_lookup",
+          "orientation": "upright",
+          "position": "主牌",
+          "rank": 5,
+          "reference_face_note_zh": null,
+          "reported_card": "Allegrezza",
+          "suit": "cuori",
+          "suit_zh": "红心",
+          "title_it": "Allegrezza al cuore",
+          "title_zh": "由衷的喜悦"
+        }
+      ],
+      "reference_edition": "Masenghini-0027",
+      "reported_source_edition": "unspecified"
+    }
+  }
+]

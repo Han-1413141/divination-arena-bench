@@ -1,5 +1,7 @@
 # 权利说明
 
+[西比拉牌题源与许可](field_round28/RIGHTS.md)区分 Cuori & Fiori 公开资料、52 张牌的版别证据与项目自撰释义。原图、整帖和裁判答案不随题面分发。
+
 [第 27 批题源与许可](field_round27/RIGHTS.md)列明 Dobry Tarot 的题帖、原答、主持人揭晓及署名依据。本批只公开中文重述、必需的原牌字段、匿名来源索引和程序。
 
 [第 26 批来源和许可](field_round26/RIGHTS.md)说明论坛证据、编写题目和 Unicode 字表的使用范围。[测字百题](study_resources/native_wordtell_100/)沿用相应原卷的许可。
