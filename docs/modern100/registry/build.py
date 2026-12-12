@@ -44,6 +44,7 @@ HISTORICAL_RELEASE_COUNTS = {
     "field-v0.10.0": 46,
     "field-v0.11.0": 76,
     "field-v0.12.0": 37,
+    "field-v0.13.0": 44,
 }
 
 
@@ -276,6 +277,28 @@ def collect() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     for case in read(uncommon)["rows"]:
         if case["era"] == "modern":
             rows.append(event(release, case["id"], [case["id"]], [case["method"]], uncommon,
+                              evidence_layer=case["evidence"]))
+
+    release = "field-v0.13.0"
+    folder = "field_round13"
+    rows.extend(western_and_indian(f"{folder}/astro", release))
+    europe = f"{folder}/europe/papers.json"
+    for case_id in read(europe):
+        rows.append(event(release, case_id, [case_id], ["petit_lenormand"], europe,
+                          evidence_layer="public_reader_and_later_outcome"))
+    rare = f"{folder}/rare/exam.json"
+    method_ids = {"时家奇门": "qimen", "梅花易数": "meihua", "金口诀": "jinkoujue"}
+    for case in read(rare):
+        rows.append(event(release, case["id"], [case["id"]], [method_ids[case["术式"]]], rare,
+                          evidence_layer=case["证据层"], analysis_groups=[case["来源簇"]]))
+    dal = f"{folder}/contests/original.json"
+    case = read(dal)
+    rows.append(event(release, case["id"], [case["id"]], ["daliuren"], dal,
+                      evidence_layer="public_readers_and_later_report"))
+    minority = f"{folder}/minority/public/research/source_index.json"
+    for case in read(minority)["rows"]:
+        if case["era"] == "modern":
+            rows.append(event(release, case["id"], [case["id"]], [case["method"]], minority,
                               evidence_layer=case["evidence"]))
 
     events_seen = set()

@@ -1,0 +1,3415 @@
+{
+  "condition": "same-paper direct text; charter prior to any evaluation request",
+  "edition": "modern-mixed-fact-trial-v1",
+  "eligible_text_pool_by_method": {
+    "daliuren": 1,
+    "french_cartomancy": 7,
+    "jinkoujue": 1,
+    "kp_prashna": 9,
+    "lot_oracle": 1,
+    "petit_lenormand": 11,
+    "runes": 3,
+    "symbolon": 1,
+    "taiyi_hourly": 3,
+    "tarot": 37,
+    "vera_sibilla": 2,
+    "western_horary": 21,
+    "wordtell": 20,
+    "xiaoliuren_extended_six_palaces": 1,
+    "xiaoliuren_jiang": 11,
+    "yizhan": 29
+  },
+  "first_tranche": [
+    "RN-3EDAE986C9B2",
+    "F11-FR-04",
+    "F10-JK-001",
+    "P11D076",
+    "M12-J01",
+    "F12-EU-05",
+    "M12-R02",
+    "M12-S01",
+    "F11-TY-003",
+    "FC10-E7C3D8D683",
+    "F10-SIB-01",
+    "H12K221",
+    "F11-WD-007",
+    "F11-XL-001",
+    "F12-XLR-10",
+    "J11-769BB296",
+    "F11-FR-03",
+    "P10B4D6",
+    "F12-EU-02",
+    "M12-R01",
+    "F11-TY-002",
+    "FC10-F0B6F5E7E5",
+    "F12-EU-11",
+    "H10B392"
+  ],
+  "matched_cases": 100,
+  "matched_cases_by_method": {
+    "daliuren": 1,
+    "french_cartomancy": 7,
+    "jinkoujue": 1,
+    "kp_prashna": 9,
+    "lot_oracle": 1,
+    "petit_lenormand": 11,
+    "runes": 3,
+    "symbolon": 1,
+    "taiyi_hourly": 3,
+    "tarot": 13,
+    "vera_sibilla": 2,
+    "western_horary": 12,
+    "wordtell": 12,
+    "xiaoliuren_extended_six_palaces": 1,
+    "xiaoliuren_jiang": 11,
+    "yizhan": 12
+  },
+  "models": {
+    "astra": {
+      "effort": "max",
+      "model": "gpt-6.2-astra"
+    },
+    "step": {
+      "effort": "high",
+      "model": "step-5"
+    }
+  },
+  "original_image_appendix": [
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-2BFDA9D969",
+      "event_id": "RU134-15009",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "14def1c4257044c8936a5eaf3b00f23833ac107fb9fab4360b6e9b55b655b24f",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "1dfd5603134dc6f1b3b619cbe5ddff930c14376669126ee596768084ebc91914"
+          },
+          "source_form_sha256": "5967252ede2f3753ad2acdb0da79ca392299f47d80a98db443bc15686a2a994b"
+        },
+        "reordered": {
+          "paper_sha256": "10c8a5a797e2e4f251bbdae998f726fc102b77a90688bb581f23f42a183e2135",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "4eae6fa6eb9e39c704886f45b1859a3cbdb7dbd5186f3275c4ff0c297a17448e"
+          },
+          "source_form_sha256": "7d94f5b163e078e89d44f4e2fe17c94bfc3014bf634ac1f7505e129a725b4689"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    }
+  ],
+  "paired_case_order": [
+    "RN-3EDAE986C9B2",
+    "F11-FR-04",
+    "F10-JK-001",
+    "P11D076",
+    "M12-J01",
+    "F12-EU-05",
+    "M12-R02",
+    "M12-S01",
+    "F11-TY-003",
+    "FC10-E7C3D8D683",
+    "F10-SIB-01",
+    "H12K221",
+    "F11-WD-007",
+    "F11-XL-001",
+    "F12-XLR-10",
+    "J11-769BB296",
+    "F11-FR-03",
+    "P10B4D6",
+    "F12-EU-02",
+    "M12-R01",
+    "F11-TY-002",
+    "FC10-F0B6F5E7E5",
+    "F12-EU-11",
+    "H10B392",
+    "F10-WD-010",
+    "F12-XLR-03",
+    "J11-E787E30D",
+    "F11-FR-05",
+    "P11A196",
+    "F12-EU-08",
+    "M12-R03",
+    "F11-TY-001",
+    "FC11-CEA1329048",
+    "H12A4BF",
+    "F10-WD-001",
+    "F12-XLR-04",
+    "J10-32FB590C",
+    "F11-FR-06",
+    "P11E205",
+    "FC10-4E783D54A3",
+    "FC11-31F93B4796",
+    "H12L43A",
+    "F11-WD-002",
+    "F12-XLR-09",
+    "J11-88492E6F",
+    "F11-FR-02",
+    "P11B005",
+    "F12-EU-01",
+    "FC10-D2DFDCA711",
+    "H11FC82",
+    "F11-WD-008",
+    "F12-XLR-01",
+    "J11-A5934D43",
+    "F11-FR-07",
+    "P10CF29",
+    "F12-EU-07",
+    "FC11-FDA48B0CE1",
+    "H11A402",
+    "F11-WD-004",
+    "F12-XLR-11",
+    "J11-EBDB8BF1",
+    "F11-FR-01",
+    "P11C059",
+    "F12-EU-04",
+    "FC10-45530B4B20",
+    "H11C02F",
+    "F11-WD-005",
+    "F12-XLR-08",
+    "F11-YI-D03",
+    "P10A21F",
+    "F12-EU-09",
+    "FC11-07882F22FA",
+    "H12G63E",
+    "F10-WD-012",
+    "F12-XLR-02",
+    "J11-03D0A830",
+    "P12A075",
+    "F12-EU-06",
+    "FC11-73031CC076",
+    "H12B0DA",
+    "F10-WD-004",
+    "F12-XLR-07",
+    "F11-YI-C02",
+    "F12-EU-03",
+    "FC10-570511B53F",
+    "H12J984",
+    "F10-WD-006",
+    "F12-XLR-06",
+    "J11-A449C02A",
+    "F12-EU-10",
+    "FC11-5C332228BC",
+    "H11E043",
+    "F10-WD-008",
+    "F12-XLR-05",
+    "J11-E1A3B337",
+    "FC10-3273BA32C8",
+    "H12D529",
+    "F10-WD-002",
+    "F11-YI-R01",
+    "FC10-0C3FE822CC"
+  ],
+  "planned_first_tranche_n": 24,
+  "qualification_before_subject_dispatch": {
+    "recording": "Isolated case and provider process; archive original wire and visible response separately",
+    "review": "Bind approval to this exact manifest, immutable human evidence and source grading commitments",
+    "step_after_astra": "Same case and condition accepted by the official Astra/max transport first"
+  },
+  "seed": "modern-mixed-fact-trial-v1-seed",
+  "source_manifests": {
+    "field_round10/forms_manifest.json": "c0b77e1abde8a1dda5a8fd7e95b6f920124727181170283dc73f42cf920667c2",
+    "field_round11/forms_manifest.json": "d16c40936902ed1053bf09c71e76c68707ebbafb143b58493a2fff01288f99be",
+    "field_round12/forms_manifest.json": "0b0d2720d54c2a2775d95b963aeb2b3a983c4fceafcf404000593e501fe690e8"
+  },
+  "text_rows": [
+    {
+      "adjudication_group": "contests",
+      "analysis_groups": [],
+      "case_id": "RN-3EDAE986C9B2",
+      "event_id": "RN-3EDAE986C9B2",
+      "evidence": "opening_and_later_self_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "fcae414e0e7022726c1296e77cf39ac8408fad440f2ff5d3b0f45670296915f9",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "c79fd552463b0fb7d8d01a071871796d2db7fdbe1f36156351c2165381d940a1",
+            "step": "59a88c38af358cf8cc218f0aa322731f2cad169b6568c7e7d7688f268f4626f5"
+          },
+          "source_form_sha256": "0fe684a1ef710f92e92cf6a0d1ea4b14b5d3868680824122c849f59aef69e629"
+        },
+        "reordered": {
+          "paper_sha256": "2383b91876facd672a3d050d8f8ab0fc1c1837eaab6bc79d3c5dce54bde5fd92",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "201d25e09af08c5807164ea6cf9c0eb45beba7c092750678e3aad94f06e7c4d2",
+            "step": "c8dfcbd5817c9985a99a11156f48ea99b4d8b794dce609fe4b305b69597f7e29"
+          },
+          "source_form_sha256": "afdc7ccece22a0144f01e2b6ccacffa4f465a44f4f189ec30950fa9b5d735106"
+        }
+      },
+      "method": "daliuren",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "daliuren"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-04",
+      "event_id": "F11-FR-04",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "cc6d3551ee6deca8e1487d5eeadb810250c6dd9efb5e9d7eff398a11705dec26",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "19cf47d62ff0a2e7906448a403abf4f62f04054f5ad248f88a21fb4185dff0b9",
+            "step": "5042325211e24aa747c0b011bc832207b9f05ad0fff2b563c06ea42b77f10605"
+          },
+          "source_form_sha256": "16fa453196ad200d6d6dd104269032da6bfb8e965c5ef32bfc068d5f5319b2a3"
+        },
+        "reordered": {
+          "paper_sha256": "23a7102383e8ebb599c6bc6ecaa935c4f2985ea86fed7eb23efec77bc891993c",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "adae339d08c6df50220f07c88aa0e0fd913fcbffb4b79da36c77b2ade55b780b",
+            "step": "f8140107e1df3328689f945847b4b0a7bf8e841d2430c9391a3df9e3cc1f65f5"
+          },
+          "source_form_sha256": "574e92afde6b2f86f35bce4ba5fc25b3ef41f2df25aa5c6e984471f2d5c2af05"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D10-P01"
+      ],
+      "case_id": "F10-JK-001",
+      "event_id": "F10-JK-001",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "06a832d3d8be3d0dc9a4766b62ac5081263d0c084e06c40caa027c8279ee7bb1",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "5abe1b8dec0a07b44345f0ff50d08daefe2cc9ea48162fb5d9af5f755c59c7cb",
+            "step": "5be0f314b8913ee9f194660a925bd9d7b67a22b9becafe6b9a9a9b1171fa6830"
+          },
+          "source_form_sha256": "874bb6fcb3b912066f5ad1a09aab1cfadd63d497001b790a6cd4e1e7433b7345"
+        },
+        "reordered": {
+          "paper_sha256": "e5ce4546dbadef5a22337dd7f4a25f3c4f6c809d29404f0bf9f697841a34e431",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "cb973d995663604d736016c34ddfe26736407fb34d42d58a599f5a8eb1557f79",
+            "step": "300483abb22b48cd2552f74f806a65f2ee79e258c2b3f830b20f96f8011f498d"
+          },
+          "source_form_sha256": "035494a8c61e94da158ff73b55234c63ee2fe1bb36e3d982441163ba8d7831c9"
+        }
+      },
+      "method": "jinkoujue",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "大六壬金口诀"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P11D076",
+      "event_id": "P11D076",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "4eaabd904daa65bee500f65891511fd3c532b6302e112e0c80162b1cbedc1d43",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "fe415c3f67bb9a4ce7e7d832aae28b2c6b185d2995404a0b227fc96524acd615",
+            "step": "5c6c68f426f0c8b26052a071490d6e492ecc6843d8247ad792992ca9dd0b548f"
+          },
+          "source_form_sha256": "1a393225a48212e20052d30f471053dfb562901f6fb74f997d4448805792757c"
+        },
+        "reordered": {
+          "paper_sha256": "57a88523fe297bf29396dc72084125981aaaf2dcc2868fb29449edf10e8a5390",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "6bd28a8c8ab670fb44fcec056f10d97971159149fb0c0078792c3d91d18be286",
+            "step": "ece611626f4b9941f0f0441b69e1a12efe8cf6ca704fa37d1df91f6d7d401648"
+          },
+          "source_form_sha256": "c1d5c7c1e52e819b2986271b2a6f209da59fa6c21ebaf730375bf6e70b9e5b8b"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "minority",
+      "analysis_groups": [],
+      "case_id": "M12-J01",
+      "event_id": "M12-J01",
+      "evidence": "retrospective_first_person",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "ea537cda9d6ba0e20218539ffbcab3be213c74e4b188ad022c45120c28b8ad60",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "57838f56af9fd3168ef1ab980c6cd5692f7fd15077f734a233573cd058222798",
+            "step": "301177c44595841f93da0b4f50a1ec5a339d34b2922dc97b26447b3f6fabbbb5"
+          },
+          "source_form_sha256": "ea537cda9d6ba0e20218539ffbcab3be213c74e4b188ad022c45120c28b8ad60"
+        },
+        "reordered": {
+          "paper_sha256": "5a3873406357d0d47481fa84a267bbeddf69a1af32842815e0732d3c1865e3d7",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b590bba57c92cabcd96d8c12902c13b0a42b57badbb561cd165d24683f2c2412",
+            "step": "212b4210f6c55fb58e47c88fcdf771468ab2ca6f801f1d4df5a9798bfcf2fdac"
+          },
+          "source_form_sha256": "5a3873406357d0d47481fa84a267bbeddf69a1af32842815e0732d3c1865e3d7"
+        }
+      },
+      "method": "lot_oracle",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "lot_oracle"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-05",
+      "event_id": "F12-EU-05",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "d2a29f9f1804e39f30ef344234647effa33fc9641133878630e10f594b2cf79e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "dc88c40538b47f6444ae551311a8b18ac7c0ef813c0debceaa54043cb19ee812",
+            "step": "d369b9faa36680627ef744581c4b2a751894807acc2e97fa3c8c63f220036afa"
+          },
+          "source_form_sha256": "d2a29f9f1804e39f30ef344234647effa33fc9641133878630e10f594b2cf79e"
+        },
+        "reordered": {
+          "paper_sha256": "70fca217c59296e5b9a8e3550983eb3db8b8f851a4172d5f7964121d4b36b754",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "3439fc32f890caf476b7a48090de98b3f5f25a23950d67a3fd2c9053cb02b595",
+            "step": "8122e6e5c1f2b33ce12fac765d30f78fb4aab5edd58617f4ce8a1f88f9cb1ad2"
+          },
+          "source_form_sha256": "70fca217c59296e5b9a8e3550983eb3db8b8f851a4172d5f7964121d4b36b754"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "minority",
+      "analysis_groups": [],
+      "case_id": "M12-R02",
+      "event_id": "M12-R02",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "00a9fe75537a0b180cb9455563cff5343f25675267325360f52f222303c2bea9",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "66a9f9fd45f439ee33ef00149522ebc9391f7b8c2f4b09951d92b22a1c5b8463",
+            "step": "b19227a8955f0a1e71a41419587e4f7692915ca6cd6728a7e912bc4ddfb48c53"
+          },
+          "source_form_sha256": "00a9fe75537a0b180cb9455563cff5343f25675267325360f52f222303c2bea9"
+        },
+        "reordered": {
+          "paper_sha256": "e98199366b2d5c94f0cfa8f5a62d32870b014fb2ac799da00981045e9a0c7490",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "b34b6fb6be6af4de57109c3c14930cbbdc2e312c510e679275be74f9b85f8966",
+            "step": "c05ea8f27ce53356659c6c3c24de60da5c70ccbd19726e0bc4fe8cf94f513212"
+          },
+          "source_form_sha256": "e98199366b2d5c94f0cfa8f5a62d32870b014fb2ac799da00981045e9a0c7490"
+        }
+      },
+      "method": "runes",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "runes"
+    },
+    {
+      "adjudication_group": "minority",
+      "analysis_groups": [],
+      "case_id": "M12-S01",
+      "event_id": "M12-S01",
+      "evidence": "public_blind_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "d23ffa40a86b807480f25bf638e4de426b40290dc70f545f92a360772ff177de",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "c865d62bc8368c0a52e8fbe387c269be6f30a32623b3783e4f4c5b39038e7449",
+            "step": "98be642886dfff71216636242eae2ade494d631a9b0fe66f34d36436003ba99a"
+          },
+          "source_form_sha256": "d23ffa40a86b807480f25bf638e4de426b40290dc70f545f92a360772ff177de"
+        },
+        "reordered": {
+          "paper_sha256": "347e28c6816939cc1229beac045fa5ad294794253a233c1811af444a49771c80",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8ef71b7646398d0b3ef93688b999d3242f87f641f045741e04d59833f4b751ce",
+            "step": "74d704dcb44f0b780a246f9aeecd01a8d167a8d1ff09685d8d56495c4627e119"
+          },
+          "source_form_sha256": "347e28c6816939cc1229beac045fa5ad294794253a233c1811af444a49771c80"
+        }
+      },
+      "method": "symbolon",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "symbolon"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P01"
+      ],
+      "case_id": "F11-TY-003",
+      "event_id": "F11-TY-003",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "0d21a8f27b467f08dc53c329bead9e03af2aa50349140587378e88f7ac2711c7",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "c11bc73effac0387b8c5d8f8f4f6236f87cb1c784588cb4bfc89b8e35c31eb14",
+            "step": "722a4991638aa51f57b58a81612f067f04a0739e30036d9cab417f51cdf3060d"
+          },
+          "source_form_sha256": "6ed4a0f68cb8e3b3f986aa3f000b0782b30147c6867594e6e8cbf4098f656d5a"
+        },
+        "reordered": {
+          "paper_sha256": "d5111258367767b2476a87129db44076ceb59f88d5d89131846e5f53ea9f178c",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8e5a225b3b019a8cbeb779157318a70464e72dcb5e675162594acef80d29b10a",
+            "step": "9f27105742495e8c08a183c1e61d37a8146166a811d21e33a8f7f39ad3a6dc02"
+          },
+          "source_form_sha256": "5d2c80aa3b7d1d4ef636b6f41c330fc4171dee9cda26adfcf5bdb08ccee601ba"
+        }
+      },
+      "method": "taiyi_hourly",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "太乙时计"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-E7C3D8D683",
+      "event_id": "RU134-11711",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "20271f6e45039d47a80e1b76d49cb028315feea472e66179715c355f49e805ab",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "aa550d5d9e531ef0696ea30ef5f9d223ba9f329d3cb4478d76a2e53863e839f6",
+            "step": "bd9ecaf89ea9185a122b27a1211d286cf1b569f1fec4f5ecf138a88119a8e995"
+          },
+          "source_form_sha256": "1259534eb6ffde39e7e775e3ee70f90cce514433f317135c4b912e4485f77443"
+        },
+        "reordered": {
+          "paper_sha256": "fe981e889b50ef0fe6dbe60caccfcfed906bcf5fc19c24ab3ee12651a6d3ae62",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "e353b8a51b0059a2a7ef6124c1b49ec55d5996a05b0bd1517bf4af58e53b7789",
+            "step": "54f518b3e61c2d772f8982055f26fcfc0add15e96dc1eaf7a5658115fc459b9a"
+          },
+          "source_form_sha256": "1b5ac477b100b266ebef6ade2b96b615d7633a71559af788c458d67b398502ad"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F10-SIB-01",
+      "event_id": "F10-SIB-01",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "0969aee67ff36f5fa70601146aafa848ae6b523ec8a5197b8f2201cb513c981f",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "ebf111ab0c3c04ed9812930348efcba69f87f4a29da597b62eea9e357728fe7f",
+            "step": "cc440e4f7ed190846cedaa500e93a497055216dbc7bb073f9bef4d3b6665eec7"
+          },
+          "source_form_sha256": "740b58d416e8b537b873a38da45b9267fc21896d6deb441530c9245983038496"
+        },
+        "reordered": {
+          "paper_sha256": "f4710401b058a6ba024a1014b9396bfef06dce9e2ff9d5a7431ad096ae79ecca",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "77347f80b422ed033ae56ed6609ae01441a439fdf677f4a8dda901820028919b",
+            "step": "8254c88579aac7fef2c37f0f5d9f476569fcccbab55e78b987ab9a55454ddeaa"
+          },
+          "source_form_sha256": "34ca8ff6ad081aa1bca29d0908618a4e56f44abbc525284e1b7318cbd8bd27db"
+        }
+      },
+      "method": "vera_sibilla",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "vera_sibilla"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12K221",
+      "event_id": "H12K221",
+      "evidence": "prospective_forum",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "9750322fd36d8f78914c95fdc60eba2bc3f37b2d331ea1576d92116e2b8153e7",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "2eee9dcb918e6f2f2f1262c287fd36c90a3993b4c346fe697b0a4623890b608a",
+            "step": "0a0981511309c973cbfac120506ace018ff5d4c85057b02dedb25718d828d071"
+          },
+          "source_form_sha256": "9750322fd36d8f78914c95fdc60eba2bc3f37b2d331ea1576d92116e2b8153e7"
+        },
+        "reordered": {
+          "paper_sha256": "9089f2c069f4afdf94ddcb9fd20ac9d5548b0b443bdf333980e7a2a4239cb508",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "f408972b7a965ebf553cd02f86dac4190ad17109d144411615a7f7929200b09c",
+            "step": "71271d3780595abfb2f42b8cd7a63a2dfe0b793041d76cf13ef572e6073c352f"
+          },
+          "source_form_sha256": "9089f2c069f4afdf94ddcb9fd20ac9d5548b0b443bdf333980e7a2a4239cb508"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P06"
+      ],
+      "case_id": "F11-WD-007",
+      "event_id": "F11-WD-007",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "59c52827be2dd89784ff997e8e53e99c66f6fbbfa55dd36cf9799e9301c73ba2",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "dc7dd15d545da9d89b4ffb06e3ded8def7b17aafbaaf4467b9641692116c36b2",
+            "step": "007075bc38ffe4751a5e967681758ec824bdffebb9d0f0f334f35e2d67b0dd25"
+          },
+          "source_form_sha256": "bd00f8c3cf202eed20f6f3642bc8e2b01e5d5d35d94eac733ed8c906b88edc2f"
+        },
+        "reordered": {
+          "paper_sha256": "5654efa44bccfbc7f404ac87281459f48404eafd1d5f1911495548480647cc15",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "f866729683560ced3eefe6e2fe1c873e6296017cb7c61024a59ab33e2367677c",
+            "step": "48722a51743ef5b5e94dd583996cd8229394ffb0efd40ea029b711ea2847a29e"
+          },
+          "source_form_sha256": "20461858e7106fac1b9ec80ba936d5a2e08041564f924ec35a65e20b46b54e43"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P08"
+      ],
+      "case_id": "F11-XL-001",
+      "event_id": "F11-XL-001",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "471c8a1b9c41856ebef38a966510e689da62324c2a7681f2723c88bbd36988e1",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "6cae1ba33b73951ab138749bb53d9c4bcace40bd8e2aa43c921d5161024004f9",
+            "step": "61bbacef1c28bdf1dd9e332066fad47cdb504f80e70b35fca8de6b14238aa894"
+          },
+          "source_form_sha256": "317ce736c5fb6e15f13b884e1bcaf388f238c77a4d2c0dc8a948545ae013bfe9"
+        },
+        "reordered": {
+          "paper_sha256": "409159d06d8463e4aaa3e39426c4f2ea4146dca9e92c9af3910147c5326e2d8a",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "41c571aefca8616d5a7cd257058243b7630590d9082f3582cc9b0766b192efc5",
+            "step": "78fe5fdc4550a6b8cf0cc1cae5a404208f3e5086161c10b7cac206fd91fa1483"
+          },
+          "source_form_sha256": "94bea661aaa4e8a81b2ce23b855c00d953068cd21030bfabcfa33fe6899ac379"
+        }
+      },
+      "method": "xiaoliuren_extended_six_palaces",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "小六壬扩展六宫"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-10",
+      "event_id": "F12-XLR-10",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "8aca37376756612630b51b70766c5634bbeeb96f9607846fbada9f722170bf09",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "c6c90112631a8c79e2aaa668f36dbde6bef8a8f9f09561857240b8f3e253fbc5",
+            "step": "4f90de1ba8fe90a245263a4774d380211221e00bed3994dc2b08f57f98e3545b"
+          },
+          "source_form_sha256": "8aca37376756612630b51b70766c5634bbeeb96f9607846fbada9f722170bf09"
+        },
+        "reordered": {
+          "paper_sha256": "c26d38b8d2dd3b82cd028fa070f0ada16ef62966f39d8849ecd5da737b6ca116",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "834981a8dc40b6fa72c31109ad69628be3185dbb4c323d4d87a66f3f3f625e48",
+            "step": "b46cee78fdf836ad151bfed12d03e67b1a650fd6233dac14c5aaca3d957c06d5"
+          },
+          "source_form_sha256": "c26d38b8d2dd3b82cd028fa070f0ada16ef62966f39d8849ecd5da737b6ca116"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP13-99",
+        "respondent_group:5ch-iching:P03",
+        "host_group:5ch-iching:H13"
+      ],
+      "case_id": "J11-769BB296",
+      "event_id": "J11-769BB296",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "a4345c3b03c959dcd2487fe32486daca4981f49ec1c94c10268bc5a878a0b25c",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "dbb10898bc015f30cbca086d2519e7ed8b67050f54c5e3faca309cf36b219938",
+            "step": "6e73471b5e910100e3c688db4605afc3523146c62ef64ff711de0b17e251bd34"
+          },
+          "source_form_sha256": "dbae1da29e615b7652ec7447b5c147f19bf40139632dd045398e79a1101ae838"
+        },
+        "reordered": {
+          "paper_sha256": "770a29321e0cdf2394d24453f6b64e501fa188928edf18d51f5bbd8567ab1c60",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "38e8299071ffcb0f777f70feebe8a67153ec47cfe698ad419810c0a8f199f0fe",
+            "step": "e1e92411f278b08f31a8b0ef4927b228a17e661eba7e03ce60eaeb35c4a0ad1f"
+          },
+          "source_form_sha256": "8374ad153491271cf960b512ab1e0e53ed09329f82c27f50382f7410e71ac66a"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-03",
+      "event_id": "F11-FR-03",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "de1fd37d0c92aba1fc5054731f40c7e838e106b5b74444218125b379fec0d5e6",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "5794630d8301c1270a20dc44065be47caf670d89aa4afed5fae2a592dbacc1f9",
+            "step": "f76617ff2d0f6c1d70ba61fc42f7139ab7ba265b61513f5d34212194ac494276"
+          },
+          "source_form_sha256": "1266d56b6c285c626b8fb3713f1730e8f5215e3405305513ab7afd453c97ee13"
+        },
+        "reordered": {
+          "paper_sha256": "9921f8090e94400c15fba21c35f646f281e82cd7b3e7159c23d691b0218aa516",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "f4ea0fded77d124f42b51c57145b037d0d6607c7545632ac9c2a17f1fa4afc0c",
+            "step": "48e4d072a40d2522224c8791f736fad5239584c62c65d70a21dfa2ff3af51c74"
+          },
+          "source_form_sha256": "ef4bd9ef1551b77e885ca90c7c818a9819b24ef6a796b85c718ab8b6b97c0a17"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P10B4D6",
+      "event_id": "P10B4D6",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "dc8d1d2683f390d4e70a3edc365230bce8368b23b03633d01e27595c438a90b3",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "3090aee957ac431b90b73050b2a57dc7793c4cce8192f4c20892684c9b68fdc9",
+            "step": "fef403a45c58a295cac6224bd54218caf9f25478c41b36175ec07616a3e1022c"
+          },
+          "source_form_sha256": "debe5d0cf2ccc7abf9b46244f2c2556c0d86a9037d3d7ffa8417b65667152552"
+        },
+        "reordered": {
+          "paper_sha256": "bb9f4a535767e907b703cff23d4d2b8fb3136c75be7122bb40cb9359f1ac0e2c",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "a1e39ed8011c75fc5fd4290bcadb46b4756162ff539bd92a517b53f368e66b5f",
+            "step": "a21d740eb40801c0bd1a5f2e743b2340237af59a497294c202119109a544dd51"
+          },
+          "source_form_sha256": "c7f021b6d959bb7b1eeb11f4ec9b4064df790c85d0d73982a873396895e5d9e4"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-02",
+      "event_id": "F12-EU-02",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "ce687bdaa4e6ca04e0ee715b64bb7e81bf69a017422085ddb8d63d3261d51758",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8ad0ae6c45a680b0b30fff4cfee75880c5a20a235c3a9f24caee551e0243718d",
+            "step": "8d9e73cdaa34d0c5492232003b55859a801159796edfc5190eec9dec4032d0e5"
+          },
+          "source_form_sha256": "ce687bdaa4e6ca04e0ee715b64bb7e81bf69a017422085ddb8d63d3261d51758"
+        },
+        "reordered": {
+          "paper_sha256": "1f5b9b0f778adb6a7620af4193810c0145520f44e27caa53b86c12dba80c51d2",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "79a51438df5b7d1bb0e9875bb1ed1cb74a2b331d461768107251b162bd0dc987",
+            "step": "d086d54eba28a5bde844cc575cdf69e57a880e520090022e4c93ce98a22c027c"
+          },
+          "source_form_sha256": "1f5b9b0f778adb6a7620af4193810c0145520f44e27caa53b86c12dba80c51d2"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "minority",
+      "analysis_groups": [],
+      "case_id": "M12-R01",
+      "event_id": "M12-R01",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "f475cf9b6d7a77d935da4ebc4e4833a18a18299772c18061aa90d9edf4ce6399",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "ae5669aed119add06ac2ef7df7b1d005c1ae5dc396c3cda02c56610afa75f00b",
+            "step": "a4fb14356c8ddb88202cf3ddf015e4a650b613d4a3ef28cd37a9cdec98fc9e57"
+          },
+          "source_form_sha256": "f475cf9b6d7a77d935da4ebc4e4833a18a18299772c18061aa90d9edf4ce6399"
+        },
+        "reordered": {
+          "paper_sha256": "94db4d409f450ddad110e1cf382e845f9e1ebb373a634055b1fa04844ee7866b",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "e346dd26a980280bb9ebd3dddf298eab962a3950eda874c09ec3bed650c8b0eb",
+            "step": "6605109e03a5ed1b1d2d50e0596eaf40e39671f784dfb34621c6f0f02a30bd99"
+          },
+          "source_form_sha256": "94db4d409f450ddad110e1cf382e845f9e1ebb373a634055b1fa04844ee7866b"
+        }
+      },
+      "method": "runes",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "runes"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P01"
+      ],
+      "case_id": "F11-TY-002",
+      "event_id": "F11-TY-002",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "1329314123a135bb32735cf298505a38053cf0784903a948b512ace1ed6307b2",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "455d70f716a41eedc0a0270a17ef3ea5b661a1b9cc1ec57a9b0ea2ebfdd4d89a",
+            "step": "bc3c10a956ea7137d95e3b4ac027e5cc1063fe9d81474d786dd76a13e7e79968"
+          },
+          "source_form_sha256": "d85f364abc881843b7150741e3514ebbceb1ba83eb5acb92d5d4b5a877832f2a"
+        },
+        "reordered": {
+          "paper_sha256": "3879900c95d0cd3fee3ab7e9500acb81e5ecc5d1e50739a96898c74c500e32e9",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "076baa8902de18e7a8c76bbee845683598ead04436c033501fa70452d6d62c5a",
+            "step": "e540947b6fd30898fa3255554b3d91e9e9a765b7a9d0b3c790332de9e845c84d"
+          },
+          "source_form_sha256": "427fcee85523b24d2e867b982a8f18ca5342ffac7a898345cc14d90939f153f0"
+        }
+      },
+      "method": "taiyi_hourly",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "太乙时计"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-F0B6F5E7E5",
+      "event_id": "RU134-8679",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "476360c1664d4014e39db079e0e782ba325db680db66ed0d2e8eeac6c7f9b160",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "91de923a8d4809c29d32bf874a15e61c86bb82cf30f688986c6f3459b693190e",
+            "step": "a9420217793ca06f8823de86b1d920eae67a40fc3d37715a92ee9f35c06ddd34"
+          },
+          "source_form_sha256": "ed80ff4a1624d64fcca8df185434dacc0729f97b5b37fb2acad9f4bf38336d9e"
+        },
+        "reordered": {
+          "paper_sha256": "17a8eedaf5fec0cce5ca2cf91c0bea464f7f3c26307a305a1a0e359eaa015055",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "f2e74da0aaa6df187543a3674683d3e7f11b7c87b8711c9ed4a34e778b873c18",
+            "step": "b80b03a1931fb771502e02414dd9aa1eddff93edff8ae09452f0a52c7ca8dfc2"
+          },
+          "source_form_sha256": "c3d9aceb79e6de01b351a4f135acd72abb2f84bda53fab792a30b7c9d0ed289e"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-11",
+      "event_id": "F12-EU-11",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "223fb3b2746893207c073df293d173d389131c8cdbaeb4aae026bf445544f333",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "93f46ca14affcbf03068866a117d2a6558a8e601c57d3edf4615405f016b9992",
+            "step": "539a361c451445427a46d569b898487d0b60ae9af5da389755b45201010a4ff2"
+          },
+          "source_form_sha256": "223fb3b2746893207c073df293d173d389131c8cdbaeb4aae026bf445544f333"
+        },
+        "reordered": {
+          "paper_sha256": "9a5fc5442e911bd4db19cb5eac2a4c1969860c2db888fd9a8e84d2e0fbe36bb3",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "ee31f27503f5fe79e6060a1ef270efb0035fc497658ecdeaac7db2500ff06c19",
+            "step": "1e776020a9f0eb8e6adc899251a4fef862af9242e11cbae29fa9c8b01ea1d15b"
+          },
+          "source_form_sha256": "9a5fc5442e911bd4db19cb5eac2a4c1969860c2db888fd9a8e84d2e0fbe36bb3"
+        }
+      },
+      "method": "vera_sibilla",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "vera_sibilla"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H10B392",
+      "event_id": "H10B392",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "37e325c73d9a0e05a5888ae84918e9ce3af8f66591ad188b3dd1fa3fdd9da136",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "ef5880e548946f2b81c227c75b03500481ddeecd51bfa9754a8ca6f5c706e586",
+            "step": "9160a606969f2d62ceb3d52b0b8ef44fcdfe2e1636fdde67fedbbb1d274d2deb"
+          },
+          "source_form_sha256": "f675401d02adc76c6f374dadf314e04792696c0a18e86b7c027804cab52f723e"
+        },
+        "reordered": {
+          "paper_sha256": "0a7c7c740001edd4c383d27daccb3e52f0c5439725e978c5d558ef03cad2fa4f",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "138048069af9691a2344dced5bce350a524ed48f2e3a00ef7a9b1f249270af2d",
+            "step": "500c32713e36cd516a3cc792e3dc0485995cb993831e9127a4938f901fdf5aa4"
+          },
+          "source_form_sha256": "0f0b8585550b6bd212ce355ff4c8c9fcd59b49d26f4bf5ad0967b0f1072f8360"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D10-P09"
+      ],
+      "case_id": "F10-WD-010",
+      "event_id": "F10-WD-010",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "e5cc7976e73580ebcc8ad7404d30f92b4e4bf4d2a249e88bf2e3a8203139f635",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "3dae158b5394a3391e116d77fe7f5a69f2a37e645c87e69edac2b5f8242419e9",
+            "step": "b31146b4f3bd4c7a6e4982aad20df09ddd984c351261b8a4b5218f30203bf35b"
+          },
+          "source_form_sha256": "2304c2a71288ce299dae54d239620c13d08a6c007b1dec0e01808f1d34caf06c"
+        },
+        "reordered": {
+          "paper_sha256": "da8ae813d26148d74151612ee4ff49ab9ab8888074a0a036bc10f1640f230249",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "d5cf57fed0df5819164e557b49db4c8a18fb56d92a22347ca09d02e40fe64eb2",
+            "step": "62c80a5dd79bed8bf1056552c47d26eb16eafd65698c683604647569fdad007c"
+          },
+          "source_form_sha256": "5af8e6c4627d93599a8f522ce3e8fbfa4d39466640bdf11a798ab4675c01f8a0"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-03",
+      "event_id": "F12-XLR-03",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "296350444c5145c93b0cbf4f323ba0430002d8bbda72a3f52ee779ce2a21eb1d",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "8e85660824f20e41325a10cde95f38be2d9766d2f4d78a862dacb95a31a344ea",
+            "step": "1c9be4e0ccefa4834ea289a58b27d3b2ef87a6219ab35b2814487b84b2fb634b"
+          },
+          "source_form_sha256": "296350444c5145c93b0cbf4f323ba0430002d8bbda72a3f52ee779ce2a21eb1d"
+        },
+        "reordered": {
+          "paper_sha256": "f05dd9613e9eb9a71c1ee0241cbb9a307f4cd82324c01a7bdfb8d4330ee35e5b",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "fb5b93f52ab9223db8d644d34e10ad81150b285f96a311fb5d16eb2d3f858d6a",
+            "step": "bb303c37a874dec478e6a007e6e8e9d36fd4da20533f3f7813adab021cddecc7"
+          },
+          "source_form_sha256": "f05dd9613e9eb9a71c1ee0241cbb9a307f4cd82324c01a7bdfb8d4330ee35e5b"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP16-371",
+        "respondent_group:5ch-iching:P01",
+        "host_group:5ch-iching:H06"
+      ],
+      "case_id": "J11-E787E30D",
+      "event_id": "J11-E787E30D",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "49396d2138ac333c17537bc7e893bd5c4dc34831b8fc7fcac2db719b2221171e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "47e9ddb9eef4bc024349734d871ff85761e6daf8e31aabd2f197c3ee8abe343f",
+            "step": "054d9a02f60ea0724c9415a14bec8abe42bf3c5f8550bb5ae1f11cf7da0bb79c"
+          },
+          "source_form_sha256": "670d0d4eb751ee82fe51124e062dd9ab6f7e748c42f6126bcc7db1a58d669e98"
+        },
+        "reordered": {
+          "paper_sha256": "940443924557f20f13920a52b1f8cf0ddc0ee2dcfa2c7b19534b15eb84762334",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "1461a1525c0bffdddb959732751843f3ff3f9c66fd515f502cb683977890d6e9",
+            "step": "8396dd41ea29a872b908e23690974e5279011f0554178e816f8d36fd28a7fc06"
+          },
+          "source_form_sha256": "26131cd605bf9fe83997070c4f3eb0a0f8ee28b181c2132920367a7088ca12da"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-05",
+      "event_id": "F11-FR-05",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "f0bada97782609d5cdd6107133cdb81cbd1c1f5a363df4071b49281321f53e30",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "799c6a07a55aeca8343a074b316464bb3e3bddc0e3de1225b92e996bc1ac8061",
+            "step": "5ead987dac2c4435970036c641b316c6ef2ddad30e1bdf2847bde8a73a16b9f4"
+          },
+          "source_form_sha256": "cce4ca9e4b7611599a656a4969636c42cde6aa8dd0a75c3cae4472ac6683d8a3"
+        },
+        "reordered": {
+          "paper_sha256": "a158ff408175f66d4e047b6ff59cad735fe5265e1f53e6f7824e7bcfcee9a9a3",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "913526a7e84b78c50416fc1c8a1a1665b9aab1523ad50bc85687b00ae6b2cadc",
+            "step": "00d0bb6e4cfaf7fcb384e5fcbd74fe0d54443dc48895a84d5ade21aa5acb8966"
+          },
+          "source_form_sha256": "0a8d6661d09a92e03345eebb340b4626a8b2d8add721d827250a961e4da94a17"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P11A196",
+      "event_id": "P11A196",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "64ad766c94517557f8106bd8d4895a9b4310584dbc169ec6fa73cfbc796e2e0b",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "4dc4748c5fd52bb5fbcaf68c5a409bf7f46f3dd4cd3f5a01d9858367f24b2e52",
+            "step": "7171dc726dd1e33a77207cba37f464517fef35557c6a45fdb76355b095831a0d"
+          },
+          "source_form_sha256": "703ed246ef533d1ebc0fe9362ff8dc5a26e3e002a3c626a5615d5ae915a8f76e"
+        },
+        "reordered": {
+          "paper_sha256": "9b68e1f43b1ffd2f4f728712515126e4a0127e4b9dac9aa4e29437059b467e01",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "2ff5c362e4730e0b93b2b9a1af5f116d0421ffb10b28229a092d5a67f7665fbf",
+            "step": "201ce7bd7deeb575d3f275dc52b4c764579ac8d54be1f57b44a7221deb208703"
+          },
+          "source_form_sha256": "7ffcbc9508d74b26ab32534d0748a4f81ce71d56d3d4613c2f0acb68afd6df6c"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-08",
+      "event_id": "F12-EU-08",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "4b1481ef7e1e712bde7423b17ae29c78785046b9e29a77d445b1a05242d7044d",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "9d632a365fd3e0417d5263bea8cd9eb709434ef0cfb5a68de94896b6bb5322eb",
+            "step": "9bb88c187a5efbcc827f897751c66d8fd5d129209f50f4973a7f72a4d4ebbf39"
+          },
+          "source_form_sha256": "4b1481ef7e1e712bde7423b17ae29c78785046b9e29a77d445b1a05242d7044d"
+        },
+        "reordered": {
+          "paper_sha256": "c1aaee805d34b256c2312d7295b94d7646fe1db392f8a8814b6d412a1310e595",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "cc1e43f3f8d15710fea4d2ad7e6c56fe575ba8cf02ccacbbc019d43e1d01ad45",
+            "step": "585a10b0970148c0cf5f5e88a1e415bb94d075487641ac5802f82faec519612c"
+          },
+          "source_form_sha256": "c1aaee805d34b256c2312d7295b94d7646fe1db392f8a8814b6d412a1310e595"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "minority",
+      "analysis_groups": [],
+      "case_id": "M12-R03",
+      "event_id": "M12-R03",
+      "evidence": "retrospective_first_person",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "f60398b5c158b645a3f528c946a5cab0428ef8927e7bd47ca140e65600184962",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "a19a2be6eba7f30509efa2159c00e3c9b503dc0a131c30147348d6f0fae34f19",
+            "step": "cb92e5d3370d01dce5447a38f61b82285ab0cfe2a1a495adab969d8cfe80f6be"
+          },
+          "source_form_sha256": "f60398b5c158b645a3f528c946a5cab0428ef8927e7bd47ca140e65600184962"
+        },
+        "reordered": {
+          "paper_sha256": "1120a7216a0e033021b43971e659097ff8c0d2860f00db5a2a5d7ee916e6ba92",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "5ceaa9102bcc0943b2a1acc05a720ee0dd986ed29f8654abb62c90938700ffed",
+            "step": "44d194134f82076842e29a87e1cdaf5a7cb3b56c3c70dff63bbb168d290c367d"
+          },
+          "source_form_sha256": "1120a7216a0e033021b43971e659097ff8c0d2860f00db5a2a5d7ee916e6ba92"
+        }
+      },
+      "method": "runes",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "runes"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P01"
+      ],
+      "case_id": "F11-TY-001",
+      "event_id": "F11-TY-001",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "741833fd452575b82a55affbb3edafec5c8143644960b857e8004c89f7874e09",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "66445bfaa7354bfd761a060ea40415f0f028808c74eaf8ea2f01ffa1a0bd8301",
+            "step": "ef56dd0f750bb9ef80baff41dce445b429605c8925755f83793d11175d3eae8c"
+          },
+          "source_form_sha256": "e382bfbe564b8d7ee99144896d41c41b1c0b8a9fcb58c8b96489297a30c137a4"
+        },
+        "reordered": {
+          "paper_sha256": "596c918a58e51aa773c012fa5716b42d80f1e76f3abbb10998f44078b73b8f1c",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "3b0e2a6e30283d517b5dc95ff508a4589d83f0df66b58ea0a4a8935af329084d",
+            "step": "c97def214c82b1df05f4588ba49ea5adbef0ed3b5fc92efbd714eee3afac15b8"
+          },
+          "source_form_sha256": "2fe337645545fc55461ae69c0f75468305b387a0bff3b0604e0b97d0feb2d8bd"
+        }
+      },
+      "method": "taiyi_hourly",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "太乙时计"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-CEA1329048",
+      "event_id": "RU134-85749",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "136032caeb0455ae9c9f20d06598a91b2ef8a071e36b5de69ac4616c0a35d584",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "18c869beec4b29bbe537a01d90055d47871a26331834972789ffd287fc74a713",
+            "step": "38695f6ff341dfde08a7c49305f676925fab3c449e8159ec094f1f0c1a4764a6"
+          },
+          "source_form_sha256": "ec226e8a5712200d28e2b57e41813d28ea66b3acf7a1302e3f34ffe697aba774"
+        },
+        "reordered": {
+          "paper_sha256": "0fb44f6d722c2ed7a79717f5f9c579c133f1d05f5f47b69bdb577be5a52c83aa",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "ac9a8832e2901fdb1ddf32260b9805b1db56761ed2b430924628c50c0cf8ed94",
+            "step": "a9ad68337db4b965ef2f9d0106fb83915d43e4d78ec84310d29ea67a2fc4cb27"
+          },
+          "source_form_sha256": "fa7cbe4111a99b6e6cfd608747dd7768010a99d0fea9663652c6afd308429f49"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12A4BF",
+      "event_id": "H12A4BF",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "41742b627ce221fef3b6f52e2573178bc37e02c73303fa3db72c3584e30e8e41",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "ed49e90ed1e3d50c512aef793eaf37cc27fd1c9cec2c032957b8a246a02688bd",
+            "step": "9bd42fe057056962cf1a86a909f7e38bf88b32e6df0ada8d6703425b88abf164"
+          },
+          "source_form_sha256": "41742b627ce221fef3b6f52e2573178bc37e02c73303fa3db72c3584e30e8e41"
+        },
+        "reordered": {
+          "paper_sha256": "a0d4daeffed6f39b3b01f5bd85f701985e39b9ec25b988f979995e687e341f86",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "ccac7b76d701268e88b9b503a8cf93ebb100cee55b5f16c0157f8bcdbbe4088e",
+            "step": "a145b703e3e56a3d8550cf4ec827adae9595ba1159962bd63126dbf80b7dcfec"
+          },
+          "source_form_sha256": "a0d4daeffed6f39b3b01f5bd85f701985e39b9ec25b988f979995e687e341f86"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:W09-G03"
+      ],
+      "case_id": "F10-WD-001",
+      "event_id": "F10-WD-001",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "b2982e97c24bd713353539d2a4066ac6230999f1c8d0517b8ddcd8d86ac39791",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "d50fe967a6fd3008177daf7ed2b04861a6074602b9b24fa5101a95c93a3f1b5e",
+            "step": "329606935c178b4a6da8110addf50afd69200f5b08ec5836b0ecf2148afb5d9d"
+          },
+          "source_form_sha256": "f3e8d1c73d8e528f73e7ae87cbd7e1ea2db929e9317791b2bdfb846b6bff0888"
+        },
+        "reordered": {
+          "paper_sha256": "95724ce3d76e74eb090517ba299347532c4f6adb0ed7a483ec3ccb3bcd507ecf",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b3ccc0992cb289dda55d8cd5d2f93ac2e5b0f464a6d6007ac5ee41a4d3d09350",
+            "step": "88c82e1f9401aa561f280d6121490214ed5ca3300c133825e4827454e8d56d04"
+          },
+          "source_form_sha256": "8e267eca337849ff0c50604e9574fb559ff8d6a7a306ac39f4a2209471bdbc6f"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-04",
+      "event_id": "F12-XLR-04",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "25d3ee53027012904010d78489af4ff2924f7d202e52be260946d1f393b396cf",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8770b90e2d05309271b4ad64806eef1ee7b918bbc047256885bd5f8308b86cec",
+            "step": "9c38aa3188595b459804d332f0698558ecc183655e357af6de165f32d4db7194"
+          },
+          "source_form_sha256": "25d3ee53027012904010d78489af4ff2924f7d202e52be260946d1f393b396cf"
+        },
+        "reordered": {
+          "paper_sha256": "47cb0d2eaf2daf9315cb2bd3c282c74e8f3bf6713d8cb474cdeda5d6eeff59e5",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "5fc3b6257d32d3db1a9fb347bdc3b40f8a29d468697c8cebc4c423270c81ab80",
+            "step": "5a4a17d39396bad7ec69b951d106e7ce6ed2c5cc677fecbfcd1c48e6590ed52a"
+          },
+          "source_form_sha256": "47cb0d2eaf2daf9315cb2bd3c282c74e8f3bf6713d8cb474cdeda5d6eeff59e5"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:field-v0.10.0:MT13",
+        "respondent:tokyo-yizhan:R01"
+      ],
+      "case_id": "J10-32FB590C",
+      "event_id": "J10-32FB590C",
+      "evidence": "published_original_hexagram_and_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "d6d9ea8205675794d886aac5b7b3f41255f88d68caf6930aacfca99d11b54b19",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "d0400230e6399a77876355be3533c027c0086397a2a5b8d2c92d1fb2c1340164",
+            "step": "8b9b25c538d08c275f625642b16bad4100f0d986fe5c718bcd5e6990b9692ce7"
+          },
+          "source_form_sha256": "1a6c8466b0471e1ee30b2ba1dec023e25678ac2535ceacedfef68be3d2afc387"
+        },
+        "reordered": {
+          "paper_sha256": "76330790d9a61aa86a3a16eda213aa76a0aea6bd045617e5caff0fbd71d9b9eb",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b5bf2672e5e0b25ba3a096942d9b09d44b180d584a04ae70c502718bd2e6c5d2",
+            "step": "c45f8b04da6019a5dd688585acd379042e9f999b30538f8ec2880f38e6af3acc"
+          },
+          "source_form_sha256": "fed4fbc362f128104ef0ad5a63b7775eafefea76909f12c44b3177485eee59d3"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-06",
+      "event_id": "F11-FR-06",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "1355780c90d1c2a2890cfcfa0c62cec0bd7540efd1bbd32c9fdec01c47bd0c59",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "4a4b84930a7527ba63cf0bc25811758e050fd14e30a772b30d628fa83210fbb5",
+            "step": "0c80371100b6c216b98a15b536789c89b75e91a171870ca1b2431c315dd31558"
+          },
+          "source_form_sha256": "b13563488080270c0bb0cecba58d2545ebc9fab855f23cc6c4d2380ad0e66759"
+        },
+        "reordered": {
+          "paper_sha256": "4780852f70d9399edeb4816cca455da0d6b8025e4d3340b23d847aeb70303c87",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "6787e48fc8f4211a1b5757ac48dd034e2295e4f1c5054fa6b8adc238833be246",
+            "step": "84873273d7e9dad66699f7d794d0b63e8ec068e166b19e01bd4dade0f7758006"
+          },
+          "source_form_sha256": "28b037206b67adccb49ec93c57e2666ad1542bc810d2e5ab678b0e863a34c0a0"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P11E205",
+      "event_id": "P11E205",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "33f166c6652395286e20666bf520e6055ca3cecdd2902eab47d3591216576af2",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "8d047af90525cb622e0e871c264368aff2c1652797071e97aafc2ccf0782a500",
+            "step": "d70ec49845ac1c35933ea45ad2e8b3d8e3f1a9846b75d852d4c80523caf16d7e"
+          },
+          "source_form_sha256": "33181d9c4bcc4008cedf7c219a9832ae76f4c58468a46746aff130ce8e223137"
+        },
+        "reordered": {
+          "paper_sha256": "960295f80a83a3778477b962c87de8e82eed496f9fb3ba1ea4bb305347454513",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "044285ba066abcc76acbde1edef17e202de321ee035bc73f76cf9b38cafbedc2",
+            "step": "d0807bc68bbd946d9f58cf1443244102c94252eb76d6fa66f8329670a057b87e"
+          },
+          "source_form_sha256": "17c0952a46a9a4c319f3468236c6b38db59b5275960345028aae89d427ee9859"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-4E783D54A3",
+      "event_id": "RU134-15306",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "562c9124de3c304e617d6b1806db5d3ed4f88349f1cfe5875214a8c047867082",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "f57b18787baf3a5018aaaf9b845474d075f1e7f3b36dd881b6d2110f36080adc",
+            "step": "73b4a38acd16c3d80db4787d48b9c86e8cd9cfc2cd04d1a59379ff978a702fd6"
+          },
+          "source_form_sha256": "21375934a6bdcb061912a8d3558880241bb07096861ed75611d39d90fcbdc8fd"
+        },
+        "reordered": {
+          "paper_sha256": "6f1cee733606bd726235e83dc90c6e8d89e32a581de5354dc6c4c8b163a15905",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "3eefabda53a435287f0bb34ed57e607363406fc8071b7a8d7e0c573fdbcb0790",
+            "step": "9abfc3a26963fdb815c75f54162d857bd801dbfe1f9f7b7f3299d89225075188"
+          },
+          "source_form_sha256": "bf820ca2b52c7ce827cd4b0ac2825a3f7ba23d10be709554a3ac54739faeeb68"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-31F93B4796",
+      "event_id": "RU48-7111",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "76ac5ed2516a4f7a50091e57084cc4f89b257cb0e5a6553cc72def9d51118cb0",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "6ab6c48913811991ae5b445f70bea402cff0959ebe73029530ec202557310755",
+            "step": "3f6329610b191b3363c99e2c650e5d96ed716393072d41f75a2a471eacac6e01"
+          },
+          "source_form_sha256": "639485a62d7f8e3682459ce721434ea39bfda79bddfc995c1d712cccec24c5ff"
+        },
+        "reordered": {
+          "paper_sha256": "94017296f366dcc7b64adafac5cf47b51c0a06162eab14bb8523f12059b02adf",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "95f6ae54fd776647ced00b67da27e2bbd8baa173428b3d950830b235d2808746",
+            "step": "27fe7ba12f7dc90527a573ac215b76a8ce9f8a3d6258d90c60ada54ceb96e00c"
+          },
+          "source_form_sha256": "91b26116073ae1f61da7f063d75f4ef843aa36e6d1dea6b3b24184f01f54676a"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12L43A",
+      "event_id": "H12L43A",
+      "evidence": "forum_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "9ccc824a5ea1025a84ad61f74718907e563ff1ffc2603fa003d81a97c24cbe1a",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "89f58a951caf02498788639aa489441be98828e3db7a4564b8024d099a1a52a4",
+            "step": "51e66a07f82671c9787021c8ec34118e856b81024fa41d95f6b5240070e64534"
+          },
+          "source_form_sha256": "9ccc824a5ea1025a84ad61f74718907e563ff1ffc2603fa003d81a97c24cbe1a"
+        },
+        "reordered": {
+          "paper_sha256": "07e6c5cdbef2f308528dabc15afe24d7fe29c54a9ddc02c13a66c5e23ebf6a6e",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "bed1c89de9c74e25cf69b552acab755bef0872d7e69f7b15aa8b6dad246f35e3",
+            "step": "6eaf5e5efbe2c8e018f3a5dfa9f8fb0b0b152660ece3023071a964223ae4716b"
+          },
+          "source_form_sha256": "07e6c5cdbef2f308528dabc15afe24d7fe29c54a9ddc02c13a66c5e23ebf6a6e"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P02"
+      ],
+      "case_id": "F11-WD-002",
+      "event_id": "F11-WD-002",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "c00249abab244dbd951d6913a78c6b27e7cd1ac20ac17fe0a24fa997d286adfa",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "a0927bc44320d026a32d94c1d96b21ee8d53771b9ddbb6e0d2447b9a156f13dd",
+            "step": "d80c78c7c22923960a9142641426682220016924169f7be7aa29e4659f4d98b7"
+          },
+          "source_form_sha256": "3efae17f239171a2c691e63735b3f354e338bdc503e80509de52965471ff29dc"
+        },
+        "reordered": {
+          "paper_sha256": "a8cb58d243630a659a46a55be2bbaaaa42de6458fbdf6143b32942b664c83ed8",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "959f3237e9477e9185c9525e77bd214b46b1a57076be0c436826fdbbde3c8725",
+            "step": "f77e78d7dde74256f66f3a03d24ec1927360afaa14fe2b50c4e962c6e0b27fc4"
+          },
+          "source_form_sha256": "287d7e31566c709cf34bff29b7290dc84de9826e8bb9124f7f55ca1b301bc914"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-09",
+      "event_id": "F12-XLR-09",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "f31307ac2d30d5afd83390cb1a2929758240a3166bd877859a45e2b2ccdc19ba",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "a927b03ebc66e5e0984c7be70132cbdcdd75dfd13569d6cae171cd0357dba041",
+            "step": "0f14cc110e3b2a3e2408e976593ad7f321a6670ff2b513fdfc1983252d32ec5d"
+          },
+          "source_form_sha256": "f31307ac2d30d5afd83390cb1a2929758240a3166bd877859a45e2b2ccdc19ba"
+        },
+        "reordered": {
+          "paper_sha256": "7d3382e167bc76cfe5f3b6f6610d530a041c0c5aa55063e335e34f4ac7673e14",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "93fb88a437018bd039531e548934493933e4fc966b4a5b4101702afb86fba736",
+            "step": "be6febe5c1737450e615f73ee3c1c6dd5f7ffb2e80ff9e990aa141f1e6f5d4bf"
+          },
+          "source_form_sha256": "7d3382e167bc76cfe5f3b6f6610d530a041c0c5aa55063e335e34f4ac7673e14"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP18-889",
+        "respondent_group:5ch-iching:P02",
+        "host_group:5ch-iching:H02"
+      ],
+      "case_id": "J11-88492E6F",
+      "event_id": "J11-88492E6F",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "909a88c0952b8f8e21e41e47e2252f66ee5fcd9c56da3387eb5cd5c29ae4fcbe",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "02cacfd90a963bbb6e724d5e25afdd8b3b3c1cada79ef443648324ea04537954",
+            "step": "a5503801ec7e1d4e95d728ab5447a6b85e7e106de0ef8b75939925088bcf5bb1"
+          },
+          "source_form_sha256": "b0624b81f429f48ab58b6d332c3c3faa7e68389097c39f17b74d929d8874282a"
+        },
+        "reordered": {
+          "paper_sha256": "1324c10b23b513e3034711679a6c260c29eaef73232488100c7455c910f9ef0d",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "5425e187361c240628210f59ae292f4c219d4dc83cbdeebbd633c4fb197badbd",
+            "step": "006ba7939bc78decbd38edf52ce54563a16c37fe4b26d0f9273598d1ab3a2e05"
+          },
+          "source_form_sha256": "8741f99dd46d0f345f380fa05fbfdedd1d9372b6abdfa184a8eafe4e1e322928"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-02",
+      "event_id": "F11-FR-02",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "1f85fe5d56a6909feb80c5816d2de945f6abe1c82a7aaebcca4b0ae779b80462",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "d0aa50a323635d8c5b482986961e6e6c093d23df1aca3ec193a05c71ccf05ae4",
+            "step": "2ddd40c372932d3532ce9ffb66da0672e6839075b626568dcd85a192dc1e2d56"
+          },
+          "source_form_sha256": "81faf8886b8a628ec7e34b7a32d216526694b2f55d73dce7b0ab504ececf9f29"
+        },
+        "reordered": {
+          "paper_sha256": "c9517f3cb30cdc5a4439be47b4626f2b78c5d89785675c3808897949fba0e291",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8db12fb56a72512553aa6bcec801873c8336a3902c7f3fbbc7134674f87efe08",
+            "step": "26baf8d965d98f1713374b18973ccd26cfb99ea2ae3556f28cd52e5c5c336a59"
+          },
+          "source_form_sha256": "022c79ab35d854413e3b8a2826426c31363242f4901f9da7e351d00d62ea09c7"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P11B005",
+      "event_id": "P11B005",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "0683d81f6b897e39892eea216565a84dc57b1f13628712da799280c2d95b7e02",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "f839d1125cedd4ac8679c11055ada94ffc794ec80699f174fb003437b7aada72",
+            "step": "462bac092d77701fe76d2e038d9621be084d69cd91a3acf4ecf25ba0e81c21ec"
+          },
+          "source_form_sha256": "14523575feb412a0722dc7ce79387ab6b524d09b460c6d262051c6f0fc1fd6c3"
+        },
+        "reordered": {
+          "paper_sha256": "cc960b6deb267c32c31a433809302f2b27e53f8930ea4e438e417957faddf362",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "71216fcdb11b9f2c729f43b9790888dcb209c9788f5007dba973146e2a998af4",
+            "step": "4f68bd4119b6583d2b004887beb53a6e652dff6f662c8bb793243d1ecd9843ef"
+          },
+          "source_form_sha256": "4368f90ad73ecd99d3a0115c3b1459df598f30897506c38f46e289f3d11dd125"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-01",
+      "event_id": "F12-EU-01",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "2e09d0d7c20341391e823263b35914e1e947ce1d1999db0b69c2f1e616c10c47",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "e06d02a75c8ebd8b0b8e6396a60a822fb2f86f3e4c9f80a32cd4c67f2ba17996",
+            "step": "90f37d129c043c1620c5fb7971c9566d19520c2c9bc7208c93dd480142105285"
+          },
+          "source_form_sha256": "2e09d0d7c20341391e823263b35914e1e947ce1d1999db0b69c2f1e616c10c47"
+        },
+        "reordered": {
+          "paper_sha256": "0c0ab65fc1efc9b75bff52a9fd417cf7748e96b19ee82b292c824ea6e2f12b71",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "1f5792782fc11aa66ede192cf8c55926e7a6c75d7b18fe5cb61a2484fa5fc82c",
+            "step": "85fa96411f5417fc16b792e567cb7630d51f5ea3b540c9e350b700b1b6afa7be"
+          },
+          "source_form_sha256": "0c0ab65fc1efc9b75bff52a9fd417cf7748e96b19ee82b292c824ea6e2f12b71"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-D2DFDCA711",
+      "event_id": "RU134-8474",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "bca83453d098422fcfc0405ccefc6bb07483e3cceee81fc6c7c18a98d435cf5e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "19c2af6806e06af2764f1cf8ceec60edcfd443765ee51f95ee91d1cf883bc9df",
+            "step": "e59434a9493e739d9da0e7116090a9bfff5bbc4a8f6343f94563eefe6adc6380"
+          },
+          "source_form_sha256": "cd64a808113877433e260ff727aa2825949d8e5b8953985ceac9b0663c546d3e"
+        },
+        "reordered": {
+          "paper_sha256": "76b7945ffa7ee130646db009bdd4872922681f01a61421adb5bf0f584c7a3b71",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b8d577e63ceea93966ef8c1bdf6a436d82bc73c5a92cdd484d3b55aea9a18711",
+            "step": "4e1ab2bafc99c742d0c2d95600e08ac49b706e947c382ac07449e170935e50a3"
+          },
+          "source_form_sha256": "6595afd00d673e656242948983142367cb510abfad390f439fa9557682107962"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H11FC82",
+      "event_id": "H11FC82",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "a1f91868bf42cc6dcfbfd83e076635ddb5a9d04a027ff08df468d2ec82e92527",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "c9395541bc73a38cea4b1d1f86fbee878b3febd75490107c404ad83af96dc771",
+            "step": "5d57b98fe45e1549a00058715a489aa42ca17e8547164e29c2fd52caa2c4c6ff"
+          },
+          "source_form_sha256": "77e8b793606a8b9fc04787a4e1a433a7e2674d5f1c0b0ceae4c36eb5b5141242"
+        },
+        "reordered": {
+          "paper_sha256": "fd9f7b1c3eb3ee753beebda39db918f2253efea49296cfa1d85dfbbd5d4050a6",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "b3ef09aa68166475bc5b3a6167bc76cfe05411fe8aa36f8aa0667d33fd1ebe81",
+            "step": "17766858e12c5806ed19d62c6c236077c7abc2667aae9c2d2dfd048e4f3913fe"
+          },
+          "source_form_sha256": "76bc6e1004bee865a5de5d47096c42c15ceea8ac02e1504a4147a5ffc53484fb"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P07"
+      ],
+      "case_id": "F11-WD-008",
+      "event_id": "F11-WD-008",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "07ae829bd680204278e589b1e93e90ae5438b9833213fc787c8b91367162234f",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "8b3396cc2f1def448efdcf405e9953c18cba0f5e286fc0dc3d1548a2439a261b",
+            "step": "ca512d19110e950cd6e87776209fd9397509bc970c86d750ad870b07488b902e"
+          },
+          "source_form_sha256": "bf81737c72e8dbefde9c425f737d61bfc8492f69c313b22785b33b5ffcdaebe2"
+        },
+        "reordered": {
+          "paper_sha256": "32127087e4a487b614aebe22c4f01ea1bb5d26416b254a20a1d903c1dffac7cb",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "4a467b2e2e42bd066ec2e9f551bcc05d6b7aa121714d54d2eacff837cb364479",
+            "step": "7fe3f5d07ff5cc15f98a94f66c739f7ee8541345debb210ff3c3adb32f555f7d"
+          },
+          "source_form_sha256": "df5ac0116b8bd9c8e2d24b38dff22623191c174ba6a74fc8822f91f4292ce58f"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-01",
+      "event_id": "F12-XLR-01",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "5007df2437de53b564cd54536bb12346e0305ede7e52088ba169ee3f8c4b93bf",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "7cb54d24073c474a1b75920e236abc0c9dfdd550efe24ea2a42983994b2397e0",
+            "step": "fc3e4d23b2f848b23cf1b49130a7dcd91291894b1c8245842fbdaf4aea844cf5"
+          },
+          "source_form_sha256": "5007df2437de53b564cd54536bb12346e0305ede7e52088ba169ee3f8c4b93bf"
+        },
+        "reordered": {
+          "paper_sha256": "44dff7db32b035f68063a706845c3ece7a2514d632c39f9b48183a35c8a38e50",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "90d00fc5c3b53c7ad1e3a44d10e1b506b522c17048abe03a6d18c6e832476abf",
+            "step": "e8fc20bbab29ad3ae44af5d37acafb5cafa88a3149310b21cdf819e320635be1"
+          },
+          "source_form_sha256": "44dff7db32b035f68063a706845c3ece7a2514d632c39f9b48183a35c8a38e50"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP16-436",
+        "respondent_group:5ch-iching:P09",
+        "host_group:5ch-iching:P01"
+      ],
+      "case_id": "J11-A5934D43",
+      "event_id": "J11-A5934D43",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "cadc93f81013b295d73152bbbfc38474d2ff0a1f7d091a73a5a285d9ab2f0bd1",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "69bc2207c26a823a0f28686989dcd4a944ec343d3fd953efea84b9adf4f30b3b",
+            "step": "22c89487170935f906d41802bea8828a1ed4b055eb46be0f8d8ebca0224efdf8"
+          },
+          "source_form_sha256": "a2b2bdc71ef0a260d0a4702666881415af249460432164b49109e04fc71f68ff"
+        },
+        "reordered": {
+          "paper_sha256": "17e0d73993e9d37e758c68518eb2c52bd3d31878c2be6f464ba221f75271fd38",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "fa360bb908b8b0948f176cdb3cb3c06969bc0f7c9f109eb50b88e0f29f515e00",
+            "step": "6e7b46baf689f2fbc790894b812f51de3af610e14707b9499cbaa8594d9be479"
+          },
+          "source_form_sha256": "1aa5099aca54f02588875e2397e2a813b154d4d30524e31406c5c93f416068d5"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-07",
+      "event_id": "F11-FR-07",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "2090e103565c35f1543f2831213a896523d1eec4958fbacdb88a685829496cbc",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "774484ddbdd9ed7df2111dafff1aac8eb63d094233395957783f1891ced390e8",
+            "step": "c59d3143cbdfc894422c90db209d5841e4177a16de0f4b8ce5e4338af17933b6"
+          },
+          "source_form_sha256": "c6550404304dce4b936032b520c689eefb444d74872e5fa80bc217e182c4a21a"
+        },
+        "reordered": {
+          "paper_sha256": "dc8cee9cc4286383394e42d7d3c19a3c763235929564c61f8af2824ba888c47e",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "9e856ad2799ac520655d47ca973d4d0a994cb51ecd548f424ad38aa3daef0e2b",
+            "step": "1017074f6472d51925397c46c97df9818aad21653f8f5b1be69719c6c7d1542a"
+          },
+          "source_form_sha256": "28759c7d46744c717e2617dda6d4014650f90b424bcb9f4796ec458573d9cd9c"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P10CF29",
+      "event_id": "P10CF29",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "bf90d885c0b78b60e8567b91432a72632ef1939ec583513b08b22465ae0c3995",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "6342bdbfb01d4c0a1cc3987b026871c1ab029f85ffb4d485fbfdbd2c26acb101",
+            "step": "795268906db0f0f036b8ad3dfec994336ac83a6a2aecec58ca567ac4236eb1d7"
+          },
+          "source_form_sha256": "28600f70d8fa9b266fa69229c1965c07b8497abc1a7e657f2d9bc4727b316be9"
+        },
+        "reordered": {
+          "paper_sha256": "ba61e63893b7ef69b58db72b85f8a1941292531bfb63d056e702a4a3e5d974c3",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "9b29092c89dc556e0d3d6d1c38fdd2942c1f5b6fa941a33f9de53e9872b5d83a",
+            "step": "92a58766036a8102d4c3cbfda2607614f91a155cba4e73aad9923604e21d8468"
+          },
+          "source_form_sha256": "a540b4c25a169b7165920ed7100edf16608f86a2a56fadf262d5a934d3038fc1"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-07",
+      "event_id": "F12-EU-07",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "dd27eee643155dd7bf03f367d29bb696e4beb4c7ae7be577cbf6aeec76bf8d9e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "da66d9a191e2544a8256153f68b33161473e86621dfd79867f2de319753e48f9",
+            "step": "b7547bb1d85a3ac292bd63eed8959ed55505d4330cc9bc738244f8ecf25455b6"
+          },
+          "source_form_sha256": "dd27eee643155dd7bf03f367d29bb696e4beb4c7ae7be577cbf6aeec76bf8d9e"
+        },
+        "reordered": {
+          "paper_sha256": "adb7ca0afedefd9503906da4dc0b102f6298a0bf6a4ac52b002c2cbaa0c9f0dd",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "9a039c1c9d4252fa769d75c5c71312f628222a6c3c2f443c08643d3e3d64b065",
+            "step": "2a0f61b40ea23bee3023c73908ac96f34152f7ebb9f862e6733093f8e904d594"
+          },
+          "source_form_sha256": "adb7ca0afedefd9503906da4dc0b102f6298a0bf6a4ac52b002c2cbaa0c9f0dd"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-FDA48B0CE1",
+      "event_id": "RU346-21499",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "48483a92f5fd951fa0355d671db86b0ab84e5bfa17050784dc5abb929743d2cc",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "271a6bd7fd0e5290076f8cc272ebf8edc68b361c2f302425b636967ac64a8ecb",
+            "step": "76e02d44cd17f9615a592909dd7bb99a70de1f57edf10215780a78dd77f877ca"
+          },
+          "source_form_sha256": "de84e54cf4e5f1609071096226d71e6b1ea8eef6206cfdc3737bd350309fed86"
+        },
+        "reordered": {
+          "paper_sha256": "1fc7feb349d11a3f4de3acd8db5d3a9c560432401bf51b3b4f9185c910626773",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "bb2ac16e8abfded17bcc0f611beed0c29d73a0e318e501fc40bfc382b089b6ce",
+            "step": "2209307388506031bfe748d772c35f05ef4cede58c13cf7ad1093d28067a23c0"
+          },
+          "source_form_sha256": "2ae8e6e06f1e2d28029e9a69688ab295061b89c3781c3859a66594d9466b5e6b"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H11A402",
+      "event_id": "H11A402",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "7cd409d120cbb2f0e3bba499bb9408aa1ece49f9c9cce02698fed8c4b98e348e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "09ca35f038e9bc07f6af6a2dadc866b5b5a0199176d4c02beea00e8cfb1ed6a7",
+            "step": "78585562b79c4e1519402f2b81e0723730100916d15ac9575f39d0e7fbdaf063"
+          },
+          "source_form_sha256": "4c9ca067f2a68fdbe868e47fb1170798557b551f025a6162c8c846ceaf33106c"
+        },
+        "reordered": {
+          "paper_sha256": "ade93436f8fe73d4a7ee9a7bda66353166da3f869e36a68110ca15f10f820d25",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b9a324309b14946abcdcfe3c9ef774262e94b0dc575286ab14817328feec9a73",
+            "step": "ae8ae29d9f2ab10f55a67d0df3c73b4c3c54304c60703e94f34479c59b3a4d87"
+          },
+          "source_form_sha256": "e3648770bf9e504defe2444d671b6410a097019ffcf1fc4e6d94ab9946ea3392"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P04"
+      ],
+      "case_id": "F11-WD-004",
+      "event_id": "F11-WD-004",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "4432fbb77928be5879cb68e7d54005f54379bff0f68e263ec254943cda320399",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "577d62d94b35b36169d243fcbbeeb4664bcedcc3797cb68328f7c111dd6a4254",
+            "step": "778498805a4a57b493cf88bddfd92b4a2eb0c1761cfbf2ee3668947352773ea3"
+          },
+          "source_form_sha256": "c0814452a3bf62b76be2e2fcc7924c84f3d504c791452d0b6f9ace95c66ebbb4"
+        },
+        "reordered": {
+          "paper_sha256": "eac67587aa083e787a2d86909da176e6fcc5dbfd5ecf965780e7e763ee41997f",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "4d78bbb3c23cc7ecf735da14e8a55cedb577e6822490650e29525a609ca35fd8",
+            "step": "e9af13e928a54b9fe35e4b113becf5190a1d66d53033616a46d41628702b23a5"
+          },
+          "source_form_sha256": "1080b9afc34be407e5227f01ffdace4865aaf79c1661b7e3f1fdcd6a1dc8a4f8"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-11",
+      "event_id": "F12-XLR-11",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "086a4ce6293aefefbadd12e144f012d898574078889958ebfc5b8e46e345765d",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "c1dcdb9838ee1e697a2b83c98346c822d8accdcb8339a016b770032a9762a67d",
+            "step": "2ac5d7787bca403a4c3f86f2d9b3d2995a482f2bfc0af1a54de2d0466fabc4e0"
+          },
+          "source_form_sha256": "086a4ce6293aefefbadd12e144f012d898574078889958ebfc5b8e46e345765d"
+        },
+        "reordered": {
+          "paper_sha256": "04e6bfdc7b0a41abcee3b9d1c5572449e1f67477f5231cf1afb4eda85432634b",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "62f36bf1f7bc4bc2b06b134de5b70bca9cbfd60e8ef3b106738f2c90f8a6bd50",
+            "step": "444000be99a3c9005ecf1bbba28822c011c7c9d087889c169468229f05dd088b"
+          },
+          "source_form_sha256": "04e6bfdc7b0a41abcee3b9d1c5572449e1f67477f5231cf1afb4eda85432634b"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP21-236",
+        "respondent_group:5ch-iching:P06",
+        "host_group:5ch-iching:P04"
+      ],
+      "case_id": "J11-EBDB8BF1",
+      "event_id": "J11-EBDB8BF1",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "dfc140e44d30d20d49c590adbfa56dbe30fe27c688ee01a1cbcb963b810b8121",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "fe8419ef0b5c65bb87082f2cc654cf2da4defe85e590a20015294b675024883b",
+            "step": "a725d0a9d3a2dd911577efa432f6ab01abaf4ff7495206d6e096df9349f050e6"
+          },
+          "source_form_sha256": "67587db3775cb8095c5b5635385a4de794bfc06bd2882eb062e2ff33bacff2b3"
+        },
+        "reordered": {
+          "paper_sha256": "4a41133514792de136794320ade17ea3367392ae8df3312c7c41f5e530f85481",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "ec1ecc2790c8c2125b2b8367ca8df490c585897e2ae98810be27a648c1f0e24d",
+            "step": "a920e1e500402c55e67a7838da288263f436744eddb4b55c19b32011dd7dea06"
+          },
+          "source_form_sha256": "8428c2f681d83c31fa934675f7c4c4dd66c292a98c98ad343157795a1a81fb84"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F11-FR-01",
+      "event_id": "F11-FR-01",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "1bcbc5e0cd76c951a831f67bcd5fe0fadca2f4d378a2f7300c8cab098d9d2903",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "740d7521e0f98c908f2849ea3df5c532e2aff4825019bb04643885c3b90fa64e",
+            "step": "c00fb4ffc54ec1b38d2e50779153271c05cb94c647d0a224b16571015ff8cad6"
+          },
+          "source_form_sha256": "53e8ae39daacb32aa70f76f5fab5e3882757cf5ddd173f34336e84cbef6419b6"
+        },
+        "reordered": {
+          "paper_sha256": "896376e9fda6f234bd16ac279ee671cbf49efe55b706ef82fb491ee379b728dc",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "1fd5cb41484e03bb1e4f8d6f04240b427e1a3da026504df927514e0469fbfb29",
+            "step": "22d232c4b00bd70ddd5f6e5121530ba71c026c891ccf7ac47761962c77782f52"
+          },
+          "source_form_sha256": "1729b2681c54176e52285015e7d43dee0363f0236373aac3f5baa01abc7d5381"
+        }
+      },
+      "method": "french_cartomancy",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "french_cartomancy"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P11C059",
+      "event_id": "P11C059",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "79ebe2d9e56a52a86c5a2a7d0f0f5aeb4547e5bb3179c5de090c2411239a2d06",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "91aebb2522fa8515637bc7c178caee59ce268bf681f21cef13b312fd49473cc9",
+            "step": "1a5de2c31f7821824eba5f805686a2de2d1611510fa8738fccb78f394c8bc21f"
+          },
+          "source_form_sha256": "e6ed75d1911804a3320e333cc8fc644a96886b544721a5a4beceaea5943b622e"
+        },
+        "reordered": {
+          "paper_sha256": "2eb51f3933541f7e4b0ef889dbe83e5e08f0e49e32aa75bfa6875a8e3c082ec9",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "66ff4242524ea463b2c2c84955fdbeaa9cbf14b7bf7b6493088dba0df41e0a81",
+            "step": "195548932d51b5c8b763fddd6f3aee5b70a1ff237c32a07ed5a20fd5bdeb0161"
+          },
+          "source_form_sha256": "f4f84eeef43b858fefee87091dcaec0cd23a1f0c813cc66b8acbdebdf0be508a"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-04",
+      "event_id": "F12-EU-04",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "6ee45d300caaaef0dc8a81f997ab704f6d2418997e5dae9d8ec6b0ce63884fe0",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "21399205772fb6a4f4ecb12a5f946154e056270b0d745b244e420b4bf00b7570",
+            "step": "cdcfaacb25c5f045f51675bca73c8f8efdf90d745d57f307e12d9e7a82b490b2"
+          },
+          "source_form_sha256": "6ee45d300caaaef0dc8a81f997ab704f6d2418997e5dae9d8ec6b0ce63884fe0"
+        },
+        "reordered": {
+          "paper_sha256": "a4c3ce6cf1cd749f23461a3219013ada52374eaa873ed5f054c800f09c4dedbe",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "e1b6758aedac5d713549248d1768904756e3776b7c6bd391b2510f5639f494af",
+            "step": "472d14a2fb1e6a2d178f5e46b32f09b12700bf58ad18b0b145d1e75511a833c7"
+          },
+          "source_form_sha256": "a4c3ce6cf1cd749f23461a3219013ada52374eaa873ed5f054c800f09c4dedbe"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-45530B4B20",
+      "event_id": "RU134-9227",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "d91668b5c1d62191c307577c5e1d5197daf281569ea5d8c0bf3a1b484029ff8c",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "9930a46634e5f3775042eb67b7aad654d5878815d763cef6e91d90ceeb0af4b0",
+            "step": "29eeb97d287d6b0bef515b096655d91e893a30bea7f999720f3cdb842c0cd2d8"
+          },
+          "source_form_sha256": "6eedd792014a4ae4ffea5465c3458a74ce038ccecf86ce8723337120b63110f0"
+        },
+        "reordered": {
+          "paper_sha256": "fd72291a4484cb34d6f3012fc28e37d7de4e7621ce215bf8609f6cd6a3b3c2ec",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "277f7a47b991d7a3a84b18f0fcd6612419bdc772dbceab0106fb62b9496744ab",
+            "step": "b158af197b6758a3d943d0a317ca45df4a6c9ab9162be4e98abf480e45e08e55"
+          },
+          "source_form_sha256": "4ba33a76856d8c36b71ae7b3bcde290b72940feccfc0469b777013f7f7205da1"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H11C02F",
+      "event_id": "H11C02F",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "eb355f9b9a43de25b634e2722d73ae5deda9072e39aedb87ff3f7b6e1e54ac8b",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "3ca5b1f1308b19bd38933a3f0424f2c4ab64f7242089ac756f926bd21b85b17e",
+            "step": "c52b6cfa39b753a4c0368b31df5fabfa5aab8f3194cf17cfeb0928e5ca78e195"
+          },
+          "source_form_sha256": "ee60078a2bd3c5277de97a2d313b361d396377b49408ef070102eb36ec531dd5"
+        },
+        "reordered": {
+          "paper_sha256": "41511c8c5e6d22a31536f893871df238d3bd96ccdd8f65c75adfe640e4ca2ecc",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "d874380ac12fbe56844533aa1b12f5e930681da120f3a2b9ad4639aad1a5a0fb",
+            "step": "8cff3a54736c42c4c5c87a0cd0cd3292ac05642a690a02e4c8e362b60326fc89"
+          },
+          "source_form_sha256": "a00eeb2f37ca8465ac232f5d156082379cd661e948c88818f8cf0fbce3854366"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D11-P03"
+      ],
+      "case_id": "F11-WD-005",
+      "event_id": "F11-WD-005",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "084006d5a1a16639d13163a61538c1aa9fed2c162c9c106c8f448b9dd20f6980",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "99f05dbee6a393848e682eecb5b423ffe9cf715b486e66bb1a75bc37b373b1a1",
+            "step": "cae1bd1c9c8b69623ca641dc1b881b1407590b09ea57c0c870654f805e386eed"
+          },
+          "source_form_sha256": "1f34a155aef828c271bb97266e433dea1b6aa9d5f84818c94cca7baaca9dce70"
+        },
+        "reordered": {
+          "paper_sha256": "8256cb83cbf321c2030c6eaa179ad4dc790b1241353f29df31b55ce76ca50bb2",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "1556e250344565b4547ec4aabec862f8083b4d5edd210919032c78613f1b41e6",
+            "step": "a5b44a2322d8f8f86b5269f871ec711bec462f4bd6af4c88c5be68dbe978966d"
+          },
+          "source_form_sha256": "b93ab6f38bbdc2e04c4393699e5fe2f4367c3f90e031b666247b704abd769d31"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-08",
+      "event_id": "F12-XLR-08",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "9e5a8146a20ca766019c48284f8ade38d106878a0c9bb139e19533c7738ec723",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "c89cbaf2fb8f5e591e96b6e12d06c95d0a3e2195e29f502fc96d556f91586dce",
+            "step": "476d60595e40831526e2488814d54fa4eb14950c0b6a83aab746f583ed154982"
+          },
+          "source_form_sha256": "9e5a8146a20ca766019c48284f8ade38d106878a0c9bb139e19533c7738ec723"
+        },
+        "reordered": {
+          "paper_sha256": "45046935bf455cd72246aaa11a01197634aa15c8e33a2d9615fccec49f848357",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "06110617febc6550b04d139ac1774b56e05b25914631ffcb766c2e3df440528a",
+            "step": "fae0c60c4d972ac2acea5e279a0f58af73135fddb6c03afa850d001973deff28"
+          },
+          "source_form_sha256": "45046935bf455cd72246aaa11a01197634aa15c8e33a2d9615fccec49f848357"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "english_yi",
+      "analysis_groups": [],
+      "case_id": "F11-YI-D03",
+      "event_id": "F11-YI-D03",
+      "evidence": "public_retrospective_of_own_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "747ec6ef0bd4918bd957396cf3e45e3461a1e57033cf3aa2c38b9abc61a0953e",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "0bb61251eff2ebd93e45932a927b5a24bc12b18b8df192f69dd3bae977ead9a1",
+            "step": "867c1d063f0ac5e28a763131f4972f2a5c83842d174dbd288f37b2413efbe746"
+          },
+          "source_form_sha256": "704470ac0f57b32f50cf05c04e7603cbccf161828f760a52092532dd04188fef"
+        },
+        "reordered": {
+          "paper_sha256": "9b3748804cebb810a9d241daf291eb9c6779ebadb800b597589d5f73679ebbc5",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "145431724777d3b53beb6192c9f63602485f37ab8d8837eb496010e030b6fdd2",
+            "step": "7e21b6864b88be2fd1bc535ba588755d3f1afd55237105a438b218c378a3dd8c"
+          },
+          "source_form_sha256": "e89cc4e3ec2738938080805d8047d0dac3f0b1bebe04d3cf440a52eb0eed483c"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P10A21F",
+      "event_id": "P10A21F",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "9f1a3eb109c6767ca3583e77061291063376fcf8aba411c8f4d14d655026418e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "2c7a88c3aff922316911365089538fc034393a52e0b574ccfe7dd0277ace9a0f",
+            "step": "8803d505e8b02768d9c6e2dbdd4a21fbda01d33f70fbf41e4c9a9c759ac3a835"
+          },
+          "source_form_sha256": "3ea7d597a0b06450fad66809abe703c31c3c3e870f92b7eea4353b6590b96c7a"
+        },
+        "reordered": {
+          "paper_sha256": "765fddd337220d2ab90c0b4fc8987ac65a2195b9aecf48a7fb4c1d15a9a803e8",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "87347e7a2bb93bb31367b054cda9ad170726a6c2278c7813e627304a8e04e992",
+            "step": "4e2525d7b48f8f62e2938db252a00b44f389cd1290f6019499d5284bb1704343"
+          },
+          "source_form_sha256": "5cd5a50e13c007e32b03335b0bd48be322f0f13b9cec87343c3bcf33d2180496"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-09",
+      "event_id": "F12-EU-09",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "579613a5f6c6418bcbb0dfa1a92e183a752f96f93988b1bc55f7bb8dc04481a0",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "4a6b4906a51419b956afd4f23d9cb774821ff4483765652bc3416f936ec995f9",
+            "step": "aa8a1ba1eb4e36e35f667dd771b14e07e4041a0e30b50b7e9d9c8696f35aa79e"
+          },
+          "source_form_sha256": "579613a5f6c6418bcbb0dfa1a92e183a752f96f93988b1bc55f7bb8dc04481a0"
+        },
+        "reordered": {
+          "paper_sha256": "881930590367103456abb3c32c31f63a58a812c1ff4c5ad6b3ab63649fe937a2",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "b7fe393c965ac1261269cd71dbb0b1f91901304e2743f57b00b27e2ebc3361eb",
+            "step": "a6e7dcd0190a9412f075c7e5fe5401462852e5f024e9ff0780916daca06112c8"
+          },
+          "source_form_sha256": "881930590367103456abb3c32c31f63a58a812c1ff4c5ad6b3ab63649fe937a2"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-07882F22FA",
+      "event_id": "RU134-83941",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "91afc89073fb85eb92dd0cf3e4ebf96870623700cbba657b6eea8c5405e84d9a",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "72ff4c18c3f8f20ab5121b0e85a9302e5d6a2638abdf245db37110d98c454177",
+            "step": "e327d8222f03a9fec799b3afcd4574bdb865946768e322d242ca58be02935ff2"
+          },
+          "source_form_sha256": "dea7c48c2acaea6d08af8274ef9bcdc4801c1504a2f6cbb95734d32dd0776780"
+        },
+        "reordered": {
+          "paper_sha256": "3a1828317eb232d2148c51e027e8f7d51d81d5fc4fe1871a790df1e8845091cc",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "52e7298314ba3246a36a5b305ad6774773fd648a7c98e8ea30435ce1ae9f4e9e",
+            "step": "ce754a387dab6dcd42f23f8a47e7ce30aeb8436d466d8211f10b85a9ea3743d9"
+          },
+          "source_form_sha256": "e007462e18b1514716e09d1550d192f50d68d559f1c82b5bc906ef25e25ce9e1"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12G63E",
+      "event_id": "H12G63E",
+      "evidence": "prospective_forum",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "cef2b6742bcfc20881f0941316e2acd5ededf4179f927f2e4bf35bf68be68e8d",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "05d049093a2714beffe1767e5dd85586a01257bf838960c8437bb909efc96dd0",
+            "step": "010f2dbda2dce58af602bdf3d4c6232455f1e0e8ce0de733b961e005306663aa"
+          },
+          "source_form_sha256": "cef2b6742bcfc20881f0941316e2acd5ededf4179f927f2e4bf35bf68be68e8d"
+        },
+        "reordered": {
+          "paper_sha256": "32f36382c50f265cd95788dc63129b4db16dc6ae1b83bcfe927d076493e607a5",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "d28c8160ce55aa28003103ff9a8bdaae440bd2984d145f2a80ded9bb1afbd0f8",
+            "step": "10869c61e38e2f463ada86504f602d4f797401371cde68eb8eebfe6525afdc05"
+          },
+          "source_form_sha256": "32f36382c50f265cd95788dc63129b4db16dc6ae1b83bcfe927d076493e607a5"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D10-P04"
+      ],
+      "case_id": "F10-WD-012",
+      "event_id": "F10-WD-012",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "8a9e0cc9ef48c1435d6436b3d09dc534db4a2ef44a4d3b02b7b75e5b62914b19",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "bfe7a7b11bb9434bdd4555afd0a6cadc4c3af075bd9e70a484969948cc9dfd21",
+            "step": "8781d0716884878110c1b4070ef5594c33f45312e81743dc1d376d1e12203353"
+          },
+          "source_form_sha256": "c70860effa3bcdf941dbd5d3aa3eeca49504b8bba26d572d8ca2df12b0264f8a"
+        },
+        "reordered": {
+          "paper_sha256": "61653e81db3ed4407a1bbd70e6b4d4422052113f4772b02d4d7a50f2c04707cc",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "1ba96ef51361eadf8d4c464c6c992a67d2d999e70a602ecfd20ae9d96789fc22",
+            "step": "783d596c496355ab0b911f3fc5c5166cc36d9de6bdf56d3636d95b5d12f1858d"
+          },
+          "source_form_sha256": "1782c5b6ea7b716b7a5363b3b5c9a637ebad3564477eb0d974d31a944c11d513"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-02",
+      "event_id": "F12-XLR-02",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "4d50f62973cf0132a13b45c3c8eb86de973c8c541fc632f55e46d9802548ac70",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "666acd97fd2bf4f9ceb6c21c746b002fcbe80867c6a582faf77c9cd5e247c6d1",
+            "step": "e1593863dc62e5ab6d602c84ee31ec17b945793ac571106990f3d5ef4c8a9cb5"
+          },
+          "source_form_sha256": "4d50f62973cf0132a13b45c3c8eb86de973c8c541fc632f55e46d9802548ac70"
+        },
+        "reordered": {
+          "paper_sha256": "89aa6ba701e7dbb07ad7b36931cfb516fd59bc107268cef5475b02fc5e88247a",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "fec4bf5947fb2745482501e04a42dc3d2221649075ebbab0ddab16e04677e293",
+            "step": "e54c3b0a354e30409b9dde546375977ce174dc1105dc799b2d3b4dbb0681ac4e"
+          },
+          "source_form_sha256": "89aa6ba701e7dbb07ad7b36931cfb516fd59bc107268cef5475b02fc5e88247a"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP12-338",
+        "respondent_group:5ch-iching:R16",
+        "host_group:5ch-iching:P02"
+      ],
+      "case_id": "J11-03D0A830",
+      "event_id": "J11-03D0A830",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "3eec2b52a312c88b374dab299ab460deae40818ded4ec3b53180d887886388bb",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "ed55cbdff4b3a178f610639dc15c9f54ba4e585a9bda9f00c00b352e6bc3797a",
+            "step": "10fa432e3e13da98da1f1e9cbaf3b08e2e69e694c595ba4beaab33919b40553c"
+          },
+          "source_form_sha256": "3894c9845186b340bda8a2485439fbf008c53c0f59b992d8f067855e4c0ce770"
+        },
+        "reordered": {
+          "paper_sha256": "d57cd5a06dde995d5a0ba1c624ef46525844a1e155070ebce29001a5e6d31ac4",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "044e35e00cb057d1a9c6376e4f797f708e53eda701045dd0aa7fb9b133d974e4",
+            "step": "c707400df9db8f3261df8b34f95c3292aa5c2dbbbd4656eccf9a2824794b539f"
+          },
+          "source_form_sha256": "4957cff0dfffdc88ebfc84ab53535b3f02fb6bf7a5b6971f87d950a76160e47d"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "P12A075",
+      "event_id": "P12A075",
+      "evidence": "publisher_case_report",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "abca96c361e84cf3e87bd8773e152931c5eec09cb863d714b42e63f6af82cf8d",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "b8e2fae5a1e8a23aeb3337af90dc6c3ad3a3dc235a25af0fbcb9c421ba4f249b",
+            "step": "feb5e3040422d9d0f30c79028ed282be8bee0b6a054f1937c87110f1aa18ff98"
+          },
+          "source_form_sha256": "abca96c361e84cf3e87bd8773e152931c5eec09cb863d714b42e63f6af82cf8d"
+        },
+        "reordered": {
+          "paper_sha256": "6831becdc33a888ff6629433ea760b6e8d5f964aaa1d5d4832622c367dc149c2",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8f0e7513457fedb9d52f0a41f03601baf0b6348a0140e0a4964bc94cc30cf699",
+            "step": "2429eb74e92b53241b44bdf727b1f468e69d06d1b5882e2520f5e1553cde00c7"
+          },
+          "source_form_sha256": "6831becdc33a888ff6629433ea760b6e8d5f964aaa1d5d4832622c367dc149c2"
+        }
+      },
+      "method": "kp_prashna",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "kp_prashna"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-06",
+      "event_id": "F12-EU-06",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "e868400f4461e0360cf2c1102553208032cf9d1b0b32aaeb285bdf7d65e43232",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "747adcb7681c5f4301f71dd2877737816232b701086efcf96998eeaf2d824cf0",
+            "step": "c9a610b25b6db1611ceac5e58c1b6e35450b42897db251b1e53d6cfc42252dc9"
+          },
+          "source_form_sha256": "e868400f4461e0360cf2c1102553208032cf9d1b0b32aaeb285bdf7d65e43232"
+        },
+        "reordered": {
+          "paper_sha256": "0be85cfb81ff36d1d3a60510b20254afb5ea885d9defc9ae2a44413b4e4e635c",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "cb15b7b79da13fc0e790b4d2002ce5858162f4cfa2eb2cefc2f5573a531d26aa",
+            "step": "5faf8637a1081e42405e22e6ae44df812fdccf562f9fa695d99fb21e0cae3df7"
+          },
+          "source_form_sha256": "0be85cfb81ff36d1d3a60510b20254afb5ea885d9defc9ae2a44413b4e4e635c"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-73031CC076",
+      "event_id": "RU134-84034",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "9d8d2d4d9960490c3249c5b7f4eec8027d16a1d3b9d3653f3417b1de189a8e51",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "34f001343ddd320fefba60d3f34a258bd0dd011758c53160be6ccd4ea2490342",
+            "step": "7bafbbac8ef26e74b564686cc326cf33d57d9e41e661ddb768b815917ebece15"
+          },
+          "source_form_sha256": "216cc99efe40ab883b2703dc73ffcab7a89e2247f0cb7c9c9747882068ee91f9"
+        },
+        "reordered": {
+          "paper_sha256": "dc4bf283d4cfe743dca9ec5c3508c3b7a6c9c23097adc7efaec1cb3914eaff5f",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "05707747c93ce8a9f78254d47f8c7e47756168f6aa56008ceb32d80e501cf7eb",
+            "step": "b11215292fc2c6840f201137b7efed6b5ef7a6accbf9e943de190ccd9f515c10"
+          },
+          "source_form_sha256": "e926979f5ebdd63c9f0eb7cd3751e05b40ff5990b540ffa123ca74c10ec643b5"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12B0DA",
+      "event_id": "H12B0DA",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "44d351d7dba62129b456831b1a396a92c47ee3e0a0748fe103c93ca2b2b80de1",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "40c7dd895e559e4de93ef3923e13a14716d2c2ea0b88b758062835969cb77d61",
+            "step": "6daed1dc309ee4a5407142926be1d539e723bf7eb9e94fc4c7e0ade64dca162b"
+          },
+          "source_form_sha256": "44d351d7dba62129b456831b1a396a92c47ee3e0a0748fe103c93ca2b2b80de1"
+        },
+        "reordered": {
+          "paper_sha256": "65de17fca6a4d31d33fdfcef81a0cfc8fc26b2bfbd1a6be25184699bc5d39eab",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "ddd5840f0cf20f3298e37cb61822596bea6f85576ae854924a3703fc1e4fdb48",
+            "step": "b783fe19a97332a8346af4502e94912616dcbcc180bbbaa15cb52fa44fcbc6d3"
+          },
+          "source_form_sha256": "65de17fca6a4d31d33fdfcef81a0cfc8fc26b2bfbd1a6be25184699bc5d39eab"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D10-P03"
+      ],
+      "case_id": "F10-WD-004",
+      "event_id": "F10-WD-004",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "e5f776385b09b28d3fc281dfbe51bfab257b469c1d399fce2789c323f074ac10",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "9e968b3bc78ee47632b6d4f607e143daf56e11d768c45228a23363bee7fd1985",
+            "step": "502603ad0bff8b26357ec0e79840b49483a90cf34e32945870277ace7a2adf3d"
+          },
+          "source_form_sha256": "9ef154c1379aaa7d09aa77b5c0383ca48e2957dcafa906f002d07114d28a7621"
+        },
+        "reordered": {
+          "paper_sha256": "cf6ccd18965594b06c3bd61f65087398792df630ac27e621ead76d5e350ffc76",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "a77419b4b9b34abb3cc709775d6e84916c4197ef2dacc296d85674724c003602",
+            "step": "d3183c92a4c87489a53fd44a4130192088952deba8faa6b049b04031660dd495"
+          },
+          "source_form_sha256": "e6fa8f98e10a2973068e1a05a6ab1c35674526d37aa3688e0b0ee989e3481f5b"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-07",
+      "event_id": "F12-XLR-07",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "8577c5c98d14d2f640a682fc52b4864dba85c8c4b7064b302272a9afa2c30952",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "96a7666e592bbf676845f6c8dd3bfc5935c38d5e4d2df411e0367942ee70789e",
+            "step": "2d3b493fb12356b59db4e556f4b79cd2c6847bb31be9919eae6bc71773190586"
+          },
+          "source_form_sha256": "8577c5c98d14d2f640a682fc52b4864dba85c8c4b7064b302272a9afa2c30952"
+        },
+        "reordered": {
+          "paper_sha256": "1338436cb66d468a370973e13f5ad1759058a88cd46aa30d44a5b84ff454a159",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "0483d67daed8d91a9a8a17473b4827b9371ee740f2e872b7863234ef7fefdc17",
+            "step": "4851b5bfe1b18c1a057c132ffb5bba45787190537103ffc1f6fba63d598f0159"
+          },
+          "source_form_sha256": "1338436cb66d468a370973e13f5ad1759058a88cd46aa30d44a5b84ff454a159"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "english_yi",
+      "analysis_groups": [],
+      "case_id": "F11-YI-C02",
+      "event_id": "F11-YI-C02",
+      "evidence": "public_retrospective_of_own_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "2c0ebb8a4db125473146171294e31c60827fe2f2be0c29162d83311f07e0053b",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "d943d33fa203e2a2384778be0fa93da36d9f587624eddecacdc0348ffd95797a",
+            "step": "061f875fc76ef63ad0c12ed09b7e4034af5158ada15e46bbd53bdfb76a1eb231"
+          },
+          "source_form_sha256": "77c02860922e128bcef77fc5225e0c045add7653b67da6dc89ceffb5a39ef3d9"
+        },
+        "reordered": {
+          "paper_sha256": "b248c2491eb9bd429769af2eab1cf8c98bc62ac2e2cec80ca7f463f873e179f5",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b97b5adbb3ca5bc0a4a5bcd7ff107e74b524ba44627e230fbd46b981219235ea",
+            "step": "12cd625d1c87e2961dc3227fd307c414ec65b26be428bdec2dfcd0555ee12def"
+          },
+          "source_form_sha256": "be4fd9bb3cf72afa2515b8ddbe4e6792e09b38f1ebed04b0b6c5d3aacff5106c"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-03",
+      "event_id": "F12-EU-03",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "4311bbacb6d5c0b3b3208cb8e97f58e835ebc6d068d259b72efbde2ebe3ed63e",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "54963d0c9828415798ed57e2d0cc815de93ba39d2de7f98ae786d65c311ce183",
+            "step": "5e25a832f813bf3ed646f1ee5d16c6c39af375600d22f545d1bbd29c29276f04"
+          },
+          "source_form_sha256": "4311bbacb6d5c0b3b3208cb8e97f58e835ebc6d068d259b72efbde2ebe3ed63e"
+        },
+        "reordered": {
+          "paper_sha256": "066243e3b2eb797026c4ce367b1b15b849b70a1ba5b68555f126a09aedfddfad",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "297bc053ba7a074fe5b16ebeb30650618d4f6cc95c8d82f2d05070c34d3be5e9",
+            "step": "74974ab83d1a6bb81824b75bf3ee3f539dd49244ab4f4520892b77365777d083"
+          },
+          "source_form_sha256": "066243e3b2eb797026c4ce367b1b15b849b70a1ba5b68555f126a09aedfddfad"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-570511B53F",
+      "event_id": "RU134-7112",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "a3a671c0255bc92a64f272094d6518c474e7ab3a261751bb8f669a9423150886",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "7458f11692b2cea525e34121db56a23d970e780c75155309aeca6c812754ad0e",
+            "step": "28e712586ba6c4f063147044dbd282ff49e1cea8b22d7ced9c1c631f912dba2d"
+          },
+          "source_form_sha256": "7e44387f4b8591f20c498c47d3d4f54225d182e2becf0fb30e88ba1297f3af95"
+        },
+        "reordered": {
+          "paper_sha256": "c4672b50f27192316ff96c7907c5f0eaa7bb8815bef1910ce69e5d6b9a674d87",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "28b5de0a55de87eeac96811bc95cecefc2c751e4891d142d9821977d896cdab0",
+            "step": "d988fe77ed9501e4ee8277904202fcf800e0c63367fb2dfbbae49b2a3c2f4887"
+          },
+          "source_form_sha256": "c1d9b4a9737174c4a76195afb2dd8a88dbd391b054c1278d774d49cb98fa6e96"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12J984",
+      "event_id": "H12J984",
+      "evidence": "blind_forum_exercise",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "85c28522261ee81054a811e6f9337795b630afef71e115d99a51a07a5d261895",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "c2cd5c4cac4e47bab42f4540c8ba169ac659d5a74ad22642ad0745745ec3b9be",
+            "step": "cd640a1a737c727d2400a4d2e07f401613c9e530244df43ae5eafd523dcd209a"
+          },
+          "source_form_sha256": "85c28522261ee81054a811e6f9337795b630afef71e115d99a51a07a5d261895"
+        },
+        "reordered": {
+          "paper_sha256": "ba9fd81ca5f539b6d8db11472cf293a3fa3183a8eb89a21cbef76e8eb2b5226c",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "e50d7b71c23f5483a973895300036d1a1346018a422e397e8c6864a915287b81",
+            "step": "6cbea98b120eb8f9b0c557428619cc17b9672e6f0715bcf7814f4542a3171ce6"
+          },
+          "source_form_sha256": "ba9fd81ca5f539b6d8db11472cf293a3fa3183a8eb89a21cbef76e8eb2b5226c"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D10-P05"
+      ],
+      "case_id": "F10-WD-006",
+      "event_id": "F10-WD-006",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "9a2a44770b22c46ff1dbb1a9010a620b936a69ce2e1d67b5a9b8f359991e4ada",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "84e7ed09b1ad226a3b2cec423e22422ecfb5c2da124ef0cbc78dfb2cc048d507",
+            "step": "6f895e87b6e2e27bed66c69f92a6fa651e5e96893a2ac969fcd92ff9871b77ee"
+          },
+          "source_form_sha256": "48cc52b325298e30621686c4aad46ad178aef44738d208c0e808113bc93ada1d"
+        },
+        "reordered": {
+          "paper_sha256": "6da4ab463c991d2eba3745fe1c1142197d5b2e771c9bdc4624148a320587201b",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "0b682412ae4445017bbeb6294d574ce62a602ef93684a0aa25a811360cfb68f0",
+            "step": "cbb74f86e61ddc57b76b8b4548e5e46cee32b485a6ade598f3d72afeed9f3668"
+          },
+          "source_form_sha256": "f33d3d08bd6501235cccd1b90ae017c3627250a75889aeef7398e45dea444204"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-06",
+      "event_id": "F12-XLR-06",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "75595dabab04a1ff85307a1454504bc5d83fad427c116105ee14059293132bd3",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "211882e6f850bfadf0387cba4a6ea63b516a880ab93c495fabda3406784b19b3",
+            "step": "68c7f2f5c743977e1fc45a7d178a6e70372dde1fbeca7d20dde0c5b2f0ba873d"
+          },
+          "source_form_sha256": "75595dabab04a1ff85307a1454504bc5d83fad427c116105ee14059293132bd3"
+        },
+        "reordered": {
+          "paper_sha256": "69b6a38382ad982ceaf81d37c2c842ff75563cafb49a1b8f762eedce0cfba0e3",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "2d5d2d01aa1b6023851d24c49bc7110a1b5daec693bb4d9fbfd17f31904c7170",
+            "step": "85e8d151d9c23f151a651e170f3b90a4a47dba1078dadb5f5beebaccebdfddbc"
+          },
+          "source_form_sha256": "69b6a38382ad982ceaf81d37c2c842ff75563cafb49a1b8f762eedce0cfba0e3"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP02-428",
+        "respondent_group:5ch-iching:P12",
+        "host_group:5ch-iching:H08"
+      ],
+      "case_id": "J11-A449C02A",
+      "event_id": "J11-A449C02A",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "f308e76da3bf4634ca0c42341e8df87f1c8d2c2d4226e56c0ce65079fac4e5f1",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "065779709d4344288f81df07d7292df17be316ff116ea6d2953c768b9506195d",
+            "step": "09f6eb25fdbb9abd1c694bdee0a7c76b47a5d337a57f495caad3d26cdf2e03a7"
+          },
+          "source_form_sha256": "61452e255de01de70975e11be9970f7396ba46949e5f8987f281eee14d3f9a11"
+        },
+        "reordered": {
+          "paper_sha256": "b153bc380587e71f71e57c8ed4278303dd0423eeb593d0a8c5af8d7d99ced8be",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "75e91c45a7c05698448314510a7d22c423e8e78a982d9b173a714e3fbf2518d4",
+            "step": "0f15a91039d0f622cbb92a1bbefa0d3b73b50ec62bf5f926d554cdfd14dcbddc"
+          },
+          "source_form_sha256": "ee87b6561b2ec6eefc9691f8b3d6d4d5dbb34b72321763a470916df61102e890"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "europe",
+      "analysis_groups": [],
+      "case_id": "F12-EU-10",
+      "event_id": "F12-EU-10",
+      "evidence": "public_reader_or_querent_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "003eea1bdac8df8aaf5809178774dcafeafaa4992932913f07ffa9f78ff9bef4",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "885954c1f0f39617a5dbd0abd42c9f362a2e71696b9946c173f4a63ca5d451f4",
+            "step": "91946bcf4d68afd4b1761ad5702fb2ecf57540bda809fa0d37c20ed0a8449009"
+          },
+          "source_form_sha256": "003eea1bdac8df8aaf5809178774dcafeafaa4992932913f07ffa9f78ff9bef4"
+        },
+        "reordered": {
+          "paper_sha256": "1d846a2244070d7b25e5b1f41c532c70c4ac9cad7ae4423e0697c3cc561bc279",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "88d8d8b60416e2a15ffc0b007206fbed1c916446329673adf9c89ce59bc530c6",
+            "step": "58c0cfabeb989e8ea5ac5f07263944b87332b7933809509e28dff77bd117bfaa"
+          },
+          "source_form_sha256": "1d846a2244070d7b25e5b1f41c532c70c4ac9cad7ae4423e0697c3cc561bc279"
+        }
+      },
+      "method": "petit_lenormand",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "petit_lenormand"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC11-5C332228BC",
+      "event_id": "RU134-85317",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "e8c234df599541c817634e0d6a48d11529949c8ffdf3c2ad54ee06384f2d21f4",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "c808a31e59975b01831bec909bf2dcd55cced34f4274de2df5cbb08452af4257",
+            "step": "c30b80e9875507407e1713cc84a7d38ce4c8d27464f09c82ebfb718471719303"
+          },
+          "source_form_sha256": "5200ef637e504e384eec0c07151f2adc72867b111466387e8b325cf98bfaa41e"
+        },
+        "reordered": {
+          "paper_sha256": "5159bb97d8ccdea1fac9c8f20a8f9a6242de42b6e97370675add3f9ff7878ecd",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "406fa87835a2fb519cb6f36f9ac2ceb6d8c0e0edbf22fae08e02a6e98fc43c6c",
+            "step": "c5394122cb455aa135f066db7da08e6ef518ec41a70cca98c73652096c8b78a9"
+          },
+          "source_form_sha256": "139882e8b3474a684e24cf2505ae9a5f1a95567151edb7337a18592e28609997"
+        }
+      },
+      "method": "tarot",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H11E043",
+      "event_id": "H11E043",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "f08f683fb121c3ce7b6a1a6ec12e289d427e4a5152b3493bb85b9b468366476e",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "37743cc9a5fc745be9cef68f1c83a9eca6b3437cb0c0a777710a7da2c4ff1b2f",
+            "step": "6d3e757c373a277f9e1e2dc415052f7037caac2fcade4a9d174062d46fbe4d0e"
+          },
+          "source_form_sha256": "27a29a08a69a99d62aedf421ea0dd6b03d873fda1353329f959214162e1bf478"
+        },
+        "reordered": {
+          "paper_sha256": "22bddcb42590433443363f21c3d6ca7d8a091e9484a852d2416cd8269c7e3f04",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "a0987b41b4d392f881d4154073e44d23f3443b4987b006e58ab6bf56ad5b44ab",
+            "step": "1fdd094f976556ed8cd800d5325ca2df8c925cef1f8ab12e33d70f5148cb906d"
+          },
+          "source_form_sha256": "7e7ebb1135b2e9c5537d170eeb10ede468a779c322d35bc1e45a4d2b33dcfafb"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:D10-P07"
+      ],
+      "case_id": "F10-WD-008",
+      "event_id": "F10-WD-008",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "d166f7df80b767a89953f4220cd808f8354f37fb2870b3bce901c9ce16a9bcbc",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "f7b6a65117cb62934389e2e6232e3ba47125a78a7090f9a272e5366c08beb1a8",
+            "step": "eaf6f9f5ffd78a354e6ff0768b25b3ddd18f547ca14eefcbe651840bc0dc8949"
+          },
+          "source_form_sha256": "b77df279846c96d5cf652d3a6a4b0595b4675946262a5e224b0f0ad88e930d57"
+        },
+        "reordered": {
+          "paper_sha256": "1cdb6d0bf7191bd6e9b04f98d68e454d1c146cdd601e04838b4e6167a65bb8a8",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "8135278e81b69eb9664d1c1563abbd238973948a1adcc41470ed5008dc4fd817",
+            "step": "09717db1f71760fb7e21d9055a324f3c64108bf11d11584c57365c99a49c9b6c"
+          },
+          "source_form_sha256": "04a263a804d6e19410c7f8a4e19c05a3d666f5471a54a29e06d1280425f097c8"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "source_author:jiang-small-liuren:field12"
+      ],
+      "case_id": "F12-XLR-05",
+      "event_id": "F12-XLR-05",
+      "evidence": "author_retrospective",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "dcabfb98d3fd69a7ab1a16629e6d08ad0cdc979fb579a7b6f42f8c94d5e1bb8c",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "c6b6923261323c43da078b4a2663bd5ad2722f8ea70790c3062ae9ec3cd86e9f",
+            "step": "f327ab3437bcb9c60eeb28fe277de0d947ff80c7d39ec8f33d87bce4412359d5"
+          },
+          "source_form_sha256": "dcabfb98d3fd69a7ab1a16629e6d08ad0cdc979fb579a7b6f42f8c94d5e1bb8c"
+        },
+        "reordered": {
+          "paper_sha256": "18c5808f0b8123a535e54b62ecfba0c52411d7ae7b55c49e6e925dcba05d66b5",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "e3fcfa49fa879872601fdfd47586c18e4b75ed7ffbe547f065e51fb3f06ecd89",
+            "step": "4367380a9344cc7288e306c83ab8d5d26016a32f2e9dc2574d6c87e5eb464d15"
+          },
+          "source_form_sha256": "18c5808f0b8123a535e54b62ecfba0c52411d7ae7b55c49e6e925dcba05d66b5"
+        }
+      },
+      "method": "xiaoliuren_jiang",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "xiaoliuren_jiang"
+    },
+    {
+      "adjudication_group": "japan",
+      "analysis_groups": [
+        "session:5ch-iching:MP02-918",
+        "respondent_group:5ch-iching:R15",
+        "host_group:5ch-iching:P08"
+      ],
+      "case_id": "J11-E1A3B337",
+      "event_id": "J11-E1A3B337",
+      "evidence": "public_before_reveal",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "34104f3ec0a842d6d5c8f2c9e2c9a9755f0314b8e45c32a5b88187ea028d037b",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "92495d8ee72ec07dedf5c679802973e490f71544501597aba11c440683fda561",
+            "step": "958490ac4772520354447b6925d046fe6ab05e9cd9e1c0a1b5d77c220ecf2f7f"
+          },
+          "source_form_sha256": "d42dc74ca6e98d4feb52c363b1c384420ee4fd4a2c226c4369a0d76c07834f55"
+        },
+        "reordered": {
+          "paper_sha256": "75ca9040912e29c216085f5052942f49ced1333bda39264f0ca17d88fb55a1d5",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "c523a331f6edd74f241ecd6d72d6b050efeb6ee00f8ec8242d84ac6df5c675fc",
+            "step": "58865815e6670236f966aaefda6dcd179558421206eb4f094828c1cadda4b0d3"
+          },
+          "source_form_sha256": "6ad37789e5dc040a4a5820e4fb2c348a0ebfd7242cf7d88e69e6929e72465e8f"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-3273BA32C8",
+      "event_id": "RU134-83314",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "2898d9d9eafab7b7e49d7c3e1de6156852fe5ac885cc1b2d12689d90ed9bbd74",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "b38fd0fe0d1408fd487381330be7115b25f41a277f6ed4ccbf83d47020b1eaba",
+            "step": "c33d0faa544686b786483725bffe0ec4b51aa5c985b44335755a636149210c0a"
+          },
+          "source_form_sha256": "14a91bed8997268e756a8eb2d6f13202c98d99f2528ec5c192a96156b3b176d9"
+        },
+        "reordered": {
+          "paper_sha256": "e0c434292ab157d977524fc348d5ddef09ad337b73b0f778616c8f3064cd487f",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "910c6569ccb0e922631b6e50af8cd2ea60b3aa2250411ac2fb32a6ec6d8d7be3",
+            "step": "6a324b2fe6e3ed4abc4dc5ca36fe4f288f4d9ab461e628ddcaf2c281c6dcdcca"
+          },
+          "source_form_sha256": "875aef6f857e87c491f7ff2910f54864650330f795ddf030aced38f7ce2209ea"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    },
+    {
+      "adjudication_group": "astro",
+      "analysis_groups": [],
+      "case_id": "H12D529",
+      "event_id": "H12D529",
+      "evidence": "practice_archive",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "36a1a4384e84273413f89c5d9cc37151ff892d855ca8de97e32f27213060c000",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "a845e32ee9e225ee3fa9fd26e2b9602d9445dcd0497c707b3928f17e0e1447e9",
+            "step": "67ce733b562a6f5f356cfa147503ac5f4fd005ce802825fcfcfbbe086ef93a78"
+          },
+          "source_form_sha256": "36a1a4384e84273413f89c5d9cc37151ff892d855ca8de97e32f27213060c000"
+        },
+        "reordered": {
+          "paper_sha256": "465b79e2e6c79429ea55a5b443e3f658da09a85d9a7ecab3017cd66069874faf",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "9678d2441f785ca78c7376d796b88c9ad137db81623816a3767553a91c9672fc",
+            "step": "389ac2badae752cddb47eeb0857be751ac8a20dc625e3800eb76b65d18519ed1"
+          },
+          "source_form_sha256": "465b79e2e6c79429ea55a5b443e3f658da09a85d9a7ecab3017cd66069874faf"
+        }
+      },
+      "method": "western_horary",
+      "source_number": 12,
+      "source_release": "field-v0.12.0",
+      "view": "western_horary"
+    },
+    {
+      "adjudication_group": "rare",
+      "analysis_groups": [
+        "participant:destinynet:W09-G04"
+      ],
+      "case_id": "F10-WD-002",
+      "event_id": "F10-WD-002",
+      "evidence": null,
+      "forms": {
+        "baseline": {
+          "paper_sha256": "68af0ced2b501474d17adcf0e03c9b90ca6af5eafcb091381ea976ba93ea7109",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "8e4ddaff62cba7bbbe2ef25178ae5158c0ea819b8f0ef03d230c5023510d5846",
+            "step": "ddc416d962ee2b13557c679ae6c82a70660b3e919ee53b4e2c2aba985ca23b51"
+          },
+          "source_form_sha256": "1e30f57ca2d121e7566291706f1a71d8ca92bad6bdc19c674e5fdc6c82769f43"
+        },
+        "reordered": {
+          "paper_sha256": "808db40ff5498ddf59b7665118036fa8400f1921ba9baf384557ede447002a8b",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "06b2779bc22e79b7e6c5af76a0914b70f984e2dc528179c66880627be930b245",
+            "step": "ced4d2bc4e7d8499a73c10fe859372439f444b33b3773af1e9124bfc38817fa4"
+          },
+          "source_form_sha256": "801ce88b24bb8924ad29ce803ce165df7fa49de68936b05f9fe6eb8f4b9f50fb"
+        }
+      },
+      "method": "wordtell",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "测字"
+    },
+    {
+      "adjudication_group": "english_yi",
+      "analysis_groups": [],
+      "case_id": "F11-YI-R01",
+      "event_id": "F11-YI-R01",
+      "evidence": "public_opening_and_participant_feedback",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "948fe5afc6a02da4757c80bcd5370fe1b8419b36f5be65145c99b810fac2959c",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "39fd19491b69132f6804915a28b84399bb540bed0cfdfe15aa3c5a507762d27d",
+            "step": "bf654117a812ec929c8a8e0d9f6b96bf41f86537c6bb5f4559e368e12523c880"
+          },
+          "source_form_sha256": "6341be171c176094e7ea0e7058fd48db861a82f8f45e4e6c5f72659f7bae7663"
+        },
+        "reordered": {
+          "paper_sha256": "71b7cc279cc2072e131d7bdf8d620352ed532896a0f3f1631d54cda1660e320b",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "f9a25aecde7d3368c284bdb4ca8f78ba197f9f15f055dd63419d2e96e1040088",
+            "step": "fdc9adb9107387ce5f7582389396b2be8b2edaf0b72e7aac769629211ea1a288"
+          },
+          "source_form_sha256": "7ff902851bdbb3c84d5863eafccabee699410eb28fe46e37d07aa64ff15a080e"
+        }
+      },
+      "method": "yizhan",
+      "source_number": 11,
+      "source_release": "field-v0.11.0",
+      "view": "yizhan"
+    },
+    {
+      "adjudication_group": "cards",
+      "analysis_groups": [],
+      "case_id": "FC10-0C3FE822CC",
+      "event_id": "RU134-10620",
+      "evidence": "public_reader_then_outcome",
+      "forms": {
+        "baseline": {
+          "paper_sha256": "db64cb47b75f4c2642ae3d2da462fdc7afc3e28bd592a75fdee7849959527100",
+          "physical_form": "B",
+          "provider_requests": {
+            "astra": "b3153b33b472c467de0010506171df4fd94f3562485b65d8da85616f15d9925b",
+            "step": "d258627942acdcb07926845b4a4a1f6c968e64cad92a28d9abbfbdeb4db33ba7"
+          },
+          "source_form_sha256": "b04503f4e6cb35c8b0584bab5879484e64482ba364e81217fcad37846665fd6f"
+        },
+        "reordered": {
+          "paper_sha256": "cd7dd99cef001ffdab9fc1de179e4adef46a2ee313e5e28942cd622c65480bba",
+          "physical_form": "A",
+          "provider_requests": {
+            "astra": "7c7ed9f8da6f5eb7654b0b819df463d420b470335ee296b1b872916a0cd32b5d",
+            "step": "e207713857318c834b2d4794d3c443edaebd8f4d7929fb02764e46abaa74dc96"
+          },
+          "source_form_sha256": "0230076fde0ef995d4e66b2d3edda6015fb5c3df0e4d9c39e14f70e4b044e809"
+        }
+      },
+      "method": "tarot",
+      "source_number": 10,
+      "source_release": "field-v0.10.0",
+      "view": "tarot"
+    }
+  ]
+}

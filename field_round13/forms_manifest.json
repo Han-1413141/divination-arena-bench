@@ -1,0 +1,653 @@
+{
+  "counts_by_era": {
+    "modern": 44
+  },
+  "edition": "field-v0.13.0",
+  "horary_checks": {
+    "P13A13C": {
+      "max_ascendant_difference_arcsec": 0.0,
+      "max_cusp_difference_deg": 0.002346486,
+      "max_graha_difference_deg": 0.000911002,
+      "print_vs_program_different_fields": []
+    },
+    "P13B91K": {
+      "max_ascendant_difference_arcsec": 0.0,
+      "max_cusp_difference_deg": 9.0782e-05,
+      "max_graha_difference_deg": 0.000723504,
+      "print_vs_program_different_fields": []
+    },
+    "P13C57D": {
+      "max_ascendant_difference_arcsec": 0.0,
+      "max_cusp_difference_deg": 0.000504272,
+      "max_graha_difference_deg": 0.001516253,
+      "print_vs_program_different_fields": []
+    },
+    "W13A71D": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13B420": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13CFF4": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13E73C": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13F566": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13G1BD": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13H056": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13JCC9": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13K21A": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13LAC8": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13M3A7": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13N77E": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    },
+    "W13P460": {
+      "house_assignments_checked_against_source": 7,
+      "observed_house_systems": 1
+    }
+  },
+  "order_seed": "field-v0.13.0-option-order-1",
+  "rows": {
+    "F13-JK-08": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "37531e41597b24a3ce9b1592cc66b7d0990cee89450a492a2611009bf4c03e4c"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "jinkoujue",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "61205063ea07f4284d0f6a8069393e3f715cea6c931efacab4cf028a1d8b2af1"
+      }
+    },
+    "F13-JK-09": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "a27e9857f6194c9291bd57984cbb8c954dc3f1e5da2b52228d490dfaa278a1d5"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "jinkoujue",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "a86c614d05b56556cd19b5fd33690a20eaf42d035321bceaa3916459a2d8541a"
+      }
+    },
+    "F13-JK-10": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "42766b72235f1eddf134e89c7ef481e0e1502df6390861bbc8c94e4bc42663dc"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "jinkoujue",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "045f05dd38ef54c0e9d24dffc889da58d72bb90ffb967ca9e08a8c9becdb0516"
+      }
+    },
+    "F13-LEN-01": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "3737dc1c5656244c7da311d57193a596610693d7be56fa63783f0baa9f8e8372"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "303d9fdab76a873042636b5051e7a9e5624d38bc14e646303e40221b1254e8fa"
+      }
+    },
+    "F13-LEN-02": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "2bc1639aca069ceb180fa070ac4a1d4d3893120e07c9c406eedeaf423ca91c18"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "c1b561bd7e7474f1bb17cda000a7ba71d1f9b8ce54388cd5ca459472d7762143"
+      }
+    },
+    "F13-LEN-03": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "6c2438a29f4efe0233f623f6080772503277cd7c3ab93b532443a2a1a25f745d"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "c35d74e89ee3ef34d3a8ad291e5f81aad4d69777862792adaaf14efb184e4b1a"
+      }
+    },
+    "F13-LEN-04": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "adc661eff9cbaf3a92756a91aee1f5ab5b613acbdcb7288cbc075c0766597332"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "8b8d9feef36bc2e3808b69f133c39bf25826d0bb5fdf7ce36dcd0be80060d2b6"
+      }
+    },
+    "F13-LEN-05": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "20e1325f2cd3f965a9bd2a96243ddd2d468144662069b1ed65a92ee9c058b550"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "e0d56aab65df7071751d8029582da5cc7391a4d252af55ab7c247c12cf719d2f"
+      }
+    },
+    "F13-LEN-06": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "9dd35dc9bef123be6bf598d780355236065c71673c154ab7a3d69282b3d48d21"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "d1b4d4fda43e6358251da25c3b1b9a1df47befc5605e604db454ff00831648fc"
+      }
+    },
+    "F13-LEN-07": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "e0b4365d4062aeaf678a029b165908970232c34b7e624cbd1261088eac272085"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "88a85449cff2686c47ed4054bf747b1dc3040c7c67aebd77918aac40afbcbace"
+      }
+    },
+    "F13-LEN-08": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "182000a7c9d6d6c4f24bacb32478d6347534865bb2e3e2a9bca3a8d327b01746"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "e0869174cafa0957dc55185d6408fab4a26d47f6ffed282ad60ddc09d3e536d1"
+      }
+    },
+    "F13-LEN-09": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "eea074bdb4cb5af72f6aa9bb148f4c2fdfc3c5ae3fe2d3e2f10a2648771eb0ca"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "9ee8f37b588de70768e2e731e6f39248305ac50e39fd2e6f06b44332ed3b2cab"
+      }
+    },
+    "F13-LEN-10": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "3b008038216bad034a7094129a2a0bc2bd50d3eee74c5e459b9f4183049e5445"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "20f8540409b19fdfe0b79108eb6d8e2b5c6d5bae04e5f09b626d48f35a6467f8"
+      }
+    },
+    "F13-LEN-11": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "fccfa8373991be2bb77933659a4fee89cc863be9b56cfbee625f49bda61ebec6"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "3d0e6643e1d04d80afd2de8a186c4fa25e8833917a7fa083b5ec367adf596e94"
+      }
+    },
+    "F13-LEN-12": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "b031d3f12fb2389edb0e96277b84773f05dd588c7b4933cc940fb1fa40c6063c"
+      },
+      "era": "modern",
+      "group": "europe",
+      "method": "petit_lenormand",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "3fc074811b9daf8d230f4aa4f5ff277e264668491d33bc9d5dbcfc84d0b80239"
+      }
+    },
+    "F13-MH-04": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "d0a0fd6449661075a76a8825b21d2677e44290a27df74a8fe80f01ac05662523"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "meihua",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "76c02f6a3fa58ffaa2485adb80a3543bb3a10f1c5db2904f8f4133dc0844f3f4"
+      }
+    },
+    "F13-MH-05": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "739434f08ef3d60016f851458f14d7c5b05dfb479028ec6796fdb1263c63a037"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "meihua",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "6f85162b0f42011a5203ab40efa66ce95ebd0d95b8f7630bb4830c33b66248c3"
+      }
+    },
+    "F13-MH-06": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "fb4c5f8b58ad0fa6b8f61f21802653bcdcbac3d9f8be6878bd50c8e01dae0aed"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "meihua",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "760a80183d26bfe0cad13c0f9bf05b25df28697000f3676a55723315635933e0"
+      }
+    },
+    "F13-MH-07": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "1fd934020e2d6b7f50c97a80348dc83c95a716ebbd58abe24bda5f73024b3cb9"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "meihua",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "1fbc2c3b741605a2873f03f9ecd9207f1066a9fe7380e8565d3b915f9e14cc4a"
+      }
+    },
+    "F13-QM-01": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "48905f706b0026beda1b969f8bd1c9d62b595105c7341dadfff274e2e20dffd4"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "qimen",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "7890e3e46d628d6ca27717eb9f6060ba3ddb768e3330ab4bee12a5d5f1ecc964"
+      }
+    },
+    "F13-QM-02": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "debfc4e5bb189fcfa3d2d15cb2007173e431ba856e4e89ade0ee5601051aaf9d"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "qimen",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "c08bfb58d6db7339d188334d4388f5f56d716f632c371b0f601d62eac1869888"
+      }
+    },
+    "F13-QM-03": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "8c984c406ef19c4f6436b9fc1b0193434be162d4e444bdc3e56169d209374415"
+      },
+      "era": "modern",
+      "group": "rare",
+      "method": "qimen",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "a111fe0955bffbffeea14a9c1be025d446af786556b25768cb53281eb9a3a667"
+      }
+    },
+    "M13-R01": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "11c137ed23c23ccfec336d48db5efc5cdd46bd89922dea0ec560ef7d9a280fe1"
+      },
+      "era": "modern",
+      "group": "minority",
+      "method": "runes",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "d7a2da117985a7175c66e7c10b9c64d9dafe08f7ab9e6bffe26a1f08bbc3fcc2"
+      }
+    },
+    "M13-R02": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "94bee4b419fbba3fda3d405ccca86f2414dc6cafb199cdeb6fba81cef8fc7255"
+      },
+      "era": "modern",
+      "group": "minority",
+      "method": "runes",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "ade531104a0d3c27e1314c4b57ec86159656b7aeeb002f2aca93daef199c35a6"
+      }
+    },
+    "M13-S01": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "d6e8cfbb4a989ee54dfb27c6a878f9a8ea2281e8876638bde981bb6f564fb096"
+      },
+      "era": "modern",
+      "group": "minority",
+      "method": "symbolon",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "81991c577c5cb40db27d5bcf48ec1fc19ef849f784e21136288aa034ed7105fc"
+      }
+    },
+    "M13-S02": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "aead5394685313a55e6d5c711254d7231173b42f14189b60144903cfe704c075"
+      },
+      "era": "modern",
+      "group": "minority",
+      "method": "symbolon",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "ca7c3f929809835264dafa2175fc9530508e332a95d8f62c86ece0c02e37d30a"
+      }
+    },
+    "M13-S03": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "959d9cf2622008392356f5a01d65fe592bdf679b069df2616105d1960afde7a6"
+      },
+      "era": "modern",
+      "group": "minority",
+      "method": "symbolon",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "1b40d31295c8e662ea27ee57e2e03f3c9e71f3512c585e1282044d9fa9e59fc4"
+      }
+    },
+    "P13A13C": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "6492d458bc2673f93cd8b1b857ac30ff3b0d916f91c025fc88dc4a2857da6a94"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "kp_prashna",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "3ac79f53b5171652dc7831611fb84d9a3e7d08dc82250a145f303da2da2381dd"
+      }
+    },
+    "P13B91K": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "44fbee9774a59ae386fd0f188507938e7ccd3742c5e2cd6efbc916457880e2fa"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "kp_prashna",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "3de69849a2f66b4ea31305c925c3d86fa9b6e6c378f4386c03d275eb8300b274"
+      }
+    },
+    "P13C57D": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "e9ec98cae0882e0699641271090bb065723a76ebfd17c73ef430bb8e5ff897a7"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "kp_prashna",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "96fc69e0901ce6d8bc8fbac9c7a7daaedea7dc8c07cc1c9993750f484314fd70"
+      }
+    },
+    "RN-F13-01": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "7b4a04c8743340fb2cd949fe7e8db0520afb92416348ba3d440b7d6b549e29a5"
+      },
+      "era": "modern",
+      "group": "contests",
+      "method": "daliuren",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "e441e2b45619b19fe15906515b4e2aef8abb0099f056a574b856f2379b89724b"
+      }
+    },
+    "W13A71D": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "8cdfdba1510d6b210153ee982a39560f049462a4bf7a1ee666f7eafa507760a5"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "18701692034695770443abe8f3b25d1b3809e75684e12fe78dba0b9af1d6cbd3"
+      }
+    },
+    "W13B420": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "9327c5b30dce9f4e133ef31b5741dadfca8de4dccc56ac0b57529d0479f5a402"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "2b57c3f4e3d80cdc97e7e72d270ad57df5a27afe0d23087d157ed1b980cde3dc"
+      }
+    },
+    "W13CFF4": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "4d252f5238d594e1c951dd54c7cd482d45e827c7c9cd9a67517a8e41b0cc4b56"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "87e13bb238d5fc721a2bf618dee0411a0c579b6b3b70ad288acbc39cb170df11"
+      }
+    },
+    "W13E73C": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "d2640582422c4480c4232a2f6eafeff0f1111fc12360f65f39b2549086ac1972"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "d4d348ea6d1a8f6746ac2dc28b5f034c8a9d238236f7a94944f909a8fa3cf9b7"
+      }
+    },
+    "W13F566": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "35f42500b7301ba39299b4a67154656ef7fa67d40c6253fcd91e0db90e9d9c0a"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "5de434b5fab4ba9619e331657021dace564d71b7eae6b3c8afb85a5651050390"
+      }
+    },
+    "W13G1BD": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "efc94ed26615d56abe9236e3d708e962cabc55cf0d509ebfa1a4ddefa03a6d65"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "81ac3317667956077dcb725e60b0bc9354c6ffc1264a254514e99a9112d832be"
+      }
+    },
+    "W13H056": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "ec8d1310e46305b1fd5db516eac145bbb3efa39e541d966b609f23ace44a4c81"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "87cad53d6e51d54af73a7d84147a1fb769b6d52b3799442152bf0a79c9b75ba2"
+      }
+    },
+    "W13JCC9": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "cd1867aaa64ec55749c84ad4735d7e9ecdbf4ee79f391ade5a02c70f089866d2"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "356b19943cae29e29437566f6ff88bacbe537beaed14d88da751234ac8dc0fc9"
+      }
+    },
+    "W13K21A": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "f7fbabc2c751448486b617d24cffd074bf5690b3ed7bfc9c53e4b1f32185bbb2"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "7b8f677c7d81c350d576db040366c0eea9e162fd4c060f1bebc0e976f93ab0c7"
+      }
+    },
+    "W13LAC8": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "3774f74753afba08617c6cfe324c3043e217a253dcbe6b1dbc90f981b29a03e8"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "2f8c12ec7ca40eba3e763424fa15b40db8440f071e17894b6a603997dbcdd2c8"
+      }
+    },
+    "W13M3A7": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "5977b8b3f3e9e240b7cb41782ceaf32b0759a033b44cabea0143c0e940319835"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "aaa0ce51d689ad0ca9025c7bfa4f75faeb6a4c0d9f410c675c2a7e408974a49d"
+      }
+    },
+    "W13N77E": {
+      "baseline": {
+        "physical_form": "B",
+        "sha256": "601926b5e7dd22b6a61e5fffa9bee00b2686f6c14bab9b3736fe3646bdda2511"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "A",
+        "sha256": "636f7232755023f762179cfaae970d6e4f07dd6d91db178fa7b8b37b21b51375"
+      }
+    },
+    "W13P460": {
+      "baseline": {
+        "physical_form": "A",
+        "sha256": "51997d0ab5c8ccdb6567421f8079836b23aa0a68f7b431b0bbf46323d52d35a8"
+      },
+      "era": "modern",
+      "group": "astro",
+      "method": "western_horary",
+      "reordered": {
+        "physical_form": "B",
+        "sha256": "a4f6a6b3edaf9c221824fa75366b6b78e879e2d40fcca4a6ec9bd8a260f51ddc"
+      }
+    }
+  }
+}

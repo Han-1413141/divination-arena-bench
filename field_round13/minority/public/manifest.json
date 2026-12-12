@@ -1,0 +1,91 @@
+{
+  "cases": [
+    {
+      "era": "modern",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "A": {
+          "path": "forms/A/M13-R01.json",
+          "sha256": "f1088fc2c8c52795a3561d18cc7847f0bd87499e78d6b890207367197817f5e4"
+        },
+        "B": {
+          "path": "forms/B/M13-R01.json",
+          "sha256": "68fc967d20dac370946603cfce6199cf369d215b7fb115f3df6b34d83ea0cd1a"
+        }
+      },
+      "id": "M13-R01",
+      "method": "elder_futhark",
+      "year": 2011
+    },
+    {
+      "era": "modern",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "A": {
+          "path": "forms/A/M13-R02.json",
+          "sha256": "cad590ee5d452f84ebd2f84d75b8a4138bec4e27c0291d2298261f9c0c346049"
+        },
+        "B": {
+          "path": "forms/B/M13-R02.json",
+          "sha256": "ecd636ada971c486368799a1dba3ab5980b41c46bf15692ebdc27b8ffe7d0993"
+        }
+      },
+      "id": "M13-R02",
+      "method": "elder_futhark",
+      "year": 2011
+    },
+    {
+      "era": "modern",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "A": {
+          "path": "forms/A/M13-S01.json",
+          "sha256": "757b324bd14f6fd62f588167afffce6ad847df9606844a2befc8bfbd9fd87dd0"
+        },
+        "B": {
+          "path": "forms/B/M13-S01.json",
+          "sha256": "0ebb898dec0b8dd7ad18995d045d66838771df7c8f4280ea8341ca90b8ad574e"
+        }
+      },
+      "id": "M13-S01",
+      "method": "symbolon",
+      "year": 2015
+    },
+    {
+      "era": "modern",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "A": {
+          "path": "forms/A/M13-S02.json",
+          "sha256": "a734f1e7dca77a4511f52dcc49824ca6dccf778c834721072deea61ab71f3d53"
+        },
+        "B": {
+          "path": "forms/B/M13-S02.json",
+          "sha256": "d088f31646d77cdee5356629b11d12a49039dc4ecaa83b4a3d175db6e2e0de37"
+        }
+      },
+      "id": "M13-S02",
+      "method": "symbolon",
+      "year": 2015
+    },
+    {
+      "era": "modern",
+      "evidence": "public_reader_then_subject_feedback",
+      "forms": {
+        "A": {
+          "path": "forms/A/M13-S03.json",
+          "sha256": "dd65e11a37f2dff934a6811e2c7383e7aa0def3e9d939af5b29fe1bae132381d"
+        },
+        "B": {
+          "path": "forms/B/M13-S03.json",
+          "sha256": "b8bec4c77436435d19cd82168bdda9795b8148f5a92301e3303591290cc2887e"
+        }
+      },
+      "id": "M13-S03",
+      "method": "symbolon",
+      "year": 2015
+    }
+  ],
+  "edition": "field13-minority-1",
+  "judge_commitment": "5de6a03a7e74689cc686e40668abfc5809d1ca0810ef5b6b7b3a2b7357195a00"
+}
