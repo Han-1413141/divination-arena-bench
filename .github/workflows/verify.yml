@@ -19,6 +19,7 @@ jobs:
         working-directory: .
         run: |
           python3 -B -X utf8 bench.py verify
+          python3 -B -X utf8 -m unittest discover -s tests -p 'test_*.py' -v
           python3 -B -X utf8 bench.py prepare
           python3 -B -X utf8 bench.py find 六爻 --limit 3 > /dev/null
           python3 -B -X utf8 bench.py run questions/44/exam.py paper --case P079B2D --view native > /dev/null
