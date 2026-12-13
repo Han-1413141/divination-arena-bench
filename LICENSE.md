@@ -1,5 +1,7 @@
 # 权利说明
 
+[知识卷 3 的来源与使用范围](knowledge/edition3/SOURCES.md)区分公版原著、现代录文与重新编写的题目。
+
 [西班牙纸牌和同案法式牌的使用范围](field_round38/RIGHTS.md)列明两家论坛、回访记录和两种牌义材料。
 
 [知识卷 2 的来源与使用范围](knowledge/edition2/SOURCES.md)区分公版原著、现代录文与重新编写的题目。
