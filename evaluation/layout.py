@@ -111,7 +111,7 @@ def files():
         for parent, folders, names in os.walk(source, followlinks=False):
             folders[:] = sorted(x for x in folders if x not in FORBIDDEN and not x.startswith("."))
             for name in sorted(names):
-                if name.startswith(".") and name != ".gitattributes":
+                if name.startswith(".") and name not in {".gitattributes", ".gitignore"}:
                     continue
                 if name.endswith((".pyc", ".pem", ".key", ".sse", ".dpapi")):
                     continue
