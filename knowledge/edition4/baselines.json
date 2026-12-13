@@ -1,0 +1,50 @@
+{
+  "jinkoujue": {
+    "expected_if_longest": 0.24375,
+    "expected_if_shortest": 0.24375,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  },
+  "wordtell": {
+    "expected_if_longest": 0.24791666666666665,
+    "expected_if_shortest": 0.23958333333333334,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  }
+}
