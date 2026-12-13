@@ -1,0 +1,50 @@
+{
+  "jiaoshi_yilin": {
+    "expected_if_longest": 0.25416666666666665,
+    "expected_if_shortest": 0.24583333333333335,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  },
+  "zhancha": {
+    "expected_if_longest": 0.2833333333333333,
+    "expected_if_shortest": 0.24166666666666664,
+    "main": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "n": 40,
+    "reordered": {
+      "constant_a_accuracy": 0.25,
+      "hits_by_constant_letter": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "uniform_expectation": 0.25
+  }
+}

@@ -54,6 +54,8 @@ NAMES = {
     "ximo_star_marker_shefu": "皙墨星标射覆",
     "yizhan": "易占",
     "zhuge_shenshu": "诸葛神数",
+    "jiaoshi_yilin": "焦氏易林",
+    "zhancha": "占察木轮",
     "lingqi": "灵棋经",
     "taiyi": "太乙数",
     "yijing": "周易",
