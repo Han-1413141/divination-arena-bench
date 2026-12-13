@@ -196,6 +196,10 @@ jobs:
           python3 -X utf8 -B field_round38/verify.py
           python3 -X utf8 -B field_round38/open/verify.py
           python3 -X utf8 -B field_round38/roster.py
+      - name: Verify ten event outcomes, two independently recorded Qimen charts and both option orders
+        run: |
+          python3 -X utf8 -B field_round39/verify.py
+          python3 -X utf8 -B field_round39/open/verify.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
