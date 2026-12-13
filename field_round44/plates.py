@@ -25,7 +25,7 @@ ENGINE = (
     "method_support/kp_numbered.py", "method_support/world_charts.py", "method_support/world_vendor/astronomy_engine.py",
     "study_resources/outcome_groups.py", "study_resources/horary_field_support/structural.py", "study_resources/horary_comparison/guide.py"
 )
-CHOICE_BINDINGS = ("plates.py", "selection.json", "new/source_index.json", "reconstruction.json",
+CHOICE_BINDINGS = ("plates.py", "planet_latitudes.json", "selection.json", "new/source_index.json", "reconstruction.json",
                    *("../"+path for path in ENGINE))
 TIMING_BINDINGS = tuple("../"+path for path in CHOICE_BINDINGS)
 
@@ -36,6 +36,23 @@ def signed_distance(a, b):
 
 def read(name):
     return trial.read(HERE/name)
+
+
+@lru_cache(maxsize=1)
+def public_latitudes():
+    return read("planet_latitudes.json")
+
+
+def stable_latitudes(clock, indian, western):
+    # Astronomy Engine returns unrounded ecliptic latitudes. Re-evaluate on
+    # every platform and restore the exact public representation of each value.
+    lookup = clock["datetime"]+"|"+str(clock["latitude"])+"|"+str(clock["longitude"])
+    recorded = public_latitudes()[lookup]
+    require(set(recorded)==set(western["positions"]), "Unexpected latitude table")
+    for name, value in recorded.items():
+        for position in (indian["grahas"][name], western["positions"][name]):
+            require(abs(value-position["latitude_deg"]) < 1e-9, "Computed latitude differs")
+            position["latitude_deg"] = value
 
 
 def common_clock(inputs):
@@ -104,6 +121,7 @@ def calculate(encoded):
     when = common_clock(raw)
     result["prashna"] = prashna(when, estimate)
     result["western"] = horary(when, estimate)
+    stable_latitudes(when, result["prashna"]["chart"], result["western"]["chart"])
     return result
 
 
