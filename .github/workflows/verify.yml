@@ -200,6 +200,12 @@ jobs:
         run: |
           python3 -X utf8 -B field_round39/verify.py
           python3 -X utf8 -B field_round39/open/verify.py
+      - name: Verify Italian card layouts, both deck-specific rubrics and class-imbalance controls
+        run: |
+          python3 -X utf8 -B field_round40/verify.py
+          python3 -X utf8 -B field_round40/open/verify.py
+          python3 -X utf8 -B field_round40/piacentine/verify.py
+          python3 -X utf8 -B field_round40/baselines.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py

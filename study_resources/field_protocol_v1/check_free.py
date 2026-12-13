@@ -79,7 +79,7 @@ def test_offline_judges(panel, plan, path):
             request = f"{n}.request"
             receipt = f"{n}.receipt"
             (root / request).write_bytes(body)
-            (root / receipt).write_bytes(fixture("astra", n, "弃答" if n == 0 else "仅用于离线测试"))
+            (root / receipt).write_bytes(fixture("astra", n, "弃答" if n == 0 and panel.size > 1 else "仅用于离线测试"))
             rows.append(dict(case_id=case, provider="astra", view="native", request=request, receipt=receipt))
         def write(items):
             index.write_bytes(trial.canon(dict(rows=items, manifest_sha256=trial.sha(panel.manifest.read_bytes()))))
@@ -94,7 +94,7 @@ def test_offline_judges(panel, plan, path):
         require(inventory(receipts, panel.size)["closed"], "Not recovered")
         review = prepare_review(receipts, facts)
         roster = list(open_grade.packets(review))
-        require(len(roster) == panel.size - 1, "Lost or invented blind review")
+        require(len(roster) == panel.size - int(panel.size > 1), "Lost or invented blind review")
         exact = getattr(panel.adapter, "exact", lambda fact, text: None)
         fact_by_id = {fact["case_id"]:fact for fact in facts}
         deterministic, labels = {}, {}
@@ -113,7 +113,7 @@ def test_offline_judges(panel, plan, path):
         require(score_now(votes[:-1])["accuracy"] is None, "Released incomplete result")
         result = score_now(votes)
         require(result["correct"] == sum(labels.values()) and
-                result["accuracy"] == sum(labels.values())/panel.size and result["empty_or_abstained"] == 1,
+                result["accuracy"] == sum(labels.values())/panel.size and result["empty_or_abstained"] == int(panel.size > 1),
                 "Denominator changed")
         require(sum(r["n"] for r in result["splits"]["layer"].values())==panel.size and
                 result["splits"]["equally_weighted_cluster"]["count"]<=panel.size,"Grouping failure")
@@ -122,10 +122,15 @@ def test_offline_judges(panel, plan, path):
             contradict = {**labels, tag:not labels[tag]}
             reject(lambda: score_now(ballots(contradict)))
         reject(lambda: score_now([dict(votes[0], signature="invalid")] + votes[1:]))
-        (root / rows[1]["receipt"]).write_bytes(fixture("astra", 1, "已更改答案"))
+        (root / rows[-1]["receipt"]).write_bytes(fixture("astra", 1, "已更改答案"))
         reject(lambda: score_now(votes))
-        (root / rows[1]["receipt"]).write_bytes((root / rows[0]["receipt"]).read_bytes())
-        reject(read)
+        if panel.size > 1:
+            (root / rows[-1]["receipt"]).write_bytes((root / rows[0]["receipt"]).read_bytes())
+            reject(read)
+        else:
+            (root / rows[0]["receipt"]).write_bytes(fixture("astra", 0, "弃答"))
+            require(scored(panel, index, "astra", "native", path, {}, [], sample_verify, None)["correct"] == 0,
+                    "A blank one-item panel must score zero")
 
 def check_open(Panel, opening=None):
     panel = Panel()
