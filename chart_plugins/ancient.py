@@ -32,7 +32,10 @@ def _lingqi(inputs):
         _fields(inputs, ["counts_upper_middle_lower"])
         counts = [_number(x, 0, 4) for x in _sequence(inputs["counts_upper_middle_lower"], 3)]
         recorded = None
+    from .lingqi_table import reading
+
     return {
+        "reading": reading(counts),
         "counts_upper_middle_lower": counts,
         "unmarked_counts": [4 - v for v in counts],
         "recorded_marked_faces": recorded,

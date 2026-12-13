@@ -4358,8 +4358,8 @@
           "method": "lingqi_jing",
           "entry_point": "chart_plugins",
           "level": "partial",
-          "required": "上、中、下三组各四枚灵棋实投的0/1面，或分组阳面数",
-          "scope": "输出三组有字/无字面数与全覆状态。"
+          "required": "上、中、下三组各四枚灵棋实投的 0/1 面，或三组有字面数",
+          "scope": "按四库本正文核对 124 卦与全覆，给出卦名、象名、三才、空位、阴阳及所配方位。"
         }
       ],
       "scored_sets": [],
@@ -19592,8 +19592,8 @@
       },
       "level": "partial",
       "source": "chart_plugins/public_registry.json",
-      "requirements": "上、中、下三组各四枚灵棋实投的0/1面，或分组阳面数",
-      "scope": "输出三组有字/无字面数与全覆状态。"
+      "requirements": "上、中、下三组各四枚灵棋实投的 0/1 面，或三组有字面数",
+      "scope": "按四库本正文核对 124 卦与全覆，给出卦名、象名、三才、空位、阴阳及所配方位。"
     },
     "liuyao": {
       "entry_point": "chart_plugins",
