@@ -212,6 +212,13 @@ jobs:
         run: |
           python3 -X utf8 -B field_round41/verify.py
           python3 -X utf8 -B field_round41/open/verify.py
+      - name: Check numbered KP charts, exact calendar outcomes and sensitivity to parameter choices
+        run: |
+          python3 -X utf8 -B field_round42/verify.py
+          python3 -X utf8 -B field_round42/timing/verify.py
+          python3 -X utf8 -B field_round42/sensitivity.py
+          python3 -X utf8 -B field_round42/plates.py --case F43P016 --body Moon > /dev/null
+          python3 -X utf8 -B field_round42/plates.py --case F43P060 --house 5 > /dev/null
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py

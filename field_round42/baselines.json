@@ -1,0 +1,64 @@
+{
+  "binary": {
+    "all": {
+      "always_no": 16,
+      "always_yes": 20,
+      "balanced_accuracy_constant": 0.5,
+      "n": 36,
+      "uniform_expected_rate": 0.5
+    },
+    "french_exam_cluster": {
+      "always_no": 3,
+      "always_yes": 2,
+      "balanced_accuracy_constant": 0.5,
+      "n": 5,
+      "uniform_expected_rate": 0.5
+    },
+    "number_city_time": {
+      "always_no": 3,
+      "always_yes": 7,
+      "balanced_accuracy_constant": 0.5,
+      "n": 10,
+      "uniform_expected_rate": 0.5
+    },
+    "primary_except_french": {
+      "always_no": 13,
+      "always_yes": 18,
+      "balanced_accuracy_constant": 0.5,
+      "n": 31,
+      "uniform_expected_rate": 0.5
+    },
+    "rebuild": {
+      "always_no": 10,
+      "always_yes": 10,
+      "balanced_accuracy_constant": 0.5,
+      "n": 20,
+      "uniform_expected_rate": 0.5
+    },
+    "table": {
+      "always_no": 0,
+      "always_yes": 1,
+      "balanced_accuracy_constant": null,
+      "n": 1,
+      "uniform_expected_rate": 0.5
+    }
+  },
+  "calendar_month_n": 25,
+  "fixed_calendar_offset_hits": {
+    "0": 1,
+    "1": 8,
+    "12": 0,
+    "2": 5,
+    "3": 3,
+    "6": 2
+  },
+  "new_calendar_month_n": 24,
+  "new_fixed_calendar_offset_hits": {
+    "0": 1,
+    "1": 8,
+    "12": 0,
+    "2": 5,
+    "3": 3,
+    "6": 2
+  }
+}
