@@ -1,0 +1,75 @@
+[
+  {
+    "case_id": "F42K002",
+    "chart": {
+      "cut": null,
+      "layout": "中间为主题，左两张为过去，右两张为未来。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "roles": [
+        "过去",
+        "过去",
+        "主题",
+        "未来",
+        "未来"
+      ],
+      "rows": [
+        [
+          14,
+          28,
+          18,
+          2,
+          4
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "question": "问事人想了解今后一个月的工作进展。她有没有与管理人员交谈，等到相关决定的消息花了很久吗？"
+  },
+  {
+    "case_id": "F42K003",
+    "chart": {
+      "cut": null,
+      "layout": "先出两张，第三张补在右侧，第二行单张追问会面结果。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "rows": [
+        [
+          4,
+          3,
+          16
+        ],
+        [
+          28
+        ]
+      ],
+      "supplement": {
+        "columns": [],
+        "role": "追问会面结果"
+      },
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "question": "问事人快过生日了。生日当天，她与朋友通过哪两种方式联系？"
+  },
+  {
+    "case_id": "F42K005",
+    "chart": {
+      "cut": null,
+      "layout": "从左至右三张。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "rows": [
+        [
+          15,
+          7,
+          21
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "question": "问事人想了解接下来至二月底的日常变化。到她回帖时，接待来客和出门探亲这两件事各有无发生？"
+  }
+]

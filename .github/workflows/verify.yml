@@ -208,6 +208,10 @@ jobs:
           python3 -X utf8 -B field_round40/open/verify.py
           python3 -X utf8 -B field_round40/piacentine/verify.py
           python3 -X utf8 -B field_round40/baselines.py
+      - name: Check Kipper readings, physical card positions and follow-up order
+        run: |
+          python3 -X utf8 -B field_round41/verify.py
+          python3 -X utf8 -B field_round41/open/verify.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py

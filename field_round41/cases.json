@@ -1,0 +1,238 @@
+[
+  {
+    "case_id": "F42K001",
+    "chart": {
+      "cut": null,
+      "layout": "中间为主题，左两张为过去，右两张为未来。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "roles": [
+        "过去",
+        "过去",
+        "主题",
+        "未来",
+        "未来"
+      ],
+      "rows": [
+        [
+          30,
+          24,
+          22,
+          12,
+          23
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人目前单身。接下来一个月内会开始一段恋情吗？"
+  },
+  {
+    "case_id": "F42K004",
+    "chart": {
+      "cut": null,
+      "layout": "第一行由左至右，第二行的信为第四、五张的补牌。第一张背向第二张。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "relative_facing": [
+        1,
+        1,
+        2,
+        "back_to"
+      ],
+      "rows": [
+        [
+          2,
+          6,
+          9,
+          11,
+          32
+        ],
+        [
+          7
+        ]
+      ],
+      "supplement": {
+        "columns": [
+          4,
+          5
+        ],
+        "role": "补充末两张"
+      },
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人与一群人发生争执。到她首次回报时，双方达成谅解了吗？"
+  },
+  {
+    "case_id": "F42K006",
+    "chart": {
+      "cut": null,
+      "layout": "从左至右三张。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "rows": [
+        [
+          31,
+          18,
+          11
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人投了实习简历，专业与首选条件接近。到投递截止满一个月时，她收到录取通知了吗？"
+  },
+  {
+    "case_id": "F42K007",
+    "chart": {
+      "cut": null,
+      "layout": "按出牌次序，第一张逆位。",
+      "orientation_reported": "partial",
+      "qs": [],
+      "reversed_positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "rows": [
+        [
+          15,
+          9,
+          31
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人给一名男子发了消息。到她回帖时，最后一条消息得到回复了吗？"
+  },
+  {
+    "case_id": "F42K008",
+    "chart": {
+      "cut": null,
+      "layout": "由左至右，第二张逆位。",
+      "orientation_reported": "partial",
+      "qs": [],
+      "reversed_positions": [
+        [
+          1,
+          2
+        ]
+      ],
+      "rows": [
+        [
+          19,
+          5,
+          27
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人订了两本书，包裹在提问当周送到了吗？"
+  },
+  {
+    "case_id": "F42K009",
+    "chart": {
+      "cut": null,
+      "layout": "由左至右，第一张逆位。",
+      "orientation_reported": "partial",
+      "qs": [],
+      "reversed_positions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "rows": [
+        [
+          36,
+          7,
+          1
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人提交了奖学金申请。申请最终获批了吗？"
+  },
+  {
+    "case_id": "F42K010",
+    "chart": {
+      "cut": null,
+      "layout": "第一行三张，从左至右。第二行是补抽牌。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "rows": [
+        [
+          27,
+          32,
+          16
+        ],
+        [
+          10
+        ]
+      ],
+      "supplement": {
+        "columns": [],
+        "role": "另抽提示，不指定列"
+      },
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人替另一人询问。这一周会有人打电话通知对方去上班吗？"
+  },
+  {
+    "case_id": "F42K011",
+    "chart": {
+      "cut": null,
+      "layout": "由左至右三张。",
+      "orientation_reported": "unknown",
+      "qs": [],
+      "rows": [
+        [
+          36,
+          35,
+          17
+        ]
+      ],
+      "system": "kipper"
+    },
+    "method": "kipper",
+    "options": {
+      "A": "是",
+      "B": "否"
+    },
+    "question": "问事人想知道对方会不会在提问当天把钱给自己。当天收到这笔钱了吗？"
+  }
+]
