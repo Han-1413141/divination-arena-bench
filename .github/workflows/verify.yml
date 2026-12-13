@@ -221,6 +221,9 @@ jobs:
           python3 -X utf8 -B field_round42/sensitivity.py
           python3 -X utf8 -B field_round42/plates.py --case F43P016 --body Moon > /dev/null
           python3 -X utf8 -B field_round42/plates.py --case F43P060 --house 5 > /dev/null
+      - name: Verify Japanese I Ching challenges, cross-method readings and historical answer order
+        run: |
+          python3 -X utf8 -B field_round43/check_all.py
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py
