@@ -58,6 +58,7 @@ NAMES = {
 }
 # Each link names a specific selection. The registry also contains unused reserve events.
 HUNDRED = {
+    "kp_prashna": "field_round44/",
     "liuyao": "study_resources/tianji_strict_100/",
     "daliuren": "study_resources/daliuren_100/",
     "jinkoujue": "study_resources/native_jinkou_100/",

@@ -1,9 +1,9 @@
 # Divination Arena Bench · 赛事断事基准
 
 <!-- inventory -->
-现代实占按已核到的同案合并，共 **2,211 宗事件**，37 个原始术数标签中有 **16 个达到百宗**。另有 **476 道知识题**，分属 12 个知识科目。两类成绩分开报告。
+现代实占按已核到的同案合并，共 **2,214 宗事件**，37 个原始术数标签中有 **16 个达到百宗**。另有 **476 道知识题**，分属 12 个知识科目。两类成绩分开报告。
 
-最新两卷为[现代实占 field-v0.43.0](field_round43/) 与[知识卷 knowledge-v0.5.0](knowledge/edition5/)。
+最新两卷为[现代实占 field-v0.44.0](field_round44/) 与[知识卷 knowledge-v0.5.0](knowledge/edition5/)。
 <!-- /inventory -->
 
 **[按术数找题卷与准确率](OVERVIEW.md)** · [逐案来源](docs/modern100/registry/) · [原始观测和数据说明](raw_data/) · [使用权限](LICENSE.md) · [历次发布](RELEASE_HISTORY.md)

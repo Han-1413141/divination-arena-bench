@@ -224,6 +224,13 @@ jobs:
       - name: Verify Japanese I Ching challenges, cross-method readings and historical answer order
         run: |
           python3 -X utf8 -B field_round43/check_all.py
+      - name: Check three chart traditions at 100 matched times and places
+        run: |
+          python3 -X utf8 -B field_round44/verify.py
+          python3 -X utf8 -B field_round44/timing/verify.py
+          python3 -X utf8 -B field_round44/sensitivity.py
+          python3 -X utf8 -B field_round44/plates.py --case F50P003 --view western --house 9 > /dev/null
+          python3 -X utf8 -B field_round44/plates.py --case P23A497 --view prashna --house 3 > /dev/null
       - name: Verify the Vera Sibilla readings and the matched 100-event panel
         run: |
           python3 -X utf8 -B field_round28/verify.py

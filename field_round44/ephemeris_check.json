@@ -1,0 +1,28 @@
+{
+  "engine": "Swiss Ephemeris 2.10.03",
+  "mode": "Moshier; apparent, geocentric; UT",
+  "sample": 100,
+  "statistics_arcsec": {
+    "seven_body": {
+      "n": 700,
+      "median": 0.91116,
+      "maximum": 11.08372
+    },
+    "natural_kp_cusps": {
+      "n": 1200,
+      "median": 0.05342,
+      "maximum": 0.19126
+    },
+    "western_cusps": {
+      "n": 1200,
+      "median": 0.05213,
+      "maximum": 0.18785
+    },
+    "ascendant": {
+      "n": 100,
+      "median": 0.05048,
+      "maximum": 0.18043
+    }
+  },
+  "western_changes": []
+}
