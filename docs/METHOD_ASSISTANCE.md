@@ -34,7 +34,7 @@ paper = session.paper()
 first_pillar = session.lookup(["ten_gods", "pillars", 0])
 ~~~
 
-[原始固定百题](../forms/pilot100.json)与[附带释义的同题条件](../forms/assisted100.json)使用相同的案号、题号、事实目标与顺序。两份卷面的输入不同，须分别报告模型成绩。辅助版冻结清单可以用下列命令逐案重算。冻结清单本身不说明相应条件已经有模型交卷。
+[原始固定百题](../benchmarks/forms/pilot100.json)与[附带释义的同题条件](../benchmarks/forms/assisted100.json)使用相同的案号、题号、事实目标与顺序。两份卷面的输入不同，须分别报告模型成绩。辅助版冻结清单可以用下列命令逐案重算。冻结清单本身不说明相应条件已经有模型交卷。
 
 ~~~sh
 python -B verify_assisted.py
@@ -43,10 +43,10 @@ python -B verify_assisted.py --all
 
 ## 新术数及共用资料
 
-[按方法登记的目录](../method_support/catalog.json)可按术名、异体字、体系、流派或目录 ID 检索。每条记录给出所需输入、应预排的字段、适合给模型的资料、可检验的事实、已实现程序和实际题卷。目录也单列书目、仪式、资料类型等记录。公共程序及其输入和版本限制由对应模块载明。
+[按方法登记的目录](../charts/method_support/catalog.json)可按术名、异体字、体系、流派或目录 ID 检索。每条记录给出所需输入、应预排的字段、适合给模型的资料、可检验的事实、已实现程序和实际题卷。目录也单列书目、仪式、资料类型等记录。公共程序及其输入和版本限制由对应模块载明。
 
 同一个事实可在不同术数间共用。适用条件由具体方法决定。例如原来记录的四柱及十神可按其真实时间角色复用，单凭这组四柱不能得到当事人当时实际抽到的牌。原始卦值和动爻齐全时，可按已有程序产生几个同卦视图。统计同案对照时，各方法用各自的准确率分母，同一件事保持同一分组。
 
 组织者使用 method_intake.py prepare 方法名 资料文件 检查输入。每个观测应有本案编号、事前可用时间、许可用于哪个方法的哪个字段、资料定位和可向受试者展示的值。多个方法可引用同一观测编号。未提供的具体字段列在 missing_fields；资料齐备后，再调用相应流派的计算或原盘整理程序。可识别的个人资料由整理者在进入题库之前处理，人工核过的原始证据另存。
 
-[逐门分组目录](../method_support/术数分组目录.md) · [中国事件盘](../method_support/event_family_sources.md) · [日本同卦排盘](../jp_views/README.md) · [出生资料与铁板版本](../birth_support/README.md) · [西洋占星、符文和地占](../method_support/world_charts_sources.md) · [亚洲民俗及历法](../method_support/recorded_practices.md) · [非洲、美洲及大洋洲传统](../other_traditions_sources.md)
+[逐门分组目录](../charts/method_support/术数分组目录.md) · [中国事件盘](../charts/method_support/event_family_sources.md) · [日本同卦排盘](../benchmarks/jp_views/README.md) · [出生资料与铁板版本](../charts/birth_support/README.md) · [西洋占星、符文和地占](../charts/method_support/world_charts_sources.md) · [亚洲民俗及历法](../charts/method_support/recorded_practices.md) · [非洲、美洲及大洋洲传统](../sources/other_traditions_sources.md)

@@ -16,11 +16,11 @@
 
 **供盘与查阅。** 原答写明的主符、补符和所列的其他相关符序均保留，符的角色、顺序与方向独立记录。未标朝向的符保留未标状态。诗节主题供查阅，相应字段标明取自古英语符文诗。原盘确实列出 Wyrd，源帖没有给出该符的形状或独立解释，程序保留该名及所在位置。模型取得单案结构化盘和参考资料，现场问答中的非必要私人信息不进入单案。
 
-**抽样分组。** [本卷分组](../forms/v18_source_blocks.json)列明题主及供盘读符者。默认在同层保留同一供盘者的完整题组；排除既发案例时还核对[跨卷的匿名账号角色](../forms/v18_rune_roles.json)。六位问事人中一位兼任读符者，本批共七个可核账号。按原帖的数字账号与先前三道问事核对，没有账号重合。旧版其他实物、牌阵练习中可定位同一账号扮演过题主、供盘者或普通答手。跨卷分组据实保留这些角色，未显示相同账号的案例仍可能有其他联系。
+**抽样分组。** [本卷分组](../benchmarks/forms/v18_source_blocks.json)列明题主及供盘读符者。默认在同层保留同一供盘者的完整题组；排除既发案例时还核对[跨卷的匿名账号角色](../benchmarks/forms/v18_rune_roles.json)。六位问事人中一位兼任读符者，本批共七个可核账号。按原帖的数字账号与先前三道问事核对，没有账号重合。旧版其他实物、牌阵练习中可定位同一账号扮演过题主、供盘者或普通答手。跨卷分组据实保留这些角色，未显示相同账号的案例仍可能有其他联系。
 
 **权利和训练污染。** 本库仅发布研究团队重写的匿名题目、短符名及序位和自编参考材料。未取得原站帖子、图片和符号图标的开放再分发权。逐案原帖及回访、持有者评分册和用于核对承诺的随机值均留在隔离的研究目录。原帖公开，可能进入训练资料。本版未对这八项调用模型。
 
-[完整题盘](../supplements/runes-followup/manifest.json) · [单案辅助输入摘要](../supplements/runes-followup/assisted_inputs.json) · [与其他分卷分列的人类原答统计](../results/international_human_reference.json)
+[完整题盘](../questions/contests/supplements/runes-followup/manifest.json) · [单案辅助输入摘要](../questions/contests/supplements/runes-followup/assisted_inputs.json) · [与其他分卷分列的人类原答统计](../results/international_human_reference.json)
 
 ~~~powershell
 python -B bench.py --root supplements/runes-followup verify

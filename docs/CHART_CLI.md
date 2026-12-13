@@ -12,7 +12,7 @@ python -X utf8 -B chart.py list jiaobei
 python -X utf8 -B chart.py list name_wuge
 ```
 
-方法只有一个实现时可以省略 `--provider`。有多个实现时，指定清单列出的完整 `entry_point`。例如 `jiaobei` 的 `chart_plugins` 给出每一投的筊形，`method_support.recorded_practices` 还提供该版的核定资料。不同实现可以要求不同输入，程序按选定实现处理一次；一种版式拒收数据时，命令直接返回该异常。[程序目录](../method_support/catalog.json)
+方法只有一个实现时可以省略 `--provider`。有多个实现时，指定清单列出的完整 `entry_point`。例如 `jiaobei` 的 `chart_plugins` 给出每一投的筊形，`method_support.recorded_practices` 还提供该版的核定资料。不同实现可以要求不同输入，程序按选定实现处理一次；一种版式拒收数据时，命令直接返回该异常。[程序目录](../charts/method_support/catalog.json)
 
 ## 出盘与查字段
 
@@ -33,9 +33,9 @@ python -X utf8 -B chart.py query jiaobei --provider chart_plugins --input blocks
 
 ## 使用原程序的单案资料
 
-- `birth_support` 接受原生单案登记，含 `case_id`、`information_cutoff` 与带时间、来源、用途许可的 `observations`。例如 `python -X utf8 -B chart.py build name_wuge --provider birth_support --input birth_support/examples/synthetic_case.json`。缺少可使用的观测时，原生 `missing_input` 状态保存在 `result`。部分程序的公历历算需要原目录指明的依赖。[生辰资料说明](../birth_support/README.md)
-- `reference_cards` 接受原发行的单案牌阵；单张可给 `{"name":"The Fool","orientation":"reversed"}`，可选 `deck`。例如 `python -X utf8 -B chart.py build petit_lenormand --provider reference_cards --input editions/lenormand-ranked/data/petit_lenormand/LNE5CA038C26.json`。原案提供牌系时须与所选方法一致，牌义保存在 `result.by_question`，单张释义则直接保存在 `result`。[牌义与版式说明](../reference_cards/README.md)
-- `kremna_five_astragals` 接受 `{"witness":"IK Central Pisidia 5","faces":[6,1,1,4,1]}`。本例实际投序保存在 `result.observed_faces`，查 `edition_entry / section` 得碑文条次 `XI`。查不到已核条目时仍给点数、组合及当前的收录状态。[克雷姆纳版本说明](../method_support/astragal_sources.md)
+- `birth_support` 接受原生单案登记，含 `case_id`、`information_cutoff` 与带时间、来源、用途许可的 `observations`。例如 `python -X utf8 -B chart.py build name_wuge --provider birth_support --input birth_support/examples/synthetic_case.json`。缺少可使用的观测时，原生 `missing_input` 状态保存在 `result`。部分程序的公历历算需要原目录指明的依赖。[生辰资料说明](../charts/birth_support/README.md)
+- `reference_cards` 接受原发行的单案牌阵；单张可给 `{"name":"The Fool","orientation":"reversed"}`，可选 `deck`。例如 `python -X utf8 -B chart.py build petit_lenormand --provider reference_cards --input editions/lenormand-ranked/data/petit_lenormand/LNE5CA038C26.json`。原案提供牌系时须与所选方法一致，牌义保存在 `result.by_question`，单张释义则直接保存在 `result`。[牌义与版式说明](../charts/reference_cards/README.md)
+- `kremna_five_astragals` 接受 `{"witness":"IK Central Pisidia 5","faces":[6,1,1,4,1]}`。本例实际投序保存在 `result.observed_faces`，查 `edition_entry / section` 得碑文条次 `XI`。查不到已核条目时仍给点数、组合及当前的收录状态。[克雷姆纳版本说明](../charts/method_support/astragal_sources.md)
 
 Python 直接调用如下。多版本的方法仍须给 `provider`。
 

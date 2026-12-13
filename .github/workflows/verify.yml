@@ -5,6 +5,9 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: evaluation/.runtime
     steps:
       - uses: actions/checkout@v4
         with:
@@ -12,6 +15,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check public navigation and prepare the original edition paths
+        working-directory: .
+        run: |
+          python3 -B -X utf8 bench.py verify
+          python3 -B -X utf8 bench.py prepare
       - name: Install pinned calendar dependency for reconstruction
         run: python3 -m pip install -r chart_plugins/requirements.txt
       - name: Verify isolated knowledge papers, position swaps and receipt integrity
@@ -296,7 +304,6 @@ jobs:
         run: |
           python3 -B -m chart_plugins verify
           python3 -B -m chart_plugins.verify_lingqi
-          python3 -X utf8 -B overview.py
           python3 -B birth_support/verify.py
           python3 -B -m chinese_special_v13 verify
       - name: Verify the frozen 100-question pilot
@@ -312,27 +319,27 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: 55fd831a0e204de301204a2db7f684be36dda8a1
-          path: historical-releases/v14
+          path: evaluation/.runtime/historical-releases/v14
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           ref: 5bdc487cd7e28e43fe6bbff2d9b88ecc7512b098
-          path: historical-releases/v15
+          path: evaluation/.runtime/historical-releases/v15
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           ref: ba8aa519f5b63fcbf8d998d2384e0a42e6d073ea
-          path: historical-releases/v13
+          path: evaluation/.runtime/historical-releases/v13
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           ref: cf37d5a24550623b41c18bd4f0495b41f54d57ed
-          path: historical-releases/v16
+          path: evaluation/.runtime/historical-releases/v16
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           ref: 7d99066b711bcdc3ed6c3e2f6d154b55739d7126
-          path: historical-releases/v17
+          path: evaluation/.runtime/historical-releases/v17
           persist-credentials: false
       - name: Reproduce current and frozen clustered papers
         run: |

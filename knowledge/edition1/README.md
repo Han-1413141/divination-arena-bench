@@ -14,7 +14,7 @@
 
 ## 冻结、隔离与运行
 
-在仓库根目录或独立发布包解压目录使用 Python 3.12。日常出卷、离线验证和程序基线只需标准库。验签使用 [固定版本](../../field_round27/requirements-review.txt)。
+在仓库根目录或独立发布包解压目录使用 Python 3.12。日常出卷、离线验证和程序基线只需标准库。验签使用 [固定版本](../../questions/27/requirements-review.txt)。
 
 ```sh
 python -X utf8 -B knowledge/edition1/verify.py

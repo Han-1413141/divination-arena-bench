@@ -1,13 +1,11 @@
 cff-version: 1.2.0
-message: "Cite the tagged dataset release and the source competitions identified in the data card."
-title: "Divination Arena Bench"
+message: "Please cite the exact field or knowledge release tag you used and acknowledge the original archives credited in the data card."
+title: "Divination Arena Bench · AI 占卜基准集与占卜题库"
 type: dataset
 authors:
   - name: "Divination Arena Bench contributors"
-version: 1.8.0
-date-released: 2026-12-11
 repository-code: "https://github.com/Han-1413141/divination-arena-bench"
-abstract: "Historical event-outcome questions with supplied divination charts and separately documented human references. The competition editions and supplementary sets distinguish named winners, ordinary readers, card or hexagram provenance, and changes in available clues."
+abstract: "A multilingual question bank and AI benchmark for divination. It pairs documented outcomes with precomputed charts and card references, records human competition baselines when available, and evaluates text-based knowledge in separate editions."
 keywords:
   - "benchmark"
   - "divination"

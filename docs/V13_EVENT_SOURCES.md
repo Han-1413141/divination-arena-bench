@@ -4,8 +4,8 @@ v1.3 收录 11 个有公开揭晓和历史人答的事件，每案计一项。�
 
 | 附卷 | 题目从哪里来 | 历史人答 |
 |---|---|---|
-| [大六壬射覆](../supplements/daliuren-recorded/manifest.json) | [元亨利贞国际站「六壬神课」版](https://www.yuanhenglizhen.com/forum-24-1.html)，2023 年的九则原发活动。题主公布文字课式、候选项，事后在同一帖揭晓 | 每帖取最早一份含明确选择且可按题面判分的回帖。六个账号共九份，答对 3/9；没有赛事名次 |
-| [西洋卜问占星](../supplements/western-horary/manifest.json) | [AstroPro 与 Mark Rusborn 工作室的赛事档案](https://astropro.ru/abitva/)，2011 年的两轮真实个案回顾。俄语档案保留出题、选手原答、办赛方公布的事实和最后名次 | 第二名和第三名各有两份赛前原答，按本卷事实评分各为 1/2。办赛方未授予第一名 |
+| [大六壬射覆](../questions/contests/supplements/daliuren-recorded/manifest.json) | [元亨利贞国际站「六壬神课」版](https://www.yuanhenglizhen.com/forum-24-1.html)，2023 年的九则原发活动。题主公布文字课式、候选项，事后在同一帖揭晓 | 每帖取最早一份含明确选择且可按题面判分的回帖。六个账号共九份，答对 3/9；没有赛事名次 |
+| [西洋卜问占星](../questions/contests/supplements/western-horary/manifest.json) | [AstroPro 与 Mark Rusborn 工作室的赛事档案](https://astropro.ru/abitva/)，2011 年的两轮真实个案回顾。俄语档案保留出题、选手原答、办赛方公布的事实和最后名次 | 第二名和第三名各有两份赛前原答，按本卷事实评分各为 1/2。办赛方未授予第一名 |
 
 ## 大六壬的原课和人答
 

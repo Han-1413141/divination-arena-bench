@@ -1,77 +1,32 @@
-knowledge/edition5/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-knowledge/edition4/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-knowledge/edition3/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-knowledge/edition2/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-knowledge/edition1/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
 * text=auto eol=lf
 **/data/** -text
-data/** -text
+questions/contests/data/** -text
 **/manifest.json -text
-manifest.json -text
-forms/** -text
-paired/**/*.json -text
-paired/*.json -text
-components/*.jsonl -text
-jp_views/**/*.json -text
-jp_views/*.json -text
-chinese_special_v13/** -text
-asia_records_next/** -text
-object_records_next/** -text
-chinese_records_next/** -text
-method_support/world_records_next/** -text
-translations/**/*.json -text
-sampling/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
-chinese_final_observations/** -text
-regional_final_observations/** -text
-prashna_pairs/** -text
-supplements/west-african-geomancy/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+questions/contests/manifest.json -text
+benchmarks/forms/** -text
+benchmarks/paired/**/*.json -text
+benchmarks/paired/*.json -text
+charts/components/*.jsonl -text
+benchmarks/jp_views/**/*.json -text
+benchmarks/jp_views/*.json -text
+charts/chinese_special_v13/** -text
+charts/asia_records_next/** -text
+charts/object_records_next/** -text
+charts/chinese_records_next/** -text
+charts/method_support/world_records_next/** -text
+sources/translations/**/*.json -text
+benchmarks/sampling/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+charts/chinese_final_observations/** -text
+charts/regional_final_observations/** -text
+benchmarks/prashna_pairs/** -text
+questions/contests/supplements/west-african-geomancy/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 
-community_cases/** -text
-field_followups/** -text
-field_round3/** whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+questions/community/** -text
+questions/02/** -text
 
-era_sets/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-study_resources/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+benchmarks/era_sets/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+benchmarks/study_resources/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
 docs/field03-evidence/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round4/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
 docs/modern100/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round5/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round6/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round7/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round8/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round9/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round10/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round11/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round12/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round13/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round14/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round15/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round44/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round43/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round42/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round41/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round40/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round39/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round38/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round37/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round36/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round35/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round34/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round33/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round32/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round31/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round30/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round29/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round28/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round27/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round26/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round25/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round24/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round23/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round22/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round21/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round20/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round19/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round18/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round17/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
-field_round16/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+knowledge/edition*/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab
+questions/[0-9][0-9]/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,space-before-tab

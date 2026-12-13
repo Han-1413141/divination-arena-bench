@@ -15,7 +15,7 @@
 
 ## 运行与判分
 
-使用 Python 3.12 或 3.13，在仓库或发布包根目录运行。一般出卷与验证只用标准库。正式验签使用[依赖清单](../../field_round27/requirements-review.txt)。
+使用 Python 3.12 或 3.13，在仓库或发布包根目录运行。一般出卷与验证只用标准库。正式验签使用[依赖清单](../../questions/27/requirements-review.txt)。
 
 ```sh
 python -X utf8 -B knowledge/edition5/verify.py
