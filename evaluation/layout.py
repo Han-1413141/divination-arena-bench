@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import posixpath
 from pathlib import Path, PurePosixPath
 import re
 import shutil
@@ -13,12 +14,9 @@ LAYOUT = json.loads((Path(__file__).with_name("paths.json")).read_bytes())
 INVERSE = sorted(((v, k) for k, v in LAYOUT.items()), key=lambda x: len(x[0]), reverse=True)
 CACHE = ROOT / "evaluation" / ".runtime"
 FORBIDDEN = {"__pycache__", ".git", ".venv", "_private", "private", "judge", "secrets", "runs"}
-# These two signed text references predate the public folder layout.
-# The relative links in the runnable edition are part of its integrity checks.
-HISTORICAL_LINKS = {
-    "era_sets/contest100/README.md": {"../../../sources/raw_data/": "../../raw_data/"},
-    "sampling/README.md": {"../../docs/": "../docs/"},
-}
+# Old archives also contain local copies of a top-level licence.
+LICENSE_COPIES = {"field_followups/tianji/engine/LICENSE.md",
+                  "field_round3/runtime/LICENSE.md", "field_round3/tianji/engine/LICENSE.md"}
 
 
 def safe(value):
@@ -53,9 +51,46 @@ def legacy_path(public: str) -> str | None:
 
 
 def restored_markdown(name: str, raw: bytes) -> bytes:
-    for now, previous in HISTORICAL_LINKS.get(name, {}).items():
-        raw = raw.replace(("]("+now).encode(), ("]("+previous).encode())
-    return raw
+    """Translate local navigation back to the layout used in signed edition files."""
+    folder = posixpath.dirname(public_path(name))
+    previous = posixpath.dirname(name) or "."
+
+    def replace(match):
+        href = match[1]
+        if href.startswith(("#","/")) or ":" in href:
+            return href
+        path, marker, fragment = href.partition("#")
+        if not path:
+            return href
+        relative = posixpath.normpath(posixpath.join(folder, path))
+        if relative in (".","..") or relative.startswith("../"):
+            return href
+        target = legacy_path(relative)
+        if target is None:
+            return href
+        # Two long-running indexes switched from root-relative to local links at batch 21.
+        before_link = match.string[match.string.rfind("\n", 0, match.start()) + 1:match.start()]
+        if name in LICENSE_COPIES:
+            location = target.removeprefix("field_round3/runtime/")
+        elif name == "docs/WEST_AFRICAN_GEOMANCY.md" and target == "docs/CHART_CLI.md":
+            location = "../" + target
+        elif (name == "docs/modern100/README.md" and target == "docs/modern100/registry"
+              and not re.search(r"questions/(?:1\d|2[01])/", before_link)):
+            location = "../../" + target
+        elif (name == "study_resources/README.md" and target.startswith("study_resources/")
+              and re.search(r"questions/(?:2[2-9]|3[01])/|^\[西比拉牌百题\]", before_link)):
+            location = "../" + target
+        elif name=="field_editions/japan-zhucha/RIGHTS.md" and target=="LICENSE.md":
+            location = "../LICENSE.md"
+        elif name=="study_resources/qimeng_100/README.md" and target=="LICENSE.md":
+            location = "../modern100_paired/RIGHTS.md"
+        elif name.startswith("field_round3/runtime/method_support/") and target.startswith("method_support/"):
+            location = target.partition("/")[2]
+        else:
+            location = posixpath.relpath(target,previous)
+        return location + ("/" if path.endswith("/") else "") + marker + fragment
+
+    return re.sub(r"(?<=\]\()([^()\n]+)(?=\))",replace,raw.decode("utf8")).encode("utf8")
 
 
 def files():
@@ -123,7 +158,7 @@ def prepare(destination: Path = CACHE, *, refresh: bool = False) -> Path:
                 continue
         target.parent.mkdir(parents=True, exist_ok=True)
         with NamedTemporaryFile(dir=target.parent, delete=False) as temp:
-            if name in HISTORICAL_LINKS:
+            if name.endswith(".md"):
                 temp.write(restored_markdown(name, path.read_bytes()))
             else:
                 with path.open("rb") as stream:
