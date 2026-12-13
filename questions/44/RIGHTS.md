@@ -1,6 +1,8 @@
 # KP 百题的题源、版本和许可
 
-每案的原始事实、参数及网址分别列在[二选题索引](source_index.json)和[时间题索引](timing/source_index.json)。[选样表](selection.json)的 `carried_over` 项按仓库根目录记录原卷路径、原案号与文件摘要。各版沿用同一事件号。公开网页上的文章有作者权利，来源索引只供查证。
+每案的原始事实、参数及网址分别列在[二选题索引](source_index.json)和[时间题索引](timing/source_index.json)。[选样表](selection.json)的 `carried_over` 项记录原卷路径、原案号与文件摘要。路径沿用发布时的目录结构，在仓库根目录运行 `python -X utf8 -B bench.py where field_round36/cases.json` 可查到现位置。来源索引供核查使用，原文权利归原作者。
+
+跨版本去重时，用原案号 `case_id` 匹配[全库登记表](../../docs/modern100/registry/events.jsonl)的 `case_ids`，再按登记表中的 `event_id` 合并。第 36 批沿用的 21 宗问事含 7 宗二选和 14 宗时间题，卷内编号与全库事件号不同。例如 `F36K001` 在全库对应 `kp-2014-10-30T18:49:22-129`，可用 `python -X utf8 -B bench.py find F36K001` 核对。按此方法，本卷 100 宗均能对应到不同的全库事件。
 
 | 材料 | 取用范围 |
 |---|---|

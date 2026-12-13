@@ -14,6 +14,7 @@ try:
 except ImportError:
     from layout import ROOT, public_path
 REGISTRY = ROOT / "docs/modern100/registry"
+TRACKS = ("all", "field", "knowledge")
 START = "<!-- inventory -->"
 END = "<!-- /inventory -->"
 NAMES = {
@@ -120,11 +121,15 @@ def check_modern() -> dict:
     return counts
 
 
+def knowledge_protocols():
+    return sorted((ROOT / "knowledge").glob("edition[0-9]*/protocol.json"),
+                  key=lambda p: int(p.parent.name[7:]))
+
+
 def check_knowledge() -> list[dict]:
     editions = []
     used_ids = set()
-    for path in sorted((ROOT / "knowledge").glob("edition[0-9]*/protocol.json"),
-                       key=lambda p: int(p.parent.name[7:])):
+    for path in knowledge_protocols():
         protocol = read(path)
         cases = read(path.with_name("cases.json"))
         sources = read(path.with_name("sources.json"))
@@ -263,13 +268,7 @@ def build(write=False):
     return summary
 
 
-def query(term, limit=None):
-    term = term.strip().casefold()
-    require(bool(term) and (limit is None or limit>0), "输入一个术数名、标签或事件号")
-    matched = {k for k,name in NAMES.items() if term in (k.casefold(),name.casefold())}
-    if not matched:
-        matched = {k for k,name in NAMES.items() if term in name.casefold() or term in k.casefold()}
-    count = 0
+def field_matches(term, matched):
     for row in events():
         if not matched.intersection(row["native_methods"]) and term not in {
             s.casefold() for s in [row["event_id"],*row["case_ids"]]
@@ -279,10 +278,45 @@ def query(term, limit=None):
         view = {k:row.get(k) for k in fields}
         view["original_path"]=row["record_file"]
         view["record_file"]=public_path(row["record_file"])
-        print(json.dumps(view, ensure_ascii=False))
-        count+=1
-        if limit is not None and count>=limit:
-            break
+        yield view
+
+
+def knowledge_matches(term, matched):
+    for path in knowledge_protocols():
+        version = read(path)["version"]
+        cases_path = path.with_name("cases.json")
+        paper_path = cases_path.relative_to(ROOT).as_posix()
+        sources = read(path.with_name("sources.json"))
+        for case in read(cases_path):
+            case_id = case["case_id"]
+            method = case["method"]
+            group = sources[case_id]["source_group"]
+            if method not in matched and term not in (case_id.casefold(), group.casefold()):
+                continue
+            yield {"track": "knowledge", "edition": path.parent.name, "version": version,
+                   "case_id": case_id, "source_group": group, "method": method,
+                   "method_name": NAMES[method], "paper_path": paper_path}
+
+
+def query(term, limit=None, track=None):
+    term = term.strip().casefold()
+    require(bool(term), "输入一个术数名、标签、事件号或知识题号")
+    require(limit is None or limit > 0, "展示条数必须大于零")
+    require(track is None or track in TRACKS, "未知的检索范围")
+    matched = {k for k,name in NAMES.items() if term in (k.casefold(),name.casefold())}
+    if not matched:
+        matched = {k for k,name in NAMES.items() if term in name.casefold() or term in k.casefold()}
+    count = 0
+    for name, search in (("field", field_matches), ("knowledge", knowledge_matches)):
+        if track not in (None, "all", name):
+            continue
+        for view in search(term, matched):
+            print(json.dumps(view, ensure_ascii=False))
+            count += 1
+            if limit is not None and count >= limit:
+                return
+        if track is None and count:
+            return
     require(count, "没有匹配记录。可用 list 查看术数名称。")
 
 
@@ -293,9 +327,10 @@ def main():
     select.add_argument("--event")
     select.add_argument("--write",action="store_true")
     parser.add_argument("--limit",type=int)
+    parser.add_argument("--track",choices=TRACKS,help="选择检索范围，默认先查实占，未命中再查知识卷")
     args=parser.parse_args()
     if args.method or args.event:
-        query(args.method or args.event,args.limit)
+        query(args.method or args.event,args.limit,args.track)
     else:
         print(build(args.write))
 

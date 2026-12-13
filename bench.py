@@ -33,9 +33,10 @@ def main():
     parser.add_argument("--runtime",type=Path,default=layout.CACHE,help="指定空目录保存兼容副本")
     commands=parser.add_subparsers(dest="command")
     commands.add_parser("list",help="按术数列出现代实占案例数量")
-    find=commands.add_parser("find",help="按中文、术数标签或事件号找原案")
+    find=commands.add_parser("find",help="按术数、事件号或题号检索实占案例和知识题")
     find.add_argument("keyword")
     find.add_argument("--limit",type=int,help="限制展示条数")
+    find.add_argument("--track",choices=overview.TRACKS,help="选择检索范围，默认先查实占，未命中再查知识卷")
     commands.add_parser("verify",help="核对两套题库的索引、题量和本地链接")
     prepare=commands.add_parser("prepare",help="按冻结路径准备旧版运行目录")
     prepare.add_argument("--refresh",action="store_true",help="从公开文件重新生成已有副本")
@@ -52,7 +53,7 @@ def main():
             for key,n in sorted(counts.items(),key=lambda v:(-v[1],v[0])):
                 print(f"{n}\t{overview.NAMES[key]}\t{key}")
         elif args.command=="find":
-            overview.query(args.keyword,args.limit)
+            overview.query(args.keyword,args.limit,args.track)
         elif args.command=="where":
             path=layout.public_path(args.original)
             if not (layout.ROOT/path).exists():
