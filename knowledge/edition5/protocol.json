@@ -1,0 +1,23 @@
+{
+  "answer_rule": "比较选项内容，仅一个选择得分。弃答与格式错误计零，缺失或中断待处理。",
+  "book_groups": 2,
+  "forms_per_question": 2,
+  "methods": {
+    "lingqi": 40,
+    "taiyi": 40
+  },
+  "primary_order": "main",
+  "skills": [
+    "理解",
+    "辨析",
+    "推理",
+    "应用"
+  ],
+  "source_groups": 59,
+  "source_overlap": "hold_entire_group",
+  "source_pages": 6,
+  "split": "test_only",
+  "track": "knowledge",
+  "version": "knowledge-v0.5.0",
+  "within_session_questions": 1
+}
